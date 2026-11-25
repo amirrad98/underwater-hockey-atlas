@@ -65,7 +65,7 @@ export function CategoryTiles() {
   return (
     <div className="wk-category-list">
       {Object.entries(taxonomy).map(([id, label]) => (
-        <a key={id} href={categoryHref(id)}>
+        <a key={id} aria-label={label} href={categoryHref(id)}>
           <BookOpen size={16} />
           <span><strong>{label}</strong><small>{sourceIndex.filter(source => source.category === id).length} sources</small><p>{introductions[id as CategoryId]}</p></span>
           <ArrowUpRight size={14} />
@@ -89,7 +89,7 @@ export function Browse({
     return (
       <div className="wk-page">
         <h1>Category not found</h1>
-        <a href="#/atlas/resources">Browse all sources</a>
+        <a href="#/atlas/resources">Source library</a>
       </div>
     );
   const params = new URLSearchParams(search);
@@ -243,9 +243,7 @@ export function Browse({
           </label>
         ))}
         {params.size > 0 && (
-          <a href={category ? categoryHref(category) : '#/atlas/resources'}>
-            Clear source filters
-          </a>
+          <button onClick={() => { location.hash = category ? categoryHref(category) : '#/atlas/resources'; }}>Clear source filters</button>
         )}
       </section>
       <h2 tabIndex={-1} id="wk-source-list">

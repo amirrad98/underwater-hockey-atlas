@@ -1,3 +1,5 @@
+import { articleTitle } from '../data';
+import { resolveArticleId } from './catalog';
 import coaching from '../../research/uwh_coaching_equipment.json' with { type: 'json' };
 import rules from '../../research/uwh_rules_safety.json' with { type: 'json' };
 import world from '../../research/uwh_world_directory.json' with { type: 'json' };
@@ -40,6 +42,7 @@ export const collectionItems = (c: Collection) =>
   catalogs[c.catalog][c.key] as (Raw | string)[];
 export function recordTitle(item: Raw | string) {
   if (typeof item === 'string') return item;
+  if (typeof item.id === 'string' && wiki.chapters.some(ch => ch.id === item.id)) return articleTitle(resolveArticleId(item.id));
   if (item.topic === 'Do not treat old manuals as current rulebooks') return 'Rule editions in older manuals';
   if (typeof item.supplierId === 'string') return citedSource('suppliers', item.supplierId)?.title ?? item.supplierId.replaceAll('-', ' ');
   for (const key of [

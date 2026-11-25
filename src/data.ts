@@ -643,3 +643,7 @@ export const resources: Resource[] = expandedPlaybook.resources;
 export const playbookSourceAliases = expandedPlaybook.sourceAliases;
 export const articles: Article[] = expandedWiki.articles;
 export const lessonSourceAliases = expandedWiki.sourceAliases;
+
+export function articleTitle(id: string) {
+  return articles.find(article => article.id === id)?.title ?? id;
+}

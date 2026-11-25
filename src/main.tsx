@@ -8,7 +8,7 @@ import {
   ExternalLink,
   MapPin,
 } from "lucide-react";
-import { articles, resources, places, type Article } from "./data";
+import { articles, articleTitle, resources, places, type Article } from "./data";
 import { WorldMap } from "./WorldMap";
 import "./style.css";
 import { wikiTools, SiteSwitch, WikiBreadcrumbs, WikiSidebar } from "./wiki/Shell";
@@ -24,8 +24,8 @@ import { ClubHome, ClubJoin, ClubTeam, ClubGalleryPage, ClubAbout } from "./Club
 import { readingDate } from "./wiki/date";
 import { localClubAsset } from "./ClubMedia";
 import { wikiCatalog, resolveArticleId } from "./wiki/catalog";
-import type { CategoryId } from "./wiki/taxonomy";
-import { entryHref, sourceByRecord, sourceForUrl } from "./wiki/navigation";
+import { taxonomy, type CategoryId } from "./wiki/taxonomy";
+import { articleCategory, entryHref, sourceByRecord, sourceForUrl } from "./wiki/navigation";
 const Browse = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.Browse})));
 const CategoryTiles = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.CategoryTiles})));
 const WikiSearch = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.WikiSearch})));
@@ -96,7 +96,7 @@ function App() {
         Skip to content
       </a>
       <header>
-        <a className="brand" href="#/">
+        <a className="brand" aria-label="TimberWhales club" href="#/">
           <img src={localClubAsset("brand/horizontal-light.svg")} width={251} height={68} alt="UNBC TimberWhales" />
         </a>
         <div className="mode-container"><SiteSwitch wiki={inAtlas}/></div>
@@ -153,7 +153,7 @@ function App() {
         ) : !inAtlas ? (
           <div className="page">
             <h1>Page not found</h1>
-            <a href="#/">Return to the club home page</a>
+            <a href="#/">TimberWhales club</a>
           </div>
         ) : !section ? (
           <Atlas />
@@ -180,13 +180,13 @@ function App() {
         ) : (
           <div className="page">
             <h1>Page not found</h1>
-            <a href="#/atlas">Return to the atlas</a>
+            <a href="#/atlas">UWH Wiki</a>
           </div>
         )}
       </main>
       </div>
       <footer>
-        <a className="brand" href="#/">
+        <a className="brand" aria-label="TimberWhales club" href="#/">
           <img src={localClubAsset("brand/horizontal-dark.svg")} width={251} height={68} alt="UNBC TimberWhales" />
         </a>
         <div className="footer-tagline">
@@ -212,10 +212,10 @@ function Atlas() {
   return <article className="wk-page wk-home">
     <h1>Underwater Hockey Wiki</h1>
     <p className="wk-intro">Learn to play, plan a practice or look up a referee’s decision. This field guide brings coaching lessons, rulebooks and club directories together with local accounts of each source.</p>
-    <a className="button dark" href={link("first-session")}>Start here for your first pool session →</a>
+    <a className="button dark" href={link("first-session")}>{articleTitle("first-session")}</a>
     <section><h2>Explore by subject</h2><React.Suspense fallback={<p>Loading subjects…</p>}><CategoryTiles/></React.Suspense></section>
     <section><h2>Featured reading</h2><ul className="wk-item-list">
-      <li><a href={link("passing")}>Passing the puck</a></li>
+      <li><a href={link("passing")}>{articleTitle("passing")}</a></li>
       <li><a href={entryHref("cmas-rules-v13")}>International rules of play, edition 13</a></li>
       <li><a href={entryHref("uwh-submersion-study-2023")}>How researchers measured player submersions</a></li>
     </ul></section>
@@ -260,8 +260,8 @@ function PageHeading({
 }
 function ArticleCard({ a }: { a: Article }) {
   return (
-    <a className="article-card" href={link(a.id)}>
-      <small>{a.category}</small>
+    <a className="article-card" aria-label={a.title} href={link(a.id)}>
+      <small>{taxonomy[articleCategory(a.category)]}</small>
       <h3>
         {a.title}
         <ArrowUpRight size={18} />
@@ -282,7 +282,7 @@ function Wiki() {
         body="Move from the visual atlas into the details. Official rules, coaching perspectives, and local knowledge keep their own context."
       />
       <React.Suspense fallback={null}><CategoryTiles/></React.Suspense>
-      <div className="wiki-practice-banner"><a href="#/atlas/board">Walk through a tactical sequence <ArrowUpRight size={17} /></a><a href="#/atlas/drills">Find a drill to practise <ArrowUpRight size={17} /></a></div>
+      <div className="wiki-practice-banner"><a href="#/atlas/board">Tactical board <ArrowUpRight size={17} /></a><a href="#/atlas/drills">Practice drills <ArrowUpRight size={17} /></a></div>
       <div className="chips" aria-label="Article categories">
         {["All", ...new Set(articles.map((a) => a.category))].map((c) => (
           <button key={c} aria-pressed={cat === c} onClick={() => setCat(c)}>
@@ -298,7 +298,7 @@ function Wiki() {
             <ArticleCard key={a.id} a={a} />
           ))}
       </div>
-      <section className="reading-paths"><h2>Follow a reading path</h2><div className="article-grid">{wikiCatalog.readingPaths.map(path => <div className="reading-path-card" key={path.id}><h3>{path.title}</h3><ol>{path.chapterIds.map(id => { const article = articles.find(item => item.id === resolveArticleId(id)); return article && <li key={id}><a href={link(article.id)}>{article.title}</a></li>; })}</ol></div>)}</div><a className="text-link" href="#/atlas/glossary">Explore the local concept glossary <ArrowUpRight size={17} /></a></section>
+      <section className="reading-paths"><h2>Follow a reading path</h2><div className="article-grid">{wikiCatalog.readingPaths.map(path => <div className="reading-path-card" key={path.id}><h3>{path.title}</h3><ol>{path.chapterIds.map(id => { const article = articles.find(item => item.id === resolveArticleId(id)); return article && <li key={id}><a href={link(article.id)}>{article.title}</a></li>; })}</ol></div>)}</div><a className="text-link" href="#/atlas/glossary">Glossary <ArrowUpRight size={17} /></a></section>
     </div>
   );
 }
@@ -308,7 +308,7 @@ function EquipmentGuide() {
       <div className="section-heading">
         <h2>The kit, piece by piece.</h2>
         <a className="text-link" href="#/atlas/suppliers">
-          Find suppliers <ArrowUpRight size={16} />
+          Supplier directory <ArrowUpRight size={16} />
         </a>
       </div>
       <div className="equipment-grid">
@@ -324,7 +324,7 @@ function EquipmentGuide() {
                 <li key={c}>{c}</li>
               ))}
             </ul>
-            <a href="#/atlas/resources">Compare with original sources</a>
+            <a href="#/atlas/resources">Source library</a>
           </details>
         ))}
       </div>
@@ -341,15 +341,12 @@ function ArticlePage({ id }: { id: string }) {
     return (
       <div className="page">
         <h1>Article not found</h1>
-        <a href="#/atlas/wiki">Browse the wiki</a>
+        <a href="#/atlas/wiki">Articles</a>
       </div>
     );
   return (
     <div className="page article-page">
-      <a className="breadcrumb" href="#/atlas/wiki">
-        Wiki / {a.category}
-      </a>
-      <PageHeading tag={a.category} title={a.title} body={a.summary} />
+      <PageHeading tag={taxonomy[articleCategory(a.category)]} title={a.title} body={a.summary} />
       <div className="article-layout">
         <article>
           <ArticleContents article={a} />
@@ -392,7 +389,7 @@ function ArticlePage({ id }: { id: string }) {
             Coaching diagrams are conceptual, not official rule illustrations.
           </p>
           <a href="#/atlas/resources">
-            Full resource library <ExternalLink size={16} />
+            Source library <ExternalLink size={16} />
           </a>
         </aside>
       </div>
@@ -477,7 +474,7 @@ function World({initialPlace}: {initialPlace:string|null}) {
                 </details>
               )}
               <a href={p.url} target="_blank" rel="noreferrer">
-                Visit organization <ExternalLink size={15} />
+                {p.url === "#/" ? "TimberWhales club" : "Visit organization"} <ExternalLink size={15} />
               </a>
             </div>
           ))}

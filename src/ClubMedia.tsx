@@ -14,8 +14,8 @@ export function ClubHero() {
       <h1>Swim as one.</h1>
       <p>The underwater hockey team of the University of Northern British Columbia. Student-led, back in the pool since fall 2023, and open to new players.</p>
       <div className="hero-actions">
-        <a className="button aqua" href="#/join">Join a practice</a>
-        <a className="text-link" href="#/atlas">New to the sport? Open the UWH atlas</a>
+        <a className="button aqua" href="#/join">Join</a>
+        <a className="text-link" href="#/atlas">UWH Wiki</a>
       </div>
     </div>
     <figure className="club-hero-photo">

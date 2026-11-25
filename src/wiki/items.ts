@@ -45,7 +45,7 @@ export const items: WikiItem[] = [
   }),
   ...articles.map((a) => ({
     id: a.id,
-    title: a.title,
+    title: a.id === 'timber-whales' ? 'About' : a.title,
     type: a.originalLesson ? 'Lessons' : 'Articles',
     category: articleCategory(a.category),
     subcategory: subjectByArticle[a.id],

@@ -1,3 +1,4 @@
+import { articleTitle } from './data';
 import { readingDate } from './wiki/date';
 import { ArrowUpRight, Mail, Instagram } from 'lucide-react';
 import { clubProfile } from './club-profile';
@@ -47,7 +48,7 @@ function ContactBand() {
     <div className="contact-actions">
       <a className="button aqua" href="mailto:timberwhales@unbc.ca"><Mail size={17} /> timberwhales@unbc.ca</a>
       <a className="text-link" href="https://www.instagram.com/unbctimberwhales/" target="_blank" rel="noreferrer"><Instagram size={17} /> @unbctimberwhales</a>
-      <a className="text-link" href="#/join">How joining works</a>
+      <a className="text-link" href="#/join">Join</a>
     </div>
   </section>;
 }
@@ -60,36 +61,36 @@ export function ClubHome() {
       <div><small>FALL 2026 / PRACTICES</small><strong>Canfor Leisure Pool</strong></div>
       <div><small>SUNDAY</small><strong>17:45–18:45</strong></div>
       <div><small>WEDNESDAY</small><strong>21:00–22:00</strong></div>
-      <a className="text-link" href="#/join">How to join <ArrowUpRight size={17} /></a>
+      <a className="text-link" href="#/join">Join <ArrowUpRight size={17} /></a>
     </section>
     <section className="home-about">
       <div><div className="eyebrow">THE CLUB</div><h2>Hockey, at the bottom of the pool.</h2></div>
-      <div>{clubProfile.intro.map(paragraph => <p key={paragraph}>{paragraph}</p>)}<a className="text-link" href="#/about">About the club <ArrowUpRight size={17} /></a></div>
+      <div>{clubProfile.intro.map(paragraph => <p key={paragraph}>{paragraph}</p>)}<a className="text-link" href="#/about">About <ArrowUpRight size={17} /></a></div>
     </section>
     <section className="home-doors">
       {[
-        ['join', '01', 'Join a practice', 'Practice times, what a first session looks like, membership and the gear the club lends.'],
-        ['team', '02', 'Meet the team', 'The players and roles published on the club roster.'],
-        ['gallery', '03', 'See the club', `${clubProfile.gallery.length} photographs from the 2023–2024 season.`],
-      ].map(([id, n, title, body]) => <a key={id} href={`#/${id}`}><span>{n}</span><h3>{title}</h3><p>{body}</p></a>)}
+        ['join', '01', 'Join', 'Practice times, what a first session looks like, membership and the gear the club lends.'],
+        ['team', '02', 'Team', 'The players and roles published on the club roster.'],
+        ['gallery', '03', 'Gallery', `${clubProfile.gallery.length} photographs from the 2023–2024 season.`],
+      ].map(([id, n, title, body]) => <a key={id} aria-label={title} href={`#/${id}`}><span>{n}</span><h3>{title}</h3><p>{body}</p></a>)}
     </section>
     <section className="home-photos" aria-label="Photographs from the club gallery">
-      {photos.map(photo => <a key={photo.id} href="#/gallery" aria-label={`Open the gallery: ${photo.alt}`}><img src={localClubAsset(photo.src)} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" decoding="async" /></a>)}
+      {photos.map(photo => <a key={photo.id} href="#/gallery" aria-label="Gallery"><img src={localClubAsset(photo.src)} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" decoding="async" /></a>)}
     </section>
     <section className="home-atlas">
       <div>
         <div className="eyebrow">NEW TO UNDERWATER HOCKEY?</div>
-        <h2>Start with the atlas.</h2>
+        <h2>Explore the UWH Wiki.</h2>
         <p>Our field guide to the sport itself: how the game works, the kit, the rules, tactics and drills, and where it is played around the world.</p>
-        <a className="button aqua" href="#/atlas">Open the UWH atlas <ArrowUpRight size={17} /></a>
+        <a className="button aqua" href="#/atlas">UWH Wiki <ArrowUpRight size={17} /></a>
       </div>
       <div className="home-atlas-links">
         {[
-          ['#/atlas/wiki/first-session', 'Your first session', 'What to expect when you arrive.'],
-          ['#/atlas/wiki/equipment', 'Know your kit', 'From mask to fins.'],
-          ['#/atlas/wiki/rules', 'Understand the game', 'Rules and how they vary.'],
+          ['#/atlas/wiki/first-session', articleTitle('first-session'), 'What to expect when you arrive.'],
+          ['#/atlas/wiki/equipment', articleTitle('equipment'), 'From mask to fins.'],
+          ['#/atlas/wiki/rules', articleTitle('rules'), 'Rules and how they vary.'],
           ['#/atlas/board', 'Tactical board', 'Walk through a play, step by step.'],
-        ].map(([href, title, body]) => <a key={href} href={href}><h3>{title}</h3><p>{body}</p></a>)}
+        ].map(([href, title, body]) => <a key={href} aria-label={title} href={href}><h3>{title}</h3><p>{body}</p></a>)}
       </div>
     </section>
     <ContactBand />
@@ -101,7 +102,7 @@ export function ClubJoin() {
     <ClubHeading tag="JOIN / PRACTICES" title="Join a practice" body="Everything published about getting in the water with the TimberWhales: when and where the club practises, what a first session involves, membership and equipment." />
     <Schedule />
     <div className="article-layout"><article><Sections page="join" /></article>
-      <aside><div className="eyebrow">CONNECT WITH THE CLUB</div><Contacts /><div className="eyebrow club-aside-label">BEFORE YOUR FIRST SESSION</div><a href="#/atlas/wiki/first-session">Your first club session <ArrowUpRight size={16} /></a><a href="#/atlas/wiki/equipment">Equipment essentials <ArrowUpRight size={16} /></a><a href="#/atlas/wiki/safety">Safe participation <ArrowUpRight size={16} /></a></aside>
+      <aside><div className="eyebrow">CONNECT WITH THE CLUB</div><Contacts /><div className="eyebrow club-aside-label">BEFORE YOUR FIRST SESSION</div><a href="#/atlas/wiki/first-session">{articleTitle('first-session')} <ArrowUpRight size={16} /></a><a href="#/atlas/wiki/equipment">{articleTitle('equipment')} <ArrowUpRight size={16} /></a><a href="#/atlas/wiki/safety">{articleTitle('safety')} <ArrowUpRight size={16} /></a></aside>
     </div>
   </div>;
 }
@@ -137,7 +138,7 @@ export function ClubAbout() {
       <Sections page="about" />
       <section><h2>Sources & further reading</h2><p>{clubProfile.freshnessNote} Source notes retain their publication dates, access limits and unresolved details.</p><ClubEvidence ids={clubProfile.sources.map(source => source.id)} /></section>
     </article>
-      <aside><div className="eyebrow">CONNECT WITH THE CLUB</div><Contacts /><div className="eyebrow club-aside-label">MORE</div><a href="#/join">Join a practice <ArrowUpRight size={16} /></a><a href="#/team">Meet the team <ArrowUpRight size={16} /></a><a href="#/atlas/world">Other UWH communities <ArrowUpRight size={16} /></a></aside>
+      <aside><div className="eyebrow">CONNECT WITH THE CLUB</div><Contacts /><div className="eyebrow club-aside-label">MORE</div><a href="#/join">Join <ArrowUpRight size={16} /></a><a href="#/team">Team <ArrowUpRight size={16} /></a><a href="#/atlas/world">World map <ArrowUpRight size={16} /></a></aside>
     </div>
   </div>;
 }

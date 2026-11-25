@@ -490,3 +490,36 @@ test('every collection has a subject landing link and practice cards label their
     }
   }
 });
+
+test('in-page links use the destination name on every reading surface', async ({ page }) => {
+  test.setTimeout(300000);
+  const names = new Map<string,string>([
+    ['#/', 'TimberWhales club'], ['#/join','Join'], ['#/team','Team'], ['#/gallery','Gallery'], ['#/about','About'],
+    ['#/atlas','UWH Wiki'], ['#/atlas/wiki','Articles'], ['#/atlas/resources','Source library'],
+    ['#/atlas/world','World map'], ['#/atlas/drills','Practice drills'], ['#/atlas/board','Tactical board'],
+    ['#/atlas/glossary','Glossary'], ['#/atlas/suppliers','Supplier directory'], ['#/atlas/search','Search'],
+    ...articles.map(a => ['#/atlas/wiki/' + a.id, a.title] as [string,string]),
+    ...Object.entries(taxonomy).map(([id,title]) => ['#/atlas/wiki/category/' + id, title] as [string,string]),
+    ...Object.entries(topics).flatMap(([id,children]) => Object.keys(children).map(title =>
+      ['#/atlas/wiki/category/' + id + '/' + title.toLowerCase().replace(/[^a-z0-9]+/g,'-'), title] as [string,string])),
+  ]);
+  const routes = new Set([...names.keys(), ...index.map(s => '#/atlas/wiki/source/' + s.id),
+    ...items.map(i => i.href), '#/atlas/search?q=passing']);
+  const errors = new Set<string>();
+  for (const href of routes) {
+    await go(page,href.slice(2));
+    await page.locator('main h1').waitFor();
+    if (collections.some(g => href.endsWith('/category/' + g.category))) await page.locator('.wk-collection').first().waitFor({state:'attached'});
+    for (const link of await page.locator('a[href^="#/"]').evaluateAll(nodes => nodes.map(a => ({
+      href: a.getAttribute('href')!, label: (a.querySelector('h3,strong')?.textContent || a.getAttribute('aria-label') || a.textContent || '').trim(),
+    })))) {
+      if (names.has(link.href) && names.get(link.href) !== link.label) errors.add(link.href + ' shown as ' + link.label + ' on ' + href);
+    }
+    const article = articles.find(a => href === '#/atlas/wiki/' + a.id && a.id !== 'timber-whales');
+    if (article) {
+      await expect(page.locator('h1')).toHaveText(article.title);
+      await expect(page.locator('nav[aria-label="Breadcrumb"], main .breadcrumb')).toHaveCount(1);
+    }
+  }
+  expect([...errors].slice(0,60)).toEqual([]);
+});

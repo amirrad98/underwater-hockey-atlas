@@ -140,7 +140,7 @@ export default function SourcePage({
     return (
       <div className="wk-page">
         <h1>Source not found</h1>
-        <a href="#/atlas/resources">Browse the source library</a>
+        <a href="#/atlas/resources">Source library</a>
       </div>
     );
   if (!entry || entry.id !== id)

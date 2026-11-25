@@ -1,7 +1,8 @@
 import { CoachingDiagram } from './CoachingDiagram';
 import { citedSource, type Raw, type Value } from './research';
 import {entryHref} from './navigation';
-import {resolveArticleId,wikiCatalog} from './catalog';
+import { articleTitle } from '../data';
+import {resolveArticleId} from './catalog';
 import {collectionNotes, directoryConsequences} from './collection-copy';
 
 const list = (v?: Value):string[] => Array.isArray(v) ? v.filter((x):x is string=>typeof x==='string') : [];
@@ -25,10 +26,10 @@ export function CollectionItem({record:r,kind,catalog,index,href}:{record:Raw;ki
       const rows=kind==='national_organizations'?[['Federation',r.umbrella_organization],['Hockey organisation',r.hockey_organization],['Directory listing',r.status]]:[['City',r.city],['Country',r.country],['Venue',r.venue_or_area],['Location precision',r.coordinate_precision],['Activity',r.status]];
       body=<table><tbody>{rows.filter(([,v])=>str(v)).map(([k,v])=><tr key={str(k)}><th scope="row">{str(k)}</th><td>{str(v)}</td></tr>)}</tbody></table>;break;
     }
-    case 'readingPaths':body=<ol>{list(r.chapterIds).map(id=><li key={id}><a href={'#/atlas/wiki/'+resolveArticleId(id)}>{wikiCatalog.chapters.find(ch=>ch.id===id)?.title}</a></li>)}</ol>;break;
+    case 'readingPaths':body=<ol>{list(r.chapterIds).map(id=><li key={id}><a href={'#/atlas/wiki/'+resolveArticleId(id)}>{articleTitle(resolveArticleId(id))}</a></li>)}</ol>;break;
     case 'notIncluded':body=<p>{str(r.reason).split(/ (?=Preserve |Retain |Do not |Keep )/)[0]}</p>;break;
     case 'importantCorrections':body=<p>{str(r.detail)}</p>;break;
     default:body=<p>{str(r.definition ?? r.explanation ?? r.body ?? r.summary ?? r.purpose ?? r.note)}</p>;
   }
-  return <>{body}{href && <p><a href={href}>Read the full page →</a></p>}{citations.length>0 && <ul className="wk-citations">{citations.map(s=><li key={s.id}><a href={entryHref(s.id)}>{s.title}</a></li>)}</ul>}</>;
+  return <>{body}{href && <p><a href={href}>{kind === 'chapters' && catalog === 'wiki' ? articleTitle(resolveArticleId(str(r.id))) : 'Read the full page →'}</a></p>}{citations.length>0 && <ul className="wk-citations">{citations.map(s=><li key={s.id}><a href={entryHref(s.id)}>{s.title}</a></li>)}</ul>}</>;
 }

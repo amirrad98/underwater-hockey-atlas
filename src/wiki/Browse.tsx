@@ -147,7 +147,7 @@ export function Browse({
       <p className="wk-intro">
         {category
           ? (topicDescriptions[selectedTopic ?? ''] || introductions[category])
-          : 'Read the local account of each source, compare what different publishers say, and inspect the records behind each article.'}
+          : 'Browse all 241 sources by subject, language or publisher. Open a source to read its local article and follow the citations.'}
       </p>
       {category && (
         <div className="wk-jumps" aria-label="Category contents">

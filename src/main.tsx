@@ -1,3 +1,4 @@
+import { orderNotes } from './wiki/supplier-order-notes';
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -210,7 +211,7 @@ function App() {
 }
 function Atlas() {
   return <article className="wk-page wk-home">
-    <h1>Underwater Hockey Wiki</h1>
+    <h1>UWH Wiki</h1>
     <p className="wk-intro">Learn to play, plan a practice or look up a referee’s decision. This field guide brings coaching lessons, rulebooks and club directories together with local accounts of each source.</p>
     <a className="button dark" href={link("first-session")}>{articleTitle("first-session")}</a>
     <section><h2>Explore by subject</h2><React.Suspense fallback={<p>Loading subjects…</p>}><CategoryTiles/></React.Suspense></section>
@@ -277,9 +278,9 @@ function Wiki() {
   return (
     <div className="page">
       <PageHeading
-        tag="THE CONNECTED FIELD GUIDE"
-        title="Knowledge worth diving into."
-        body="Move from the visual atlas into the details. Official rules, coaching perspectives, and local knowledge keep their own context."
+        tag="UWH WIKI"
+        title="Articles"
+        body="Choose a subject or reading level to find lessons on playing, coaching and officiating."
       />
       <React.Suspense fallback={null}><CategoryTiles/></React.Suspense>
       <div className="wiki-practice-banner"><a href="#/atlas/board">Tactical board <ArrowUpRight size={17} /></a><a href="#/atlas/drills">Practice drills <ArrowUpRight size={17} /></a></div>
@@ -417,7 +418,7 @@ function World({initialPlace}: {initialPlace:string|null}) {
     <div className="page">
       <PageHeading
         tag="PEOPLE & PLACES"
-        title="Find your patch of blue."
+        title="World map"
         body="Find national organisations, clubs and pools. Some markers show a city or suburb. Open a listing for venue details and contact the club before visiting."
       />
       <div className="world-controls">
@@ -510,7 +511,7 @@ function Suppliers() {
     <div className="page">
       <PageHeading
         tag="EQUIPMENT SOURCES"
-        title="Find the people behind the kit."
+        title="Supplier directory"
         body="An independent supplier directory. Compare gear categories and location, then confirm suitability and availability directly with the supplier."
       />
       <div className="filters">
@@ -580,13 +581,13 @@ function Suppliers() {
             <dl>
               <dt>Canada shipping</dt>
               <dd>
-                {s.canadaShipping || "Unknown — confirm with supplier"}
-                <p className="shipping-evidence">{supplierText(s.shippingEvidence)}</p>
+                {s.canadaShipping === "Canada shipping not verified" ? "Contact the shop" : s.canadaShipping || "Contact the shop"}
+                <p className="shipping-evidence">{orderNotes[s.id]?.delivery ?? supplierText(s.shippingEvidence)}</p>
               </dd>
               <dt>Custom orders</dt>
-              <dd>{supplierText(s.customOrders) || "Unknown"}</dd>
+              <dd>{orderNotes[s.id]?.custom ?? supplierText(s.customOrders)}</dd>
               <dt>Club orders</dt>
-              <dd>{supplierText(s.clubOrders) || "Unknown"}</dd>
+              <dd>{orderNotes[s.id]?.club ?? supplierText(s.clubOrders)}</dd>
             </dl>
           </div>
         ))}

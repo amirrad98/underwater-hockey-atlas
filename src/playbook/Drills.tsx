@@ -26,7 +26,7 @@ export function DrillsPage({ id }: { id?: string }) {
   }
   const result = drills.filter(drill => (level === 'All' || drill.level === level) && JSON.stringify(drill).toLowerCase().includes(query.trim().toLowerCase()));
   return <div className="page">
-    <div className="page-heading"><div className="eyebrow">THE LOCAL DRILL LIBRARY</div><h1>Take the idea into practice.</h1><p>Purpose, setup, teaching cues, and adaptations in one place. Choose a drill with your coach and connect it to the reading and tactical board.</p></div>
+    <div className="page-heading"><div className="eyebrow">UWH WIKI</div><h1>Practice drills</h1><p>Purpose, setup, teaching cues, and adaptations in one place. Choose a drill with your coach and connect it to the reading and tactical board.</p></div>
     <div className="playbook-toolbar"><label className="resource-search"><Search size={18} /><input aria-label="Search drills" placeholder="Search drills or coaching cues" value={query} onChange={event => setQuery(event.target.value)} /></label><a className="text-link" href="#/atlas/board">Tactical board <ArrowUpRight size={17} /></a></div>
     <div className="chips" aria-label="Drill levels">{['All', ...new Set(drills.map(drill => drill.level))].map(item => <button key={item} onClick={() => setLevel(item)} aria-pressed={item === level}>{item}</button>)}</div>
     <p className="results-line">{result.length} drills</p>

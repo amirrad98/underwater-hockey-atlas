@@ -130,7 +130,7 @@ export function BoardPage({ id }: { id?: string }) {
   const scenario = id ? scenarios.find(item => item.id === id) : scenarios[0];
   if (!scenario) return <div className="page"><h1>Scenario not found</h1><a href="#/atlas/board">Tactical board</a></div>;
   return <div className="page playbook-page">
-    <div className="page-heading"><div className="eyebrow">THE TACTICAL BOARD</div><h1>Read the play. Move together.</h1><p>Walk through a play one decision at a time. Follow the puck, compare support positions, and discuss the next move.</p></div>
+    <div className="page-heading"><div className="eyebrow">UWH WIKI</div><h1>Tactical board</h1><p>Walk through a play one decision at a time. Follow the puck, compare support positions, and discuss the next move.</p></div>
     <div className="playbook-toolbar"><label>Choose a scenario<select aria-label="Choose a scenario" value={scenario.id} onChange={event => { location.hash = `/atlas/board/${event.target.value}`; }}>{scenarios.map(item => <option key={item.id} value={item.id}>{item.title}</option>)}</select></label><a className="text-link" href="#/atlas/drills">Practice drills <ArrowUpRight size={17} /></a></div>
     <PlaybookSafety />
     <ScenarioPlayer key={scenario.id} scenario={scenario} />

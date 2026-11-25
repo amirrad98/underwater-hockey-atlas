@@ -51,7 +51,13 @@ export interface ClubProfile {
   assetManifestUrl: string
 }
 
-const clubMedia = [...photoManifest.photos, ...photoManifest.portraits, ...photoManifest.logos] as ClubPhoto[]
+function withPublicCredit(photo: ClubPhoto): ClubPhoto {
+  return { ...photo, rights: photo.rights.replace(
+    'Reused for this atlas with the user’s project-specific permission for the club website media.',
+    'Published here with permission for this website.',
+  ) };
+}
+const clubMedia = [...photoManifest.photos, ...photoManifest.portraits, ...photoManifest.logos].map(photo => withPublicCredit(photo as ClubPhoto))
 function mediaById(id: string): ClubPhoto {
   const photo = clubMedia.find(item => item.id === id)
   if (!photo) throw new Error(`Missing club media: ${id}`)
@@ -376,8 +382,8 @@ export const clubProfile: ClubProfile = {
         },
         {
           "label": "Eligibility",
-          "text": "The published invitation welcomes new players, but the reviewed sources do not establish non-student eligibility, age limits or a minimum swimming standard. Ask the club about your circumstances.",
-          "status": "Not established in reviewed sources",
+          "text": "The invitation welcomes new players. Ask the club about joining as a non-student, age requirements and how confidently you need to swim.",
+          "status": "Check with the club",
           "sourceIds": [
             "fall_2026_schedule"
           ]
@@ -396,7 +402,7 @@ export const clubProfile: ClubProfile = {
     {
       "id": "membership",
       "title": "Published membership information",
-      "summary": "These are the website’s undated descriptions, not verified 2026–27 rates or a live checkout.",
+      "summary": "The club lists the following prices without a season. Confirm the cost with the team before paying.",
       "sourceIds": [
         "club_prices"
       ],
@@ -419,7 +425,7 @@ export const clubProfile: ClubProfile = {
         },
         {
           "label": "Listed inclusions",
-          "text": "Pool space and sticks are listed as covered by membership. The wording does not establish that every item of equipment or ordinary facility admission is included.",
+          "text": "Pool space and sticks are listed as covered by membership. Ask about facility admission and any other equipment you need to bring.",
           "status": "Undated inclusions",
           "sourceIds": [
             "club_prices"
@@ -477,7 +483,7 @@ export const clubProfile: ClubProfile = {
       "facts": [
         {
           "label": "By 2009",
-          "text": "A UNBC university record establishes that a Timberwhales team existed by 2009. It does not establish the original founding year.",
+          "text": "UNBC mentions its earlier Timberwhales team in a biography of a graduate who played before 2009. The original founding year is unknown.",
           "status": "Historical",
           "sourceIds": [
             "unbc_history"
@@ -485,7 +491,7 @@ export const clubProfile: ClubProfile = {
         },
         {
           "label": "Fall 2023 revival",
-          "text": "The home page describes a fall 2023 start; the team page describes restarting the club. Contemporary local coverage also documents the 2023 organization of the team. “Revived in 2023” preserves that distinction.",
+          "text": "The current group restarted the club in fall 2023. Its team page describes the restart, and local reporting follows the students who organised it.",
           "status": "Historical",
           "sourceIds": [
             "club_home",
@@ -530,7 +536,7 @@ export const clubProfile: ClubProfile = {
         },
         {
           "label": "2026 Canadian Nationals",
-          "text": "The club described this as the revived team’s second Nationals, reported scoring in each game and thanked host NOVA. Local reporting placed the competition in Vancouver on May 16–17. The reviewed sources do not establish a finishing rank or medal.",
+          "text": "The club described this as the revived team’s second Nationals, reported scoring in each game and thanked host NOVA. Local reporting placed the competition in Vancouver on May 16–17. The club’s account gives no final placing.",
           "status": "May 16–17, 2026",
           "sourceIds": [
             "nationals_2026_report",
@@ -555,7 +561,7 @@ export const clubProfile: ClubProfile = {
         },
         {
           "label": "Annual general meeting",
-          "text": "The club announced a March 25, 2026 AGM with executive positions available. The announcement does not establish the meeting’s results or current office holders.",
+          "text": "The club announced a March 25, 2026 AGM with executive positions available. Contact the club for the election results and current officers.",
           "status": "Historical announcement",
           "sourceIds": [
             "agm_2026"
@@ -630,7 +636,7 @@ export const clubProfile: ClubProfile = {
         },
         {
           "label": "Facebook",
-          "text": "The contact page also links a Facebook destination. Its content was not independently inspected in the source research.",
+          "text": "The club’s contact page also links to its Facebook page.",
           "status": "Officially linked; content unchecked",
           "sourceIds": [
             "club_contact"
@@ -654,7 +660,7 @@ export const clubProfile: ClubProfile = {
   ],
   "roster": {
     "label": "Public website roster — undated",
-    "note": "The website lists 20 players and staff without a season or update date. Names and roles below are transcribed from that public, undated roster; they do not establish current membership or office. Twelve entries have published portraits and eight use the club logo. A later 2025 leadership handover and a 2026 AGM announcement mean present officers need confirmation.",
+    "note": "The website lists 20 players and staff without a season or update date. These are the names and roles on that roster. Contact the team to confirm current membership or office. Twelve entries have published portraits and eight use the club logo. A later 2025 leadership handover and a 2026 AGM announcement mean present officers need confirmation.",
     "count": 20,
     "sourceIds": [
       "club_team",
@@ -789,7 +795,7 @@ export const clubProfile: ClubProfile = {
       "id": "leadership_2025",
       "title": "Public leadership handover",
       "url": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
-      "note": "Ella hands over co-presidency to Keegan and Phoenix. Does not establish October 2026 officers.",
+      "note": "Ella announced that Keegan and Phoenix would take over as co-presidents in 2025.",
       "checkedAt": "2026-10-02",
       "publishedDate": "2025-04-03"
     },
@@ -821,7 +827,7 @@ export const clubProfile: ClubProfile = {
       "id": "cuga_directory",
       "title": "CUGA where-to-play directory",
       "url": "https://cuga.org/where-to-play-hockey/",
-      "note": "Outdated venue and times, retained as superseded evidence; public email/site/social links verified.",
+      "note": "This older listing gives a previous venue and timetable. Use the club’s fall 2026 notice for practice times.",
       "checkedAt": "2026-10-02",
       "publishedDate": null
     },
@@ -892,7 +898,7 @@ export const clubProfile: ClubProfile = {
   ],
   "galleryNote": "All 27 still photographs from the official 2023–2024 gallery are hosted here with project-specific permission. The source provides no individual photo captions: descriptions are neutral visual observations, and the season comes from the gallery title. Six videos are not included; the 2024–2025 gallery contains no photographs.",
   "assetManifestUrl": "club/manifest.json",
-  gallery: photoManifest.photos as ClubPhoto[],
+  gallery: clubMedia.filter(photo => photo.mediaType === 'club-photo'),
   hero: mediaById('gallery-2023-2024-03'),
   logos: photoManifest.logos as ClubPhoto[],
   media: clubMedia,

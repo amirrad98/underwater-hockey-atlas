@@ -108,7 +108,7 @@ test('club hero and published roster show local portraits, explicit logo placeho
   }
   await page.goto('/underwater-hockey-atlas/#/team');
   await expect(page.locator('.club-roster .roster-freshness')).toHaveText(clubProfile.roster.note);
-  await expect(page.locator('.club-roster')).toContainText('do not establish current membership or office');
+  await expect(page.locator('.club-roster')).toContainText('Contact the team to confirm current membership or office');
   await expect(page.locator('.club-roster-card')).toHaveCount(20);
   expect(clubProfile.roster.people.filter(person => !person.usesLogoPlaceholder)).toHaveLength(12);
   expect(clubProfile.roster.people.filter(person => person.usesLogoPlaceholder)).toHaveLength(8);

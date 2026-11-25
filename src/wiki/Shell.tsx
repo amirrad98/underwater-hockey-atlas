@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, ChevronRight, Compass, Layers, List, X } from 'lucide-react';
+import topics from './topics.json' with { type: 'json' };
 import { taxonomy } from './taxonomy';
-import { articleCategory, categoryHref, sourceById } from './navigation';
+import { articleCategory, categoryHref, sourceById, subSlug } from './navigation';
 import { articles, resources } from '../data';
 import { resolveArticleId, wikiCatalog } from './catalog';
 import { drills, scenarios } from '../playbook/data';
@@ -48,7 +49,7 @@ export function WikiBreadcrumbs({
     : article
       ? article.title
       : subgroup
-        ? subgroup.replaceAll('-', ' ')
+        ? Object.keys(topics[category as keyof typeof topics] ?? {}).find(name => subSlug(name) === subgroup) ?? subgroup.replaceAll('-', ' ')
         : toolTitle;
   const names: Record<string, string> = {
     wiki: 'Articles',

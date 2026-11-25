@@ -82,8 +82,8 @@ test('every canonical source has visible local reading, attribution, gap, safety
         'What we could not verify',
       );
     if (
-      source.category === 'safety-health' ||
-      /breath.hold|freediv|concussion|apnea|medical/i.test(
+      source.subcategory === 'Breath-hold safety' ||
+      /breath.hold|freediv|apnea|submersion/i.test(
         source.title + ' ' + source.tags.join(' '),
       )
     ) {
@@ -567,11 +567,12 @@ test('source search and filtered collections find out-of-order accented terms', 
 });
 
 test('safety notices follow the subject of the page', async ({ page }) => {
-  for (const id of ['faas-podiums', 'cmas-tiebreak-2023', 'cmas-results']) {
+  for (const id of ['faas-podiums', 'cmas-tiebreak-2023', 'cmas-results', 'wada-list', 'sauwhf-concussion-2024']) {
     await go(page, 'atlas/wiki/source/'+id+'?view=reading');
     await expect(page.locator('[data-entry="'+id+'"]')).toBeVisible();
     await expect(page.locator('.wk-safety')).toHaveCount(0);
   }
+  await expect(page.locator('main')).toContainText(/medical clearance/i);
   for (const id of ['ais-breathhold', 'science-apnea', 'dan-freediving-risk']) {
     await go(page, 'atlas/wiki/source/'+id+'?view=reading');
     await expect(page.locator('.wk-safety')).toContainText('not safety limits');

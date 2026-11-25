@@ -298,3 +298,5 @@ E2 gates 3–6 PASS in [42-e2-wiki-name-pass](evidence/guardian/42-e2-wiki-name-
 E3 gates 3–6 PASS in [43-e3-researcher-wording-pass](evidence/guardian/43-e3-researcher-wording-pass.md). Describe the South African shop and Philippine federation directly. Screenshot pair 91 delivered.
 
 E4 gates 3–6 PASS in [44-e4-club-name-pass](evidence/guardian/44-e4-club-name-pass.md). Use TimberWhales in articles and directory listings. Screenshot pair 92 delivered.
+
+E5 gates 3–6 PASS in [45-e5-notice-scope-pass](evidence/guardian/45-e5-notice-scope-pass.md). Match breath-hold precautions to the subject of the source. Screenshot pair 93 delivered.

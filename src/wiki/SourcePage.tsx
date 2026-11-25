@@ -82,10 +82,10 @@ function SectionText({ section }: { section: Entry['sections'][number] }) {
 }
 export function safetySource(e: Entry) {
   const subject = [e.title, e.subcategory, ...e.tags].join(' ');
-  const healthTopic = /breath[- ]hold|breathholding|hyperventilat|freediv|free.diving|hypoxi|concussion|medical|apn[oœ]?ea|safeguard/i;
-  if (e.category === 'safety-health' || healthTopic.test(subject)) return true;
+  const underwaterExercise = /breath[- ]?hold|freediv|free.diving|hyperventilat|hypoxi|apn[oœ]?e|submersion/i;
+  if (underwaterExercise.test(subject)) return true;
   if (e.category !== 'skills-coaching' && e.category !== 'learn') return false;
-  return healthTopic.test([e.summary, ...e.sections.flatMap(s => s.paragraphs)].join(' '));
+  return underwaterExercise.test([e.summary, ...e.sections.flatMap(s => s.paragraphs)].join(' '));
 }
 function SafetyNotice() {
   return (

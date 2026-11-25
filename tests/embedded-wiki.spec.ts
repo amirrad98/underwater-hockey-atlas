@@ -670,3 +670,26 @@ test('the Articles list and World directory use the club name TimberWhales', asy
   await expect(page.locator('main')).toContainText('UNBC TimberWhales');
   await expect(page.locator('main')).not.toContainText(/Timber Whales/i);
 });
+
+test('every coaching diagram signals overflow and its far edge is reachable', async ({page}) => {
+  await go(page, 'atlas/wiki/category/skills-coaching');
+  for (const key of ['diagramSpecs', 'practiceCards']) {
+    await page.locator('[data-collection="coaching:' + key + '"] > summary').press('Enter');
+  }
+  const figures = page.locator('.wk-diagram');
+  await expect(figures).toHaveCount(26);
+  for (const figure of await figures.all()) {
+    const region = figure.getByRole('region');
+    const overflow = await region.evaluate(el => el.scrollWidth - el.clientWidth);
+    const hint = figure.getByText('Scroll sideways', {exact:false});
+    if (page.viewportSize()!.width === 390) expect(overflow).toBeGreaterThan(0);
+    if (overflow > 0) {
+      await expect(hint).toBeVisible();
+      await region.evaluate(el => { el.scrollLeft = el.scrollWidth; });
+      expect(await region.evaluate(el => el.scrollLeft)).toBe(overflow);
+    } else await expect(hint).toBeHidden();
+    const sizes = await region.locator('svg text').evaluateAll(nodes => nodes.map(node =>
+      parseFloat(getComputedStyle(node).fontSize) * (node as SVGTextElement).getScreenCTM()!.a));
+    expect(Math.min(...sizes)).toBeGreaterThanOrEqual(12);
+  }
+});

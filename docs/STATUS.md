@@ -300,3 +300,5 @@ E3 gates 3–6 PASS in [43-e3-researcher-wording-pass](evidence/guardian/43-e3-r
 E4 gates 3–6 PASS in [44-e4-club-name-pass](evidence/guardian/44-e4-club-name-pass.md). Use TimberWhales in articles and directory listings. Screenshot pair 92 delivered.
 
 E5 gates 3–6 PASS in [45-e5-notice-scope-pass](evidence/guardian/45-e5-notice-scope-pass.md). Match breath-hold precautions to the subject of the source. Screenshot pair 93 delivered.
+
+E6 gates 3–6 PASS in [46-e6-diagram-scroll-pass](evidence/guardian/46-e6-diagram-scroll-pass.md). Show a scroll cue when coaching diagrams overflow. Screenshot pair 94 delivered.

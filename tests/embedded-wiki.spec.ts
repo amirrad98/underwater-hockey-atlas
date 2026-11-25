@@ -577,3 +577,20 @@ test('safety notices follow the subject of the page', async ({ page }) => {
     await expect(page.locator('.wk-safety')).toContainText('not safety limits');
   }
 });
+
+test('expanded directory notes identify the Vancouver pools and equipment ordering options', async ({ page }) => {
+  for (const [category, group, label, expected] of [
+    ['world', 'world:data_quality_flags', 'Choosing the Vancouver pool', /NOVA at UBC Aquatic Centre.*Vancouver Aquatic Centre/],
+    ['equipment', 'suppliers:importantCorrections', /More-Sport/, /goals for lease and for purchase/],
+    ['equipment', 'suppliers:notIncluded', 'Hockeysub', /no confirmed ordering contact/],
+  ] as const) {
+    await go(page, 'atlas/wiki/category/' + category);
+    const collection = page.locator('[data-collection="' + group + '"]');
+    await collection.locator(':scope > summary').click();
+    const item = collection.locator('details').filter({ has: page.locator('summary').filter({ hasText: label }) });
+    await item.locator('summary').click();
+    await expect(item.locator('p').first()).toBeVisible();
+    await expect(item).toContainText(expected);
+    await expect(item).not.toContainText(/automated requests|recent crawl|focused pass|technical obstacle/i);
+  }
+});

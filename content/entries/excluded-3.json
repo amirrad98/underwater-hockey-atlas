@@ -10,7 +10,7 @@
     "excluded suppliers",
     "store verification"
   ],
-  "summary": "Hockeysub is a supplier lead whose website could not be verified in either review. The earlier attempt failed while checking the website’s instructions for automated requests. The present requests reached a different technical obstacle before any store content could be inspected.",
+  "summary": "Older equipment lists name Hockeysub and give hockeysub.com as its shop address. Players looking for a stick, puck or replacement gear have no confirmed ordering contact there. The French federation’s hockey site uses a similar name.",
   "sections": [
     {
       "heading": "Identifying the retail lead",
@@ -35,8 +35,8 @@
       "fact": "The listing points to the dot-com domain."
     },
     {
-      "locator": "Historical supplier listing, availability",
-      "fact": "Earlier automated access failed while retrieving robots information."
+      "locator": "Former shop address, November 2026",
+      "fact": "A hosting company occupies the former storefront."
     }
   ],
   "access": {

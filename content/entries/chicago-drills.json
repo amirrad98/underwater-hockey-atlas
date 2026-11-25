@@ -29,6 +29,20 @@
         "The page puts three variations together under a heading for a figure eight, tic tac and work under the body. That heading belongs to one player. The figure six that follows has its own recording, whose title specifies the direction from the free side to the stick side. The last two players switch focus to the introduction to the flick and to puckwork on land.",
         "For a club coach using the list as a reference, the pattern of the headings matters. A search for a named technique can land on either a dedicated tutorial or a group of variations inside the same video. The descriptions beside these players reflect the actual titles and surrounding Chicago text. They do not assume that a particular demonstration occurs at a particular timestamp."
       ]
+    },
+    {
+      "heading": "Choosing which way to turn (Curls and Deep V)",
+      "paragraphs": [
+        "Chicago opens its playlist with a standard curl and a reverse curl. The accompanying Atlantis teaching pages distinguish these by where the player turns in relation to the hand holding the stick. In one the puck is taken towards the free side. In the other the player turns towards the playing side. Watch the orientation of the body as well as the direction the puck travels. Someone watching a left-handed player can use the stick hand as the reference without having to reverse every instruction mentioning the right or left side of the screen.",
+        "The two deep-V lessons also work as a pair. Drawing the puck back creates the point of the V. The outgoing touch then changes its direction. In its explanation of the free-side version Atlantis brings the puck back towards the shoulder before turning towards the playing hand. In the other version the front of the stick receives the puck as the upper body rises. Both involve bringing possession back towards the body before taking a different line out. The separate local player notes identify the companion teaching source for each clip."
+      ]
+    },
+    {
+      "heading": "Tracing a path while looking up (Star, Tic Tac and Figure Six)",
+      "paragraphs": [
+        "The star begins with a single line under the player's torso. Atlantis suggests learning to look up while moving the puck along that line before joining it to the next one. Build toward an entire circuit in either direction. The purpose of the progressive joins is to keep the puck moving through a change of direction without having to watch the stick the whole time. The tic-tac example uses a different transition, taking the stick over the puck so the other face can receive it.",
+        "The figure six uses the hook to bring the puck towards the free shoulder, then across the chest and out to the playing side. The torso follows the change of direction. The flick lesson shifts attention from a path drawn on the floor to the release, with movement of legs, shoulders and wrist working together. Chicago finishes with a dryland puckwork selection credited to USA Underwater Hockey's beginner DVD. The individual players can be opened in the order shown or used to revisit one specific turn."
+      ]
     }
   ],
   "keyFacts": [
@@ -79,7 +93,7 @@
     {
       "provider": "youtube",
       "title": "Push-pull through",
-      "summary": "The drill pairs inward and outward touches with pushing the puck through and pulling it back.",
+      "summary": "The creator describes inward and outward touches followed by pushing the puck through and pulling it back.",
       "watchUrl": "https://www.youtube.com/watch?v=sqsDU2xQe0s",
       "embedUrl": "https://www.youtube-nocookie.com/embed/sqsDU2xQe0s"
     },
@@ -132,5 +146,6 @@
       "watchUrl": "https://www.youtube.com/watch?v=K7Uu7SPvLps",
       "embedUrl": "https://www.youtube-nocookie.com/embed/K7Uu7SPvLps"
     }
-  ]
+  ],
+  "scale": "major"
 }

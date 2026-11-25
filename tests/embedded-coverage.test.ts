@@ -374,10 +374,14 @@ test('entry reading fields and attributions avoid internal source terminology', 
 
 test('major documents contain located, sustained coverage in section prose', () => {
   const required = ['ffessm-vol1','ffessm-vol2','ffessm-guide','atlantis','wuha-l1-standard','tssf-coaching','wuha-manual','italian-manual','atlantis-level2','usoa-training','fipsas-hockey','nob-regulations','fpas-rules','ffessm-rules','boa-rules','czech-library'];
-  for (const id of required) assert.equal(entries.find(e => e.id === id)?.scale, 'major', id);
+  const additional = ["ais-breathhold", "atlantis-132", "auf-breath-hold-statement", "aufq-concussion-2024", "berlin-technique", "brazil-acre-study", "chicago-drills", "cmas-antidoping-2026", "cmas-clean-education", "cmas-ref-code-2025", "cmas-rules-v13", "cmas-tournament-v1", "fedas-spanish-historical", "ffessm-ie", "ffessm-ref-training", "ffessm-rifahs", "ffessm-vol0", "fipsas-circular-2025-26", "fpas-course", "nz-concussion-2019", "quebec-instructors", "sauwhf-concussion-2024", "science-hemoptysis", "science-submersion", "sfuwh-formations", "singapore-constitution", "tuha-beginners", "tuha-training", "uwh-injury-study-2024", "uwh-spums-2022", "uwh-submersion-study-2023", "uwhref-l3-assessment", "wada-list", "wuha-l1-course", "wuha-l1-quickref", "wuha-signals-course"];
+  for (const id of [...required, ...additional]) assert.equal(entries.find(e => e.id === id)?.scale, 'major', id);
   for (const entry of entries.filter(e => e.scale === 'major')) {
     const size = words(entry.sections.flatMap(s => [...s.paragraphs,...s.bullets ?? []]).join(' ')).length;
     assert.ok(size >= 600, entry.id + ' has ' + size + ' section-body words');
+    const body = entry.sections.flatMap(section => [...section.paragraphs, ...(section.bullets ?? [])]);
+    assert.ok(body.join(' ').trim().split(/\s+/u).length >= 600, entry.id);
+    assert.ok(entry.keyFacts.every(fact => fact.locator?.trim()), entry.id);
     if (entry.pageCount !== undefined) assert.ok(Number.isInteger(entry.pageCount) && entry.pageCount > 0);
   }
 });

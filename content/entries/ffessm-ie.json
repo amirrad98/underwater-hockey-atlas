@@ -25,9 +25,23 @@
       ]
     },
     {
-      "heading": "Learning to lead a session",
+      "heading": "Applying and meeting the jury (qualification manual, pp. 3–4)",
       "paragraphs": [
-        "The initiator course combines seven hours of theory taught by one or more MEF1 instructors with practical sessions introducing and training players in the pool. Assessment has three distinct parts, a written UV1 paper, supervised pool teaching and an oral interview. The federation recommends two to three years of competitive experience and requires candidates to be sixteen by the exam."
+        "Version 1.4 of the qualification manual, revised in March 2025, lists the documents to bring. The candidate needs a valid licence, identification, a registration form endorsed by the club president, RIFAHS and a medical certificate covering both playing and teaching underwater hockey. The regional hockey commission sets the registration fee. Candidates claiming credit from another qualification also supply evidence of that award. The jury includes the regional commission president or their representative and at least one MEF2 instructor or two MEF1 instructors. A national referee at AN2 or above may teach game rules and regulations."
+      ]
+    },
+    {
+      "heading": "What the three units assess (manual, pp. 5–7)",
+      "paragraphs": [
+        "The first unit sets aside two hours for the institutions around a sports club. Candidates study the federation at national, regional, departmental and club levels, the rules that apply at the pool, and civil responsibility, including responsibility for children. They work through what it takes to take a team away to compete, from travel permissions and accommodation to entering a competition. The written test has short questions marked out of twenty. The manual describes an exemption for candidates who can document at least three years in one of the specified leadership roles.",
+        "The second unit spends three hours on hockey itself. Candidates learn to describe phases of a match, how play changes with and without possession, and what opposing players can do to limit the space available. For individual technique they identify how to recognise successful control, protection, passing and shooting. A supervising MEF1 observes a pool session and discusses the candidate’s teaching and organisational choices afterwards. The manual offers no equivalent qualification for this unit.",
+        "The third unit links safety to teaching a particular group. It covers the basic anatomy relevant to hockey, introductory anti-doping education and the choice of equipment and activities for different ages and levels of experience. Candidates practise explaining a movement, demonstrating it and breaking it into parts. The assessment involves three pool sessions under MEF1 supervision. Several named professional teaching qualifications can exempt a candidate from the interview element. This unit also introduces ethics and preventing discrimination."
+      ]
+    },
+    {
+      "heading": "From assessed units to a club role (pp. 5, 8–9)",
+      "paragraphs": [
+        "A candidate can complete all three assessed units within one season. The manual directs candidates who still have outstanding units to complete them the following year. It groups the responsibilities attached to the award into four areas, covering the people being coached, the training project, delivery of a session and applying knowledge to a session, cycle or season. Those responsibilities connect the work assessed in the pool to the initiator’s subsequent role with a club team."
       ]
     }
   ],
@@ -48,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the linked 13-page March 2025 volume 0 qualification manual, especially §§UV1–3 and UC1–4: https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/19fde856e3aadfb7ea1f9662a9db424b7e2d2445.pdf.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/initiateur-entraineur via 1 HTTP request."
   },
   "attribution": {
@@ -60,5 +74,7 @@
   "related": [
     "article:first-session",
     "article:formations"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 13
 }

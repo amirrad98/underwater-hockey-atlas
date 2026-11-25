@@ -23,6 +23,26 @@
       "paragraphs": [
         "The manual combines demonstrations, practice and simulated incidents. It specifies who can teach and validate each group of capabilities. For the first three, the minimum is a federation-licensed EF1 or BEES1 instructor. The fifth and sixth require a different qualification. The manual gives alternatives including a suitably qualified instructor with first aid and ANTEOR credentials, a licensed first aid or workplace first aid instructor with ANTEOR, and a federation doctor. For the fourth and seventh capabilities it accepts either group of evaluators. A club arranging a course can therefore use the numbered capabilities to work out which instructors it needs. The federation also provides a separate validation form. The course document describes what instructors assess, while the form lets them register the resulting qualification for a particular candidate."
       ]
+    },
+    {
+      "heading": "Who needs the award and how to maintain it (pp. 2–3)",
+      "paragraphs": [
+        "The table on page two distinguishes the competitor and the commissaire, for whom the award is optional, from the regional and national referees, initiators and two levels of federal coach, for whom it is compulsory. The president of the organising body oversees registration. National headquarters allocates the certification number and the plastic card goes directly to its holder. The manual traces the billing route separately according to the level at which the award was registered.",
+        "The federation asks holders to keep using their training after the assessment. Its examples include revisiting the reference materials, looking after equipment and practising the essential skills. It recommends refreshing knowledge whenever necessary. Clubs normally arrange the qualification, although the manual also allows leagues, departmental committees and regional commissions to assemble teaching teams. The quality charter asks them to bring together first aid expertise, teaching skills and experience in the field."
+      ]
+    },
+    {
+      "heading": "Credits from earlier qualifications (p. 4)",
+      "paragraphs": [
+        "The common component across RIFA specialities consists of capabilities four through seven. A licensed participant who already holds a RIFA in another discipline can carry those four capabilities across and complete the hockey-specific ones. The rule for a licensed doctor, nurse anaesthetist or holder of PSE1 is different. These candidates receive credit for capabilities four, five and six and still have to demonstrate the first three and the seventh. The older federal CFPS certificate carries no equivalence under this manual."
+      ]
+    },
+    {
+      "heading": "What instructors observe during a simulation (pp. 5–6)",
+      "paragraphs": [
+        "The first three rows of the assessment table follow the playing group through an incident. Players communicate with recognised signals, bring the injured person to safety and stop play so that the team can be managed. The evaluator observes communication, control of the rescue and management of the other players. The fourth row shifts attention to the people helping, how they divide tasks according to their training and how information passes between them.",
+        "The fifth row concerns the injured person’s complaints and changes in their condition. The sixth covers techniques taught under the medical commission’s recommendations. The seventh tests how the group calls the appropriate emergency service and passes on the circumstances and the person’s condition. The exercise can take place at a pool or in open water. The final page makes the signatories responsible for having personally observed the candidate demonstrate the assessed abilities."
+      ]
     }
   ],
   "keyFacts": [
@@ -42,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Read the linked training manual, pp. 1–2, eligibility, organisation and validation: https://hockeysub.ffessm.fr/uploads/media/docs/0001/01/1ad89e69a2fa172bf1036da095f468ed820a0be7.pdf.",
+    "method": "Read the article body in the publisher’s HTML. Read the linked training manual, pp. 1–6, including equivalences, the quality charter and all seven assessment rows: https://hockeysub.ffessm.fr/uploads/media/docs/0001/01/1ad89e69a2fa172bf1036da095f468ed820a0be7.pdf.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/rifahs via 1 HTTP request."
   },
   "attribution": {
@@ -54,5 +74,7 @@
   "related": [
     "article:rules",
     "ffessm-ie"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 6
 }

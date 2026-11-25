@@ -421,3 +421,17 @@ test('every short read page has its own source inspection and retention reason',
     assert.ok(!body.includes(review.detail), 'inspection reason leaked into Reading: ' + entry.id);
   }
 });
+
+test('rules and safety articles teach from their sources beyond the opening summary', () => {
+  const sections: {slug: string}[] = read('research/uwh_rules_safety.json').wiki_sections;
+  const aliases: Record<string, string> = {
+    'rules-and-version-guide': 'rules',
+    'safe-practice-and-emergency-plans': 'safety',
+  };
+  for (const { slug } of sections) {
+    const article = articles.find(a => a.id === (aliases[slug] ?? slug))!;
+    assert.ok(article.sections.length >= 2);
+    assert.ok(article.sections.every(s => s.body !== article.summary), slug);
+    assert.ok(article.sections.slice(0, 2).every(s => words(s.body).length >= 30), slug);
+  }
+});

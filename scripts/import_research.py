@@ -50,8 +50,84 @@ reader_caveats = {
  'safe-practice-and-emergency-plans': 'Freediving material concerns a different setting. The club and pool determine the emergency procedures for hockey.',
  'concussion-and-return-to-play': 'Check the federation and edition named in each policy. Older guidance may still appear alongside newer releases.',
 }
+rule_lessons = {'rules-and-version-guide': [('Find the rule that governs the decision',
+                              'The February 2025 CMAS Rules of Play combine the former playing-area and game-rules volumes. For a question about '
+                              'timekeeping, look at the game clock provisions. In edition 13, during the last two minutes of a match, breaks in play '
+                              'stop the clock except after a goal. For team entry, event administration or officials’ duties across a competition, '
+                              'consult the tournament regulations and the organiser’s bulletin as well.'),
+                             ('Check national adoption and local exceptions',
+                              'New Zealand’s referee notice distinguishes the national federation meeting in October 2024 from CMAS board approval '
+                              'in February 2025. In the French manuals, a provision prefixed Fr can sit alongside an international clause with the '
+                              'same number. Check the event, edition and prefix before quoting a measurement or asking a referee to apply a '
+                              'decision.')],
+ 'referee-pathway': [('Follow one qualification from study to sign-off',
+                      'The Wellington Level 1 course puts rules manuals alongside instruction on setup, signals, restarts and the different '
+                      'officials’ jobs. Its 2021 standard separates theory, practical training, game experience and assessment. The status of each '
+                      'requirement matters. A recommendation to practise a skill is different from a minimum number of theory or game sessions.'),
+                     ('Ask who may supervise each role',
+                      'A provisional official may assist before being signed off to work independently. Water referees observe play and communicate '
+                      'what they see. The chief referee coordinates the restart, while timing and scoring have their own responsibilities. The US '
+                      'training site separates its basic rules course and test from the Level 1 through Level 3 materials.')],
+ 'fouls-signals-and-interpretations': [('Follow the information from the water to the deck',
+                                        'The French advantage sheet asks the water referee to tell the chief referee when an advantage is in '
+                                        'progress. Its attacking example follows play into the five-metre area. Letting the attack develop can '
+                                        'preserve the scoring opportunity while leaving a serious infringement to be addressed when play stops.'),
+                                       ('Read the signal and the sanction separately',
+                                        'The British downloads include a signals chart and a separate time-penalty table. One helps an observer '
+                                        'interpret the officials’ gestures. The other helps officials apply the appropriate sanction. In the '
+                                        'Wellington signals course, a restart after a goal has its own setup. Read the officials’ positions and the '
+                                        'direction of play as well as the hand signal.')],
+ 'equipment-and-pool-compliance': [('Inspect the playing surfaces',
+                                    'The CMAS inspection sheet printed v1.1 June 2024 distinguishes the visible playing surface of a stick from the '
+                                    'concealed palm area and handle markings. It shows a minimum radius of ten millimetres around corners of the '
+                                    'stick perimeter. A glove’s reinforcement must also be free from rigid or sharp material. Check the whole '
+                                    'combination worn on the playing hand.'),
+                                   ('Check the venue against the event rules',
+                                    'French volume one covers the playing area, goals, personal equipment and officials. It prints domestic and '
+                                    'international provisions side by side. For shallow pools the French depth provision names the national '
+                                    'competition decision-maker. Use the clause for the competition being organised when checking the pool or '
+                                    'interpreting how a side barrier changes the playing area.')],
+ 'safe-practice-and-emergency-plans': [('Assign the jobs before anyone enters the water',
+                                        'The French RIFAHS course assesses communication between players, bringing an injured person to safety and '
+                                        'managing the other players when the game stops. Its later units look at how responders divide tasks, '
+                                        'continue observing the injured player and pass information to emergency services. At a club practice, '
+                                        'identify the designated rescue cover, pool emergency plan and person who contacts help.'),
+                                       ('Keep breath-holding out of performance targets',
+                                        'The Australian Institute of Sport describes loss of consciousness underwater as a risk of deliberate '
+                                        'breath-hold training. Keep practices supervised. Never practise breath-holding alone or hyperventilate, and '
+                                        'avoid duration targets. Players must be free to surface whenever they need to. Time spent underwater in a '
+                                        'filmed match is an observation about that match, not a prescription for another player.')],
+ 'concussion-and-return-to-play': [('Recognise a suspected injury during play',
+                                    'The CMAS sheet marked V1-2023 distinguishes signs a teammate or official might observe from symptoms the player '
+                                    'reports. Difficulty swimming or getting out of the pool and sensitivity to light are different kinds of '
+                                    'information. Symptoms can be delayed. Officials are directed to stop play, assist removal and summon trained '
+                                    'pool or medical personnel.'),
+                                   ('Separate the incident report from return clearance',
+                                    'Under the tournament policy, the incident belongs on the game sheet and must be reported to the technical '
+                                    'delegate. A player removed for a suspected concussion needs medical clearance acceptable to that delegate '
+                                    'before returning in the same tournament. The sheet includes questions about the game, but the answers do not '
+                                    'authorise a player to return.')],
+ 'fitness-and-evidence': [('Read an injury survey with its denominator',
+                           'The injury study collected retrospective questionnaires over two months and excluded 29 incomplete responses. Players '
+                           'attributed 43.5 per cent of the injuries they reported to player contact. That percentage describes the distribution of '
+                           'reported injuries. It does not give the chance that an individual player will be injured in their next match.'),
+                          ('Compare a measured interval with a remembered one',
+                           'The submersion study timed only sequences in which the observers could see the player go down and come back up. A camera '
+                           'cut could hide either endpoint. Players and aquatics directors also estimated time underwater. The authors compared '
+                           'those estimates with filmed play. Neither an average nor the longest visible sequence is a safety limit. Never practise '
+                           'breath-holding alone, hyperventilate or set duration targets.')],
+ 'safeguarding-and-clean-sport': [('Find the club contact who handles the issue',
+                                   'The British Octopush Association asks an informed parent or guardian to complete its registration declaration '
+                                   'for an under-eighteen player. It names committee members, coaches and referees among the volunteers covered by '
+                                   'background checks. Follow the club and association routes for submitting paperwork and raising a welfare '
+                                   'concern.'),
+                                  ('Choose the right anti-doping resource',
+                                   'CMAS directs athletes and support personnel to its education programme and public webinars. The Athlete Hub '
+                                   'provides learning resources. REVEAL provides a way to report information. For questions about a substance or '
+                                   'method, look up the WADA list in force for the relevant date. CMAS rules separately explain consequences for a '
+                                   'team and for an individual athlete.')]}
 for a in r['wiki_sections']:
- arts.append(dict(id=article_alias.get(a['slug'],a['slug']),title=a['title'],category='Safety' if any(x in a['slug'] for x in ['safe','concussion','fitness']) else 'Rules',summary=a['intro'],sections=[dict(heading='Reference guide',body=a['intro']),dict(heading='Explore this topic',body=' • '.join(a['subtopics']))]+([dict(heading='Evidence boundary',body=reader_caveats.get(a['slug'], a['caveat']))] if a.get('caveat') else []),sourceIds=refs('rules',a['source_ids']),related=['rules','equipment','safety']))
+ arts.append(dict(id=article_alias.get(a['slug'],a['slug']),title=a['title'],category='Safety' if any(x in a['slug'] for x in ['safe','concussion','fitness']) else 'Rules',summary=a['intro'],sections=[dict(heading=heading,body=body) for heading,body in rule_lessons[a['slug']]]+([dict(heading='Using this guidance',body=reader_caveats.get(a['slug'], a['caveat']))] if a.get('caveat') else []),sourceIds=refs('rules',a['source_ids']),related=['rules','equipment','safety']))
 arts.append(dict(id='timber-whales',title='UNBC Timber Whales',category='Clubs',summary=t['original_profile_text']['short'],sections=[dict(heading='Club profile',body=t['original_profile_text']['wiki']),dict(heading='Fall 2026 · source freshness',body=t['original_profile_text']['freshness_banner']),dict(heading='People and continuity',body='The public website lists 20 players and staff without a roster date. Current membership and 2026 leadership are unconfirmed. A leadership transition in 2025 is historical; no roster names or identities inferred from photos are published here.'),dict(heading='Schedule exceptions',body='Times are local to Prince George. An exact season end and holiday cancellations are not established; confirm with the club before visiting.')],sourceIds=refs('club',['club_home','club_team','fall_2026_schedule','club_prices','city_aquatics','nugss_status','unbc_history','leadership_2025','agm_2026']),related=['first-session','world-guide','history']))
 places=[]
 for a in w['representative_locations']:

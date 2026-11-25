@@ -330,8 +330,7 @@ function EquipmentGuide() {
         ))}
       </div>
       <p className="equipment-note">
-        Original research checklist. Fit and preference do not establish
-        competition compliance; consult the applicable rules and your club.
+        Check fit with your club and use the event rulebook to confirm which equipment is permitted.
       </p>
     </section>
   );

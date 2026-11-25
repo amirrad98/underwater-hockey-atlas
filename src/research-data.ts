@@ -10104,15 +10104,15 @@ export const importedArticles: Article[] = [
     "summary": "Start with the event's governing authority and published rule edition. The CMAS index currently lists February 2025 rules, and the public v 13.0 PDF combines playing-area and play rules. Domestic rulebooks and event bulletins can add different requirements. Keep the edition and jurisdiction beside every explanation.",
     "sections": [
       {
-        "heading": "Reference guide",
-        "body": "Start with the event's governing authority and published rule edition. The CMAS index currently lists February 2025 rules, and the public v 13.0 PDF combines playing-area and play rules. Domestic rulebooks and event bulletins can add different requirements. Keep the edition and jurisdiction beside every explanation."
+        "heading": "Find the rule that governs the decision",
+        "body": "The February 2025 CMAS Rules of Play combine the former playing-area and game-rules volumes. For a question about timekeeping, look at the game clock provisions. In edition 13, during the last two minutes of a match, breaks in play stop the clock except after a goal. For team entry, event administration or officials’ duties across a competition, consult the tournament regulations and the organiser’s bulletin as well."
       },
       {
-        "heading": "Explore this topic",
-        "body": "CMAS rules versus national rules • Tournament regulations and event bulletins • Official rule determinations • Edition history and amendment tracking • Translation currency"
+        "heading": "Check national adoption and local exceptions",
+        "body": "New Zealand’s referee notice distinguishes the national federation meeting in October 2024 from CMAS board approval in February 2025. In the French manuals, a provision prefixed Fr can sit alongside an international clause with the same number. Check the event, edition and prefix before quoting a measurement or asking a referee to apply a decision."
       },
       {
-        "heading": "Evidence boundary",
+        "heading": "Using this guidance",
         "body": "A translated edition may predate the rules in force for the event. Check the edition named by the organisers."
       }
     ],
@@ -10136,12 +10136,12 @@ export const importedArticles: Article[] = [
     "summary": "Refereeing combines rule knowledge, positioning, communication, practical experience and assessment. Begin with the national pathway, then use the CMAS standards to understand international expectations. Video lessons and quick references are study aids; they do not award a qualification.",
     "sections": [
       {
-        "heading": "Reference guide",
-        "body": "Refereeing combines rule knowledge, positioning, communication, practical experience and assessment. Begin with the national pathway, then use the CMAS standards to understand international expectations. Video lessons and quick references are study aids; they do not award a qualification."
+        "heading": "Follow one qualification from study to sign-off",
+        "body": "The Wellington Level 1 course puts rules manuals alongside instruction on setup, signals, restarts and the different officials’ jobs. Its 2021 standard separates theory, practical training, game experience and assessment. The status of each requirement matters. A recommendation to practise a skill is different from a minimum number of theory or game sessions."
       },
       {
-        "heading": "Explore this topic",
-        "body": "National entry routes • CMAS levels and maintaining active status • Water, chief, timekeeping and scoring roles • Mentored practical assessment • Signals and positioning • International applications"
+        "heading": "Ask who may supervise each role",
+        "body": "A provisional official may assist before being signed off to work independently. Water referees observe play and communicate what they see. The chief referee coordinates the restart, while timing and scoring have their own responsibilities. The US training site separates its basic rules course and test from the Level 1 through Level 3 materials."
       }
     ],
     "sourceIds": [
@@ -10168,15 +10168,15 @@ export const importedArticles: Article[] = [
     "summary": "Learn signals together with the actual decisions they communicate. Use current rules for sanctions and restarts, and identify the rule edition attached to every clip or diagram. Older lessons remain useful for observation practice but need an instructor's review before being used as current exam material.",
     "sections": [
       {
-        "heading": "Reference guide",
-        "body": "Learn signals together with the actual decisions they communicate. Use current rules for sanctions and restarts, and identify the rule edition attached to every clip or diagram. Older lessons remain useful for observation practice but need an instructor's review before being used as current exam material."
+        "heading": "Follow the information from the water to the deck",
+        "body": "The French advantage sheet asks the water referee to tell the chief referee when an advantage is in progress. Its attacking example follows play into the five-metre area. Letting the attack develop can preserve the scoring opportunity while leaving a serious infringement to be addressed when play stops."
       },
       {
-        "heading": "Explore this topic",
-        "body": "Advantage • Obstruction and illegal puck movement • Substitutions and starts • Dangerous play • Corner delay • Penalty selection • Protests and communication"
+        "heading": "Read the signal and the sanction separately",
+        "body": "The British downloads include a signals chart and a separate time-penalty table. One helps an observer interpret the officials’ gestures. The other helps officials apply the appropriate sanction. In the Wellington signals course, a restart after a goal has its own setup. Read the officials’ positions and the direction of play as well as the hand signal."
       },
       {
-        "heading": "Evidence boundary",
+        "heading": "Using this guidance",
         "body": "Books explaining fouls are commentary; they do not override official determinations."
       }
     ],
@@ -10202,15 +10202,15 @@ export const importedArticles: Article[] = [
     "summary": "Separate personal fit and comfort from legal equipment compliance. Inspect the current rulebook and equipment guide before competitions, and check whether local or event requirements differ. Pool geometry, barriers, goals, pucks, protective equipment and team identification each deserve their own checklist.",
     "sections": [
       {
-        "heading": "Reference guide",
-        "body": "Separate personal fit and comfort from legal equipment compliance. Inspect the current rulebook and equipment guide before competitions, and check whether local or event requirements differ. Pool geometry, barriers, goals, pucks, protective equipment and team identification each deserve their own checklist."
+        "heading": "Inspect the playing surfaces",
+        "body": "The CMAS inspection sheet printed v1.1 June 2024 distinguishes the visible playing surface of a stick from the concealed palm area and handle markings. It shows a minimum radius of ten millimetres around corners of the stick perimeter. A glove’s reinforcement must also be free from rigid or sharp material. Check the whole combination worn on the playing hand."
       },
       {
-        "heading": "Explore this topic",
-        "body": "Mask, snorkel and mouth protection • Gloves and ear protection • Fins and safe edges • Stick dimensions and colour • Puck and goal specifications • Pool dimensions and barriers • Kit approval and identification"
+        "heading": "Check the venue against the event rules",
+        "body": "French volume one covers the playing area, goals, personal equipment and officials. It prints domestic and international provisions side by side. For shallow pools the French depth provision names the national competition decision-maker. Use the clause for the competition being organised when checking the pool or interpreting how a side barrier changes the playing area."
       },
       {
-        "heading": "Evidence boundary",
+        "heading": "Using this guidance",
         "body": "Use the dimensions in the applicable rulebook. A federation introduction can describe the pool in more general terms."
       }
     ],
@@ -10234,15 +10234,15 @@ export const importedArticles: Article[] = [
     "summary": "Train and play under competent supervision with a session-specific emergency plan. Never practise underwater breath holding alone or hyperventilate before an underwater effort. Breath-hold contests and ignoring the urge to breathe create avoidable danger. Safety education and hands-on rescue training belong beside skill development.",
     "sections": [
       {
-        "heading": "Reference guide",
-        "body": "Train and play under competent supervision with a session-specific emergency plan. Never practise underwater breath holding alone or hyperventilate before an underwater effort. Breath-hold contests and ignoring the urge to breathe create avoidable danger. Safety education and hands-on rescue training belong beside skill development."
+        "heading": "Assign the jobs before anyone enters the water",
+        "body": "The French RIFAHS course assesses communication between players, bringing an injured person to safety and managing the other players when the game stops. Its later units look at how responders divide tasks, continue observing the injured player and pass information to emergency services. At a club practice, identify the designated rescue cover, pool emergency plan and person who contacts help."
       },
       {
-        "heading": "Explore this topic",
-        "body": "Supervision and rescue roles • Emergency action plans • Blackout risk and warning limitations • Safe progressive skill sessions • Incident reporting • Medical screening • First-aid qualification"
+        "heading": "Keep breath-holding out of performance targets",
+        "body": "The Australian Institute of Sport describes loss of consciousness underwater as a risk of deliberate breath-hold training. Keep practices supervised. Never practise breath-holding alone or hyperventilate, and avoid duration targets. Players must be free to surface whenever they need to. Time spent underwater in a filmed match is an observation about that match, not a prescription for another player."
       },
       {
-        "heading": "Evidence boundary",
+        "heading": "Using this guidance",
         "body": "Freediving material concerns a different setting. The club and pool determine the emergency procedures for hockey."
       }
     ],
@@ -10266,15 +10266,15 @@ export const importedArticles: Article[] = [
     "summary": "Suspected concussion during an underwater sport warrants prompt removal from play and medical assessment. In-water injury also creates a drowning hazard, so clubs need trained responders and a rehearsed emergency plan. Use the current federation/event protocol and clinician-led return decisions rather than a generic countdown.",
     "sections": [
       {
-        "heading": "Reference guide",
-        "body": "Suspected concussion during an underwater sport warrants prompt removal from play and medical assessment. In-water injury also creates a drowning hazard, so clubs need trained responders and a rehearsed emergency plan. Use the current federation/event protocol and clinician-led return decisions rather than a generic countdown."
+        "heading": "Recognise a suspected injury during play",
+        "body": "The CMAS sheet marked V1-2023 distinguishes signs a teammate or official might observe from symptoms the player reports. Difficulty swimming or getting out of the pool and sensitivity to light are different kinds of information. Symptoms can be delayed. Officials are directed to stop play, assist removal and summon trained pool or medical personnel."
       },
       {
-        "heading": "Explore this topic",
-        "body": "Recognition and immediate response • Pool rescue and escalation • Recording and notifying incidents • Medical assessment • Graduated return under applicable guidance • Additional youth safeguards"
+        "heading": "Separate the incident report from return clearance",
+        "body": "Under the tournament policy, the incident belongs on the game sheet and must be reported to the technical delegate. A player removed for a suspected concussion needs medical clearance acceptable to that delegate before returning in the same tournament. The sheet includes questions about the game, but the answers do not authorise a player to return."
       },
       {
-        "heading": "Evidence boundary",
+        "heading": "Using this guidance",
         "body": "Check the federation and edition named in each policy. Older guidance may still appear alongside newer releases."
       }
     ],
@@ -10298,15 +10298,15 @@ export const importedArticles: Article[] = [
     "summary": "Conditioning should support movement quality, repeat-effort capacity and recovery without making maximum breath holds the goal. The evidence library separates research findings from tested training programmes. An injury survey can identify priorities, while an observed average submersion time does not establish an individual safe limit.",
     "sections": [
       {
-        "heading": "Reference guide",
-        "body": "Conditioning should support movement quality, repeat-effort capacity and recovery without making maximum breath holds the goal. The evidence library separates research findings from tested training programmes. An injury survey can identify priorities, while an observed average submersion time does not establish an individual safe limit."
+        "heading": "Read an injury survey with its denominator",
+        "body": "The injury study collected retrospective questionnaires over two months and excluded 29 incomplete responses. Players attributed 43.5 per cent of the injuries they reported to player contact. That percentage describes the distribution of reported injuries. It does not give the chance that an individual player will be injured in their next match."
       },
       {
-        "heading": "Explore this topic",
-        "body": "Aerobic and repeat-effort conditioning • Technique and workload progression • Upper-limb injury considerations • Recovery and signs to stop • Research design and limitations • What evidence does not establish"
+        "heading": "Compare a measured interval with a remembered one",
+        "body": "The submersion study timed only sequences in which the observers could see the player go down and come back up. A camera cut could hide either endpoint. Players and aquatics directors also estimated time underwater. The authors compared those estimates with filmed play. Neither an average nor the longest visible sequence is a safety limit. Never practise breath-holding alone, hyperventilate or set duration targets."
       },
       {
-        "heading": "Evidence boundary",
+        "heading": "Using this guidance",
         "body": "No validated comprehensive UWH-specific conditioning or injury-prevention programme was established in this pass."
       }
     ],
@@ -10329,12 +10329,12 @@ export const importedArticles: Article[] = [
     "summary": "A complete club resource library includes the responsibilities around play: safeguarding, conduct, risk assessment, anti-doping education and medication checks. These obligations are jurisdiction- and competition-specific. Link current official documents and identify their effective dates instead of rewriting sensitive eligibility rules from memory.",
     "sections": [
       {
-        "heading": "Reference guide",
-        "body": "A complete club resource library includes the responsibilities around play: safeguarding, conduct, risk assessment, anti-doping education and medication checks. These obligations are jurisdiction- and competition-specific. Link current official documents and identify their effective dates instead of rewriting sensitive eligibility rules from memory."
+        "heading": "Find the club contact who handles the issue",
+        "body": "The British Octopush Association asks an informed parent or guardian to complete its registration declaration for an under-eighteen player. It names committee members, coaches and referees among the volunteers covered by background checks. Follow the club and association routes for submitting paperwork and raising a welfare concern."
       },
       {
-        "heading": "Explore this topic",
-        "body": "Child and vulnerable-adult protection • Codes of conduct • Reporting routes • Club risk assessment • ADEL education • Prohibited-list effective dates • Therapeutic-use exemptions and supplement risk"
+        "heading": "Choose the right anti-doping resource",
+        "body": "CMAS directs athletes and support personnel to its education programme and public webinars. The Athlete Hub provides learning resources. REVEAL provides a way to report information. For questions about a substance or method, look up the WADA list in force for the relevant date. CMAS rules separately explain consequences for a team and for an individual athlete."
       }
     ],
     "sourceIds": [

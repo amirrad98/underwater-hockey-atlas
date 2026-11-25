@@ -483,7 +483,7 @@ export const clubProfile: ClubProfile = {
       "facts": [
         {
           "label": "By 2009",
-          "text": "UNBC mentions its earlier Timberwhales team in a biography of a graduate who played before 2009. The original founding year is unknown.",
+          "text": "UNBC mentions its earlier Timberwhales team in a biography of Vincent Budac, who played while at UNBC and graduated in 2009. The original founding year is unknown.",
           "status": "Historical",
           "sourceIds": [
             "unbc_history"

@@ -70,7 +70,7 @@ export function FormationBoard({ compact = false }: { compact?: boolean }) {
 }
 
 export function SourceEvidence({ sourceIds, editorialStatus }: { sourceIds: string[]; editorialStatus?: string }) {
-  return <details className="playbook-sources"><summary>Sources & editorial context ({sourceIds.length})</summary>{editorialStatus && <p>{editorialStatus}</p>}<ul>{sourceIds.map(id => {
+  return <details className="playbook-sources"><summary>Sources for this practice ({sourceIds.length})</summary>{editorialStatus && <p>{editorialStatus}</p>}<ul>{sourceIds.map(id => {
     const resource = resources.find(item => item.id === id);
     const local = resource && sourceForUrl(resource.url);
     return resource ? <li key={id}><a href={local ? entryHref(local.id) : resource.url}>{local?.title ?? resource.title}</a><p>{local?.summary}</p><small>{resource.publisher}</small></li> : null;

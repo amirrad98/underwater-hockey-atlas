@@ -435,3 +435,21 @@ test('rules and safety articles teach from their sources beyond the opening summ
     assert.ok(article.sections.slice(0, 2).every(s => words(s.body).length >= 30), slug);
   }
 });
+
+test('broadcast descriptions identify each feed and distinguish the youth formats', () => {
+  const broadcasts = (id: string) => entries.find(e => e.id === id)!.embeds!;
+  for (const entry of entries) {
+    const notes = entry.embeds?.map(video => video.summary) ?? [];
+    assert.equal(new Set(notes).size, notes.length, entry.id + ': repeated video note');
+  }
+  const feeds = broadcasts('ffessm-video');
+  assert.equal(feeds.length, 6);
+  for (const video of feeds) {
+    const [day, feed] = video.title.split(' · ');
+    assert.ok([day, feed, 'Sarcelles', 'Division 1'].every(term => video.summary.includes(term)), video.title);
+  }
+  const news = broadcasts('uwhnews');
+  for (const video of news.filter(v => /Cahors|Le Puy/i.test(v.title))) {
+    assert.match(video.summary, /Cahors/.test(video.title) ? /three-against-three/ : /six-against-six/);
+  }
+});

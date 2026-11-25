@@ -177,3 +177,4 @@ R3-walk progress delivered: 58-expanded-reader-walk, 6 images; receipt message:m
 
 Gate 6 FAIL for M1/M2/M3 at 84f13ab, report 17. PG-R3-03 omitted the 12-page WA junior guide. PG-R3-04 found repeated FFESSM and UWH News video notes despite host information. PG-R3-05 found research and citation-writing commentary on Bentfish, Blake, CMAS Results, NZ officials, Tasmania gear and UNBC history. PG-R3-06 found B4 expansions repeating existing substance on FVAS, CMAS Results and Blake. No rater handoff. Nine independently approved rows are VERIFIED; the six outstanding implementation rows are FAILED pending correction and re-audit.
 Gate 1 and pre-start PASS on revision 10, report 18 at 744958a. All four corrections may proceed.
+R3-2 progress delivered: 59-broadcast-programmes, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:fba4df98-1a11-4a6f-a1ef-13734c8f5a24.

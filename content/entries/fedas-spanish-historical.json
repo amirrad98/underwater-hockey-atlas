@@ -23,6 +23,25 @@
       "paragraphs": [
         "The signal list numbers a goal separately from no goal or a successfully defended penalty shot. A penalty shot is distinguished from a penalty goal, and a team timeout has another numbered signal. Later entries distinguish obstruction and physical interference from illegally stopping the puck and stick infringements. Section 12.3.2.8 also addresses a stoppage following an accident or injury and assistance to the injured player at the pool edge. A Spanish-speaking reader can use this grouping to interpret older reports that refer only to a signal name or a tenth-edition clause. The original label is volume two, version 10.00. Contemporary version thirteen combines material differently, so a 2011 article number should stay attached to its edition whenever carried into a historical citation."
       ]
+    },
+    {
+      "heading": "Reading a 2011 team sheet and officiating roster (§§11–12)",
+      "paragraphs": [
+        "Section 11 distinguishes the group named for an international tournament from the players selected for a match. A federation could name up to twelve per division before the first game. Personal equipment, the playing stick and team identification follow composition in the same section. The mask provision describes separate lenses. The drawings belong to the equipment requirements of the tenth edition and should be read alongside its text. This was volume two in a two-volume rules system, so the numbering of its first section follows the earlier volume.",
+        "Section 12 names the chief referee, the water officials, a timekeeper and a scorer. For international play it preferred three water officials but also described the use of two. The chief could designate additional assistants. The game clock, goal decisions and communication with the teams involve different people. The signals chapter that follows gives the common means by which an official in the water can convey a decision to the deck. Checking who made a signal helps explain why a second official appears in a drawing of the same event."
+      ]
+    },
+    {
+      "heading": "From starting positions to a goal (§§13–16, figures 15C–15E)",
+      "paragraphs": [
+        "The start, substitutions, stoppages and scoring procedure each have a distinct part of chapter 15. The court drawing for end-line substitutions identifies the team area, penalty area, water referees, timekeeper and the chief's position. A player leaving as a substitute and a player serving a penalty therefore go to different places. Figures 15D and 15E compare goals with examples where no goal is awarded. The drawings relate the puck to the front lip, trough and back wall. For a disputed finish the relevant issue is how and where the puck entered, together with any preceding infringement."
+      ]
+    },
+    {
+      "heading": "What follows the infringement (§17)",
+      "paragraphs": [
+        "The chapter separates warnings, time penalties and final dismissal from the method of restarting play. Under §17.3 the penalty clock begins when the offending player reaches the penalty area beside the timekeeper. A substitute cannot replace that player during the suspension. An equal puck and an advantage puck each have a court drawing; later sections distinguish a penalty shot from a penalty goal. In the shot procedure the defender keeps a hand on the end wall until the attacker gains possession, after which the defender can leave it. The historical July 2011 footer identifies the edition containing these instructions."
+      ]
     }
   ],
   "keyFacts": [
@@ -54,5 +73,7 @@
   "related": [
     "article:rules",
     "cmas-rules-v13"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 48
 }

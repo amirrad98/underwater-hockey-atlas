@@ -23,6 +23,26 @@
       "paragraphs": [
         "WADA explains that the tool groups its results by category. Similarity between names can cause a category to appear in a search, so a match in the results is a starting point for opening the complete category and reading it in context. The reverse is equally important. WADA directs people who cannot find a substance or method to verify the status with their anti-doping organisation. An empty result is insufficient evidence that an ingredient or treatment is permitted. The site provides a separate route to the official list and related international standards. For a hockey player, recording the year of the consulted list and referring specific medication questions to qualified professionals and the responsible organisation is more defensible than relying on a general description of a product."
       ]
+    },
+    {
+      "heading": "How the annual publication is organised (Find the List and search guidance)",
+      "paragraphs": [
+        "WADA publishes the list at least annually. Its overview describes an October publication for the following January 1 effective date and identifies English and French as the official texts. For an event near the turn of a year, publication and commencement are separate dates. The accompanying explanation of changes helps compare editions. It should be used with the list in force for the competition date. The federation and athlete may also need their anti-doping organisation's guidance for a particular case.",
+        "A search result can appear because the query resembles one of the terms under a category. Open the category and read its scope, including the timing and any exceptions. The search groups substances and methods separately. WADA asks users who cannot locate an item to verify its status with their anti-doping organisation. A missing product name in the search is therefore especially poor grounds for deciding whether an athlete can use it."
+      ]
+    },
+    {
+      "heading": "Timing and type of prohibition (S, M and P categories)",
+      "paragraphs": [
+        "The list distinguishes categories applying at all times from those that apply during competition and those specific to particular sports. The first group includes non-approved substances, anabolic agents and several hormone or metabolic classes. Diuretics and masking agents have their own section. Prohibited methods are grouped separately, with sections covering blood and blood components, chemical and physical manipulation, and gene and cell doping. A method can be relevant even when someone has no named medicine to type into the substance search.",
+        "The in-competition sections include stimulants, narcotics, cannabinoids and glucocorticoids. The text can distinguish a particular route of administration and can list exceptions. The sport-specific category requires checking which sports are named. These groupings tell an athlete or support professional which questions to bring to the relevant anti-doping organisation. A familiar medical use or a shop label alone does not answer them."
+      ]
+    },
+    {
+      "heading": "Questions about medical procedures (WADA Q&A)",
+      "paragraphs": [
+        "The questions below the list cover therapeutic use exemptions and distinguish several procedures involving blood. For example, the table treats withdrawal for analytical or diagnostic testing separately from a transfusion. It also gives blood donation a condition concerning the centre where it takes place. The accompanying questions distinguish use of a procedure, the circumstances of its use and whether a therapeutic use exemption is required. The individual athlete and their treating professional should take the exact procedure, applicable edition and competition timing to the appropriate anti-doping authority."
+      ]
     }
   ],
   "keyFacts": [
@@ -54,5 +74,6 @@
   "related": [
     "article:safety",
     "article:first-session"
-  ]
+  ],
+  "scale": "major"
 }

@@ -23,6 +23,21 @@
       "paragraphs": [
         "The abstract separates observations with puck involvement, averaging 12.1 seconds, from observations without it, averaging 9.3 seconds. The full paper explains that the reviewer had to see both ends of a submersion and excluded partial drops where a player did not enter the field of play. The unit of observation is a visible episode. Two thousand such episodes do not mean two thousand independent players attended a laboratory test. The authors discuss an extreme-apnoea classification in light of their measurements. An average, range or classification cannot establish a safe exposure for any swimmer, and the study should never be used to set duration targets. Play under appropriate supervision, never do breath-hold training alone and avoid hyperventilation. A player is free to surface whenever needed."
       ]
+    },
+    {
+      "heading": "Reading the abstract alongside the published methods (PMID 37583744)",
+      "paragraphs": [
+        "The PubMed citation points to an open six-page article in Cureus, published July 13, 2023. The researchers asked a question about ordinary competitive play, where a swimmer can choose to rise and teammates can continue a move. They did not ask a volunteer to hold their breath to the limit. The observed quantity was the time a person remained submerged on a visible dive during a match. The researchers then compared it with estimates given by players and aquatics directors. That second quantity describes perceptions of the game.",
+        "The full text explains how the observations were grouped. A player actively playing the puck and one submerged away from it can both contribute to the overall mean. The two groups had respective averages of 12.1 and 9.3 seconds, so it matters whether a question concerns a puck contest or a typical dive across a match. The authors included games from regional through world championship play and used a sample of dives from ten matches. Many observations may come from the same match. The two thousand observations are a count of dives."
+      ]
+    },
+    {
+      "heading": "Why a facility operator's estimate differed (Results and Discussion)",
+      "paragraphs": [
+        "The researchers collected estimates from 150 hockey players and 44 aquatics directors. The directors' average estimate of 22.7 seconds was more than twice the measured eleven-second mean. They also asked about familiarity with the sport. The authors use that result to question an extreme-apnoea classification based on how the game looks to someone outside it. The survey answers cannot establish what happened on any single dive. The video observation, in turn, cannot establish why an individual swimmer chose that moment to surface.",
+        "The authors acknowledge that bubbles, other swimmers and the camera's limited view could obscure a player. Dives that could not be followed from start to finish could not all be timed. The observed maximum describes this footage and sample. The design did not compare alternative supervision arrangements, prescribe training, or establish a duration safe for any individual. Players need to surface freely as required. No hyperventilation, solo breath-hold practice or duration targets follow from these observations. The separate full-paper article in the wiki gives the results by puck involvement and the limits of the filmed sample.",
+        "The abstract identifies the paper by its DOI, 10.7759/cureus.41816, which also appears on the published match analysis."
+      ]
     }
   ],
   "keyFacts": [
@@ -54,5 +69,7 @@
   "related": [
     "article:safety",
     "article:first-session"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 6
 }

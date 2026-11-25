@@ -23,6 +23,26 @@
       "paragraphs": [
         "The investigation slide separates a laboratory comparison of elite athletes and matched controls from observations during a game. In play, it proposes examining the pattern of submersions, the surface interval, cumulative submerged time and possible differences by playing position. It also asks about heart rate, oxygen saturation and other physiological changes. The question mark beside differences by position is a useful indication that this is a research agenda. In the injury slides the lecturer notes that loss of consciousness can occur without a descent and that oxygen levels can change rapidly. The comparison offers no basis for targets for children or adults. Never practise breath holds alone, hyperventilate or try to match a duration from a chart. Study averages do not set safety limits for an individual."
       ]
+    },
+    {
+      "heading": "Which populations appear in the slides (slides 2–10)",
+      "paragraphs": [
+        "Mike Davis first places underwater hockey beside underwater rugby. Both involve a team returning repeatedly to the surface for air, but the sports use different playing areas, depths and equipment. The lecture then introduces examples from marine mammals and human breath-hold diving to explain changes that can accompany immersion. These examples do not all come from hockey players. In particular, the ascent illustrations concern pressure changes during a dive; a pool match has different depth and activity patterns.",
+        "The section on face immersion illustrates that heart rate can change when the face is in water. Later slides discuss the diving response and oxygen availability during ascent. The lecture also examines how the term shallow-water blackout is used. For club practice, the immediate implication is that feeling comfortable underwater cannot certify a safe oxygen level. Breathe normally, never hyperventilate or practise breath holding alone, and surface whenever air is needed."
+      ]
+    },
+    {
+      "heading": "Comparing the player data with the other sports (slides 12–18)",
+      "paragraphs": [
+        "After illustrating the hockey player's mask and equipment, Davis presents the ventilatory response to carbon dioxide. One plot compares an international player's response curve with another curve. The next slide gives group results from Davis and colleagues' 1987 work and discusses additional unpublished observations. The speaker distinguishes what is known about carbon dioxide responses from the lack of comparable information about responses to low oxygen. A particular international player's curve therefore cannot stand in for every hockey player or every swimmer.",
+        "Other slides discuss possible mechanical, physiological and psychological influences on apnoea. The respiratory, cardiovascular and metabolic examples include artistic swimming and dry-land exercise. The slide reporting heart rate and lactate findings explicitly notes the lack of equivalent hockey data. A finding in the comparison sport is a possible research question for hockey, not a measurement of a hockey match."
+      ]
+    },
+    {
+      "heading": "Proposed observations during competition (final research slides)",
+      "paragraphs": [
+        "The proposed laboratory design compares elite players with matched athletes and considers both women and men. The proposed match study looks at individual submersions, surface intervals, total time below the surface, playing position, heart rate and oxygen saturation. These are suggestions for measurements under research conditions. The deck does not turn them into individual goals or establish a duration that is safe underwater. Its slides carry a June 2023 date while the association's listing describes the presentation as a SPUMS ASM 2022 talk."
+      ]
     }
   ],
   "keyFacts": [
@@ -54,5 +74,7 @@
   "related": [
     "article:safety",
     "article:first-session"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 21
 }

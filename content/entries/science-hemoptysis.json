@@ -26,6 +26,20 @@
         "The discussion proposes that several demands acting together stressed the pulmonary capillaries. Strenuous exercise increased the circulation required, immersion redistributed blood centrally and pressure changes in the chest may have contributed. The authors present capillary stress failure as their explanation for the case. They did not measure each proposed mechanism during the symptomatic games.",
         "The article compares reports from other aquatic activities while preserving differences in how each sport is practised. Its research value is the description of a clinical presentation and a mechanism to investigate. It gives no player-specific thresholds for exertion or time underwater and supplies no basis for reproducing the conditions as an exercise."
       ]
+    },
+    {
+      "heading": "Investigating recurrent bleeding (Case report, p. 16)",
+      "paragraphs": [
+        "The patient was a thirty-four-year-old man who reported bright red blood in his sputum after a strenuous match. He recalled two similar occasions, both after underwater hockey. He did not describe chest pain or shortness of breath on exertion and had no history of respiratory disease or smoking. His vital signs and physical examination on presentation were unremarkable. The history was therefore an important part of the investigation. What brought him to hospital was an event after exertion rather than a sign the clinicians could immediately reproduce in the consulting room.",
+        "The authors describe laboratory testing, a chest radiograph and CT angiography. The CT showed neither pulmonary emboli nor an abnormality of the lung tissue or vessels that explained the bleeding. Bronchoscopy found mildly reddened mucosa but no active bleeding and no visible endobronchial lesion. Analysis of the lavage fluid was also unremarkable. He left the clinic without a definite explanation at that time. Those findings describe the work-up of this patient. They do not provide a way for another player to identify the cause of coughing up blood without assessment."
+      ]
+    },
+    {
+      "heading": "What changed at follow-up (Case report and Discussion, pp. 16–17)",
+      "paragraphs": [
+        "Seventeen years later the patient was referred back because a pulmonary nodule had been noticed incidentally. He told the clinicians he had stopped playing underwater hockey and had experienced no further episodes of coughing up blood. That later history prompted the authors to revisit the original illness in light of reports about immersion and strenuous exercise. The later referral was for a different finding; it was not another observed attack during a game.",
+        "The authors discuss pressure across the fine blood vessels in the lungs and the possibility that these vessels can leak under high stress. They compare strenuous swimming, scuba diving and breath-hold diving while taking account of differences in how each sport changes pressure and blood distribution. Their proposed combination of strenuous exercise and immersion helps explain the timing of the episodes. They did not measure the patient's pulmonary pressures during a hockey match or establish a rate of bleeding among players. The case calls attention to a symptom requiring medical assessment. It gives no training threshold or safe exposure time for other swimmers."
+      ]
     }
   ],
   "keyFacts": [
@@ -57,5 +71,7 @@
   "related": [
     "uwh-injury-study-2024",
     "article:safety"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 2
 }

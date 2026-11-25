@@ -26,6 +26,26 @@
         "Among the 441 complete respondents, 223 reported at least one injury that cost them time. That is the twelve-month proportion of people affected, 50.6 per cent. Those respondents reported 393 time-loss injuries altogether, since an individual could report more than one. The paper estimates an incidence of 2.33 injuries per thousand hours of hockey exposure. Treating that as a percentage of all players would mix up two different questions.",
         "The wrist, hand and fingers together accounted for 31.8 per cent of reported injuries, and the shoulder for 16.8 per cent. Contact with another player was the most frequently recorded mechanism. The authors draw attention to the upper limb as a subject for future prevention work. Their survey describes a pattern for researchers to investigate; it does not measure the effectiveness of a particular preventive exercise."
       ]
+    },
+    {
+      "heading": "Who completed the survey (Methods and Table 1)",
+      "paragraphs": [
+        "The researchers recruited through British Octopush Association social media and by asking individual clubs to share the invitation. The questionnaire was open from March 23 to May 23, 2020. It asked respondents to reconstruct the preceding twelve months. Of 470 people who started, 29 submitted incomplete questionnaires and were excluded. The final group comprised 269 men and 172 women. There were 374 completed English-language forms and 67 in Mandarin. Table 2 describes the countries or areas represented. Recruitment reached players internationally but was voluntary, so these proportions describe the respondents.",
+        "The researchers asked for the player's competition level as well as hockey exposure. A playing category in one country does not always describe the same competition experience in another. Recalling the hours of a previous year's training and matches also introduces a different kind of uncertainty from identifying whether an injury happened. Both the numerator and the denominator matter for the rate reported in the paper."
+      ]
+    },
+    {
+      "heading": "How the reported injuries were distributed (Results)",
+      "paragraphs": [
+        "Of the 441 respondents, 223 described at least one time-loss injury, just over half of the sample. Of those injured players, 110 reported more than one. Together the respondents described 393 injuries. Wrist, hand and finger injuries grouped together accounted for 31.8 per cent. The shoulder was the next most common individual region, at 16.8 per cent. Combining body regions and counting injuries by individual player give different answers. One respondent could report more than one event and more than one affected location over a season.",
+        "The authors also asked about circumstances and absence. Contact with another player accounted for 43.5 per cent of the reported mechanisms. They distinguished a moving object such as the puck from an immobile object in the pool. The most frequently reported time-loss bracket was eight to twenty-eight days, accounting for 35.9 per cent of injuries. This is a distribution of past absences, not a recovery estimate for an individual."
+      ]
+    },
+    {
+      "heading": "Implications for further work (Discussion and Conclusion)",
+      "paragraphs": [
+        "The exposure-adjusted estimate was 2.33 injuries per thousand hockey hours. The authors discuss upper-limb risk reduction because of the observed pattern of hand, wrist, finger and shoulder injuries. The study did not assign a prevention programme or compare treated and untreated teams. The authors call for prospective, medically documented observations over multiple seasons so future studies can check the retrospective estimates against exposure and injury information collected as games take place."
+      ]
     }
   ],
   "keyFacts": [
@@ -57,5 +77,6 @@
   "related": [
     "article:safety",
     "uwh-submersion-study-2023"
-  ]
+  ],
+  "scale": "major"
 }

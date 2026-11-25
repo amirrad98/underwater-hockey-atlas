@@ -24,6 +24,25 @@
       "paragraphs": [
         "The timekeeper section puts communication alongside accuracy. It asks the official to repeat relevant calls, alert the chief if a timeout request from the water was missed, and keep the chief informed about remaining time in the match and penalty box. The last two minutes and timeouts receive specific mention. The scorer section has a different documentary responsibility. It calls for a completed score sheet and necessary signatures, and for keeping track of warnings and identifying repeat offenders to the chief so escalation can be considered. Both assistants are asked to watch for substitution problems and false starts. A good assessment therefore looks for information travelling from the assistants back to the chief as well as instructions travelling from the chief to them."
       ]
+    },
+    {
+      "heading": "How to use a row in the assessment (English sheet, updated May 17, 2026)",
+      "paragraphs": [
+        "Read the standard, the assessor's observation and the action plan together. The scale runs from one for unsatisfactory through three for satisfactory to six for excellent. The form also uses pass or fail for a fitness requirement. A fitness result belongs in its own row. It cannot replace an observation about a referee's positioning, clarity of communication or control of a difficult passage of play. The form distinguishes round-robin water referee fitness from the requirement for playoffs and finals. It also explains a change in the number of lengths in the beep test, useful when comparing an older score sheet with the version on screen."
+      ]
+    },
+    {
+      "heading": "Water and deck observations (multiple fouls and game management rows)",
+      "paragraphs": [
+        "The water referee assessment goes beyond recognising an isolated foul on the puck. The assessor is asked whether the official saw off-puck actions and understood their effect on play. When a series of fouls occurs, the referee must continue observing after the first one. The sheet distinguishes warning an individual or team about a suspected deliberate foul from escalating a penalty if behaviour continues. An assessor can therefore describe an incident in the action plan and identify whether the problem was the view of play, recognition of the action or communication of the decision.",
+        "For the chief referee the form considers the clarity of the public call, responsiveness, time control and awareness of the game. The chief has to coordinate decisions coming from water referees while continuing to watch for surface matters such as substitutions and starts. A signal can be technically correct yet fail to reach the other officials clearly. The assessor has a place to record that as a communication issue rather than attributing it to a poor understanding of the rule."
+      ]
+    },
+    {
+      "heading": "Timekeeper and scorer (closing assessment rows)",
+      "paragraphs": [
+        "The timekeeper is assessed on alertness, repeating a call, maintaining the time correctly and conferring with the chief. The scorer is also expected to repeat calls and supply feedback, but the sheet asks specifically whether the score sheet is complete. Two officials responding to the same announcement may therefore have different details to confirm. The assessment offers English, French, Spanish, German and Dutch sheets. The same event can be discussed in the language familiar to an official while retaining the distinction between the observed action, rating and next step."
+      ]
     }
   ],
   "keyFacts": [
@@ -55,5 +74,6 @@
   "related": [
     "article:rules",
     "wuha-l1-standard"
-  ]
+  ],
+  "scale": "major"
 }

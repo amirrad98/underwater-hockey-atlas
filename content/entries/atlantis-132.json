@@ -38,6 +38,20 @@
       "paragraphs": [
         "The diagrams show two versions of the same formation. Compare the wing positions on a strike, beside either wall, at an attacking corner and while defending the corner. The high-wing shape gives the forward closer support. With only one player committed ahead, midfielders have to judge when they can join the attack and still recover. A single forward also has more ground to cover when trying to cut off a switch across the pool."
       ]
+    },
+    {
+      "heading": "A switch changes the midfield jobs (Strong Mid, Mid-Mid and Weak Mid)",
+      "paragraphs": [
+        "On the right wall the right midfielder is the strong midfielder. Their task is to put pressure on the current contest, help contain the wall and rotate with the back when needed. The central midfielder supports from a position biased towards the middle of the pool. A carrier beside the wall can therefore find a teammate close enough for a short pass without both midfielders being stacked against the same boundary. If the central player gets the puck with room ahead, the guide asks them to take that space.",
+        "The weak midfielder stays outside the congestion and watches for a loose puck or a gap behind the pressure. They can delay an opponent when a back has been caught forward. Dropping permanently behind the backs would take them too far out of the attack. When they win the puck the suggested exit is towards the open space on their own side. If the opponents swing possession around the back, the weak midfielder may have to join the forward in applying pressure."
+      ]
+    },
+    {
+      "heading": "Rotating the back pair without opening the centre (Back Pair and Common Structural Failures)",
+      "paragraphs": [
+        "One back engages while the other stays connected and covers the escape route. On the end wall the onside midfielder can join that rotation. A lateral pass directly between the backs carries a particular risk in this setup. An interception may remove both defensive players from the next contest. The guide instead recommends back and side support passes, swimming into open water and waiting for a reachable forward. Watch for three signs that the shape is failing, an isolated forward, midfielders collapsing into one space and both backs arriving at the same opponent without anyone deeper.",
+        "On a turnover, recover the middle first and have the nearest player apply pressure while the partner restores the deeper cover."
+      ]
     }
   ],
   "keyFacts": [
@@ -69,5 +83,6 @@
   "related": [
     "atlantis-support",
     "article:formations"
-  ]
+  ],
+  "scale": "major"
 }

@@ -23,6 +23,26 @@
       "paragraphs": [
         "Article two defines violations and includes the athlete’s personal responsibility for what enters their body. Article four covers the prohibited list and includes provisions relating to therapeutic-use exemptions. Testing and investigations sit in article five and analysis of samples in article six. The following sections distinguish initial review, notice and provisional suspension from a hearing and its decision. Later chapters separately cover appeals, confidentiality, education and the responsibilities of athletes and support personnel. A club contact looking for the process after notice should therefore consult the results-management provisions, while an athlete with a medication question needs the applicable list, professional advice and the appropriate exemption process. The published framework identifies the 2026 edition and the organisation of the rules for that year."
       ]
+    },
+    {
+      "heading": "Responsibility, evidence and the annual list (articles 2–4)",
+      "paragraphs": [
+        "The rules distinguish the presence of a prohibited substance in a sample from other violations, including use, possession and interference with the process. Under article 2.1 the starting question is what the sample contains. Intention does not have to be shown to establish that particular violation. Article three deals with proof and presumptions. The rules governing proof of a violation and those governing its consequences appear in different chapters. A sanction cannot be inferred just from finding the name of a substance on a list.",
+        "Article four incorporates the prohibited list and sets out how therapeutic use exemptions are handled. It directs international-level competitors to CMAS for an application. A different route applies to someone outside that international group through their national organisation. An athlete who already holds a national exemption may need recognition from CMAS. The document provides for a therapeutic use exemption committee to evaluate requests. These provisions distinguish a grant or recognition decision from the medical decision to prescribe a treatment."
+      ]
+    },
+    {
+      "heading": "Testing, analysis, a hearing and an appeal (articles 5–8 and 13)",
+      "paragraphs": [
+        "Article five describes who can test and investigate, including the authority of WADA and arrangements where CMAS delegates testing to a national anti-doping organisation. Article six then addresses laboratory analysis. It permits further analysis in circumstances described in the rules, including before the athlete has been notified that a sample forms the basis of a possible violation. Collection, analysis and notification are therefore different stages. Article seven deals with results management, followed by the hearing provisions in article eight.",
+        "An appeal is a further stage. Article 13 separates international-level matters and cases arising from international events from other cases. For the international category it identifies the parties entitled to bring a case before the Court of Arbitration for Sport. Those parties can include the person concerned, the other party, CMAS and the relevant national anti-doping organisation. The rules also address how decisions and notices are communicated. The person responsible for the original test is not necessarily the authority deciding a later appeal."
+      ]
+    },
+    {
+      "heading": "Duties extending beyond the athlete (articles 18 onward)",
+      "paragraphs": [
+        "The final chapters assign duties to national federations and other participants in the sport. National federations must support compliance through their own arrangements, including using proper authority for testing. The definitions at the end govern terms used throughout, including classifications that affect where an application or appeal goes. For a federation officer handling a case, establish the competition level, the applicable list and the stage of the procedure before identifying who is responsible for the next decision."
+      ]
     }
   ],
   "keyFacts": [
@@ -54,5 +74,7 @@
   "related": [
     "article:safety",
     "article:first-session"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 66
 }

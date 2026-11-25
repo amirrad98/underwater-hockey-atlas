@@ -49,6 +49,11 @@
     "decision": "expanded",
     "detail": "Supporting the second forward"
   },
+  "atlantis-support": {
+    "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5",
+    "decision": "expanded",
+    "detail": "Finding a teammate behind the curl (Block 5, steps 1–4)"
+  },
   "belgium-clubs": {
     "url": "https://www.belgiumuwh.be/clubs-in-belgium/",
     "decision": "expanded",
@@ -466,8 +471,8 @@
   },
   "hydro-gear": {
     "url": "https://hydrouwh.com/",
-    "decision": "retained",
-    "detail": "The focused listing combines the same Straily mask with three skirt widths and two colour options, already described individually."
+    "decision": "expanded",
+    "detail": "Beyond the featured Straily mask"
   },
   "hydro-resources": {
     "url": "https://hydrouwh.com/collections/resources",

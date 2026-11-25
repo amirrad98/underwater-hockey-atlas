@@ -1,4 +1,4 @@
-import coaching from '../../research/uwh_coaching_equipment.json';
+import coaching from '../../research/uwh_coaching_equipment.json' with { type: 'json' };
 type Diagram = typeof coaching.diagramSpecs[number];
 function Marker({x,y,label}:{x:number;y:number;label:string}) {
   return <g><circle cx={x} cy={y} r="7" fill="#18666c"/><text x={x} y={y+16} textAnchor="middle">{label}</text></g>;

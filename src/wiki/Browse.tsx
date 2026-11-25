@@ -1,4 +1,4 @@
-import topics from './topics.json';
+import topics from './topics.json' with { type: 'json' };
 import { useState, useEffect, lazy, Suspense } from 'react';
 import {
   ArrowUpRight,

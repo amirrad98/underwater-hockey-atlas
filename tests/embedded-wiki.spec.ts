@@ -1,4 +1,4 @@
-import topics from '../src/wiki/topics.json';
+import topics from '../src/wiki/topics.json' with { type: 'json' };
 import {collectionNotes} from '../src/wiki/collection-copy';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';

@@ -1,4 +1,4 @@
-import topics from './topics.json';
+import topics from './topics.json' with { type: 'json' };
 import { earlierReferences, earlierHref } from './earlier-references';
 import { articles, places, resources } from '../data';
 import { drills, scenarios } from '../playbook/data';

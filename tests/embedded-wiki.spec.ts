@@ -406,6 +406,10 @@ test('reading pages including expanded citations have reader-facing copy',async(
     await page.locator('main details').evaluateAll(els=>els.forEach(e=>e.setAttribute('open','')));
     const body=await page.locator('main').innerText();
     const bad=body.match(/Original research catalogue|Link the original|do not (?:invent|reproduce|redistribute|claim|publish|copy)|verified_(?:content|current)|Source Ids|Original true|DOM timestamp|\d{4}-\d\d-\d\dT\d\d:\d\d|↗Read/i);
+    for (const match of body.matchAll(/(?:^|[.!?]\s+|\n)(Do not\b[^.!?\n]+)/g)) {
+      const safety = /^(?:Do not use maximum-hold challenges|Do not add contested sprint starts|Do not infer skin suitability|Do not infer that a material is safe on skin)/;
+      if (!safety.test(match[1])) issues.push(route+' — '+match[1]);
+    }
     if(bad)issues.push(route+' — '+bad[0]);
   }
   expect(issues).toEqual([]);

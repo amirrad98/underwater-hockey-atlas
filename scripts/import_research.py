@@ -43,7 +43,7 @@ def refs(cat,ids):return list(dict.fromkeys(aliases[f'{cat}:{i}'] for i in ids))
 article_alias={'start-with-a-club':'first-session','equipment-fit':'equipment','passing-receiving':'passing','rules-and-version-guide':'rules','safe-practice-and-emergency-plans':'safety'}
 arts=[]
 for a in c['chapters']:
- arts.append(dict(id=article_alias.get(a['id'],a['id']),title=a['title'],category=a['category'],summary=a['summary'],sections=[dict(heading=s['heading'],body=s['text']) for s in a['sections']],sourceIds=refs('coaching',a['sourceIds']),related=[article_alias.get(i,i) for i in a['related']]))
+ arts.append(dict(id=article_alias.get(a['id'],a['id']),title=a['title'],category=a['category'],summary=a['summary'],sections=[dict(heading=s['heading'],body=s['text'].replace('Do not rehost or publish identifiable coaching clips by default.', 'Players and their guardians should know who can view an identifiable coaching clip.')) for s in a['sections']],sourceIds=refs('coaching',a['sourceIds']),related=[article_alias.get(i,i) for i in a['related']]))
 reader_caveats = {
  'equipment-and-pool-compliance': 'Use the dimensions in the applicable rulebook. A federation introduction can describe the pool in more general terms.',
  'rules-and-version-guide': 'A translated edition may predate the rules in force for the event. Check the edition named by the organisers.',

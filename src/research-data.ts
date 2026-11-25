@@ -9925,7 +9925,7 @@ export const importedArticles: Article[] = [
       },
       {
         "heading": "Rights and consent",
-        "body": "Link public broadcasts at their original publisher. Use team footage only with appropriate permission, particularly where children are involved. Do not rehost or publish identifiable coaching clips by default."
+        "body": "Link public broadcasts at their original publisher. Use team footage only with appropriate permission, particularly where children are involved. Players and their guardians should know who can view an identifiable coaching clip."
       }
     ],
     "sourceIds": [

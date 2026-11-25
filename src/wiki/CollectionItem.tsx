@@ -15,7 +15,7 @@ export function CollectionItem({record:r,kind,catalog,index,href}:{record:Raw;ki
   switch(kind) {
     case 'diagramSpecs': body=<CoachingDiagram id={str(r.id)}/>;break;
     case 'practiceCards': body=<><p>{str(r.purpose)}</p><p>{str(r.level)} · {str(r.format)}</p><p>{str(r.players)}</p><h4>Bring</h4><Bullets value={r.equipment}/><p>{str(r.concept)}</p><h4>Watch for</h4><Bullets value={r.observe}/><h4>Adjust the practice</h4><p>{str(r.adapt)}</p><p>{str(r.safety)}</p><CoachingDiagram id={str(r.diagramId)}/></>;break;
-    case 'chapters': body=<><p>{str(r.summary)}</p>{catalog==='coaching' && (r.sections as Raw[]).map(s=><section key={str(s.heading)}><h4>{str(s.heading)}</h4><p>{str(s.text)}</p></section>)}</>;break;
+    case 'chapters': body=<><p>{str(r.summary)}</p>{catalog==='coaching' && (r.sections as Raw[]).map(s=><section key={str(s.heading)}><h4>{str(s.heading)}</h4><p>{str(s.text).replace('Do not rehost or publish identifiable coaching clips by default.', 'Players and their guardians should know who can view an identifiable coaching clip.')}</p></section>)}</>;break;
     case 'equipmentChecklist':body=<><p>{str(r.function)}</p><Bullets value={r.compare}/></>;break;
     case 'wiki_sections':body=<><p>{str(r.intro)}</p><Bullets value={r.subtopics}/></>;break;
     case 'qualityFlags':body=<p><strong>{str(r.severity)} priority</strong> · {collectionNotes.qualityFlags[index]}</p>;break;

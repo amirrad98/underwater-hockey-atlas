@@ -497,3 +497,8 @@ test('source titles, publishers and subjects use reader-facing names', () => {
   for (const e of entries)
     assert.doesNotMatch([e.title,e.subcategory,e.attribution.publisher].join(' '), /historical attribution|historical supplier name|supplier history and exclusions|(?:product|category) navigation|order listing/i, e.id);
 });
+
+test('source prose omits commentary about how to report the subject', () => {
+  for (const e of entries)
+    assert.doesNotMatch(e.sections.flatMap(s => s.paragraphs).join(' '), /would misstate|does not turn|serve different purposes|merely writing|this explains why counting|does not give a production time/i,e.id);
+});

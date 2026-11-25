@@ -13,15 +13,17 @@
   "summary": "Hydro’s account of its workshop explains who designs its hockey equipment and why it uses modelling and prototyping. The manufacturer connects its gloves and sticks with the playing, coaching and equipment-making experience of Liam Watson in New Zealand.",
   "sections": [
     {
-      "heading": "How the maker describes the design process",
+      "heading": "From handmade prototypes to hockey equipment",
       "paragraphs": [
-        "Hydro singles out gloves and sticks as items it manufactures. It uses three-dimensional modelling and prototypes to try changes and develop new shapes quickly. In practical terms, a prototype gives the maker a way to examine a change before settling on a design. The page presents fast development as a benefit of the process. It does not give a production time for any particular custom order, a dimensional tolerance for a stick or test results for a glove. A buyer comparing two pieces of equipment therefore has both a positive identification of the manufacturer and a reason to consult the model-specific description before relying on a claim about fit or performance."
+        "Liam Watson began making equipment at fourteen. Before using digital models he tried cutting and sanding materials into shape and experimented with how they behaved when melted or cured. Hydro still makes two pieces of gear that meet at the player’s stick hand, the protective glove and the stick used to play the puck. The workshop uses three-dimensional modelling and prototypes to revise a shape before producing the new design.",
+        "Watson captained and coached the New Zealand elite men and coached other international teams. Hydro credits him with three world championships. The company invites players at any level to email feedback on the gear and announces new products through its social account."
       ]
     },
     {
-      "heading": "The playing experience behind Hydro",
+      "heading": "Gloves and masks from the New Zealand shop",
       "paragraphs": [
-        "The profile identifies Liam Watson as a former captain and coach of New Zealand’s elite men, a three-time world champion and a coach of international teams. It says he began making hockey equipment at fourteen. His early work involved adapting materials himself, years before the formal modelling process described on the same page. The company traces its design work to its own experience within the game. It also explains why the shop invites suggestions from players and points to its social feed for product updates. Hydro states an ambition to serve people at different levels and to keep prices accessible. Neither ambition gives a particular buyer their size, a final delivered price or the date by which a product can be supplied."
+        "In the maker’s November 2026 shop, a single starter glove was NZ$35. Clubs buying ten could order the starter pack for NZ$315, the price of nine individual gloves. The T2 and Skelly ranges each ran from NZ$90 to NZ$109. The Ninja ranged from NZ$119 to NZ$153. A dispatch announcement said that orders including a Ninja or sticks would ship in 2027, while other gear could leave sooner.",
+        "Watson's shop also offered the Straily underwater sports mask at NZ$215. Buyers could choose a narrow, standard or wide skirt. The black option specified the colour, while the artistic option supplied a randomly coloured skirt. Naming and custom colours were also available on selected equipment."
       ]
     }
   ],
@@ -42,7 +44,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Compared the manufacturer’s glove range and dispatch notice at https://hydrouwh.com/ (Gloves, Straily mask and shop announcement, 25 November 2026).",
     "note": "Retrieved 200 https://hydrouwh.com/pages/about-us via 1 HTTP request."
   },
   "attribution": {

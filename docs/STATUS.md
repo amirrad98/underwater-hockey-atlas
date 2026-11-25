@@ -308,3 +308,13 @@ Corrective plan passed in report 48. FEDECAS news item 19, dated 25 July, names 
 The corrected E7 export passed npm ci, typecheck, lint, all 57 unit tests, the build, all 105 applicable UI cases and all 10 offline cases. The desktop instance of the mobile-menu test retained its existing skip. The build precached 241 entries with 281,462 initial gzip bytes.
 
 E7 gates 3–6 PASS in [49-e7-citation-recheck-pass](evidence/guardian/49-e7-citation-recheck-pass.md). Cite pennant scores and other supporting publications directly. Screenshot pair 95 delivered.
+
+### Final polish completion
+
+Gate 7 passed at 9fe79d1 in [report 50](evidence/guardian/50-final-polish-gate7-pass.md). The audit reconciled 89 verified requirements and ten separate fix commits. Earlier publication score 95/100 applies to the round-four revision. The rater owns the new publication decision.
+
+Each owner update included the desktop and phone screenshot paths, the fix and its guardian state. The receipt suffixes for screenshots 86–95, in order, are 377ea42c-3f79-49da-96d3-7e05e3a6fdc2, 831045e2-a7e3-44c9-9d24-a5eaeca35f22, 5af8b0af-bffa-42f9-8a3d-4d27f5409cea, cf8b0896-2f29-4429-9d85-d8f284d3481f, 0485b116-c949-400b-bab2-45dd7a1d206e, 345cd429-a6df-4aec-b34b-05b35321cbf4, 4acdb0b6-894a-4ea1-bb6c-1b2c1f696f54, 8162159d-3fa3-45c7-8fcf-f8b4b8176a60, cf2a0ed8-9f25-4a7f-a375-c06fdbc8337c and e2201bac-7d20-47b5-8bb9-164aee94b4c2.
+
+A second clean installation and default run from git archive of commit 9fe79d1 passed typecheck, lint, all 57 unit tests, the production build, 105 UI cases with one existing desktop skip, and all 10 offline cases. Report 49 records that several publishers restrict automated retrieval.
+
+Gate 8 passed in [report 51](evidence/guardian/51-final-polish-gate8-pass.md). The guardian verified all 1,029 committed files against the release export and approved this documentation-only completion commit.

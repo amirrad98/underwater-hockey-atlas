@@ -596,7 +596,7 @@ test('Québec club venues appear once when the game and instructor sections are 
 });
 
 test('directories and results give readers the subject without instructions for editors', () => {
-  const editorial = /\ba researcher (?:who|looking)|\b(?:an|the) atlas (?:collecting|can use|should)|for a directory editor|in an atlas|spatial matching|a search keyed solely|keep the host and division|the navigation (?:mixes|separates)|when documenting university club recognition/i;
+  const editorial = /\ba researcher (?:who|looking)|\b(?:an|the) atlas (?:collecting|can use|should)|\b(?:hockey|research|supplier) lead\b|\blead for researching\b|for a directory editor|in an atlas|spatial matching|a search keyed solely|keep the host and division|the navigation (?:mixes|separates)|when documenting university club recognition/i;
   for (const e of entries) {
     const fields = [e.summary, ...e.sections.flatMap(s => [s.heading, ...s.paragraphs, ...(s.bullets ?? [])]), ...e.keyFacts.map(f => f.fact)];
     for (const field of fields) assert.doesNotMatch(field, editorial, e.id);

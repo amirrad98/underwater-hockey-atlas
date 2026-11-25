@@ -294,3 +294,5 @@ P3 gates 3–6 PASS in [39-p3-category-list-pass](evidence/guardian/39-p3-catego
 E1 gates 3–6 PASS in [40-e1-rulebook-pass](evidence/guardian/40-e1-rulebook-pass.md). All 24 rule 16.3 clauses checked against CMAS v13. Progress pair 89 delivered.
 
 E2 gates 3–6 PASS in [42-e2-wiki-name-pass](evidence/guardian/42-e2-wiki-name-pass.md). Use UWH Wiki throughout reader-facing navigation and text. Screenshot pair 90 delivered.
+
+E3 gates 3–6 PASS in [43-e3-researcher-wording-pass](evidence/guardian/43-e3-researcher-wording-pass.md). Describe the South African shop and Philippine federation directly. Screenshot pair 91 delivered.

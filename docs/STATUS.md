@@ -124,3 +124,18 @@ Round 3 findings R3-1..R3-9 are in the scorecard.
 
 ## Round 3
 Gate 1 FAIL at 334fbda (report 14). PG-R3-01 corrected the route count to 20 and specifies 40 expanded observations. PG-R3-02 requires relevance-specific rejection and a control with that predicate disabled. Round 3 trace rows now have a separate heading.
+
+## Supervising audit of the round 2 rating (received 2026-11-25)
+
+The agent that started the rater audited the round 2 rating at 88/100 (round 1: 80). The FAIL verdict, S1–S5, the caps, D2 and the changed-test claim were confirmed. Findings the round 2 scorecard missed, confirmed on d558823 and sent to the round 3 builder as binding:
+
+- B1 `#/atlas/world` prints research status codes on cards ("unpinned" ×44, "not geocoded" ×12; NOVA: "Incorrect crowd-map … pin rejected. Correct UBC venue corroborated…"). Readers need plain statements or nothing.
+- B2 Entry `atlantis-support` is titled "Atlantis Level 2 Block 5 (version conflict)"; the research note appears 11 times on the Skills & coaching page. Titles must not carry research notes.
+- B3 Internal research vocabulary in entry titles, summaries and bodies: catalog/catalogue (37 entries), "indexed" as a status (11), "research record" (2), plus geocoded, unpinned, crowd-map, version conflict, "the record", "this entry". R3-9 is widened to the whole family, with a test.
+- B4 Page length: body text min 100 (cmas-ref-standards), median 244, max 737; 172 of 241 under 250 words, 230 under 300. Every `read` entry under 200 words must be reviewed against its source and expanded with real substance where the source has more. Leaving one short requires a recorded reason. No padding.
+
+Rater changes for round 3:
+- B1 and B2 cost points under S1 (D4 reader judgement; D3 for the title).
+- The scorecard reports the read-entry length distribution (min, median, count under 200) and adds the 10 shortest read entries to the D2 sample, each compared with its source.
+- The reader walk reads every visible line of each route type with all disclosures open, not only a fixed word list.
+- Lifting the caps alone is not a pass: B1–B4 and R3-1..R3-9 are each scored and listed fixed / not fixed.

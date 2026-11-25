@@ -1,0 +1,7 @@
+[
+  { "mutation": "link-only", "message": "two distinct sections" },
+  { "mutation": "short-body", "message": "body words" },
+  { "mutation": "catalog-copy", "message": "catalog shingles" },
+  { "mutation": "duplicate-filler", "message": "repeated sentence" },
+  { "mutation": "long-quote", "message": "30 words" }
+]

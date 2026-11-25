@@ -1,0 +1,3172 @@
+{
+  "scope": "HTTP transport observations only. A response may contain a login, challenge, partial document or unrelated redirect. Reading status is determined separately by editorial inspection. Redirect query strings omitted.",
+  "observations": [
+    {
+      "canonicalKey": "https://wiki.atlantissports.org/",
+      "attempts": [
+        {
+          "url": "https://wiki.atlantissports.org/",
+          "effectiveUrl": "https://wiki.atlantissports.org/",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://wiki.atlantissports.org/",
+          "effectiveUrl": "https://wiki.atlantissports.org/",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2",
+      "attempts": [
+        {
+          "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5",
+      "attempts": [
+        {
+          "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wiki.atlantissports.org/en/Coaching/Level-2/Drill-Library-2/Level-2-Block-4",
+      "attempts": [
+        {
+          "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Drill-Library-2/Level-2-Block-4",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/Coaching/Level-2/Drill-Library-2/Level-2-Block-4",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Drill-Library-2/Level-2-Block-4",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/Coaching/Level-2/Drill-Library-2/Level-2-Block-4",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wiki.atlantissports.org/players/individual_drills/star-drill",
+      "attempts": [
+        {
+          "url": "https://wiki.atlantissports.org/players/individual_drills/star-drill",
+          "effectiveUrl": "https://wiki.atlantissports.org/players/individual_drills/star-drill",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://wiki.atlantissports.org/players/individual_drills/star-drill",
+          "effectiveUrl": "https://wiki.atlantissports.org/players/individual_drills/star-drill",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion",
+      "attempts": [
+        {
+          "url": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion",
+          "effectiveUrl": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion",
+          "effectiveUrl": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck",
+      "attempts": [
+        {
+          "url": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck",
+          "effectiveUrl": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck",
+          "effectiveUrl": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wiki.atlantissports.org/en/teams/formations/1-3-2",
+      "attempts": [
+        {
+          "url": "https://wiki.atlantissports.org/en/teams/formations/1-3-2",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/teams/formations/1-3-2",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://wiki.atlantissports.org/en/teams/formations/1-3-2",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/teams/formations/1-3-2",
+          "checkedAt": "2026-11-25T01:50:53-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wiki.atlantissports.org/en/club-organization/recruitment/beginner-classes",
+      "attempts": [
+        {
+          "url": "https://wiki.atlantissports.org/en/club-organization/recruitment/beginner-classes",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/club-organization/recruitment/beginner-classes",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://wiki.atlantissports.org/en/club-organization/recruitment/beginner-classes",
+          "effectiveUrl": "https://wiki.atlantissports.org/en/club-organization/recruitment/beginner-classes",
+          "checkedAt": "2026-11-25T01:50:52-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf",
+          "checkedAt": "2026-11-25T01:50:55-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/encadrement",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/encadrement",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/encadrement",
+          "checkedAt": "2026-11-25T01:50:55-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/initiateur-entraineur",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/initiateur-entraineur",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/initiateur-entraineur",
+          "checkedAt": "2026-11-25T01:50:55-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/memoires-ef2",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/memoires-ef2",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/memoires-ef2",
+          "checkedAt": "2026-11-25T01:50:54-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wuha.org.nz/uploads/6/1/4/5/6145499/word_wuha_manual_6.pdf",
+      "attempts": [
+        {
+          "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/word_wuha_manual_6.pdf",
+          "effectiveUrl": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/word_wuha_manual_6.pdf",
+          "checkedAt": "2026-11-25T01:50:53-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockey.com.au/uploads/1/0/4/3/10438895/beginners_guide_to_underwater_hockey.pdf",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockey.com.au/uploads/1/0/4/3/10438895/beginners_guide_to_underwater_hockey.pdf",
+          "effectiveUrl": "https://www.underwaterhockey.com.au/uploads/1/0/4/3/10438895/beginners_guide_to_underwater_hockey.pdf",
+          "checkedAt": "2026-11-25T01:50:53-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockey.com.au/training.html",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockey.com.au/training.html",
+          "effectiveUrl": "https://www.underwaterhockey.com.au/training.html",
+          "checkedAt": "2026-11-25T01:50:53-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+      "attempts": [
+        {
+          "url": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+          "effectiveUrl": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+          "checkedAt": "2026-11-25T01:50:53-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: www.waunderwaterhockey.com"
+        },
+        {
+          "url": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+          "effectiveUrl": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+          "checkedAt": "2026-11-25T01:50:53-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: www.waunderwaterhockey.com"
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/page/coaching",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/page/coaching",
+          "effectiveUrl": "https://www.gbuwh.co.uk/page/coaching",
+          "checkedAt": "2026-11-25T01:50:54-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/page/introductory-training-course",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/page/introductory-training-course",
+          "effectiveUrl": "https://www.gbuwh.co.uk/login",
+          "checkedAt": "2026-11-25T01:50:54-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.gbuwh.co.uk/page/introductory-training-course",
+          "effectiveUrl": "https://www.gbuwh.co.uk/login",
+          "checkedAt": "2026-11-25T01:58:09-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://quebecsubaquatique.ca/en/diving-resources-and-regulations/underwater-activities/underwater-hockey",
+      "attempts": [
+        {
+          "url": "https://quebecsubaquatique.ca/en/diving-resources-and-regulations/underwater-activities/underwater-hockey/",
+          "effectiveUrl": "https://quebecsubaquatique.ca/en/diving-resources-and-regulations/underwater-activities/underwater-hockey/",
+          "checkedAt": "2026-11-25T01:50:57-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fpas.pt/federacao/treinadores",
+      "attempts": [
+        {
+          "url": "https://fpas.pt/federacao/treinadores/",
+          "effectiveUrl": "https://fpas.pt/federacao/treinadores/",
+          "checkedAt": "2026-11-25T01:50:56-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://formacao.fpas.pt/courses/grau-i-atividades-subaquaticas",
+      "attempts": [
+        {
+          "url": "https://formacao.fpas.pt/courses/grau-i-atividades-subaquaticas/",
+          "effectiveUrl": "https://formacao.fpas.pt/courses/grau-i-atividades-subaquaticas/",
+          "checkedAt": "2026-11-25T01:50:55-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fvas.com.ve/curso-intro-hockeysub-2026-2027",
+      "attempts": [
+        {
+          "url": "https://www.fvas.com.ve/curso-intro-hockeysub-2026-2027/",
+          "effectiveUrl": "https://www.fvas.com.ve/curso-intro-hockeysub-2026-2027/",
+          "checkedAt": "2026-11-25T01:50:56-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://circoloinzani.it/wp/wp-content/uploads/2020/02/LEONE-TAROZZI-UWH-FOR-DUMMIES.pdf",
+      "attempts": [
+        {
+          "url": "https://www.circoloinzani.it/wp/wp-content/uploads/2020/02/LEONE-TAROZZI-UWH-FOR-DUMMIES.pdf",
+          "effectiveUrl": "https://www.circoloinzani.it/wp/wp-content/uploads/2020/02/LEONE-TAROZZI-UWH-FOR-DUMMIES.pdf",
+          "checkedAt": "2026-11-25T01:50:56-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi",
+      "attempts": [
+        {
+          "url": "https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/",
+          "effectiveUrl": "https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/",
+          "checkedAt": "2026-11-25T01:50:58-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sporttaucher-berlin.de/unterwasser-hockey",
+      "attempts": [
+        {
+          "url": "https://sporttaucher-berlin.de/unterwasser-hockey/",
+          "effectiveUrl": "https://sporttaucher-berlin.de/unterwasser-hockey/",
+          "checkedAt": "2026-11-25T01:50:57-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://chicagounderwaterhockey.us/drills",
+      "attempts": [
+        {
+          "url": "https://www.chicagounderwaterhockey.us/drills/",
+          "effectiveUrl": "https://www.chicagounderwaterhockey.us/drills/",
+          "checkedAt": "2026-11-25T01:50:56-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sfuwh.org/about-uwh/formations",
+      "attempts": [
+        {
+          "url": "https://sfuwh.org/about-uwh/formations/",
+          "effectiveUrl": "https://sfuwh.org/about-uwh/formations/",
+          "checkedAt": "2026-11-25T01:50:58-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hydrouwh.com/collections/resources",
+      "attempts": [
+        {
+          "url": "https://hydrouwh.com/collections/resources",
+          "effectiveUrl": "https://hydrouwh.com/collections/resources",
+          "checkedAt": "2026-11-25T01:50:56-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
+      "attempts": [
+        {
+          "url": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
+          "effectiveUrl": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
+          "checkedAt": "2026-11-25T01:50:56-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hydrouwh.com/collections/resources/products/video-analysis-service",
+      "attempts": [
+        {
+          "url": "https://hydrouwh.com/collections/resources/products/video-analysis-service",
+          "effectiveUrl": "https://hydrouwh.com/collections/resources/products/video-analysis-service",
+          "checkedAt": "2026-11-25T01:50:56-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/direct-video",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/direct-video",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/direct-video",
+          "checkedAt": "2026-11-25T01:50:58-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://youtube.com/@UWHNEWS/streams",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/@UWHNEWS/streams",
+          "effectiveUrl": "https://www.youtube.com/@UWHNEWS/streams",
+          "checkedAt": "2026-11-25T01:50:57-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.youtube.com/@UWHNEWS/streams",
+          "effectiveUrl": "https://www.youtube.com/@UWHNEWS/streams",
+          "checkedAt": "2026-11-25T01:50:58-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://pubmed.ncbi.nlm.nih.gov/39117311",
+      "attempts": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
+          "checkedAt": "2026-11-25T01:50:57-07:00",
+          "httpStatus": 203
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
+          "checkedAt": "2026-11-25T01:50:57-07:00",
+          "httpStatus": 203
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/hockey/how-to-regulations.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/hockey/how-to-regulations.html",
+          "effectiveUrl": "https://www.cmas.org/hockey/how-to-regulations.html",
+          "checkedAt": "2026-11-25T01:50:58-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/hockey/how-to-regulations.html",
+          "effectiveUrl": "https://www.cmas.org/hockey/how-to-regulations.html",
+          "checkedAt": "2026-11-25T01:50:59-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/cmas-uwh-equipment-guide/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html",
+          "checkedAt": "2026-11-25T01:50:58-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html",
+          "checkedAt": "2026-11-25T01:50:59-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockey.com.au/shop.html",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockey.com.au/shop.html",
+          "effectiveUrl": "https://www.underwaterhockey.com.au/shop.html",
+          "checkedAt": "2026-11-25T01:50:57-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://canamuwhgear.com/",
+      "attempts": [
+        {
+          "url": "https://www.canamuwhgear.com/",
+          "effectiveUrl": "https://www.canamuwhgear.com/",
+          "checkedAt": "2026-11-25T01:50:58-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://true-blue.com.au/",
+      "attempts": [
+        {
+          "url": "https://true-blue.com.au/",
+          "effectiveUrl": "https://true-blue.com.au/",
+          "checkedAt": "2026-11-25T01:51:00-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://true-blue.com.au/",
+          "effectiveUrl": "https://true-blue.com.au/",
+          "checkedAt": "2026-11-25T01:51:01-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hydrouwh.com/",
+      "attempts": [
+        {
+          "url": "https://hydrouwh.com/",
+          "effectiveUrl": "https://hydrouwh.com/",
+          "checkedAt": "2026-11-25T01:50:58-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhshop.com/",
+      "attempts": [
+        {
+          "url": "https://www.uwhshop.com/",
+          "effectiveUrl": "https://www.uwhshop.com/",
+          "checkedAt": "2026-11-25T01:50:59-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.uwhshop.com/",
+          "effectiveUrl": "https://www.uwhshop.com/",
+          "checkedAt": "2026-11-25T01:50:59-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://breier-sports.com/en/12-underwater-hockey-uwh-fins",
+      "attempts": [
+        {
+          "url": "https://www.breier-sports.com/en/12-underwater-hockey-uwh-fins",
+          "effectiveUrl": "https://www.breier-sports.com/en/12-underwater-hockey-uwh-fins",
+          "checkedAt": "2026-11-25T01:50:59-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhstore.more-sport.com/en/articles/11-glove-for-underwater-hockey.html",
+      "attempts": [
+        {
+          "url": "https://uwhstore.more-sport.com/en/articles/11-glove-for-underwater-hockey.html",
+          "effectiveUrl": "https://uwhstore.more-sport.com/en/articles/11-glove-for-underwater-hockey.html",
+          "checkedAt": "2026-11-25T01:51:02-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://shop.gbuwh.co.uk/",
+      "attempts": [
+        {
+          "url": "https://shop.gbuwh.co.uk/",
+          "effectiveUrl": "https://shop.gbuwh.co.uk/",
+          "checkedAt": "2026-11-25T01:51:01-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://bentfishdesign.com/",
+      "attempts": [
+        {
+          "url": "https://www.bentfishdesign.com/",
+          "effectiveUrl": "https://www.bentfishdesign.com/",
+          "checkedAt": "2026-11-25T01:50:59-07:00",
+          "httpStatus": null,
+          "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
+        },
+        {
+          "url": "https://www.bentfishdesign.com/",
+          "effectiveUrl": "https://www.bentfishdesign.com/",
+          "checkedAt": "2026-11-25T01:50:59-07:00",
+          "httpStatus": null,
+          "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sauwh.com.au/article-what-gear",
+      "attempts": [
+        {
+          "url": "https://sauwh.com.au/article-what-gear",
+          "effectiveUrl": "https://sauwh.com.au/article-what-gear",
+          "checkedAt": "2026-11-25T01:50:59-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://sauwh.com.au/article-what-gear",
+          "effectiveUrl": "https://sauwh.com.au/article-what-gear",
+          "checkedAt": "2026-11-25T01:50:59-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://suhc.wordpress.com/stirling-underwater-hockey-club-faq",
+      "attempts": [
+        {
+          "url": "https://suhc.wordpress.com/stirling-underwater-hockey-club-faq/",
+          "effectiveUrl": "https://suhc.wordpress.com/stirling-underwater-hockey-club-faq/",
+          "checkedAt": "2026-11-25T01:51:00-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://reedconsulting.com/octopush/central/index-zsuppliers.html",
+      "attempts": [
+        {
+          "url": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+          "effectiveUrl": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+          "checkedAt": "2026-11-25T01:51:00-07:00",
+          "httpStatus": null,
+          "error": "curl: (60) SSL certificate problem: self-signed certificate"
+        },
+        {
+          "url": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+          "effectiveUrl": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+          "checkedAt": "2026-11-25T01:51:00-07:00",
+          "httpStatus": null,
+          "error": "curl: (60) SSL certificate problem: self-signed certificate"
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf",
+      "attempts": [
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf",
+          "checkedAt": "2026-11-25T01:51:01-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/cmas-underwater-hockey-tournament-regulations-feb-2025-02/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/cmas-underwater-hockey-tournament-regulations-feb-2025-02/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-underwater-hockey-tournament-regulations-feb-2025-02/download.html",
+          "checkedAt": "2026-11-25T01:51:01-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-underwater-hockey-tournament-regulations-feb-2025-02/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-underwater-hockey-tournament-regulations-feb-2025-02/download.html",
+          "checkedAt": "2026-11-25T01:51:02-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+          "checkedAt": "2026-11-25T01:51:01-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+          "checkedAt": "2026-11-25T01:51:02-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+          "checkedAt": "2026-11-25T01:51:01-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+          "checkedAt": "2026-11-25T01:51:02-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+          "checkedAt": "2026-11-25T01:51:01-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+          "checkedAt": "2026-11-25T01:51:02-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/rule-determination-player-eligibility/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
+          "checkedAt": "2026-11-25T01:51:01-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/cmas-uwh-referee-standards/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/cmas-uwh-concussion-policy/download.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-concussion-policy/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-concussion-policy/download.html",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-concussion-policy/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-concussion-policy/download.html",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/document/cmas-uwh-equipment-guide.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-equipment-guide.html",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-equipment-guide.html",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhreferees.org/",
+      "attempts": [
+        {
+          "url": "https://uwhreferees.org/",
+          "effectiveUrl": "https://uwhreferees.org/",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://docs.google.com/spreadsheets/d/1uuFyTbr_cJpySXvrMBwop2FbC3ImNRc8/edit?ouid=104895291579976525334&rtpof=true&sd=true&usp=drive_link",
+      "attempts": [
+        {
+          "url": "https://docs.google.com/spreadsheets/d/1uuFyTbr_cJpySXvrMBwop2FbC3ImNRc8/edit?ouid=104895291579976525334&rtpof=true&sd=true&usp=drive_link",
+          "effectiveUrl": "https://docs.google.com/spreadsheets/d/1uuFyTbr_cJpySXvrMBwop2FbC3ImNRc8/edit?ouid=104895291579976525334&rtpof=true&sd=true&usp=drive_link",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
+      "attempts": [
+        {
+          "url": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
+          "effectiveUrl": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
+          "checkedAt": "2026-11-25T01:51:03-07:00",
+          "httpStatus": 503
+        },
+        {
+          "url": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
+          "effectiveUrl": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://amazon.com/dp/B096TTTYPH",
+      "attempts": [
+        {
+          "url": "https://www.amazon.com/dp/B096TTTYPH",
+          "effectiveUrl": "https://www.amazon.com/dp/B096TTTYPH",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 503
+        },
+        {
+          "url": "https://www.amazon.com/dp/B096TTTYPH",
+          "effectiveUrl": "https://www.amazon.com/dp/B096TTTYPH",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 500
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://amazon.com/dp/B09NR5R2MP",
+      "attempts": [
+        {
+          "url": "https://www.amazon.com/dp/B09NR5R2MP",
+          "effectiveUrl": "https://www.amazon.com/dp/B09NR5R2MP",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 503
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09NR5R2MP",
+          "effectiveUrl": "https://www.amazon.com/dp/B09NR5R2MP",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 503
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wuha.org.nz/referee-l1-course-videos-and-documents.html",
+      "attempts": [
+        {
+          "url": "https://www.wuha.org.nz/referee-l1-course-videos-and-documents.html",
+          "effectiveUrl": "https://www.wuha.org.nz/referee-l1-course-videos-and-documents.html",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_referee_-_quick_reference_guide_v5.pdf",
+      "attempts": [
+        {
+          "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_referee_-_quick_reference_guide_v5.pdf",
+          "effectiveUrl": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_referee_-_quick_reference_guide_v5.pdf",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wuha.org.nz/uploads/6/1/4/5/6145499/210316_standard_uwh-referee-level-1.pdf",
+      "attempts": [
+        {
+          "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_standard_uwh-referee-level-1.pdf",
+          "effectiveUrl": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_standard_uwh-referee-level-1.pdf",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+      "attempts": [
+        {
+          "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+          "effectiveUrl": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+          "checkedAt": "2026-11-25T01:51:04-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwater-society.org/uwhreferees",
+      "attempts": [
+        {
+          "url": "https://www.underwater-society.org/uwhreferees",
+          "effectiveUrl": "https://www.underwater-society.org/uwhreferees",
+          "checkedAt": "2026-11-25T01:51:05-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwater-society.org/uwhreftraining",
+      "attempts": [
+        {
+          "url": "https://www.underwater-society.org/uwhreftraining",
+          "effectiveUrl": "https://www.underwater-society.org/uwhreftraining",
+          "checkedAt": "2026-11-25T01:51:05-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwater-society.org/page/show/4633795-documents",
+      "attempts": [
+        {
+          "url": "https://www.underwater-society.org/page/show/4633795-documents",
+          "effectiveUrl": "https://www.underwater-society.org/page/show/4633795-documents",
+          "checkedAt": "2026-11-25T01:51:05-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/page/uwh-rules",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/page/uwh-rules",
+          "effectiveUrl": "https://www.gbuwh.co.uk/page/uwh-rules",
+          "checkedAt": "2026-11-25T01:51:06-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/page/safeguarding-welfare",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/page/safeguarding-welfare",
+          "effectiveUrl": "https://www.gbuwh.co.uk/page/safeguarding-welfare",
+          "checkedAt": "2026-11-25T01:51:05-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeynz.com/referee-1/referee-resources",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockeynz.com/REFEREE-1/REFEREE-RESOURCES",
+          "effectiveUrl": "https://www.underwaterhockeynz.com/REFEREE-1/REFEREE-RESOURCES",
+          "checkedAt": "2026-11-25T01:51:06-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeynz.com/about-1/policiesreports",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockeynz.com/ABOUT-1/POLICIESREPORTS",
+          "effectiveUrl": "https://www.underwaterhockeynz.com/ABOUT-1/POLICIESREPORTS",
+          "checkedAt": "2026-11-25T01:51:06-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wuha.org.nz/uploads/6/1/4/5/6145499/uwhnz_concussion_protocols.pdf",
+      "attempts": [
+        {
+          "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/uwhnz_concussion_protocols.pdf",
+          "effectiveUrl": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/uwhnz_concussion_protocols.pdf",
+          "checkedAt": "2026-11-25T01:51:05-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/regle-du-jeu",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/regle-du-jeu",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/regle-du-jeu",
+          "checkedAt": "2026-11-25T01:51:06-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+          "checkedAt": "2026-11-25T01:51:06-07:00",
+          "httpStatus": 404
+        },
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+          "checkedAt": "2026-11-25T01:51:08-07:00",
+          "httpStatus": 404
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/e74b8c7b6d5c0a2bb308584969a5227b6f6dd344.pdf",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/e74b8c7b6d5c0a2bb308584969a5227b6f6dd344.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/e74b8c7b6d5c0a2bb308584969a5227b6f6dd344.pdf",
+          "checkedAt": "2026-11-25T01:51:06-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
+          "checkedAt": "2026-11-25T01:51:06-07:00",
+          "httpStatus": 404
+        },
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
+          "checkedAt": "2026-11-25T01:51:08-07:00",
+          "httpStatus": 404
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/07/d63774fae1620598cb93a4e8b87bcd2a309cee94.pdf",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/07/d63774fae1620598cb93a4e8b87bcd2a309cee94.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/07/d63774fae1620598cb93a4e8b87bcd2a309cee94.pdf",
+          "checkedAt": "2026-11-25T01:51:06-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/formations-des-arbitres",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/formations-des-arbitres",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/formations-des-arbitres",
+          "checkedAt": "2026-11-25T01:51:07-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/rifahs",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/rifahs",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/rifahs",
+          "checkedAt": "2026-11-25T01:51:07-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/medical-cnm",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/medical-cnm",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/medical-cnm",
+          "checkedAt": "2026-11-25T01:51:07-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fpas.pt/modalidades-desportivas/hoquei-subaquatico",
+      "attempts": [
+        {
+          "url": "https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/",
+          "effectiveUrl": "https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/",
+          "checkedAt": "2026-11-25T01:51:08-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/",
+          "effectiveUrl": "https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://onderwaterhockey.nl/competitie/reglement",
+      "attempts": [
+        {
+          "url": "https://onderwaterhockey.nl/competitie/reglement/",
+          "effectiveUrl": "https://onderwaterhockey.nl/competitie/reglement/",
+          "checkedAt": "2026-11-25T01:51:08-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://onderwaterhockey.nl/verder-met-owh/opleidingen/scheidsrechterscursus",
+      "attempts": [
+        {
+          "url": "https://onderwaterhockey.nl/verder-met-owh/opleidingen/scheidsrechterscursus/",
+          "effectiveUrl": "https://onderwaterhockey.nl/verder-met-owh/opleidingen/scheidsrechterscursus/",
+          "checkedAt": "2026-11-25T01:51:08-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fedas.es/wp-content/uploads/2015/05/Hockeysub-Reglas-Internacionales-II.pdf",
+      "attempts": [
+        {
+          "url": "https://fedas.es/wp-content/uploads/2015/05/Hockeysub-Reglas-Internacionales-II.pdf",
+          "effectiveUrl": "https://fedas.es/wp-content/uploads/2015/05/Hockeysub-Reglas-Internacionales-II.pdf",
+          "checkedAt": "2026-11-25T01:51:08-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fipsas.it/agonismo-subacqueo/hockey-subacqueo",
+      "attempts": [
+        {
+          "url": "https://fipsas.it/agonismo-subacqueo/hockey-subacqueo/",
+          "effectiveUrl": "https://fipsas.it/agonismo-subacqueo/hockey-subacqueo/",
+          "checkedAt": "2026-11-25T01:51:10-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+      "attempts": [
+        {
+          "url": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+          "effectiveUrl": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+          "checkedAt": "2026-11-25T01:51:08-07:00",
+          "httpStatus": 404
+        },
+        {
+          "url": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+          "effectiveUrl": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+          "checkedAt": "2026-11-25T01:51:09-07:00",
+          "httpStatus": 404
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwh.cz/dokumenty-a-odkazy",
+      "attempts": [
+        {
+          "url": "https://www.uwh.cz/dokumenty-a-odkazy/",
+          "effectiveUrl": "https://www.uwh.cz/dokumenty-a-odkazy/",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwh.cz/wp-content/uploads/2026/01/Pravidla-bezpecneho-chovani-UWH-2026.pdf",
+      "attempts": [
+        {
+          "url": "https://www.uwh.cz/wp-content/uploads/2026/01/Pravidla-bezpecneho-chovani-UWH-2026.pdf",
+          "effectiveUrl": "https://www.uwh.cz/wp-content/uploads/2026/01/Pravidla-bezpecneho-chovani-UWH-2026.pdf",
+          "checkedAt": "2026-11-25T01:51:09-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sauwhf.co.za/refereeing",
+      "attempts": [
+        {
+          "url": "https://sauwhf.co.za/refereeing/",
+          "effectiveUrl": "https://sauwhf.co.za/refereeing/",
+          "checkedAt": "2026-11-25T01:51:09-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sauwhf.co.za/documentation",
+      "attempts": [
+        {
+          "url": "https://sauwhf.co.za/documentation/",
+          "effectiveUrl": "https://sauwhf.co.za/documentation/",
+          "checkedAt": "2026-11-25T01:51:09-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sauwhf.co.za/wp-content/uploads/2025/01/Concussion-protocol-final.pdf",
+      "attempts": [
+        {
+          "url": "https://sauwhf.co.za/wp-content/uploads/2025/01/Concussion-protocol-final.pdf",
+          "effectiveUrl": "https://sauwhf.co.za/wp-content/uploads/2025/01/Concussion-protocol-final.pdf",
+          "checkedAt": "2026-11-25T01:51:10-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeyaustralia.org.au/documents.html",
+      "attempts": [
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/documents.html",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/documents",
+          "checkedAt": "2026-11-25T01:51:09-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Breath-Hold-Training-Position-Statement.pdf",
+      "attempts": [
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Breath-Hold-Training-Position-Statement.pdf",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Breath-Hold-Training-Position-Statement.pdf",
+          "checkedAt": "2026-11-25T01:51:10-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Measured-Submersion-Times-in-Underwater.pdf",
+      "attempts": [
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Measured-Submersion-Times-in-Underwater.pdf",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Measured-Submersion-Times-in-Underwater.pdf",
+          "checkedAt": "2026-11-25T01:51:10-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Underwater_hockey_talk_SPUMS_ASM_2022.pdf",
+      "attempts": [
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Underwater_hockey_talk_SPUMS_ASM_2022.pdf",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Underwater_hockey_talk_SPUMS_ASM_2022.pdf",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeyaustralia.org.au/faq.html",
+      "attempts": [
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/faq.html",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/faq",
+          "checkedAt": "2026-11-25T01:51:10-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf",
+      "attempts": [
+        {
+          "url": "https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf",
+          "effectiveUrl": "https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf",
+          "checkedAt": "2026-11-25T01:51:10-07:00",
+          "httpStatus": null,
+          "error": "curl: (60) SSL certificate problem: certificate has expired"
+        },
+        {
+          "url": "https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf",
+          "effectiveUrl": "https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": null,
+          "error": "curl: (60) SSL certificate problem: certificate has expired"
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://world.dan.org/alert-diver/article/freediving-risk-assessments",
+      "attempts": [
+        {
+          "url": "https://world.dan.org/alert-diver/article/freediving-risk-assessments/",
+          "effectiveUrl": "https://world.dan.org/alert-diver/article/freediving-risk-assessments/",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://link.springer.com/article/10.1007/s42978-024-00280-1",
+      "attempts": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s42978-024-00280-1",
+          "effectiveUrl": "https://link.springer.com/article/10.1007/s42978-024-00280-1",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/clean-sport/antidoping-fight.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/clean-sport/antidoping-fight.html",
+          "effectiveUrl": "https://www.cmas.org/clean-sport/antidoping-fight.html",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/clean-sport/antidoping-fight.html",
+          "effectiveUrl": "https://www.cmas.org/clean-sport/antidoping-fight.html",
+          "checkedAt": "2026-11-25T01:51:12-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/images/cmas_articles/84/CMAS-Anti-doping-Rules-2026.pdf",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/images/cmas_articles/84/CMAS-Anti-doping-Rules-2026.pdf",
+          "effectiveUrl": "https://www.cmas.org/images/cmas_articles/84/CMAS-Anti-doping-Rules-2026.pdf",
+          "checkedAt": "2026-11-25T01:51:12-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/media/pdf/Clean%20Sport%20Education%20requirements%20for%20National%20Federations.pdf",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/media/pdf/Clean%20Sport%20Education%20requirements%20for%20National%20Federations.pdf",
+          "effectiveUrl": "https://www.cmas.org/media/pdf/Clean%20Sport%20Education%20requirements%20for%20National%20Federations.pdf",
+          "checkedAt": "2026-11-25T01:51:12-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://wada-ama.org/en/prohibited-list",
+      "attempts": [
+        {
+          "url": "https://www.wada-ama.org/en/prohibited-list",
+          "effectiveUrl": "https://www.wada-ama.org/en/prohibited-list",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": 202
+        },
+        {
+          "url": "https://www.wada-ama.org/en/prohibited-list",
+          "effectiveUrl": "https://www.wada-ama.org/en/prohibited-list",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": 202
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/hockey",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/hockey/",
+          "effectiveUrl": "https://www.cmas.org/hockey/",
+          "checkedAt": "2026-11-25T01:51:12-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/hockey/",
+          "effectiveUrl": "https://www.cmas.org/hockey/",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/hockey/results.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/hockey/results.html",
+          "effectiveUrl": "https://www.cmas.org/hockey/results.html",
+          "checkedAt": "2026-11-25T01:51:12-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/hockey/results.html",
+          "effectiveUrl": "https://www.cmas.org/hockey/results.html",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/hockey/calendar.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/hockey/calendar.html",
+          "effectiveUrl": "https://www.cmas.org/hockey/calendar.html",
+          "checkedAt": "2026-11-25T01:51:12-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/hockey/calendar.html",
+          "effectiveUrl": "https://www.cmas.org/hockey/calendar.html",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
+          "effectiveUrl": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
+          "checkedAt": "2026-11-25T01:51:12-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
+          "effectiveUrl": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://tv.cmas.org/",
+      "attempts": [
+        {
+          "url": "https://tv.cmas.org/",
+          "effectiveUrl": "https://tv.cmas.org/",
+          "checkedAt": "2026-11-25T01:51:11-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://tv.cmas.org/",
+          "effectiveUrl": "https://tv.cmas.org/",
+          "checkedAt": "2026-11-25T01:51:12-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/national-federations/africa.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/national-federations/africa.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/africa.html",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/national-federations/africa.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/africa.html",
+          "checkedAt": "2026-11-25T01:51:14-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/national-federations/america.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/national-federations/america.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/america.html",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/national-federations/america.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/america.html",
+          "checkedAt": "2026-11-25T01:51:14-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/national-federations/asia.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/national-federations/asia.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/asia.html",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/national-federations/asia.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/asia.html",
+          "checkedAt": "2026-11-25T01:51:14-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/national-federations/europe.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/national-federations/europe.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/europe.html",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/national-federations/europe.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/europe.html",
+          "checkedAt": "2026-11-25T01:51:14-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/national-federations/oceania.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/national-federations/oceania.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/oceania.html",
+          "checkedAt": "2026-11-25T01:51:14-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/national-federations/oceania.html",
+          "effectiveUrl": "https://www.cmas.org/national-federations/oceania.html",
+          "checkedAt": "2026-11-25T01:51:15-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/media/pdf/CMAS%20UWH%20Development%20Committee%202022%20-%202024.pdf",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/media/pdf/CMAS%20UWH%20Development%20Committee%202022%20-%202024.pdf",
+          "effectiveUrl": "https://www.cmas.org/media/pdf/CMAS%20UWH%20Development%20Committee%202022%20-%202024.pdf",
+          "checkedAt": "2026-11-25T01:51:14-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhmap.com/",
+      "attempts": [
+        {
+          "url": "https://www.uwhmap.com/",
+          "effectiveUrl": "https://www.uwhmap.com/",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.uwhmap.com/",
+          "effectiveUrl": "https://www.uwhmap.com/",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhmap.com/clubs/all",
+      "attempts": [
+        {
+          "url": "https://www.uwhmap.com/clubs/all",
+          "effectiveUrl": "https://www.uwhmap.com/clubs/all",
+          "checkedAt": "2026-11-25T01:51:14-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://pucku.org/tourist/list",
+      "attempts": [
+        {
+          "url": "https://pucku.org/tourist/list",
+          "effectiveUrl": "https://pucku.org/tourist/list",
+          "checkedAt": "2026-11-25T01:51:13-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cuga.ca/",
+      "attempts": [
+        {
+          "url": "https://cuga.ca/",
+          "effectiveUrl": "https://cuga.ca/",
+          "checkedAt": "2026-11-25T01:51:14-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cuga.org/where-to-play-hockey",
+      "attempts": [
+        {
+          "url": "https://cuga.org/where-to-play-hockey/",
+          "effectiveUrl": "https://cuga.org/where-to-play-hockey/",
+          "checkedAt": "2026-11-25T01:51:15-07:00",
+          "httpStatus": 406
+        },
+        {
+          "url": "https://cuga.org/where-to-play-hockey/",
+          "effectiveUrl": "https://cuga.org/where-to-play-hockey/",
+          "checkedAt": "2026-11-25T01:51:16-07:00",
+          "httpStatus": 406
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/clubs",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/clubs",
+          "effectiveUrl": "https://www.gbuwh.co.uk/clubs",
+          "checkedAt": "2026-11-25T01:51:19-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/sessions-and-events?clubid=33",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/sessions-and-events?clubid=33",
+          "effectiveUrl": "https://www.gbuwh.co.uk/sessions-and-events?clubid=33",
+          "checkedAt": "2026-11-25T01:51:15-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/page/competition-results",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/page/competition-results",
+          "effectiveUrl": "https://www.gbuwh.co.uk/page/competition-results",
+          "checkedAt": "2026-11-25T01:51:15-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/page/leaflets-posters-graphics",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/page/leaflets-posters-graphics",
+          "effectiveUrl": "https://www.gbuwh.co.uk/page/leaflets-posters-graphics",
+          "checkedAt": "2026-11-25T01:51:15-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/page/history-uwh-boa",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/page/history-uwh-boa",
+          "effectiveUrl": "https://www.gbuwh.co.uk/page/history-uwh-boa",
+          "checkedAt": "2026-11-25T01:51:15-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://gbuwh.co.uk/page/evolution-of-underwater-hockey",
+      "attempts": [
+        {
+          "url": "https://www.gbuwh.co.uk/page/evolution-of-underwater-hockey",
+          "effectiveUrl": "https://www.gbuwh.co.uk/page/evolution-of-underwater-hockey",
+          "checkedAt": "2026-11-25T01:51:16-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeyaustralia.org.au/about-uha/state-branches",
+      "attempts": [
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/about-uha/state-branches/",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/clubs",
+          "checkedAt": "2026-11-25T01:51:16-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeyaustralia.org.au/records/nationals-results",
+      "attempts": [
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/records/nationals-results/",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/records",
+          "checkedAt": "2026-11-25T01:51:16-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeyaustralia.org.au/playing/videos-of-underwater-hockey",
+      "attempts": [
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/playing/videos-of-underwater-hockey/",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/about",
+          "checkedAt": "2026-11-25T01:51:16-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://actunderwaterhockey.com/",
+      "attempts": [
+        {
+          "url": "https://www.actunderwaterhockey.com/",
+          "effectiveUrl": "https://www.actunderwaterhockey.com/",
+          "checkedAt": "2026-11-25T01:51:16-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockey.com.au/",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockey.com.au/",
+          "effectiveUrl": "https://www.underwaterhockey.com.au/",
+          "checkedAt": "2026-11-25T01:51:16-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockey.com.au/history---honour-board.html",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockey.com.au/history---honour-board.html",
+          "effectiveUrl": "https://www.underwaterhockey.com.au/history---honour-board.html",
+          "checkedAt": "2026-11-25T01:51:16-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeynz.com/play-uwh/uwh-clubs",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-CLUBS",
+          "effectiveUrl": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-CLUBS",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockeynz.com/play-uwh/uwh-in-schools-1",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-IN-SCHOOLS-1",
+          "effectiveUrl": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-IN-SCHOOLS-1",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/9a458d31c19a64c2fff8d6735eeaa529ce5de92c.pdf",
+      "attempts": [
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/9a458d31c19a64c2fff8d6735eeaa529ce5de92c.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/9a458d31c19a64c2fff8d6735eeaa529ce5de92c.pdf",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://onderwaterhockey.nl/owh/verenigingen",
+      "attempts": [
+        {
+          "url": "https://onderwaterhockey.nl/owh/verenigingen/",
+          "effectiveUrl": "https://onderwaterhockey.nl/owh/verenigingen/",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://belgiumuwh.be/clubs-in-belgium",
+      "attempts": [
+        {
+          "url": "https://www.belgiumuwh.be/clubs-in-belgium/",
+          "effectiveUrl": "https://www.belgiumuwh.be/clubs-in-belgium/",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sauwhf.co.za/local-clubs",
+      "attempts": [
+        {
+          "url": "https://sauwhf.co.za/local-clubs/",
+          "effectiveUrl": "https://sauwhf.co.za/local-clubs/",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwater-society.org/home",
+      "attempts": [
+        {
+          "url": "https://www.underwater-society.org/home",
+          "effectiveUrl": "https://www.underwater-society.org/home",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwater-society.org/page/show/4567140-usoa-uwh-committee",
+      "attempts": [
+        {
+          "url": "https://www.underwater-society.org/page/show/4567140-usoa-uwh-committee",
+          "effectiveUrl": "https://www.underwater-society.org/page/show/4567140-usoa-uwh-committee",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwater-society.org/layout_container/show_layout_tab?layout_container_id=110521051&page_node_id=4633795&tab_element_id=318754",
+      "attempts": [
+        {
+          "url": "https://www.underwater-society.org/layout_container/show_layout_tab?layout_container_id=110521051&page_node_id=4633795&tab_element_id=318754",
+          "effectiveUrl": "https://www.underwater-society.org/layout_container/show_layout_tab?layout_container_id=110521051&page_node_id=4633795&tab_element_id=318754",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwater-society.org/page/show/8358677-insurance",
+      "attempts": [
+        {
+          "url": "https://www.underwater-society.org/page/show/8358677-insurance",
+          "effectiveUrl": "https://www.underwater-society.org/page/show/8358677-insurance",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwater-society.org/page/show/4633834-frequently-asked-questions",
+      "attempts": [
+        {
+          "url": "https://www.underwater-society.org/page/show/4633834-frequently-asked-questions",
+          "effectiveUrl": "https://www.underwater-society.org/page/show/4633834-frequently-asked-questions",
+          "checkedAt": "2026-11-25T01:51:17-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://chicagounderwaterhockey.us/",
+      "attempts": [
+        {
+          "url": "https://www.chicagounderwaterhockey.us/",
+          "effectiveUrl": "https://www.chicagounderwaterhockey.us/",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sfuwh.org/practices/new-joiners",
+      "attempts": [
+        {
+          "url": "https://sfuwh.org/practices/new-joiners/",
+          "effectiveUrl": "https://sfuwh.org/practices/new-joiners/",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://atlantissports.org/projects/administration",
+      "attempts": [
+        {
+          "url": "https://www.atlantissports.org/projects/administration",
+          "effectiveUrl": "https://www.atlantissports.org/projects/administration",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhportal.com/",
+      "attempts": [
+        {
+          "url": "https://uwhportal.com/",
+          "effectiveUrl": "https://uwhportal.com/",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhportal.com/events/ca-2026-canadian-underwater-hockey-nationals",
+      "attempts": [
+        {
+          "url": "https://uwhportal.com/events/ca-2026-canadian-underwater-hockey-nationals",
+          "effectiveUrl": "https://uwhportal.com/events/ca-2026-canadian-underwater-hockey-nationals",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia",
+      "attempts": [
+        {
+          "url": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
+          "effectiveUrl": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
+          "checkedAt": "2026-11-25T01:51:19-07:00",
+          "httpStatus": 503
+        },
+        {
+          "url": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
+          "effectiveUrl": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
+          "checkedAt": "2026-11-25T01:51:20-07:00",
+          "httpStatus": 503
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fedecas.org/",
+      "attempts": [
+        {
+          "url": "https://www.fedecas.org/",
+          "effectiveUrl": "https://www.fedecas.org/",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.fedecas.org/",
+          "effectiveUrl": "https://www.fedecas.org/",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://faas.org.ar/historia",
+      "attempts": [
+        {
+          "url": "https://www.faas.org.ar/historia",
+          "effectiveUrl": "https://www.faas.org.ar/historia",
+          "checkedAt": "2026-11-25T01:51:19-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://faas.org.ar/podios",
+      "attempts": [
+        {
+          "url": "https://www.faas.org.ar/podios",
+          "effectiveUrl": "https://www.faas.org.ar/podios",
+          "checkedAt": "2026-11-25T01:51:18-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fedas.es/hockey",
+      "attempts": [
+        {
+          "url": "https://fedas.es/hockey/",
+          "effectiveUrl": "https://fedas.es/hockey/",
+          "checkedAt": "2026-11-25T01:51:20-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fpas.pt/",
+      "attempts": [
+        {
+          "url": "https://fpas.pt/",
+          "effectiveUrl": "https://fpas.pt/",
+          "checkedAt": "2026-11-25T01:51:20-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://fpas.pt/",
+          "effectiveUrl": "https://fpas.pt/",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://tssf.gov.tr/sualti-hokeyi",
+      "attempts": [
+        {
+          "url": "https://www.tssf.gov.tr/sualti-hokeyi/",
+          "effectiveUrl": "https://www.tssf.gov.tr/sualti-hokeyi/",
+          "checkedAt": "2026-11-25T01:51:19-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://vdst.de/2024/12/15/hinrunde-unterwasser-hockey-liga-2024-2025",
+      "attempts": [
+        {
+          "url": "https://www.vdst.de/2024/12/15/hinrunde-unterwasser-hockey-liga-2024-2025/",
+          "effectiveUrl": "https://www.vdst.de/2024/12/15/hinrunde-unterwasser-hockey-liga-2024-2025/",
+          "checkedAt": "2026-11-25T01:51:20-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockey.sg/",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockey.sg/",
+          "effectiveUrl": "https://www.underwaterhockey.sg/",
+          "checkedAt": "2026-11-25T01:51:19-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://underwaterhockey.sg/about-us/constitution",
+      "attempts": [
+        {
+          "url": "https://www.underwaterhockey.sg/about-us/constitution",
+          "effectiveUrl": "https://www.underwaterhockey.sg/about-us/constitution",
+          "checkedAt": "2026-11-25T01:51:19-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://suf.org.sg/about",
+      "attempts": [
+        {
+          "url": "https://suf.org.sg/about/",
+          "effectiveUrl": "https://suf.org.sg/about/",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://pilipinasuwh.com/",
+      "attempts": [
+        {
+          "url": "https://pilipinasuwh.com/",
+          "effectiveUrl": "https://pilipinasuwh.com/",
+          "checkedAt": "2026-11-25T01:51:20-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cmas.org/underwater-hockey-events/2026-cmas-asian-championship-underwater-hockey.html",
+      "attempts": [
+        {
+          "url": "https://www.cmas.org/underwater-hockey-events/2026-cmas-asian-championship-underwater-hockey.html",
+          "effectiveUrl": "https://www.cmas.org/underwater-hockey-events/2026-cmas-asian-championship-underwater-hockey.html",
+          "checkedAt": "2026-11-25T01:51:20-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/underwater-hockey-events/2026-cmas-asian-championship-underwater-hockey.html",
+          "effectiveUrl": "https://www.cmas.org/underwater-hockey-events/2026-cmas-asian-championship-underwater-hockey.html",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://cbpds.org.br/hockey-subaquatico",
+      "attempts": [
+        {
+          "url": "https://cbpds.org.br/hockey-subaquatico/",
+          "effectiveUrl": "https://cbpds.org.br/hockey-subaquatico/",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419",
+      "attempts": [
+        {
+          "url": "https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419",
+          "effectiveUrl": "https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419",
+          "checkedAt": "2026-11-25T01:51:20-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: teste-periodicos.ufac.br"
+        },
+        {
+          "url": "https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419",
+          "effectiveUrl": "https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419",
+          "checkedAt": "2026-11-25T01:51:20-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: teste-periodicos.ufac.br"
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://fesarj.org.br/",
+      "attempts": [
+        {
+          "url": "https://www.fesarj.org.br/",
+          "effectiveUrl": "https://www.fesarj.org.br/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://camosub.ca/",
+      "attempts": [
+        {
+          "url": "https://camosub.ca/",
+          "effectiveUrl": "https://camosub.ca/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://pubmed.ncbi.nlm.nih.gov/37583744",
+      "attempts": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37583744/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/37583744/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 203
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37583744/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/37583744/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 203
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://pubmed.ncbi.nlm.nih.gov/18251437",
+      "attempts": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 203
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 203
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://pubmed.ncbi.nlm.nih.gov/3120387",
+      "attempts": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 203
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 203
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://pubmed.ncbi.nlm.nih.gov/26029522",
+      "attempts": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26029522/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/26029522/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 203
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26029522/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/26029522/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 203
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sportalsub.net/blog/category/modalidades/hockey-subacuatico",
+      "attempts": [
+        {
+          "url": "https://www.sportalsub.net/blog/category/modalidades/hockey-subacuatico/",
+          "effectiveUrl": "https://www.sportalsub.net/blog/category/modalidades/hockey-subacuatico/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://novauwh.com/vancouver.html",
+      "attempts": [
+        {
+          "url": "https://www.novauwh.com/vancouver.html",
+          "effectiveUrl": "https://www.novauwh.com/vancouver.html",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://recreation.ubc.ca/aquatics/contact",
+      "attempts": [
+        {
+          "url": "https://recreation.ubc.ca/aquatics/contact/",
+          "effectiveUrl": "https://recreation.ubc.ca/aquatics/contact/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://mapcarta.com/W341691670",
+      "attempts": [
+        {
+          "url": "https://mapcarta.com/W341691670",
+          "effectiveUrl": "https://mapcarta.com/W341691670",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://lakesideleisure.com.au/contact/getting-here",
+      "attempts": [
+        {
+          "url": "https://www.lakesideleisure.com.au/contact/getting-here/",
+          "effectiveUrl": "https://www.lakesideleisure.com.au/contact/getting-here/",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.lakesideleisure.com.au/contact/getting-here/",
+          "effectiveUrl": "https://www.lakesideleisure.com.au/contact/getting-here/",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://latlong.net/place/greenway-australia-1380.html",
+      "attempts": [
+        {
+          "url": "https://www.latlong.net/place/greenway-australia-1380.html",
+          "effectiveUrl": "https://www.latlong.net/place/greenway-australia-1380.html",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.latlong.net/place/greenway-australia-1380.html",
+          "effectiveUrl": "https://www.latlong.net/place/greenway-australia-1380.html",
+          "checkedAt": "2026-11-25T01:51:21-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://mapcarta.com/W165421069",
+      "attempts": [
+        {
+          "url": "https://mapcarta.com/W165421069",
+          "effectiveUrl": "https://mapcarta.com/W165421069",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://timberwhales.wixsite.com/unbc-timberwhales",
+      "attempts": [
+        {
+          "url": "https://timberwhales.wixsite.com/unbc-timberwhales",
+          "effectiveUrl": "https://timberwhales.wixsite.com/unbc-timberwhales",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
+      "attempts": [
+        {
+          "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
+          "effectiveUrl": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://timberwhales.wixsite.com/unbc-timberwhales/schedule",
+      "attempts": [
+        {
+          "url": "https://timberwhales.wixsite.com/unbc-timberwhales/schedule",
+          "effectiveUrl": "https://timberwhales.wixsite.com/unbc-timberwhales/schedule",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://timberwhales.wixsite.com/unbc-timberwhales/plans-pricing",
+      "attempts": [
+        {
+          "url": "https://timberwhales.wixsite.com/unbc-timberwhales/plans-pricing",
+          "effectiveUrl": "https://timberwhales.wixsite.com/unbc-timberwhales/plans-pricing",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://timberwhales.wixsite.com/unbc-timberwhales/contact",
+      "attempts": [
+        {
+          "url": "https://timberwhales.wixsite.com/unbc-timberwhales/contact",
+          "effectiveUrl": "https://timberwhales.wixsite.com/unbc-timberwhales/contact",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://timberwhales.wixsite.com/unbc-timberwhales/underwater-hockey",
+      "attempts": [
+        {
+          "url": "https://timberwhales.wixsite.com/unbc-timberwhales/underwater-hockey",
+          "effectiveUrl": "https://timberwhales.wixsite.com/unbc-timberwhales/underwater-hockey",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://instagram.com/unbctimberwhales",
+      "attempts": [
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://instagram.com/p/DdNdRpuRzGU",
+      "attempts": [
+        {
+          "url": "https://www.instagram.com/p/DdNdRpuRzGU/",
+          "effectiveUrl": "https://www.instagram.com/p/DdNdRpuRzGU/",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/p/DdNdRpuRzGU/",
+          "effectiveUrl": "https://www.instagram.com/p/DdNdRpuRzGU/",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://instagram.com/p/Dd0TIBNAOkB",
+      "attempts": [
+        {
+          "url": "https://www.instagram.com/p/Dd0TIBNAOkB/",
+          "effectiveUrl": "https://www.instagram.com/p/Dd0TIBNAOkB/",
+          "checkedAt": "2026-11-25T01:51:22-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/p/Dd0TIBNAOkB/",
+          "effectiveUrl": "https://www.instagram.com/p/Dd0TIBNAOkB/",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://instagram.com/unbctimberwhales/reel/DYgBTDwp0S-",
+      "attempts": [
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://instagram.com/p/DIANciESja3",
+      "attempts": [
+        {
+          "url": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
+          "effectiveUrl": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
+          "effectiveUrl": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://instagram.com/unbctimberwhales/p/DV4sXZrjzX6",
+      "attempts": [
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://instagram.com/unbctimberwhales/p/DWhHJkUiaZ0",
+      "attempts": [
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://nugss.ca/slo-list",
+      "attempts": [
+        {
+          "url": "https://www.nugss.ca/slo-list",
+          "effectiveUrl": "https://www.nugss.ca/slo-list",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://princegeorge.ca/parks-recreation/aquatics",
+      "attempts": [
+        {
+          "url": "https://www.princegeorge.ca/parks-recreation/aquatics",
+          "effectiveUrl": "https://www.princegeorge.ca/parks-recreation/aquatics",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
+      "attempts": [
+        {
+          "url": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
+          "effectiveUrl": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
+          "checkedAt": "2026-11-25T01:51:23-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
+          "effectiveUrl": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://ckpgtoday.ca/2026/05/08/unbc-timberwhales-ready-to-capsize-their-competition",
+      "attempts": [
+        {
+          "url": "https://ckpgtoday.ca/2026/05/08/unbc-timberwhales-ready-to-capsize-their-competition/",
+          "effectiveUrl": "https://ckpgtoday.ca/2026/05/08/unbc-timberwhales-ready-to-capsize-their-competition/",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://unbc.ca/sites/default/files/sections/governance/2024-10-04-board-public-session-meeting-package-minus-minutes-corrected.pdf",
+      "attempts": [
+        {
+          "url": "https://www.unbc.ca/sites/default/files/sections/governance/2024-10-04-board-public-session-meeting-package-minus-minutes-corrected.pdf",
+          "effectiveUrl": "https://www.unbc.ca/sites/default/files/sections/governance/2024-10-04-board-public-session-meeting-package-minus-minutes-corrected.pdf",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://ckpgtoday.ca/2023/11/21/hockey-takes-a-dive-with-the-unbc-timberwhales",
+      "attempts": [
+        {
+          "url": "https://ckpgtoday.ca/2023/11/21/hockey-takes-a-dive-with-the-unbc-timberwhales/",
+          "effectiveUrl": "https://ckpgtoday.ca/2023/11/21/hockey-takes-a-dive-with-the-unbc-timberwhales/",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhportal.com/events/ca-2024-canada-underwater-hockey-nationals",
+      "attempts": [
+        {
+          "url": "https://uwhportal.com/events/ca-2024-canada-underwater-hockey-nationals",
+          "effectiveUrl": "https://uwhportal.com/events/ca-2024-canada-underwater-hockey-nationals",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://auf.com.au/wp-content/uploads/2024/12/AIS-Breath-Hold-Training-Position-Statement-October-2020.pdf",
+      "attempts": [
+        {
+          "url": "https://auf.com.au/wp-content/uploads/2024/12/AIS-Breath-Hold-Training-Position-Statement-October-2020.pdf",
+          "effectiveUrl": "https://auf.com.au/wp-content/uploads/2024/12/AIS-Breath-Hold-Training-Position-Statement-October-2020.pdf",
+          "checkedAt": "2026-11-25T01:51:25-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://asapmotorsport.com/uwh-about-us",
+      "attempts": [
+        {
+          "url": "https://asapmotorsport.com/uwh-about-us",
+          "effectiveUrl": "https://asapmotorsport.com/uwh-about-us",
+          "checkedAt": "2026-11-25T01:51:25-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://canamuwhgear.com/Articles.php?ID=250",
+      "attempts": [
+        {
+          "url": "https://www.canamuwhgear.com/Articles.php?ID=250",
+          "effectiveUrl": "https://www.canamuwhgear.com/Articles.php?ID=250",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://canamuwhgear.com/articles.php?ID=57",
+      "attempts": [
+        {
+          "url": "https://www.canamuwhgear.com/articles.php?ID=57",
+          "effectiveUrl": "https://www.canamuwhgear.com/articles.php?ID=57",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://canamuwhgear.com/category-s/1826.htm",
+      "attempts": [
+        {
+          "url": "https://www.canamuwhgear.com/category-s/1826.htm",
+          "effectiveUrl": "https://www.canamuwhgear.com/category-s/1826.htm",
+          "checkedAt": "2026-11-25T01:51:24-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://true-blue.com.au/home/13-f01-fins.html",
+      "attempts": [
+        {
+          "url": "https://true-blue.com.au/home/13-f01-fins.html",
+          "effectiveUrl": "https://true-blue.com.au/home/13-f01-fins.html",
+          "checkedAt": "2026-11-25T01:51:26-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://true-blue.com.au/home/13-f01-fins.html",
+          "effectiveUrl": "https://true-blue.com.au/home/13-f01-fins.html",
+          "checkedAt": "2026-11-25T01:51:27-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hydrouwh.com/pages/about-us",
+      "attempts": [
+        {
+          "url": "https://hydrouwh.com/pages/about-us",
+          "effectiveUrl": "https://hydrouwh.com/pages/about-us",
+          "checkedAt": "2026-11-25T01:51:25-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hydrouwh.com/pages/shipping",
+      "attempts": [
+        {
+          "url": "https://hydrouwh.com/pages/shipping",
+          "effectiveUrl": "https://hydrouwh.com/pages/shipping",
+          "checkedAt": "2026-11-25T01:51:25-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hydrouwh.com/collections/schools-starter-packs",
+      "attempts": [
+        {
+          "url": "https://hydrouwh.com/collections/schools-starter-packs",
+          "effectiveUrl": "https://hydrouwh.com/collections/schools-starter-packs",
+          "checkedAt": "2026-11-25T01:51:25-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhshop.com/contact-2",
+      "attempts": [
+        {
+          "url": "https://www.uwhshop.com/contact-2/",
+          "effectiveUrl": "https://www.uwhshop.com/contact-2/",
+          "checkedAt": "2026-11-25T01:51:25-07:00",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.uwhshop.com/contact-2/",
+          "effectiveUrl": "https://www.uwhshop.com/contact-2/",
+          "checkedAt": "2026-11-25T01:51:26-07:00",
+          "httpStatus": 403
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://breier-sports.com/en",
+      "attempts": [
+        {
+          "url": "https://www.breier-sports.com/en/",
+          "effectiveUrl": "https://www.breier-sports.com/en/",
+          "checkedAt": "2026-11-25T01:51:25-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://breier-sports.com/en/contact-us",
+      "attempts": [
+        {
+          "url": "https://www.breier-sports.com/en/contact-us",
+          "effectiveUrl": "https://www.breier-sports.com/en/contact-us",
+          "checkedAt": "2026-11-25T01:51:26-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://breier-sports.com/en/p/3-general-terms-conditions-",
+      "attempts": [
+        {
+          "url": "https://www.breier-sports.com/en/p/3-general-terms-conditions-",
+          "effectiveUrl": "https://www.breier-sports.com/en/p/3-general-terms-conditions-",
+          "checkedAt": "2026-11-25T01:51:26-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhstore.more-sport.com/en",
+      "attempts": [
+        {
+          "url": "https://uwhstore.more-sport.com/en/",
+          "effectiveUrl": "https://uwhstore.more-sport.com/en/",
+          "checkedAt": "2026-11-25T01:51:28-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhstore.more-sport.com/en/content/1-delivery",
+      "attempts": [
+        {
+          "url": "https://uwhstore.more-sport.com/en/content/1-delivery",
+          "effectiveUrl": "https://uwhstore.more-sport.com/en/content/1-delivery",
+          "checkedAt": "2026-11-25T01:51:28-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhstore.more-sport.com/en/20-clubs",
+      "attempts": [
+        {
+          "url": "https://uwhstore.more-sport.com/en/20-clubs",
+          "effectiveUrl": "https://uwhstore.more-sport.com/en/20-clubs",
+          "checkedAt": "2026-11-25T01:51:28-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwhstore.more-sport.com/en/home/196-pair-of-goals-for-underwater-hockey.html",
+      "attempts": [
+        {
+          "url": "https://uwhstore.more-sport.com/en/home/196-pair-of-goals-for-underwater-hockey.html",
+          "effectiveUrl": "https://uwhstore.more-sport.com/en/home/196-pair-of-goals-for-underwater-hockey.html",
+          "checkedAt": "2026-11-25T01:51:28-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://shop.gbuwh.co.uk/about",
+      "attempts": [
+        {
+          "url": "https://shop.gbuwh.co.uk/about/",
+          "effectiveUrl": "https://shop.gbuwh.co.uk/about/",
+          "checkedAt": "2026-11-25T01:51:29-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://shop.gbuwh.co.uk/faq",
+      "attempts": [
+        {
+          "url": "https://shop.gbuwh.co.uk/faq/",
+          "effectiveUrl": "https://shop.gbuwh.co.uk/faq/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://shop.gbuwh.co.uk/delivery-shipping",
+      "attempts": [
+        {
+          "url": "https://shop.gbuwh.co.uk/delivery-shipping/",
+          "effectiveUrl": "https://shop.gbuwh.co.uk/delivery-shipping/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://dorsalgear.co.nz/sticks.html",
+      "attempts": [
+        {
+          "url": "https://www.dorsalgear.co.nz/sticks.html",
+          "effectiveUrl": "https://www.dorsalgear.co.nz/sticks.html",
+          "checkedAt": "2026-11-25T01:51:26-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://dorsalgear.co.nz/contact.html",
+      "attempts": [
+        {
+          "url": "https://www.dorsalgear.co.nz/contact.html",
+          "effectiveUrl": "https://www.dorsalgear.co.nz/contact.html",
+          "checkedAt": "2026-11-25T01:51:26-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://dorsalgear.co.nz/where-to-buy.html",
+      "attempts": [
+        {
+          "url": "https://www.dorsalgear.co.nz/where-to-buy.html",
+          "effectiveUrl": "https://www.dorsalgear.co.nz/where-to-buy.html",
+          "checkedAt": "2026-11-25T01:51:27-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://coreuwhgear.com/en",
+      "attempts": [
+        {
+          "url": "https://coreuwhgear.com/en/",
+          "effectiveUrl": "https://coreuwhgear.com/",
+          "checkedAt": "2026-11-25T01:51:28-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://coreuwhgear.com/en/product/uwh-goals-stainless-two-parts",
+      "attempts": [
+        {
+          "url": "https://coreuwhgear.com/en/product/uwh-goals-stainless-two-parts/",
+          "effectiveUrl": "https://coreuwhgear.com/product/uwh-goals-stainless-two-parts/",
+          "checkedAt": "2026-11-25T01:51:31-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://coreuwhgear.com/en/product/6x-underwater-hockey-puck",
+      "attempts": [
+        {
+          "url": "https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
+          "effectiveUrl": "https://coreuwhgear.com/product/6x-underwater-hockey-puck/",
+          "checkedAt": "2026-11-25T01:51:31-07:00",
+          "httpStatus": 404
+        },
+        {
+          "url": "https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
+          "effectiveUrl": "https://coreuwhgear.com/product/6x-underwater-hockey-puck/",
+          "checkedAt": "2026-11-25T01:51:32-07:00",
+          "httpStatus": 404
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://coreuwhgear.com/en/shipping",
+      "attempts": [
+        {
+          "url": "https://coreuwhgear.com/en/shipping/",
+          "effectiveUrl": "https://coreuwhgear.com/shipping/",
+          "checkedAt": "2026-11-25T01:51:32-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://spearmaster.co.za/",
+      "attempts": [
+        {
+          "url": "https://spearmaster.co.za/",
+          "effectiveUrl": "https://spearmaster.co.za/",
+          "checkedAt": "2026-11-25T01:51:31-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://spearmaster.co.za/",
+          "effectiveUrl": "https://spearmaster.co.za/",
+          "checkedAt": "2026-11-25T01:51:32-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://spearmaster.co.za/pg/108149/underwater-hockey",
+      "attempts": [
+        {
+          "url": "https://www.spearmaster.co.za/pg/108149/underwater-hockey",
+          "effectiveUrl": "https://spearmaster.co.za/pg/108149/underwater-hockey",
+          "checkedAt": "2026-11-25T01:51:31-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.spearmaster.co.za/pg/108149/underwater-hockey",
+          "effectiveUrl": "https://spearmaster.co.za/pg/108149/underwater-hockey",
+          "checkedAt": "2026-11-25T01:51:33-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwrcolombia.com/",
+      "attempts": [
+        {
+          "url": "https://uwrcolombia.com/",
+          "effectiveUrl": "https://uwrcolombia.com/",
+          "checkedAt": "2026-11-25T01:51:29-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwrcolombia.com/acerca-de.html",
+      "attempts": [
+        {
+          "url": "https://uwrcolombia.com/acerca-de.html",
+          "effectiveUrl": "https://uwrcolombia.com/acerca-de.html",
+          "checkedAt": "2026-11-25T01:51:29-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://uwrcolombia.com/gorros-personalizados",
+      "attempts": [
+        {
+          "url": "https://uwrcolombia.com/gorros-personalizados",
+          "effectiveUrl": "https://uwrcolombia.com/gorros-personalizados",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://dorsalgear.co.nz/",
+      "attempts": [
+        {
+          "url": "https://www.dorsalgear.co.nz/",
+          "effectiveUrl": "https://www.dorsalgear.co.nz/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://myoctopush.com/",
+      "attempts": [
+        {
+          "url": "https://myoctopush.com/",
+          "effectiveUrl": "https://myoctopush.com/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: myoctopush.com"
+        },
+        {
+          "url": "https://myoctopush.com/",
+          "effectiveUrl": "https://myoctopush.com/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: myoctopush.com"
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://bentfishusa.com/",
+      "attempts": [
+        {
+          "url": "https://www.bentfishusa.com/",
+          "effectiveUrl": "https://www.bentfishusa.com/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: www.bentfishusa.com"
+        },
+        {
+          "url": "https://www.bentfishusa.com/",
+          "effectiveUrl": "https://www.bentfishusa.com/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: www.bentfishusa.com"
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://hockeysub.com/",
+      "attempts": [
+        {
+          "url": "https://www.hockeysub.com/",
+          "effectiveUrl": "https://www.hockeysub.com/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": null,
+          "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
+        },
+        {
+          "url": "https://www.hockeysub.com/",
+          "effectiveUrl": "https://www.hockeysub.com/",
+          "checkedAt": "2026-11-25T01:51:31-07:00",
+          "httpStatus": null,
+          "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://enlacetienda.com/en/collections/uwh/hockey-subacuatico",
+      "attempts": [
+        {
+          "url": "https://www.enlacetienda.com/en/collections/uwh/hockey-subacuatico",
+          "effectiveUrl": "https://www.enlacetienda.com/en/collections/uwh/hockey-subacuatico",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.enlacetienda.com/en/collections/uwh/hockey-subacuatico",
+          "effectiveUrl": "https://www.enlacetienda.com/en/collections/uwh/hockey-subacuatico",
+          "checkedAt": "2026-11-25T01:51:31-07:00",
+          "httpStatus": 200
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://sausgear.com/",
+      "attempts": [
+        {
+          "url": "https://sausgear.com/",
+          "effectiveUrl": "https://sausgear.com/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: sausgear.com"
+        },
+        {
+          "url": "https://sausgear.com/",
+          "effectiveUrl": "https://sausgear.com/",
+          "checkedAt": "2026-11-25T01:51:30-07:00",
+          "httpStatus": null,
+          "error": "curl: (6) Could not resolve host: sausgear.com"
+        }
+      ]
+    },
+    {
+      "canonicalKey": "https://anchoragetrading.co.uk/",
+      "attempts": [
+        {
+          "url": "https://www.anchoragetrading.co.uk/",
+          "effectiveUrl": "https://www.anchoragetrading.co.uk/",
+          "checkedAt": "2026-11-25T01:51:32-07:00",
+          "httpStatus": 200
+        }
+      ]
+    }
+  ]
+}

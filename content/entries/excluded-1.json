@@ -1,0 +1,58 @@
+{
+  "id": "excluded-1",
+  "title": "My Octopush",
+  "inventoryIds": [
+    "suppliers:notIncluded:excluded-1"
+  ],
+  "category": "equipment",
+  "subcategory": "supplier-history",
+  "tags": [
+    "dealer directories",
+    "excluded suppliers"
+  ],
+  "summary": "My Octopush entered the supplier research as a lead from a manufacturer’s dealer listing. The catalog records the lead separately from verified suppliers because researchers could not confirm a working shop at the named address.",
+  "sections": [
+    {
+      "heading": "What the catalog records",
+      "paragraphs": [
+        "The source of the name matters here. A dealer directory records a manufacturer’s reference to a business, while a storefront can supply evidence about what an individual buyer can actually order. The catalog gives the former as the reason for investigating My Octopush and explicitly leaves its own verification unfinished."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The domain myoctopush.com failed DNS resolution twice on 25 November 2026. No shop body was available from which to check its relationship to the manufacturer, equipment range or service area. The earlier exclusion note is the basis for identifying this retailer lead."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Supplier catalog, notIncluded.name",
+      "fact": "The catalog label is My Octopush."
+    },
+    {
+      "locator": "Exclusion reason",
+      "fact": "A manufacturer dealer listing supplied the lead."
+    },
+    {
+      "locator": "Exclusion reason",
+      "fact": "The earlier direct storefront check failed."
+    }
+  ],
+  "access": {
+    "status": "unavailable",
+    "checkedOn": "2026-11-25",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
+    "note": "The domain myoctopush.com failed DNS resolution twice on 25 November 2026. No shop body was available from which to check its relationship to the manufacturer, equipment range or service area. The earlier exclusion note is the basis for identifying this retailer lead. Retrieved 000 https://myoctopush.com/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "My Octopush (supplier catalog label)",
+    "url": "https://myoctopush.com/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:world-guide"
+  ]
+}

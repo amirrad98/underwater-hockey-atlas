@@ -1,0 +1,58 @@
+{
+  "id": "legacy-suppliers",
+  "title": "Octopush Central supplier directory",
+  "inventoryIds": [
+    "coaching:sources:legacy-suppliers"
+  ],
+  "category": "equipment",
+  "subcategory": "supplier-history",
+  "tags": [
+    "legacy directories",
+    "equipment history"
+  ],
+  "summary": "The research identifies an international equipment index on Octopush Central. Its value is historical: the catalog records an update date and a disclaimer about affiliation, but each named business would need its own current evidence before appearing among operating suppliers.",
+  "sections": [
+    {
+      "heading": "What the catalog records",
+      "paragraphs": [
+        "The date attached to this directory in the coaching inventory is 7 April 2019. An index from that period can explain how an unfamiliar manufacturer’s name entered a club equipment list. Even if an old link still resolves, a reader needs a separate basis for identifying who now sells the product."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "Two HTTPS attempts on 25 November 2026 returned a self-signed certificate error, and a separate retrieval service timed out. The historical date, international scope and absence of an affiliation claim are reported from the inventory. They could not be checked against the directory body in this build."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Catalog, versionDate",
+      "fact": "The catalog records an April 2019 page update."
+    },
+    {
+      "locator": "Catalog, type",
+      "fact": "Researchers classified the index as a community directory."
+    },
+    {
+      "locator": "Catalog, verification",
+      "fact": "The earlier review used indexed text after a direct fetch error."
+    }
+  ],
+  "access": {
+    "status": "unavailable",
+    "checkedOn": "2026-11-25",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
+    "note": "Two HTTPS attempts on 25 November 2026 returned a self-signed certificate error, and a separate retrieval service timed out. The historical date, international scope and absence of an affiliation claim are reported from the inventory. They could not be checked against the directory body in this build. Retrieved 000 https://www.reedconsulting.com/octopush/central/index-zsuppliers.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Octopush Central (catalog attribution)",
+    "url": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:history",
+    "article:equipment"
+  ]
+}

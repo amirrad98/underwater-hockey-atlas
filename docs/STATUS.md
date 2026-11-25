@@ -17,3 +17,11 @@
 ## Rater scorecards
 
 (The rater appends one scorecard per round.)
+
+## 2026-11-25 implementation round 1
+
+Gate 1 FAIL. Full report in [01-plan-all](evidence/guardian/01-plan-all.md). G1-01 identified insufficient mapping and field validation. G1-02 found missing reading and media reconciliation. G1-03 found incomplete supplementary membership, club citations and safety checks. G1-04 identified navigation, state and search coverage gaps. G1-05 identified responsive, keyboard and offline omissions. G1-06 required reproducible checks of all generators. G1-07 required a feasible independent rating sequence. Revision 2 adds AC-M1-7..9, AC-M2-8..9, AC-M3-8 and AC-M4-1 and links each to the matrix. Product work remains unverified. Web access confirmed with live Atlantis wiki pages and the Australian-hosted CMAS v13 PDF.
+
+Gate 1 re-audit PASS and Gate 2 pre-M1 PASS. [Full combined report](evidence/guardian/02-plan-and-start-m1.md). No product requirement verified. Baseline rerun passed typecheck, lint, 16 unit tests, build, 47 UI tests (one existing skip) and six offline tests.
+
+M1 work in progress. Every canonical key has an HTTP attempt in [the retrieval observations](evidence/wiki-retrieval.json), separately from editorial reading status. The coverage test checks actual entries against all 301 rows and deliberately fails while entries are missing. Mutation fixtures cover short and copied bodies, repeated sentences, link-only pages, quote length, malformed dates and incorrect mappings. No milestone completion has been claimed.

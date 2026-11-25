@@ -1,0 +1,63 @@
+{
+  "id": "atlantis-overloads",
+  "title": "Atlantis attacking fundamentals",
+  "inventoryIds": [
+    "coaching:sources:atlantis-overloads",
+    "wiki:sources:atlantis-overloads",
+    "playbook:sources:atlantis-overloads"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "attacking-drills",
+  "tags": [
+    "overloads",
+    "passing",
+    "small-sided games"
+  ],
+  "summary": "Four short practice situations move a player from trying to beat one opponent to using an extra attacker in a game. The marked goal area gives coaches a quick way to reset an attempt and distinguishes a successful attack from a defender clearing the danger.",
+  "sections": [
+    {
+      "heading": "What changes when a teammate arrives",
+      "paragraphs": [
+        "In the opening exercise the attacker starts with possession in a lane. There is one defender to get past. A change of speed or direction matters only if the attacker can take the puck out of the contest as well. The lane makes the exit easy for a coach to observe. The page ties this activity to its curl badge, but the description leaves the choice of move open.",
+        "In the next exercise a second attacker is available. The carrier now has two ways to exploit space, by swimming with the puck or by releasing it. The defender’s position supplies the reason for choosing. If the coach requires a pass on every repetition, that removes the decision the exercise was designed to teach. The site lists pass accuracy as an observation opportunity at this stage."
+      ]
+    },
+    {
+      "heading": "A boundary that decides the outcome",
+      "paragraphs": [
+        "In the goal-area version, the pair attacks a marked D. Taking the puck inside counts as a score for the purposes of the drill. Sending it outside the marked area counts as a defensive result. In either case the group starts another attempt. A coach can therefore run the activity using a marked target and a visible boundary without having to treat each repetition as a full match.",
+        "The last activity opens the same decision up to more people. Its examples are two against one and three against two. What carries over is the spare attacker and the need to recognize that advantage as the play moves. The page leaves badge observation to occasions when the relevant skill actually appears."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "1v1 Beat Player",
+      "fact": "The attacker begins with the puck and has a defined lane."
+    },
+    {
+      "locator": "2v1 Basic",
+      "fact": "The defender helps determine whether the carrier should pass."
+    },
+    {
+      "locator": "2v1 to Goal Area",
+      "fact": "Both attacking and defensive outcomes trigger a restart."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://wiki.atlantissports.org/en/Coaching/Level-2/Drill-Library-2/Level-2-Block-4 via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Drill-Library-2/Level-2-Block-4",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-level2",
+    "article:passing"
+  ]
+}

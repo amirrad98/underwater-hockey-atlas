@@ -1,0 +1,136 @@
+{
+  "id": "chicago-drills",
+  "title": "Chicago underwater hockey drill library",
+  "inventoryIds": [
+    "coaching:sources:chicago-drills",
+    "coaching:mediaLinks:media-0-chicago-drills",
+    "wiki:sources:chicago-drills",
+    "playbook:sources:chicago-drills"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "video-instruction",
+  "tags": [
+    "curls",
+    "puck control",
+    "dryland"
+  ],
+  "summary": "Chicago has assembled ten short tutorial players on one page for individual puckwork. Its collection moves from two kinds of curl through changes of direction under the body and finishes with a flick introduction and dryland practice. The host’s headings and player titles identify each selection.",
+  "sections": [
+    {
+      "heading": "Choosing between two similar-looking lessons",
+      "paragraphs": [
+        "Two separate players open the collection. One is identified as the standard curl and one as the reverse. Further down there is another deliberately paired example: two deep V lessons. Here the iframe titles are more informative than the numbered headings. The first starts on the stick-hand side and moves toward the free-hand side. The second reverses that direction. A player looking for help with one direction can therefore select the matching recording without assuming that part two is an advanced version of part one.",
+        "Between the curls and deep V examples are a push-pull tutorial and a star drill. The host groups them with individual practice and encourages work both in the water and on land. It does not set a time, repetition count or qualification standard for this playlist."
+      ]
+    },
+    {
+      "heading": "Shape practice, passing and dryland work",
+      "paragraphs": [
+        "The page puts three variations together under a heading for a figure eight, tic tac and work under the body. That heading belongs to one player. The figure six that follows has its own recording, whose title specifies the direction from the free side to the stick side. The last two players switch focus to the introduction to the flick and to puckwork on land.",
+        "For a club coach using the list as a reference, the pattern of the headings matters. A search for a named technique can land on either a dedicated tutorial or a group of variations inside the same video. The descriptions beside these players reflect the actual titles and surrounding Chicago text. They do not assume that a particular demonstration occurs at a particular timestamp."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Standard Curls and Reverse Curls",
+      "fact": "Chicago provides a separate player for each curl direction."
+    },
+    {
+      "locator": "Deep V Part 2, player title",
+      "fact": "The second V tutorial starts on the free-hand side."
+    },
+    {
+      "locator": "Dryland Puckwork",
+      "fact": "The final selection explicitly addresses practice away from the pool."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "All ten official player identifiers and headings were inspected in the drills page. Video summaries use host labels and iframe titles; playback was not inspected. Retrieved 200 https://www.chicagounderwaterhockey.us/drills/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Chicago Underwater Hockey",
+    "url": "https://www.chicagounderwaterhockey.us/drills/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-star",
+    "article:puck-control"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Standard curl",
+      "summary": "Chicago labels this tutorial as the standard turn with the puck. The subject is identified from its heading and player title.",
+      "watchUrl": "https://www.youtube.com/watch?v=41rIT8VbG_U",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/41rIT8VbG_U"
+    },
+    {
+      "provider": "youtube",
+      "title": "Reverse curl",
+      "summary": "The second player is identified by Chicago as the reverse version of the curl, paired with the preceding standard version.",
+      "watchUrl": "https://www.youtube.com/watch?v=9loYrH5YTYw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/9loYrH5YTYw"
+    },
+    {
+      "provider": "youtube",
+      "title": "Push-pull through",
+      "summary": "The host lists push-pull practice here and the embedded recording names the through movement in its title.",
+      "watchUrl": "https://www.youtube.com/watch?v=sqsDU2xQe0s",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sqsDU2xQe0s"
+    },
+    {
+      "provider": "youtube",
+      "title": "Star drill",
+      "summary": "Chicago identifies this tutorial as its star-pattern puckwork example. The source gives no breakdown into timed segments.",
+      "watchUrl": "https://www.youtube.com/watch?v=kGBsOe6LR4I",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kGBsOe6LR4I"
+    },
+    {
+      "provider": "youtube",
+      "title": "Deep V from the stick side",
+      "summary": "The title of the first deep V recording identifies the direction as stick hand toward free hand.",
+      "watchUrl": "https://www.youtube.com/watch?v=uoCUA65tuy0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/uoCUA65tuy0"
+    },
+    {
+      "provider": "youtube",
+      "title": "Deep V from the free side",
+      "summary": "The second deep V player names the opposite direction, bringing the puck from the free side toward the playing hand.",
+      "watchUrl": "https://www.youtube.com/watch?v=oeJEav7kSak",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/oeJEav7kSak"
+    },
+    {
+      "provider": "youtube",
+      "title": "Figure eight, tic tac and under-body variations",
+      "summary": "The host heading identifies three related puckwork patterns for this single embedded tutorial.",
+      "watchUrl": "https://www.youtube.com/watch?v=IoZ6z6d_uWg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/IoZ6z6d_uWg"
+    },
+    {
+      "provider": "youtube",
+      "title": "Figure six",
+      "summary": "The player title specifies figure-six practice in the direction from the free hand toward the stick hand.",
+      "watchUrl": "https://www.youtube.com/watch?v=ZyjaqC9nLBo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ZyjaqC9nLBo"
+    },
+    {
+      "provider": "youtube",
+      "title": "Introduction to the flick",
+      "summary": "Chicago presents this recording as an introductory flick lesson between the figure-pattern tutorials and dryland work.",
+      "watchUrl": "https://www.youtube.com/watch?v=B1sn26T6ZQc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/B1sn26T6ZQc"
+    },
+    {
+      "provider": "youtube",
+      "title": "Dryland puckwork",
+      "summary": "The last heading and player title identify individual puck handling on land as the focus of this recording.",
+      "watchUrl": "https://www.youtube.com/watch?v=K7Uu7SPvLps",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/K7Uu7SPvLps"
+    }
+  ]
+}

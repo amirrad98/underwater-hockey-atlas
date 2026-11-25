@@ -1,0 +1,61 @@
+{
+  "id": "atlantis-beginners",
+  "title": "Atlantis beginner classes",
+  "inventoryIds": [
+    "coaching:sources:atlantis-beginners",
+    "wiki:sources:atlantis-beginners"
+  ],
+  "category": "clubs",
+  "subcategory": "recruitment",
+  "tags": [
+    "beginner sessions",
+    "recruitment",
+    "first practice"
+  ],
+  "summary": "Atlantis gives clubs two ways to organize beginner instruction and a short outline for the opening practice. Its priorities are fitting and explaining the gear, giving players enough rules to start, and leaving time to discover how the game feels in play.",
+  "sections": [
+    {
+      "heading": "Choose a format the club can sustain",
+      "paragraphs": [
+        "The page describes a single introduction followed by regular club practice and a separate beginners’ session offered weekly throughout the year. Those are different commitments for the organizers and for the next group of players. A coach planning the first option can think about who will receive newcomers at their second practice. A club with the capacity for the weekly option can give the next arrival another chance to start alongside beginners. Atlantis leaves the choice with the people who know their available pool time."
+      ]
+    },
+    {
+      "heading": "Give the opening game a clear beginning and end",
+      "paragraphs": [
+        "Demonstrate each piece of gear and explain its purpose before introducing the restart. Both sides come from the wall toward a puck placed in the middle. For a beginner’s first explanation of scoring, the page directs attention to the puck reaching the bottom or back of the goal. This gives the players something concrete to look for at both ends of a sequence.",
+        "Keep the first rules discussion short enough to preserve playing time. Atlantis starts with the hand holding the stick, the stick as the means of moving the puck, and the prohibition on pushing or grabbing people. It draws a comparison with basketball to explain how incidental contact can occur in a sport that restricts deliberate contact. Other fouls can be discussed as they happen, while anything posing a risk of injury deserves attention immediately. The final emphasis is on getting people into a supported game soon enough to enjoy it."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Description, opening paragraph",
+      "fact": "The club decides how many beginner sessions it can support."
+    },
+    {
+      "locator": "Description, equipment",
+      "fact": "The introduction includes a demonstration as well as an explanation."
+    },
+    {
+      "locator": "Quick Reference",
+      "fact": "Time actually spent playing is part of the beginner session design."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://wiki.atlantissports.org/en/club-organization/recruitment/beginner-classes via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://wiki.atlantissports.org/en/club-organization/recruitment/beginner-classes",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-level2",
+    "article:first-session"
+  ]
+}

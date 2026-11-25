@@ -1,0 +1,68 @@
+{
+  "id": "atlantis-level2",
+  "title": "Atlantis Level 2 lesson plan",
+  "inventoryIds": [
+    "coaching:sources:atlantis-level2",
+    "wiki:sources:atlantis-level2",
+    "playbook:sources:atlantis-level2"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "coaching-courses",
+  "tags": [
+    "curriculum",
+    "decision making",
+    "player development"
+  ],
+  "summary": "Atlantis organizes its second coaching level around five changes in what a player can do with the puck and with teammates. The lesson plan explains where to start, how the blocks build on one another and what a coach should look for before introducing more elaborate tactics.",
+  "sections": [
+    {
+      "heading": "Who can start the second level",
+      "paragraphs": [
+        "A player entering this stage already understands how a team scores, feels comfortable using the equipment and can take part safely. Those three expectations matter when choosing a session. A newcomer still learning how to use a mask or handle a stick will have different needs from a player who arrives at the puck reliably but struggles to find a pass. Atlantis places this material after its introductory level."
+      ]
+    },
+    {
+      "heading": "How a decision grows across five blocks",
+      "paragraphs": [
+        "Start with the journey to the puck. In the first block the coach looks at movement, the dive, recovery and the low playing position Atlantis calls the cobra. The second block adds grip, protection and the exchange of a pass. Its question is what the player can do with possession when pressure arrives. In the third block that pressure becomes an individual contest. Attack and defence give positioning and support an immediate purpose.",
+        "The fourth block moves the decision beyond the person carrying the puck. A teammate needs to communicate and arrive when a pass can still help. The fifth brings the preceding work into organized play, where players have to read a developing situation and manage the game together. Coaches using the linked sessions should check their headings because the separately maintained Block 5 page has carried a different description."
+      ]
+    },
+    {
+      "heading": "Coaching the reason for a choice",
+      "paragraphs": [
+        "The coaching philosophy asks the instructor to get players thinking about why a skill helps. Repeating a pass can build confidence, while a game gives the passer a reason to choose when to use it. In this sequence, a successful repetition is the starting point for that decision."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Introduction",
+      "fact": "The plan identifies safe participation as one of three prerequisites."
+    },
+    {
+      "locator": "Level 2 Blocks, block 3",
+      "fact": "One-on-one play introduces the relationship between possession and positioning."
+    },
+    {
+      "locator": "Coaching Philosophy",
+      "fact": "The progression prepares players for a third coaching level."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2 via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-support",
+    "article:puck-control"
+  ]
+}

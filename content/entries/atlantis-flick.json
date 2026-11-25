@@ -1,0 +1,87 @@
+{
+  "id": "atlantis-flick",
+  "title": "Atlantis flick: full motion",
+  "inventoryIds": [
+    "coaching:sources:atlantis-flick",
+    "coaching:mediaLinks:media-2-atlantis-flick",
+    "wiki:sources:atlantis-flick",
+    "playbook:sources:atlantis-flick"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "individual-technique",
+  "tags": [
+    "flick",
+    "direction",
+    "puck handling"
+  ],
+  "summary": "Atlantis explains the flick as a coordinated movement of the legs, shoulder, arm and wrist. The lesson links the mechanics to three decisions players face in a game: where the puck will travel, when a lifted pass is useful, and whether the intended path is clear.",
+  "sections": [
+    {
+      "heading": "Set up the line of travel",
+      "paragraphs": [
+        "The lesson starts with the hips near the bottom and the shoulders raised a little. Floating hips reduce the space available for the arm to move. The player draws the puck back toward the stick-side shoulder and brings the knee on that side forward. Extending that leg while bringing up the other knee accompanies the arm movement. Atlantis explains that a lateral flick usually gains less from this whole-body action than a forward one.",
+        "The shoulder matters for direction as well as power. For a pass to the side, reposition the arm so that the line from the shoulder through the puck points toward the intended receiver. The elbow also presents a choice. Raising it before release may help produce a larger pass, but the low starting position can release the puck sooner."
+      ]
+    },
+    {
+      "heading": "Coordinate the finish and decide whether to use it",
+      "paragraphs": [
+        "As the arm extends, the puck starts to lift. The wrist then rotates the stick upward and forward. In the account on the page these actions finish together. A flick can reach a teammate, go toward goal or put the puck into space where the carrier can follow it. The chase works on the premise that a defender facing the other way has to turn.",
+        "The safety section puts predictability ahead of trying the move in traffic. A puck that rises unexpectedly can strike another player. The author recommends establishing control outside a game and assessing the risk to the people in the intended path each time. The two match captions give different contexts for a forward delivery, one on a wall and one from an advantage."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Description, body position",
+      "fact": "The knees exchange positions as the passing arm extends."
+    },
+    {
+      "locator": "Description, the arm",
+      "fact": "The shoulder-to-puck line helps determine the sideways direction."
+    },
+    {
+      "locator": "Description, the wrist",
+      "fact": "Rotation and extension finish together in the model described."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-level2",
+    "article:passing"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Flick demonstration",
+      "summary": "The coaching page places this demonstration immediately after the body, arm and wrist explanation. The summary is based on that placement and the lesson text.",
+      "watchUrl": "https://www.youtube.com/watch?v=B1sn26T6ZQc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/B1sn26T6ZQc"
+    },
+    {
+      "provider": "youtube",
+      "title": "Wall attack and forward pass",
+      "summary": "The adjacent match caption identifies black number two carrying up the wall and sending the puck forward to a teammate.",
+      "watchUrl": "https://www.youtube.com/watch?v=azT0YnmXvak&clip=Ugkx935K7QFF-yKCZaF-Or8vbfpqoTTmEdmZ&clipt=EMDoNhjzmDc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/azT0YnmXvak?clip=Ugkx935K7QFF-yKCZaF-Or8vbfpqoTTmEdmZ&clipt=EMDoNhjzmDc"
+    },
+    {
+      "provider": "youtube",
+      "title": "Passing from an advantage",
+      "summary": "Atlantis describes this clip as a black-team player collecting the puck from an advantage and flicking forward. The caption supplies the play description.",
+      "watchUrl": "https://www.youtube.com/watch?v=z7FpsMQHGmc&clip=UgkxGdtUay3uer_ed9ZQ84EPoNgU-3NL3MTP&clipt=ELTi2gEYvInbAQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/z7FpsMQHGmc?clip=UgkxGdtUay3uer_ed9ZQ84EPoNgU-3NL3MTP&clipt=ELTi2gEYvInbAQ"
+    }
+  ]
+}

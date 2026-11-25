@@ -1,0 +1,67 @@
+{
+  "id": "boa-coaching",
+  "title": "British Octopush Association coaching scheme",
+  "inventoryIds": [
+    "coaching:sources:boa-coaching",
+    "wiki:sources:boa-coaching"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "coaching-courses",
+  "tags": [
+    "United Kingdom",
+    "qualifications",
+    "junior awards"
+  ],
+  "summary": "The British Octopush Association describes its first club coaching qualification for members, including the online teaching, written assessment and pool delivery. A separate junior awards scheme gives qualified club coaches a way to recognize progress among their players.",
+  "sections": [
+    {
+      "heading": "What a candidate studies",
+      "paragraphs": [
+        "Six modules take the candidate from an introduction to coaching through to delivering a session at a local pool. Early material addresses welfare and safeguarding, followed by fitness and the human body. Teaching hockey technique comes before session planning. The sixth module brings those strands together in practical delivery. This sequence is useful when deciding whether the course answers a club’s needs. A volunteer looking specifically for session planning can see that it sits within a wider coaching qualification that also covers responsibility for participants."
+      ]
+    },
+    {
+      "heading": "How the assessments work",
+      "paragraphs": [
+        "Most teaching takes place online. The association describes weekday evening sessions beginning at seven and lasting roughly an hour. A written assessment uses a Google Form, while the practical assessment takes place at a local pool. Completing the online material alone therefore does not cover both assessment settings. The announcement asks prospective participants to have a valid DBS check and makes the qualification available to BOA members.",
+        "The listing describes courses as running approximately every other month and points to BOA announcements for individual opportunities. That frequency is a guide to the scheme. The page supplies a development contact for someone seeking the next place but gives no live booking date for a particular cohort."
+      ]
+    },
+    {
+      "heading": "Where the junior certificates fit",
+      "paragraphs": [
+        "A separate part of the page describes four player awards, progressing from Rookie through Bronze and Silver to Gold. Club coaches can obtain certificates from the association at no charge. These awards organize junior learning and recognition. They serve a different audience from the adult volunteer working toward the coaching qualification."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Course module list",
+      "fact": "Practical delivery takes place at a local pool."
+    },
+    {
+      "locator": "Assessment paragraph",
+      "fact": "Candidates complete both a written assessment and a practical assessment."
+    },
+    {
+      "locator": "Junior awards paragraph",
+      "fact": "The association makes free award certificates available to club coaches."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.gbuwh.co.uk/page/coaching via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association",
+    "url": "https://www.gbuwh.co.uk/page/coaching",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-level2",
+    "article:first-session"
+  ]
+}

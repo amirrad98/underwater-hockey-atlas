@@ -1,0 +1,59 @@
+{
+  "id": "boa-intro",
+  "title": "BOA introductory training course",
+  "inventoryIds": [
+    "coaching:sources:boa-intro"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "coaching-courses",
+  "tags": [
+    "United Kingdom",
+    "member access",
+    "course listings"
+  ],
+  "summary": "The catalog identifies this British Octopush Association address as an introductory training course. Following it during this review reached the association’s account sign-in page. The publicly visible controls establish how members reach the service while leaving the course details unconfirmed.",
+  "sections": [
+    {
+      "heading": "The public landing page",
+      "paragraphs": [
+        "A returning visitor is offered an account login, a remember-me option and password recovery. Someone without an account is directed toward community registration, described on the page as free. That description applies to joining the online community. It does not establish a fee for taking the course named in the catalog."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 the address led to a login prompt on both checks. No course text was visible in the public response. The identification as introductory training comes from the coaching catalog. Its syllabus, assessment arrangements and next available date remain unverified here. For the separately published Level 1 scheme, the BOA coaching overview supplies its own module and assessment information."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Catalog coaching source",
+      "fact": "The inventory assigns this address to British introductory training."
+    },
+    {
+      "locator": "Account log in",
+      "fact": "A password-recovery route is offered to returning users."
+    },
+    {
+      "locator": "Not registered?",
+      "fact": "The association invites new visitors to register for its online community."
+    }
+  ],
+  "access": {
+    "status": "restricted",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "The public page requires member sign-in to continue. Retrieved 200 https://www.gbuwh.co.uk/login?ref=%2Fpage%2Fintroductory-training-course via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association",
+    "url": "https://www.gbuwh.co.uk/page/introductory-training-course",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "atlantis-level2"
+  ]
+}

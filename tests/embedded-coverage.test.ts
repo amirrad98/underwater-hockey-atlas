@@ -1,0 +1,165 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { articles } from '../src/data.ts';
+import { taxonomy } from '../src/wiki/taxonomy.ts';
+import type { Entry } from '../src/wiki/entries.ts';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const read = (path: string) => JSON.parse(readFileSync(resolve(root, path), 'utf8'));
+type Row = { inventoryId: string; file: string; originalId: string; canonicalKey: string; collection: string; url: string };
+const inventory: Row[] = read('research/resource-inventory.json').records;
+const groups = Map.groupBy(inventory, row => row.canonicalKey);
+const byId = new Map(inventory.map(row => [row.inventoryId, row]));
+const entries: Entry[] = readdirSync(resolve(root, 'content/entries')).filter(f => f.endsWith('.json')).map(file => {
+  const entry = read('content/entries/' + file);
+  assert.equal(file, entry.id + '.json');
+  return entry;
+});
+const localIds = new Set(entries.map(e => e.id));
+const articleIds = new Set(articles.map(a => 'article:' + a.id));
+const words = (s: string) => s.toLowerCase().normalize('NFKC').match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu) ?? [];
+function strings(value: unknown): string[] {
+  if (typeof value === 'string') return [value];
+  return value && typeof value === 'object' ? Object.values(value).flatMap(strings) : [];
+}
+function shingles(tokens: string[]) {
+  return tokens.slice(7).map((_, i) => tokens.slice(i, i + 8).join(' '));
+}
+function raw(row: Row) {
+  const records = read(row.file)[row.collection];
+  if (row.collection === 'mediaLinks' || row.collection === 'notIncluded') {
+    return records[Number(row.originalId.split('-')[1])];
+  }
+  const record = records.find((r: {id: string}) => r.id === row.originalId);
+  assert.ok(record, row.inventoryId);
+  return record;
+}
+function nonblank(s: unknown) {
+  assert.ok(typeof s === 'string' && s.trim(), 'nonempty text required');
+}
+function list(a: unknown, min: number) {
+  assert.ok(Array.isArray(a) && a.length >= min, 'list too short');
+  a.forEach(nonblank);
+  assert.equal(new Set(a).size, a.length, 'duplicate list value');
+}
+function validate(e: Entry, seen: Map<string, string>) {
+  assert.match(e.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+  nonblank(e.title);
+  list(e.inventoryIds, 1);
+  const row = byId.get(e.inventoryIds[0]);
+  assert.ok(row, 'unknown inventory ID');
+  const mapped = groups.get(row.canonicalKey)!;
+  assert.deepEqual(e.inventoryIds.toSorted(), mapped.map(r => r.inventoryId).sort(), 'wrong canonical membership');
+  assert.ok(Object.hasOwn(taxonomy, e.category), 'unknown taxonomy category');
+  if (e.subcategory !== undefined) nonblank(e.subcategory);
+  list(e.tags, 1);
+  const summarySize = words(e.summary).length;
+  assert.ok(summarySize >= 30 && summarySize <= 90, 'summary length');
+  assert.ok(Array.isArray(e.sections) && new Set(e.sections.map(s => s.heading)).size >= 2, 'two distinct sections required');
+  for (const s of e.sections) {
+    nonblank(s.heading);
+    list(s.paragraphs, 1);
+    if (s.bullets !== undefined) list(s.bullets, 1);
+  }
+  assert.ok(Array.isArray(e.keyFacts) && new Set(e.keyFacts.map(f => f.fact)).size >= 3, 'three distinct facts required');
+  for (const f of e.keyFacts) { nonblank(f.fact); nonblank(f.locator); }
+  const limits = {read: 250, partial: 150, unavailable: 90, restricted: 90};
+  assert.ok(Object.hasOwn(limits, e.access.status), 'access status');
+  assert.match(e.access.checkedOn, /^\d{4}-\d{2}-\d{2}$/);
+  assert.equal(new Date(e.access.checkedOn).toISOString().slice(0, 10), e.access.checkedOn, 'invalid check date');
+  nonblank(e.access.method);
+  nonblank(e.access.note);
+  for (const k of ['publisher','url','language','rights'] as const) nonblank(e.attribution[k]);
+  assert.ok(mapped.some(r => r.url === e.attribution.url), 'attribution must identify the inventoried source');
+  if (e.access.status !== 'read') assert.ok(e.sections.some(s => s.heading === 'What we could not verify'), 'missing gap');
+  list(e.related, 2);
+  assert.ok(e.related.every(id => id !== e.id && (localIds.has(id) || articleIds.has(id))), 'unresolved related target');
+  assert.ok(e.related.some(id => articleIds.has(id) || entries.some(x => x.id === id && x.category !== e.category)), 'related target outside category required');
+  const blocks = [...e.sections.flatMap(s => [...s.paragraphs, ...(s.bullets ?? [])]), ...e.keyFacts.map(f => f.fact)];
+  const tokens = blocks.flatMap(words);
+  assert.ok(tokens.length >= limits[e.access.status], 'insufficient body words: ' + tokens.length);
+  const originals = new Set(shingles(mapped.flatMap(r => strings(raw(r))).flatMap(words)));
+  const own = shingles(tokens);
+  assert.ok(own.filter(phrase => !originals.has(phrase)).length / own.length >= 0.7, 'copied catalog shingles');
+  for (const block of blocks) {
+    for (const sentence of block.split(/[.?!。！？]+(?:\s|$)/u)) {
+      const parts = words(sentence);
+      if (parts.length < 12) continue;
+      const key = parts.join(' ');
+      assert.ok(!seen.has(key) || seen.get(key) === e.id, 'repeated sentence with ' + seen.get(key));
+      seen.set(key, e.id);
+    }
+  }
+  let quoted = 0;
+  for (const q of e.quotes ?? []) {
+    nonblank(q.text); nonblank(q.locator);
+    const count = words(q.text).length;
+    assert.ok(count <= 30, 'quote exceeds 30 words'); quoted += count;
+  }
+  assert.ok(quoted <= tokens.length * 0.15, 'quote fraction');
+  const ids = new Set<string>();
+  for (const v of e.embeds ?? []) {
+    nonblank(v.title); nonblank(v.summary);
+    const url = new URL(v.embedUrl);
+    const watch = new URL(v.watchUrl);
+    const youtube = v.provider === 'youtube';
+    assert.ok(youtube || v.provider === 'vimeo');
+    assert.equal(url.origin, youtube ? 'https://www.youtube-nocookie.com' : 'https://player.vimeo.com');
+    assert.ok(!url.username && !url.password);
+    assert.match(url.pathname, youtube ? /^\/embed\/[\w-]{11}$/ : /^\/video\/\d+$/);
+    assert.equal(watch.protocol, 'https:');
+    const id = url.pathname.split('/').pop()!;
+    assert.ok(youtube ? ['www.youtube.com','youtube.com'].includes(watch.hostname) && watch.searchParams.get('v') === id : watch.hostname === 'vimeo.com' && watch.pathname === '/' + id);
+    ids.add(id);
+  }
+  for (const media of mapped.filter(r => r.collection === 'mediaLinks')) {
+    for (const item of raw(media).items ?? []) assert.ok(ids.has(new URL(item.url).pathname.split('/').pop()!), 'catalog video missing');
+  }
+}
+
+test('each embedded entry satisfies schema, source membership, substance, rights and originality', () => {
+  const seen = new Map<string, string>();
+  for (const e of entries) {
+    try { validate(e, seen); } catch (error) { throw new Error(e.id + ': ' + String(error), { cause: error }); }
+  }
+});
+test('complete inventory and taxonomy are represented exactly once', () => {
+  const mapped = entries.flatMap(e => e.inventoryIds);
+  assert.equal(new Set(mapped).size, mapped.length);
+  assert.equal(entries.length, groups.size, 'unwritten canonical sources');
+  assert.deepEqual(mapped.sort(), inventory.map(r => r.inventoryId).sort());
+  assert.deepEqual(new Set(entries.map(e => e.category)), new Set(Object.keys(taxonomy)));
+});
+const sample = entries.find(e => e.id === 'atlantis-level2')!;
+for (const fixture of read('tests/fixtures/invalid-entries.json')) {
+  test('reject ' + fixture.mutation, () => {
+    const e = structuredClone(sample);
+    const seen = new Map<string, string>();
+    switch (fixture.mutation) {
+      case 'link-only': e.sections = []; break;
+      case 'short-body': e.sections.forEach(s => { s.paragraphs = ['One line.']; }); break;
+      case 'catalog-copy': {
+        const copy = e.inventoryIds.flatMap(id => strings(raw(byId.get(id)!))).join(' ');
+        e.sections.forEach(s => { s.paragraphs = [copy]; }); break;
+      }
+      case 'duplicate-filler': {
+        validate(e, seen);
+        const second = structuredClone(entries.find(x => x.id === 'atlantis-star')!);
+        second.sections[0].paragraphs.push(e.sections[0].paragraphs[0]);
+        assert.throws(() => validate(second, seen), /repeated sentence/); return;
+      }
+      case 'long-quote': e.quotes = [{text: 'word '.repeat(31), locator: 'Opening'}]; break;
+      default: assert.fail('unknown fixture');
+    }
+    assert.throws(() => validate(e, seen), new RegExp(fixture.message));
+  });
+}
+test('reject missing, duplicated, foreign and misgrouped records and invalid dates', () => {
+  for (const ids of [sample.inventoryIds.slice(1), [...sample.inventoryIds, sample.inventoryIds[0]], ['foreign'], [sample.inventoryIds[0], entries.find(e => e.id === 'atlantis-star')!.inventoryIds[0]]]) {
+    assert.throws(() => validate({...sample, inventoryIds: ids}, new Map()), /canonical membership|duplicate list|unknown inventory/);
+  }
+  assert.throws(() => validate({...sample, access: {...sample.access, checkedOn: '2026-02-30'}}, new Map()), /invalid check date/);
+});

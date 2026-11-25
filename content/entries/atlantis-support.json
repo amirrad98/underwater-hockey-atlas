@@ -1,0 +1,68 @@
+{
+  "id": "atlantis-support",
+  "title": "Atlantis Level 2 Block 5 (version conflict)",
+  "inventoryIds": [
+    "coaching:sources:atlantis-support",
+    "wiki:sources:atlantis-support",
+    "playbook:sources:atlantis-support"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "team-support",
+  "tags": [
+    "spacing",
+    "passing",
+    "curriculum revisions"
+  ],
+  "summary": "The Block 5 page opened for this review teaches support after a pass. Seven activities develop a passing option behind or beside the puck without assigning a formation. Its heading differs from the lesson index and from an earlier direct observation in the coaching catalog.",
+  "sections": [
+    {
+      "heading": "From a first pass to a second option",
+      "paragraphs": [
+        "Watch the passer immediately after the puck leaves the stick. The first activity asks that player to move into a position where a teammate could use them again. The next exercise gives that movement a direction. One swimmer travels diagonally and curls outward with the puck while another arrives behind to receive. From the rear, the important cue is the beginning of the curl. From the front, it is knowing where the return pass can go without exposing the puck."
+      ]
+    },
+    {
+      "heading": "What the coach observes",
+      "paragraphs": [
+        "The middle activities treat timing and distance as separate problems. A player can choose a useful spot but arrive after the pass has gone. Another can keep pace and still crowd the carrier. Atlantis connects resurfacing and rejoining to the passage of play. It then asks the group to vary its width and depth so the receiver offers a clear angle. Continuous passing and a small-sided game let the coach see whether movement survives once the exercise has fewer stops.",
+        "The page gives the coach ways to change difficulty without assigning formal positions. More space, less pressure or a slower pace simplify the task. Light opposition or a shorter interval between passes makes the supporting player read the action earlier."
+      ]
+    },
+    {
+      "heading": "Identifying this revision",
+      "paragraphs": [
+        "The retrieved session is headed Support & Connection. The parent curriculum currently describes its fifth block as game understanding. The earlier catalog also records a direct view describing work on a 2-3-1 under pressure. The session flow described here belongs to the support version. A coach comparing lesson plans should match the session heading and activity names as well as the block number."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Session Flow, 2",
+      "fact": "The braid exercise uses an outward curl to connect with support from behind."
+    },
+    {
+      "locator": "Session Flow, 7",
+      "fact": "A short game brings the separate spacing exercises together."
+    },
+    {
+      "locator": "Exit Standard",
+      "fact": "The coach looks for movement after release and an appropriate distance from play."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5 via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-level2",
+    "article:passing"
+  ]
+}

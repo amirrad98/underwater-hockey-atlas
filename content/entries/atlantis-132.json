@@ -1,0 +1,67 @@
+{
+  "id": "atlantis-132",
+  "title": "Atlantis 1-3-2 formation",
+  "inventoryIds": [
+    "coaching:sources:atlantis-132",
+    "wiki:sources:atlantis-132",
+    "playbook:sources:atlantis-132"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "formations",
+  "tags": [
+    "1-3-2",
+    "midfield",
+    "cover"
+  ],
+  "summary": "Atlantis describes a six-player shape with a lone forward, three different midfield jobs and a pair of backs. Its version of 1-3-2 uses midfield movement to create attacks and depends on one back retaining cover when the other goes to the puck.",
+  "sections": [
+    {
+      "heading": "Read the three midfield jobs",
+      "paragraphs": [
+        "Identify the side of the puck first. The midfielder on that side presses the contest, supports the carrier and works with the backs along the wall. This player may move far enough forward to give the attack a second outlet. The center midfielder stays in touch with the puck while protecting the way through the middle. After applying pressure, this player has to find central space again. The far-side midfielder waits outside the congestion, where a loose puck can become a counterattack. When a defender needs help, that same midfielder can delay the opposition while the back line recovers."
+      ]
+    },
+    {
+      "heading": "A pass the forward can reach",
+      "paragraphs": [
+        "The forward threatens space ahead but can get too far away for a teammate to reach. With just one regular forward option, the midfield often needs a pass sideways or back. Swimming into space while keeping the puck can also buy a better angle. As a way to analyze a sequence, pause when the puck changes sides and identify who has become the strong midfielder. A line drawn on a formation diagram cannot show that change of responsibility by itself."
+      ]
+    },
+    {
+      "heading": "Defensive handovers",
+      "paragraphs": [
+        "Atlantis assigns different rotations to the side and end walls. On the side the near midfielder and a back can rotate as a pair. On the back wall a third player joins the rotation. Both backs still need to know who is engaged and who is guarding the exit. The formation loses much of its protection when both chase the same contest. The page illustrates high-wing and deep-wing variations and identifies isolation of the forward as a recurring failure."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Formation Overview",
+      "fact": "The two backs provide defensive depth behind the midfield line."
+    },
+    {
+      "locator": "Passing Style",
+      "fact": "Support away from goal can keep possession when the forward lane is closed."
+    },
+    {
+      "locator": "Weak Mid",
+      "fact": "The far-side midfielder offers temporary cover when the defensive structure breaks."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://wiki.atlantissports.org/en/teams/formations/1-3-2 via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://wiki.atlantissports.org/en/teams/formations/1-3-2",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-support",
+    "article:formations"
+  ]
+}

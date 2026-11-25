@@ -1,0 +1,63 @@
+{
+  "id": "sfuwh-formations",
+  "title": "San Francisco underwater hockey formations",
+  "inventoryIds": [
+    "coaching:sources:sfuwh-formations",
+    "wiki:sources:sfuwh-formations",
+    "playbook:sources:sfuwh-formations"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "formations",
+  "tags": [
+    "2-3-1",
+    "3-3",
+    "channel play"
+  ],
+  "summary": "San Francisco explains formation numbers from front to back, introduces its beginner 3-3, then describes the club’s 2-3-1 in detail. The latter uses paired forwards, an angled midfield and a stopper who needs cover whenever play gets behind the line.",
+  "sections": [
+    {
+      "heading": "The angle that holds the middle together",
+      "paragraphs": [
+        "Read the three numbers as forwards, midfielders and backs. A two-number formation leaves out the midfield line. In the club’s beginner shape three forwards work ahead of three backs. Its training account of the 2-3-1 changes the problem: two forwards need service from two wings and a center, and a single stopper protects the space behind them. The club describes the midfield line as angled about thirty degrees back from lateral. The near wing and center stay close, with a little more space toward the far wing.",
+        "The paired forwards seek the outside edges of the opposition. The near wing helps the drive on the puck side; the far wing guards the outside and keeps the line’s shape. The center takes available space before distributing the puck and moves into cover when another player engages. If the stopper has to play the puck, the center provides the cover behind that engagement."
+      ]
+    },
+    {
+      "heading": "Follow the puck through a channel",
+      "paragraphs": [
+        "San Francisco calls for a narrow route forward along the wall or through open water. In open water its example channel is ten to twelve feet wide. Players direct a pass into space and follow it so that the opposition must turn while the attacking group keeps its orientation. Near goal, a diagonal change of direction can bring the whole group off its original line.",
+        "At the defending end, the same players have different jobs. The near wing and stopper rotate at the end wall while the center protects a trapezoid of space in front of the goal. The final house-rules paragraph assigns restarts to particular roles and changes the shape after a player leaves. Those assignments describe how this club trains its system."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Formations, opening",
+      "fact": "The same 3-3 shape can have different positional names in Canada."
+    },
+    {
+      "locator": "The 2v1 pinch",
+      "fact": "The intended pass goes into the space behind a defender."
+    },
+    {
+      "locator": "House rules",
+      "fact": "The club describes a 1-3-1 after losing one player."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://sfuwh.org/about-uwh/formations/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "San Francisco Underwater Hockey",
+    "url": "https://sfuwh.org/about-uwh/formations/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-132",
+    "article:formations"
+  ]
+}

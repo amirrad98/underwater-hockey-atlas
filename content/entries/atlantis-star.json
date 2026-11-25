@@ -1,0 +1,61 @@
+{
+  "id": "atlantis-star",
+  "title": "Atlantis star drill",
+  "inventoryIds": [
+    "coaching:sources:atlantis-star"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "individual-technique",
+  "tags": [
+    "stick handling",
+    "vision",
+    "control"
+  ],
+  "summary": "In the Atlantis star drill the puck traces a shape beneath the player. The exercise starts with one straight segment and gradually adds changes of direction. Looking up while keeping the puck on its intended path is the progression cue throughout.",
+  "sections": [
+    {
+      "heading": "Draw one line first",
+      "paragraphs": [
+        "Imagine the star on the playing surface with its lower points near the hips and its forward point at the limit of a comfortable reach. Start in a stable playing position. Choose just one edge and move the puck between its two ends several times. The aim at this stage is to find that particular path under the torso. Trying to draw the whole figure immediately can conceal which movement is giving trouble.",
+        "The player may watch the puck to establish a new edge. Atlantis then asks them to repeat it until they can look up throughout. Move to another edge and establish the same control there. This makes vision part of the exercise from the beginning. Completing the pattern once while following it with the eyes would test a different skill."
+      ]
+    },
+    {
+      "heading": "Join the corners",
+      "paragraphs": [
+        "When separate lines are comfortable, join two adjoining edges in one motion. The corner now matters as much as either straight run. The same looking-up check applies before joining a third and then a fourth edge. Only after these shorter chains does the page ask for the complete star in both directions. The author allows for learning it across more than one session.",
+        "For a coach using this description, a useful question is which corner makes a player look down again. That identifies a pair of edges to revisit and provides a clearer observation than simply counting completed stars. The published page includes a space for a future demonstration. Its instructions and quick-reference description supply the available teaching detail."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Drill Setup",
+      "fact": "The intended shape sits underneath the player’s torso."
+    },
+    {
+      "locator": "Steps for Running the Drill",
+      "fact": "Two adjacent segments form the first linked movement."
+    },
+    {
+      "locator": "Quick Reference",
+      "fact": "The forward extent of the star corresponds to arm extension."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://wiki.atlantissports.org/players/individual_drills/star-drill via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://wiki.atlantissports.org/players/individual_drills/star-drill",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-level2",
+    "article:puck-control"
+  ]
+}

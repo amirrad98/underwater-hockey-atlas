@@ -1,0 +1,74 @@
+{
+  "id": "atlantis",
+  "title": "Atlantis Underwater Hockey Wiki",
+  "inventoryIds": [
+    "coaching:sources:atlantis"
+  ],
+  "category": "learn",
+  "subcategory": "introductions",
+  "tags": [
+    "equipment",
+    "player development",
+    "club organization"
+  ],
+  "summary": "The Atlantis homepage introduces underwater hockey through a puck, a playing surface and a team that must repeatedly reconnect. It then offers distinct routes through the wiki for individual players, coaches, whole teams and people trying to establish or run a club.",
+  "sections": [
+    {
+      "heading": "A game that takes place below the swimmers",
+      "paragraphs": [
+        "Atlantis places the reader on the pool floor. A puck weighing roughly 1.3 kilograms stays down while a player moves it with a short stick in one hand. At either end is a goal shaped like a trough, about three metres long. A mask lets the player see, fins provide propulsion and a snorkel is part of the surface equipment. The team has to organize its play around repeated trips to the surface. This is what makes the homepage’s distinction between individual skill and team support worth following: the puck stays in play while people leave and rejoin it."
+      ]
+    },
+    {
+      "heading": "Choose a route through the material",
+      "paragraphs": [
+        "A new player can start with how the game works, move to equipment setup, then try the individual fundamentals pages. The players’ index distinguishes evading a tackle from making one and separates those descriptions from drills for practising the movements. A team can move on to combinations such as a two-on-one or compare the six different formations named in the team index. The game section leads to restarts and foul examples for readers trying to understand a decision they saw in play."
+      ]
+    },
+    {
+      "heading": "For the person organizing a session",
+      "paragraphs": [
+        "The homepage links a four-level coaching pathway and a badge system. Beginning coaches are directed to the first level and the quick-start guide, while active coaches can observe badge skills in ordinary practice. Club organizers get separate material on scheduling and recruitment. A pool manager considering whether to host hockey is directed to a facility-specific page. These different entry points explain why a single community wiki contains both puck-handling drills and advice about getting a group into a pool."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "What is Underwater Hockey?",
+      "fact": "The introductory pool depth is a typical range of two to three metres."
+    },
+    {
+      "locator": "Coaching & Player Development",
+      "fact": "Atlantis distinguishes four coaching levels from foundation to competition."
+    },
+    {
+      "locator": "Explore the Wiki, Teams",
+      "fact": "The team material includes coordinated drills as well as formation descriptions."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://wiki.atlantissports.org/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://wiki.atlantissports.org/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-level2",
+    "article:first-session"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Underwater hockey in action",
+      "summary": "Atlantis introduces this player as game footage alongside its explanation of advancing the puck along the pool floor. This description follows the host page’s caption.",
+      "watchUrl": "https://www.youtube.com/watch?v=SAukrpTEvZA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SAukrpTEvZA"
+    }
+  ]
+}

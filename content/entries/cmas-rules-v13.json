@@ -1,0 +1,74 @@
+{
+  "id": "cmas-rules-v13",
+  "title": "International Rules for Underwater Hockey: Rules of Play",
+  "inventoryIds": [
+    "rules:resources:cmas-rules-v13",
+    "playbook:sources:cmas-rules-v13"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "rulebooks",
+  "tags": [
+    "CMAS",
+    "version 13",
+    "playing area",
+    "advantage"
+  ],
+  "summary": "The February 2025 Rules of Play bring the two previous playing-rule volumes into one 53-page document. The pool, squad, match clock and referee decisions each have separate clauses. Several details change what a reader might conclude from the sport’s short introductory descriptions.",
+  "sections": [
+    {
+      "heading": "Check the pool as a whole",
+      "paragraphs": [
+        "Rule 1.1.2 gives a width of 12 to 15 metres and a length of 21 to 25 metres. A third condition is easily missed: the playing area must cover at least 300 square metres. Choosing the minimum of both dimensional ranges would yield only 252 square metres. The floor may slope, but the maximum gradient in rule 1.1.3 is one in twenty. Rule 1.1.4 sets the depth range at 2 to 3.65 metres and describes a ten per cent allowance subject to the World Tournament Director’s approval. A pool shallower than two metres also requires the director’s assessment of its speed and safety.",
+        "The markings near each end serve two different decisions. A dotted semicircle six metres in radius identifies the penalty-shot area. Inside it, the goal area has a solid three-metre arc. Figure 1A provides a visual reference while rule 1.1.7 gives the measurements and the relationship to the end line."
+      ]
+    },
+    {
+      "heading": "Who can enter a match",
+      "paragraphs": [
+        "For an international tournament, distinguish the federation squad from the team named for a particular match. Rule 3.1.1 allows twelve in the division squad. Up to ten are declared for one match, with six places in play and four substitutes. Squad members left out of that declaration are reserves. The difference becomes practical if an injured player receives poolside assistance after a stoppage. Rule 3.1.2 requires the captain to obtain the chief referee’s verbal approval to use a substitute in that situation.",
+        "The amendment history is a guide to where an older equipment checklist needs review. For example, the short description in the change table points to electronic devices. The operative clause, 3.3.10, distinguishes prohibited communication equipment from devices used solely for activity tracking, which referees may allow."
+      ]
+    },
+    {
+      "heading": "Match time and a delayed decision",
+      "paragraphs": [
+        "The ordinary international match consists of two fifteen-minute periods with three minutes between them. Teams exchange ends during that interval. Rule 14.2.3 identifies circumstances where the chief referee can stop timed play. Its first subclause changes the clock treatment near the end of the match, including an exception for a goal. Time shown on a video recording therefore cannot always be treated as match-clock time.",
+        "Rule 16.1 lets a referee preserve an opportunity when blowing immediately would disadvantage the team that suffered an infringement. The reference point is the playing situation that team could have expected without the foul. If the advantage disappears, a delayed penalty may be awarded at the original location. For a major infringement, a time penalty may instead follow at the next stoppage after allowing advantage, with the restart determined by that stoppage. These distinctions explain why allowing play to continue can still lead to a subsequent sanction."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Page 2, amendment history",
+      "fact": "Edition 13 combines the material formerly issued as volumes one and two."
+    },
+    {
+      "locator": "Rule 1.1.10",
+      "fact": "The defined corner extends one metre from the intersection of the boundary lines."
+    },
+    {
+      "locator": "Rule 14.2.3.1",
+      "fact": "During the last two minutes of a match the clock stops for breaks in play except a goal."
+    },
+    {
+      "locator": "Rule 16.1.3",
+      "fact": "A major infringement can result in a later time penalty following advantage."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read PDF text on pp. 1–5, 12–14 and the pages containing rules 14.2 and 16.1; checked figure 1A labels.",
+    "note": "Australian federation mirror of the 53-page CMAS v13.0 edition approved 8 February 2025. Retrieved 200 https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CMAS Underwater Hockey Commission",
+    "url": "https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "article:equipment"
+  ]
+}

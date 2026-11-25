@@ -1,0 +1,59 @@
+{
+  "id": "bentfish",
+  "title": "Bentfish Design",
+  "inventoryIds": [
+    "coaching:sources:bentfish",
+    "suppliers:notIncluded:excluded-0"
+  ],
+  "category": "equipment",
+  "subcategory": "supplier-history",
+  "tags": [
+    "legacy suppliers",
+    "design ownership"
+  ],
+  "summary": "Bentfish Design appears in two parts of the research. Clubs and older equipment lists supplied a lead for the coaching catalog, while the supplier review retained the UK address as an exclusion after checking the history of the designs.",
+  "sections": [
+    {
+      "heading": "What the catalog records",
+      "paragraphs": [
+        "For someone looking for equipment made to a Bentfish design, the design history and the old shop address answer different questions. The supplier catalog cites the Canadian business ASAP for its statement that it acquired Bentfish Armoury and its designs in 2025. That statement concerns the designs. The UK storefront remains a separate record because no current sale there was verified."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 certificate verification failed on both requests to the UK address; a separate web fetch also failed. The two catalog records explain why the name appears. Neither provides a checked current inventory, price or order route at this address."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Coaching catalog, notes",
+      "fact": "Club references led researchers to the UK store."
+    },
+    {
+      "locator": "Supplier catalog, notIncluded",
+      "fact": "The Canadian acquisition is the reason the UK reference needed qualification."
+    },
+    {
+      "locator": "Supplier catalog, sourceIds",
+      "fact": "The supplier reviewer cites the ASAP account for the acquisition statement."
+    }
+  ],
+  "access": {
+    "status": "unavailable",
+    "checkedOn": "2026-11-25",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
+    "note": "On 25 November 2026 certificate verification failed on both requests to the UK address; a separate web fetch also failed. The two catalog records explain why the name appears. Neither provides a checked current inventory, price or order route at this address. Retrieved 000 https://www.bentfishdesign.com/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Bentfish Design UK (catalog attribution)",
+    "url": "https://www.bentfishdesign.com/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:history"
+  ]
+}

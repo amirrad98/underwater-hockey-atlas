@@ -1,0 +1,58 @@
+{
+  "id": "excluded-2",
+  "title": "Bentfish USA",
+  "inventoryIds": [
+    "suppliers:notIncluded:excluded-2"
+  ],
+  "category": "equipment",
+  "subcategory": "supplier-history",
+  "tags": [
+    "United States",
+    "legacy trading names"
+  ],
+  "summary": "The supplier catalog keeps Bentfish USA distinct from the former UK reference and from the Canadian acquisition of Bentfish designs. Its inclusion in the research documents an unsuccessful storefront check and does not establish a current North American dealer.",
+  "sections": [
+    {
+      "heading": "What the catalog records",
+      "paragraphs": [
+        "The exclusion note makes a specific distinction about attribution. Evidence about what happened to a set of designs in Canada cannot establish what happened to the separate US website. The shared brand name is the reason to take care when reconciling the records, rather than evidence of a transfer of this particular store."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 neither DNS lookup through the two storefront requests located the named host. The account here relies on the supplier catalog’s USA exclusion. A successor, current product availability and any relationship to the Canadian operation remain unverified."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Supplier exclusion, name",
+      "fact": "The US lead has its own name in the exclusion list."
+    },
+    {
+      "locator": "Supplier exclusion, URL",
+      "fact": "The recorded host is www.bentfishusa.com."
+    },
+    {
+      "locator": "Supplier exclusion, reason",
+      "fact": "The prior researchers could not confirm the US storefront."
+    }
+  ],
+  "access": {
+    "status": "unavailable",
+    "checkedOn": "2026-11-25",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
+    "note": "On 25 November 2026 neither DNS lookup through the two storefront requests located the named host. The account here relies on the supplier catalog’s USA exclusion. A successor, current product availability and any relationship to the Canadian operation remain unverified. Retrieved 000 https://www.bentfishusa.com/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Bentfish USA (supplier catalog label)",
+    "url": "https://www.bentfishusa.com/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "bentfish",
+    "article:equipment"
+  ]
+}

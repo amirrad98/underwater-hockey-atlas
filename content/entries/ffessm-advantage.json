@@ -1,0 +1,61 @@
+{
+  "id": "ffessm-advantage",
+  "title": "La règle de l’avantage",
+  "inventoryIds": [
+    "rules:resources:ffessm-advantage"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "interpretations",
+  "tags": [
+    "advantage",
+    "France",
+    "referee signals"
+  ],
+  "summary": "This one-page French refereeing note explains how a water referee recognizes an advantage, signals it to the chief referee and decides when play should continue. Two examples near goal show how a free puck can sometimes help the infringed team more than continued possession.",
+  "sections": [
+    {
+      "heading": "Recognize the benefit on the floor",
+      "paragraphs": [
+        "An infringement against the team with possession can occur without stopping a promising move. The French note asks the referee to judge whether the move can continue essentially as it would have without the foul. It explicitly includes serious fouls in that decision. Calling play back immediately can remove the very opportunity the rule is designed to preserve. The signal is made above water: an extended index finger and a rotation of the wrist communicate to the chief referee that an advantage is being played.",
+        "The note defines the useful interval in terms of tactical or territorial gain. Simply counting seconds, or seeing that a player still has possession, does not answer whether the advantage has materialized. If nothing comes of it, the guidance takes the referee back to the original infringement. It also describes returning there if the team receiving the advantage itself fouls. Serious misconduct can still be sanctioned after the team has benefited."
+      ]
+    },
+    {
+      "heading": "Two different decisions inside five metres",
+      "paragraphs": [
+        "In the first example the defending team has suffered a foul and struggles to move away from its own goal. Awarding a free puck at five metres pushes the opponents eight metres away from the defending goal. Remaining in possession while trapped near goal offers little comparable benefit.",
+        "In the second case the attackers enter that area with advantage already running. Another foul against them, or a move that pushes play back into the corners, can make the free puck the better outcome. The restart places the defence two metres from its own goal. Reading these examples together clarifies why the referee must identify which team stands to gain from stopping play."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Page 1, Quand s’applique-t-elle?",
+      "fact": "The note treats a serious foul as potentially compatible with allowing an attack to continue."
+    },
+    {
+      "locator": "Page 1, Comment s’exécute-t-elle?",
+      "fact": "The visible hand signal tells the chief referee that advantage is in progress."
+    },
+    {
+      "locator": "Page 1, exception 2",
+      "fact": "The attacking example begins with advantage already in progress on entering the five-metre area."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the single-page PDF in French, including both numbered exception examples.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/uploads/media/docs/0001/07/d63774fae1620598cb93a4e8b87bcd2a309cee94.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM, Collège National des Arbitres",
+    "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/07/d63774fae1620598cb93a4e8b87bcd2a309cee94.pdf",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

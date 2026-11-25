@@ -1,0 +1,61 @@
+{
+  "id": "boa-results",
+  "title": "BOA competition results",
+  "inventoryIds": [
+    "world:sources:boa-results"
+  ],
+  "category": "competition",
+  "subcategory": "results-archives",
+  "tags": [
+    "United Kingdom",
+    "nationals",
+    "league results"
+  ],
+  "summary": "The BOA index organizes archived competition results by event and edition. Its junior regional entries can be as specific as a month, while other headings use years. A separate link at the top is for readers looking for live results.",
+  "sections": [
+    {
+      "heading": "Choose the competition before the year",
+      "paragraphs": [
+        "The National Championship Finals and National Championship Qualifiers each have their own series. Both show links for 2018 and 2019 and then for every year from 2022 through 2026. A search by year alone can therefore land on the wrong stage of the competition. The Nautilus National League has a separate run that includes 2021. A separate Nautilus Qualification heading contains a 2025 link. The labels matter more than their position relative to one another in the list.",
+        "Women’s Nationals and Junior Nationals have distinct histories in this index too. The women’s list includes 2020; the junior national list goes from 2019 to 2022. Missing links are gaps in what this page indexes. They do not, on their own, explain what happened to a competition that season."
+      ]
+    },
+    {
+      "heading": "Look beyond the national finals",
+      "paragraphs": [
+        "Junior Regionals offers the clearest example of why the edition label must travel with a citation. It lists both March and September in 2022 and both May and November in 2026. Recording only the year would leave the result ambiguous. Student Nationals is indexed from 2022 through 2026, while the Veterans’ Championship list has individual links for 2018, 2019, 2022 and 2026.",
+        "The final group also points to the 2021 restart tournament and a 2024 winter fours event. These sit outside the main championship series. The BOA page records an update on 15 November 2026. What can be verified from the index is the organization and availability of these references; individual scores belong to the event records they identify."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "National Championship headings",
+      "fact": "Qualifiers and finals are indexed separately."
+    },
+    {
+      "locator": "Junior Regionals",
+      "fact": "Two different regional editions are listed for 2026."
+    },
+    {
+      "locator": "Others",
+      "fact": "The archive includes a winter fours entry for 2024."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.gbuwh.co.uk/page/competition-results via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association",
+    "url": "https://www.gbuwh.co.uk/page/competition-results",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:history",
+    "article:rules"
+  ]
+}

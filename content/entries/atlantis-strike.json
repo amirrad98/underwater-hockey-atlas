@@ -1,0 +1,78 @@
+{
+  "id": "atlantis-strike",
+  "title": "Atlantis: reaching the puck",
+  "inventoryIds": [
+    "coaching:sources:atlantis-strike",
+    "wiki:sources:atlantis-strike"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "attacking-drills",
+  "tags": [
+    "strike",
+    "support",
+    "restart"
+  ],
+  "summary": "The Atlantis strike lesson begins at the moment the first two swimmers reach the puck. It gives the winner several ways to connect with support and gives the second arrival a defensive job. The choice depends on where both teams are when the contest begins.",
+  "sections": [
+    {
+      "heading": "When the stick reaches the puck first",
+      "paragraphs": [
+        "A simple option uses a teammate directly behind the striker. Sliding the puck underneath the body puts the first swimmer between the approaching opponent and the puck as the receiver takes over. Another option is a curl, in either direction, followed by a pass straight or diagonally behind. Turning and flicking back on a diagonal gives the receiver an opportunity to travel around the outside of the opposing group. These variations make sense only if a receiver is actually in that space.",
+        "The second forward can also provide an outlet alongside the striker. Atlantis describes two swimmers arriving level with the puck. After the sideways pass, the original carrier needs to continue with the teammate. At this early point there may be nobody farther forward for the new carrier to use. The useful result is a connected pair advancing together."
+      ]
+    },
+    {
+      "heading": "When an opponent arrives first",
+      "paragraphs": [
+        "The other outcome of the race changes the immediate task. Atlantis asks the second player to take up a strong low position and protect the route straight through the middle toward goal while challenging for the puck. A strike is therefore more than a race won or lost. The second arrival can still influence where the next play takes place.",
+        "The lesson encourages looking for both space and support before choosing a direction. A clear lane with no help and a pass directly into the opponent are different ways to waste the first touch. In the example described by the publisher, a well-positioned striker wins the puck and moves it sideways to another player."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "When the first one to the puck",
+      "fact": "A reverse or standard curl can lead to a pass back."
+    },
+    {
+      "locator": "When not the first one to the puck",
+      "fact": "Protecting the central route is an immediate defensive priority."
+    },
+    {
+      "locator": "When and How to Use",
+      "fact": "Available teammates and the opposing shape inform the choice on each strike."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-overloads",
+    "article:passing"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Strike demonstration",
+      "summary": "The host lesson labels the first player as a demonstration of the choices available on arriving at the puck. Specific actions in this recording were not independently observed.",
+      "watchUrl": "https://www.youtube.com/watch?v=YLJ3Jmb9D9c",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/YLJ3Jmb9D9c"
+    },
+    {
+      "provider": "youtube",
+      "title": "Side pass after winning a strike",
+      "summary": "The accompanying Atlantis caption identifies the first swimmer taking possession in a low position and quickly passing sideways to a teammate.",
+      "watchUrl": "https://www.youtube.com/watch?v=oh4yo2anixA&clip=UgkxDT61h6j6w2Yn1iUheXiup8i8UqpfXwXp&clipt=EJaZJBjVuSU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/oh4yo2anixA?clip=UgkxDT61h6j6w2Yn1iUheXiup8i8UqpfXwXp&clipt=EJaZJBjVuSU"
+    }
+  ]
+}

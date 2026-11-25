@@ -1,0 +1,58 @@
+{
+  "id": "wa-junior-coaches",
+  "title": "Western Australia junior team coaching guidelines",
+  "inventoryIds": [
+    "coaching:sources:wa-junior-coaches"
+  ],
+  "category": "clubs",
+  "subcategory": "junior-programmes",
+  "tags": [
+    "junior coaching",
+    "team management"
+  ],
+  "summary": "The coaching inventory describes a Western Australian document for people responsible for junior teams. Its account of version 2.3 concerns selection, communication and player development. The document could not be retrieved during this review, so the scope here is limited to the earlier record.",
+  "sections": [
+    {
+      "heading": "What the catalog records",
+      "paragraphs": [
+        "The catalog dates version 2.3 to 14 January 2024 and describes a twelve-page association document. Its subject is the work of a junior team coach, including how players are selected fairly and how the team is managed. The version and date identify the particular guidance the earlier researcher inspected."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 the named host failed to resolve on two requests. Without the PDF it was impossible to check the wording of a responsibility, who appoints the coach or how a selection decision is reviewed. This account therefore attributes those subject areas to the catalog."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Catalog, versionDate",
+      "fact": "The recorded edition is 2.3."
+    },
+    {
+      "locator": "Catalog, access",
+      "fact": "The original reviewer described a twelve-page PDF."
+    },
+    {
+      "locator": "Catalog, notes",
+      "fact": "The entry concerns team organization and coaching governance."
+    }
+  ],
+  "access": {
+    "status": "unavailable",
+    "checkedOn": "2026-11-25",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
+    "note": "On 25 November 2026 the named host failed to resolve on two requests. Without the PDF it was impossible to check the wording of a responsibility, who appoints the coach or how a selection decision is reviewed. This account therefore attributes those subject areas to the catalog. Retrieved 000 https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Western Australia junior coaching guidelines (catalog attribution)",
+    "url": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "boa-coaching",
+    "article:first-session"
+  ]
+}

@@ -13,6 +13,9 @@ type Row = { inventoryId: string; file: string; originalId: string; canonicalKey
 const inventory: Row[] = read('research/resource-inventory.json').records;
 const groups = Map.groupBy(inventory, row => row.canonicalKey);
 const byId = new Map(inventory.map(row => [row.inventoryId, row]));
+type Retrieval = {canonicalKey: string; attempts: {checkedAt: string}[]};
+const observations = new Map((read('docs/evidence/wiki-retrieval.json').observations as Retrieval[])
+  .map(observation => [observation.canonicalKey, observation.attempts]));
 const entries: Entry[] = readdirSync(resolve(root, 'content/entries')).filter(f => f.endsWith('.json')).map(file => {
   const entry = read('content/entries/' + file);
   assert.equal(file, entry.id + '.json');
@@ -45,6 +48,17 @@ function list(a: unknown, min: number) {
   a.forEach(nonblank);
   assert.equal(new Set(a).size, a.length, 'duplicate list value');
 }
+function checkSentences(id: string, blocks: string[], seen: Map<string, string>) {
+  for (const block of blocks) {
+    for (const sentence of block.split(/[.?!。！？]+[”’"'»)]*(?:\s|$)/u)) {
+      const parts = words(sentence);
+      if (parts.length < 12) continue;
+      const key = parts.join(' ');
+      assert.ok(!seen.has(key) || seen.get(key) === id, 'repeated sentence with ' + seen.get(key));
+      seen.set(key, id);
+    }
+  }
+}
 function validate(e: Entry, seen: Map<string, string>) {
   assert.match(e.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
   nonblank(e.title);
@@ -70,6 +84,12 @@ function validate(e: Entry, seen: Map<string, string>) {
   assert.ok(Object.hasOwn(limits, e.access.status), 'access status');
   assert.match(e.access.checkedOn, /^\d{4}-\d{2}-\d{2}$/);
   assert.equal(new Date(e.access.checkedOn).toISOString().slice(0, 10), e.access.checkedOn, 'invalid check date');
+  assert.ok(observations.get(row.canonicalKey)?.some(a => a.checkedAt.slice(0, 10) === e.access.checkedOn), 'date outside source reading evidence');
+  if (e.access.status !== 'read') {
+    const gap = e.sections.find(s => s.heading === 'What we could not verify');
+    const date = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', dateStyle: 'long' }).format(new Date(e.access.checkedOn));
+    assert.ok(gap?.paragraphs.some(p => p.includes(date) || p.includes(e.access.checkedOn)), 'missing dated gap');
+  }
   nonblank(e.access.method);
   nonblank(e.access.note);
   for (const k of ['publisher','url','language','rights'] as const) nonblank(e.attribution[k]);
@@ -84,13 +104,12 @@ function validate(e: Entry, seen: Map<string, string>) {
   const originals = new Set(shingles(mapped.flatMap(r => strings(raw(r))).flatMap(words)));
   const own = shingles(tokens);
   assert.ok(own.filter(phrase => !originals.has(phrase)).length / own.length >= 0.7, 'copied catalog shingles');
-  for (const block of blocks) {
-    for (const sentence of block.split(/[.?!。！？]+(?:\s|$)/u)) {
-      const parts = words(sentence);
-      if (parts.length < 12) continue;
-      const key = parts.join(' ');
-      assert.ok(!seen.has(key) || seen.get(key) === e.id, 'repeated sentence with ' + seen.get(key));
-      seen.set(key, e.id);
+  checkSentences(e.id, blocks, seen);
+  for (const block of [...blocks, e.summary]) {
+    for (const quoted of block.matchAll(/“([^”]+)”|"([^"]+)"|«([^»]+)»|‘([^’]+)’|(?:^|\s)'([^']+)'(?=\s|[.,!?]|$)/gu)) {
+      const phrase = quoted.slice(1).find(Boolean)!;
+      assert.ok(words(phrase).length <= 30, 'inline quote exceeds 30 words');
+      assert.fail('attributed quotations belong in the structured quotes field');
     }
   }
   let quoted = 0;
@@ -191,4 +210,18 @@ test('published access counts and gaps agree with every local source', () => {
     assert.equal(gap.checkedOn, entry.access.checkedOn);
     assert.equal(gap.status, entry.access.status);
   }
+});
+
+test('inline quotations, typographic sentence endings and dates cannot bypass verification', () => {
+  const excessive = structuredClone(sample);
+  excessive.sections[0].paragraphs.push('“' + 'word '.repeat(31).trim() + '”');
+  assert.throws(() => validate(excessive, new Map()), /inline quote exceeds/);
+  const short = structuredClone(sample);
+  short.sections[0].paragraphs.push('The author wrote “a quotation without a locator” here.');
+  assert.throws(() => validate(short, new Map()), /structured quotes/);
+  const seen = new Map<string, string>();
+  const phrase = '“A player following the referee must wait for the signal before beginning the restart.”';
+  checkSentences('first', [phrase + ' This sentence differs.'], seen);
+  assert.throws(() => checkSentences('second', [phrase + ' Another ending.'], seen), /repeated sentence/);
+  assert.throws(() => validate({...sample, access: {...sample.access, checkedOn: '2999-01-01'}}, new Map()), /outside source reading evidence/);
 });

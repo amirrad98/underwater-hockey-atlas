@@ -44,7 +44,7 @@
     "status": "unavailable",
     "checkedOn": "2026-11-25",
     "method": "Retried the French store page; read cross-references on the committee site and the accessible English listing.",
-    "note": "Retrieved 500 https://www.amazon.com/dp/B096TTTYPH via 2 HTTP requests."
+    "note": "Secondary references: https://uwhreferees.org/ and the public English retail listing https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T . Retrieved 500 https://www.amazon.com/dp/B096TTTYPH via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "Don Mathews (catalog attribution)",

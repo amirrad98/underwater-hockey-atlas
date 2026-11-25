@@ -45,7 +45,7 @@
     "status": "partial",
     "checkedOn": "2026-11-25",
     "method": "Retrieved the matching PubMed record as XML through NCBI Entrez EFetch after the HTML endpoint returned a cookie prompt.",
-    "note": "Read the indexed abstract of PMID 39117311, DOI 10.1123/jsr.2024-0004. Retrieved 203 https://pubmed.ncbi.nlm.nih.gov/39117311/ via 2 HTTP requests."
+    "note": "NCBI abstract record: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39117311&retmode=xml . Read the indexed abstract of PMID 39117311, DOI 10.1123/jsr.2024-0004. Retrieved 203 https://pubmed.ncbi.nlm.nih.gov/39117311/ via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "Deniz and colleagues, Journal of Sport Rehabilitation",

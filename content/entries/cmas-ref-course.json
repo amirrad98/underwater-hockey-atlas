@@ -43,7 +43,7 @@
     "status": "restricted",
     "checkedOn": "2026-11-25",
     "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
-    "note": "On 25 November 2026 local download requests were blocked and the web retrieval led to the federation sign-in screen. The description of its course-planning role comes from the catalog, checked against the index title. The file was unavailable for confirming contact hours, assessment format or instructor qualifications. Retrieved 403 https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html via 2 HTTP requests."
+    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . On 25 November 2026 local download requests were blocked and the web retrieval led to the federation sign-in screen. The description of its course-planning role comes from the catalog, checked against the index title. The file was unavailable for confirming contact hours, assessment format or instructor qualifications. Retrieved 403 https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "CMAS",

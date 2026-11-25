@@ -44,7 +44,7 @@
     "status": "partial",
     "checkedOn": "2026-11-25",
     "method": "Retrieved the matching PubMed record as XML through NCBI Entrez EFetch after the HTML endpoint returned a cookie prompt.",
-    "note": "Read PubMed record 3120387 including the abstract and bibliographic fields. Retrieved 203 https://pubmed.ncbi.nlm.nih.gov/3120387/ via 2 HTTP requests."
+    "note": "NCBI abstract record: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=3120387&retmode=xml . Read PubMed record 3120387 including the abstract and bibliographic fields. Retrieved 203 https://pubmed.ncbi.nlm.nih.gov/3120387/ via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "Undersea Biomedical Research",

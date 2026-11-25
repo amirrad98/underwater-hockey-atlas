@@ -43,7 +43,7 @@
     "status": "restricted",
     "checkedOn": "2026-11-25",
     "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
-    "note": "Two local requests were denied on 25 November 2026 and a separate retrieval of the download failed. The catalog documents an earlier login requirement. The public listing and research record support the document’s identity but do not support stating a voting procedure, a committee appointment rule or a later amendment. Retrieved 403 https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html via 2 HTTP requests."
+    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . Two local requests were denied on 25 November 2026 and a separate retrieval of the download failed. The catalog documents an earlier login requirement. The public listing and research record support the document’s identity but do not support stating a voting procedure, a committee appointment rule or a later amendment. Retrieved 403 https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "CMAS",

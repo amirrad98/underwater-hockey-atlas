@@ -46,7 +46,7 @@
     "status": "read",
     "checkedOn": "2026-11-25",
     "method": "Read event HTML and linked Captains Notes PDF pp. 1–3.",
-    "note": "Retrieved 200 https://uwhportal.com/events/ca-2026-canadian-underwater-hockey-nationals via 1 HTTP request."
+    "note": "Additional document inspected: Captain's Notes, https://s3.fr-par.scw.cloud/zmvp-underwater-hockey/files/e5c6ba35-333c-4af6-b4f4-0aeb65187002.pdf . PDF pages 1–3. Retrieved 200 https://uwhportal.com/events/ca-2026-canadian-underwater-hockey-nationals via 1 HTTP request."
   },
   "attribution": {
     "publisher": "UWH Portal and Canadian UWH Nationals organizers",

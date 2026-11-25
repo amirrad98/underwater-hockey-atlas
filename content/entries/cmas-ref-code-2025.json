@@ -44,7 +44,7 @@
     "status": "partial",
     "checkedOn": "2026-11-25",
     "method": "Retried original, read CMAS document listing and inspected the committee-hosted long code.",
-    "note": "Could not establish textual identity between the Worlds-specific item and the longer public document. Retrieved 403 https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html via 2 HTTP requests."
+    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . Separate document: Referee Code of Conduct (CMAS Long Version), https://drive.google.com/file/d/1w90JZ3UK3V0mGn1Dw69N79gRggfaA1lu/view . Inspected PDF pages 2, 8 (§2.2) and 14 (§3.2.3) of 17. The committee links this separately from the tournament signature form. Could not establish textual identity between the Worlds-specific item and the longer public document. Retrieved 403 https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "CMAS",

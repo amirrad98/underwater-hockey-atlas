@@ -13,21 +13,10 @@
   "summary": "PubMed indexes the 2023 observational study by Lucky Meisenheimer Jr, John Meisenheimer and Jake A. Meisenheimer. The bibliographic record and abstract distinguish measured submersions from estimates made by people familiar with pools and with the game.",
   "sections": [
     {
-      "heading": "Which study the PubMed record identifies",
-      "paragraphs": [
-        "PubMed lists the paper as PMID 37583744, with PMC10425162 as its full-text identifier and 10.7759/cureus.41816 as its DOI. These identify the same July 2023 paper. A research bibliography could otherwise count its publisher-hosted article and PubMed abstract as two independent studies. The authors measured two thousand player submersions and compared the observed intervals with estimates from players and aquatics directors. The overall observed mean was eleven seconds with a standard deviation of 3.7 seconds. Aquatics directors estimated 22.7 seconds on average. The study therefore found a substantial difference between an observer’s impression of the sport and timing actual appearances during matches. It did not compare the effectiveness of two ways to train a player to stay underwater."
-      ]
-    },
-    {
-      "heading": "What the comparison can and cannot establish",
-      "paragraphs": [
-        "The abstract separates observations with puck involvement, averaging 12.1 seconds, from observations without it, averaging 9.3 seconds. The full paper explains that the reviewer had to see both ends of a submersion and excluded partial drops where a player did not enter the field of play. The unit of observation is a visible episode. Two thousand such episodes do not mean two thousand independent players attended a laboratory test. The authors discuss an extreme-apnoea classification in light of their measurements. An average, range or classification cannot establish a safe exposure for any swimmer, and the study should never be used to set duration targets. Play under appropriate supervision, never do breath-hold training alone and avoid hyperventilation. A player is free to surface whenever needed."
-      ]
-    },
-    {
       "heading": "Reading the abstract alongside the published methods (PMID 37583744)",
       "paragraphs": [
-        "The PubMed citation points to an open six-page article in Cureus, published July 13, 2023. The researchers asked a question about ordinary competitive play, where a swimmer can choose to rise and teammates can continue a move. They did not ask a volunteer to hold their breath to the limit. The observed quantity was the time a person remained submerged on a visible dive during a match. The researchers then compared it with estimates given by players and aquatics directors. That second quantity describes perceptions of the game.",
+        "PubMed assigns the paper PMID 37583744. It appeared in Cureus in July 2023.",
+        "The researchers asked a question about ordinary competitive play, where a swimmer can choose to rise and teammates can continue a move. They did not ask a volunteer to hold their breath to the limit. The observed quantity was the time a person remained submerged on a visible dive during a match. The researchers then compared it with estimates given by players and aquatics directors. That second quantity describes perceptions of the game.",
         "The full text explains how the observations were grouped. A player actively playing the puck and one submerged away from it can both contribute to the overall mean. The two groups had respective averages of 12.1 and 9.3 seconds, so it matters whether a question concerns a puck contest or a typical dive across a match. The authors included games from regional through world championship play and used a sample of dives from ten matches. Many observations may come from the same match. The two thousand observations are a count of dives."
       ]
     },
@@ -70,6 +59,5 @@
     "article:safety",
     "article:first-session"
   ],
-  "scale": "major",
   "pageCount": 6
 }

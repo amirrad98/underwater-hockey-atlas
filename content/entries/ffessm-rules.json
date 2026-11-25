@@ -21,13 +21,14 @@
     {
       "heading": "Which volume covers a French championship?",
       "paragraphs": [
-        "The March 2025 article distinguishes two broad kinds of regulation. Procedures and obligations concern the organisation of competitions in France. The examples given include age categories, how regional and national championships are organised for the different divisions, and requirements for supervision. A club arranging to enter a team needs that competition context even if every player already knows the playing rules. The game document covers the material conditions of the playing area, the players’ equipment, playing time, substitutions, infringements and officials’ signals. A question about a substitute entering the water belongs in the latter group, while a question about how a national division is organised belongs in the former. The federation presents its arrangement in relation to international CMAS regulations while explicitly reserving domestic competition organisation to the French procedures."
+        "French national and regional competition organisers use the procedures volume for age groups, divisions and supervision. The playing book governs equipment, court layout, timing and the conduct of the match. The federation also publishes a separate explanation of advantage."
       ]
     },
     {
-      "heading": "Why the interpretation sheets are separate",
+      "heading": "Allowing advantage and reversing a delayed call (v13, §16.1, p. 47)",
       "paragraphs": [
-        "After the descriptions of the main texts, the federation identifies explanatory sheets on selected rules and their interpretation. Advantage is the named example. A referee can use such a sheet to investigate what an official is trying to allow when deciding whether to interrupt play, while retaining the manual as the source of the formal rule. The article itself does not give a numbered test for an advantage or a penalty duration. The surrounding news cards include a later update on hockey regulation and a competition calendar. Those cards have their own dates. They should not be read as a change to every provision described in the March article. For a citation, match the question to the volume and use the version appearing in the document actually consulted."
+        "The referee can let an attack continue after a foul when an immediate whistle would penalise the side that suffered it. The official considers the position that team would have held without the infringement. If letting play continue fails to restore that position, the referee can stop play and bring it back to the original foul. The players need to know where the puck will be put down, not just where they last touched it.",
+        "For a major offence an official can allow the advantage to run and impose a time penalty at the next stoppage. In that case play restarts on the basis of what caused the later stoppage. This can give an attacking team time to finish a move while still allowing the referee to deal with the offending player's conduct."
       ]
     },
     {
@@ -42,6 +43,19 @@
       "paragraphs": [
         "In section 16.2, delaying the game requires both intent and an actual delaying effect. The corner arc forms part of the corner; the rule applies when the puck touches the arc. The French-specific text gives a further instruction for blocking the puck at the actual intersection of the side and end lines. Clause Fr.16.2.2.2 directs the referee to stop the game, award the opponents a free puck and give the offending player a two-minute exclusion. The paragraph says that this blocking decision has no waiting period. The location of the puck matters as much as the general description of the move.",
         "Section 17 deals separately with a scoring chance denied near the goal. For a likely goal prevented by a foul within the three-metre area, the water referee indicates a penalty shot and the match clock stops. The referee can also sanction the player who committed the infringement. The award to the attacking side therefore need not exhaust the consequences of the offence. The penalty goal is set out in its own article after the penalty shot."
+      ]
+    },
+    {
+      "heading": "Checking the goals and sticks (October 2026 rules, §§2–3, pp. 11–16)",
+      "paragraphs": [
+        "An open-ended goal is longer than its scoring trough. The whole structure measures 3.36 metres, while the trough measures three metres. Two vertical marks on the rear face identify the ends of the scoring volume. The goals are fixed at the centre of their respective end lines. The permitted materials include stainless or galvanised steel, fibreglass and similar materials. Sheet metal must be at least two millimetres thick, and sharp edges must be removed or protected.",
+        "A stick has to fit flat into a gauge 350 millimetres long, 100 wide and 50 high. The corners of the plane surface need a radius of at least ten millimetres. A protrusion does not automatically make a stick illegal, but it must fit the same limits as the rest of the stick. Its shape cannot trap the puck or enclose the hand. More than half of the puck must remain outside any recess in the stick. The uniform black or white finish allows the teams’ sticks to be distinguished underwater."
+      ]
+    },
+    {
+      "heading": "Substitution from the water (§15.2.2, p. 39)",
+      "paragraphs": [
+        "Both substitution boxes lie on the same side of the court, preferably across from the chief referee and scoring table. A one-metre transit strip between the playing boundary and the boxes is desirable. Each box stretches from five to ten metres out from the end that the team defends. A floating line marks its outer boundary. A player can neither hold onto that line nor shift it to gain an advantage. Deliberately moving it earns two minutes for unsporting conduct without a prior warning. The official watching the exchange looks for the outgoing player's snorkel to break the surface inside the box. Only then may a teammate dive out."
       ]
     }
   ],
@@ -62,7 +76,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Reviewed linked Règle du jeu, pp. 5–6 in https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/5edbdf846b9693b7381e88a9ac8d101c9b7af387.pdf. Re-read the federation index and the linked October 2026 v13 French rulebook, §§1–4 and 13–17, including domestic corner provisions.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed linked Règle du jeu, pp. 5–6 in https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/5edbdf846b9693b7381e88a9ac8d101c9b7af387.pdf. Re-read the federation index and the linked October 2026 v13 French rulebook, §§1–4 and 13–17, including domestic corner provisions. Checked the 79-page French v13 book, figures 2A and 3A and the substitution procedure on p. 39.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/regle-du-jeu via 1 HTTP request."
   },
   "attribution": {
@@ -75,5 +89,6 @@
     "article:rules",
     "ffessm-ie"
   ],
-  "scale": "major"
+  "scale": "major",
+  "pageCount": 79
 }

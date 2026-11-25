@@ -267,6 +267,8 @@ export default function SourcePage({
               {accessLabels[entry.access.status]} · Checked{' '}
               {entry.access.checkedOn}
             </p>
+            {entry.pageCount && <p>{entry.extentUrl && <><a href={entry.extentUrl}>{entry.extentEdition}</a> · </>}{entry.pageCount} {entry.pageCount === 1 ? 'page' : 'pages'}{entry.containerPageCount && entry.itemPages && ` · Pages ${entry.itemPages.map(([first, last]) => first === last ? first : first + '–' + last).join(', ')} of ${entry.containerPageCount}`}</p>}
+            {entry.fullTextUnavailable && <p>{entry.fullTextUnavailableReason}</p>}
             <p>{entry.access.method}</p>
             <p>{entry.access.note}</p>
           </section>

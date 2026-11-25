@@ -21,7 +21,7 @@
     {
       "heading": "What a learner can actually find",
       "paragraphs": [
-        "The courses section uses several different descriptions of availability. For deck staff the page offers an overview and describes an online course as forthcoming. The basic rules item, by contrast, explicitly promises an overview, course materials and a test. Level one, level two and level three each carry an overview-only label. Those distinctions prevent a common mistake when planning an officials’ evening. Access to the page for a grade is evidence that the programme is described, but it is insufficient evidence that a candidate has completed a grade or can take its assessment online. The referee home and the single-game log are also reachable from the training page. The log is identified as available to anyone and should be distinguished from enrolling in a course."
+        "The courses section uses several different descriptions of availability. For deck staff the page offers an overview and describes an online course as forthcoming. The basic rules item, by contrast, explicitly promises an overview, course materials and a test. Level one, level two and level three each carry an overview-only label. Those distinctions prevent a common mistake when planning an officials’ evening. The referee home and the single-game log are also reachable from the training page. The log is identified as available to anyone and should be distinguished from enrolling in a course."
       ]
     },
     {
@@ -75,5 +75,6 @@
     "article:rules",
     "cmas-rules-v13"
   ],
-  "scale": "major"
+  "scale": "major",
+  "pageCount": 16
 }

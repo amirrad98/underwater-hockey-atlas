@@ -13,15 +13,9 @@
   "summary": "The amended 2025–26 Italian underwater sports circular puts hockey in section E. Its season-specific rules identify age groups, national competitions and requirements that connect an Italian club’s federation affiliation to a player’s eligibility.",
   "sections": [
     {
-      "heading": "Identify the season and the hockey chapter",
+      "heading": "The April revision of Italy’s 2025–26 season rules",
       "paragraphs": [
-        "The cover records adoption by federal council resolution 462 on 10 October 2025, amendment by resolution 73 on 30 January 2026 and a further amendment by presidential resolution 43 on 8 April. Those dates distinguish the inventoried April version from earlier releases with the same season in the title. The general contents place hockey at printed page 85 and rugby at page 90. Section E starts with categories and distinguishes children aged ten to fourteen, under-nineteens aged fifteen to eighteen, under-twenty-fours aged nineteen to twenty-three, elite from twenty-four and masters from thirty-five. The text supplies birth years for that season. These numbers should travel with the 2025–26 edition rather than being silently rolled forward to another season."
-      ]
-    },
-    {
-      "heading": "Competition type and eligibility",
-      "paragraphs": [
-        "Article two distinguishes international, national, regional and promotional activities. The national list includes both the Italian championships and the Italian cup. Promotional activities include technical gatherings as well as tournaments. The following article says that the youth championships can admit both the younger and under-nineteen categories and directs readers to the appropriate approved national competition regulation. The open championship can admit youth, elite and masters participants. Article 4.1 connects participation in the named national, regional and promotional activities to a club in good standing with FIPSAS and an athlete meeting the circular’s general requirements. Article 4.2 separately discusses athletes registered with an Italian and a foreign club and identifies an Italian-issued competition medical certificate in that situation. These are historical season rules, not confirmation of eligibility for the next championship."
+        "FIPSAS adopted the original circular on 10 October 2025. A council amendment on 30 January 2026 and a presidential amendment on 8 April produced the edition summarised here. Section E governs underwater hockey. The children's and under-nineteen championships each use their own national competition rules. The joint youth championship admits both categories. Youth, elite and masters players may take part in the open championship."
       ]
     },
     {
@@ -29,6 +23,13 @@
       "paragraphs": [
         "The hockey section begins with age groupings and then classifies the competition. Its 2025–26 table includes ragazze or ragazzi, under-nineteen, under-twenty-four, elite and masters categories. For this season the ten-to-fourteen group corresponds to birth years 2012 through 2016. The next two bands are fifteen through eighteen and nineteen through twenty-three. These are season-specific eligibility categories. A player and club should identify the competition type as well as the player's age before reading the entry provisions.",
         "National Italian championships and the Coppa Italia appear in the national group, separately from CMAS world or continental championships. Article four requires a club in good standing with FIPSAS and refers to the general section for the athlete requirements. It also addresses players competing in another CMAS-affiliated federation's national championship in the same season. Someone registered for both an Italian and a foreign club can enter under the conditions in that article, including the competitive medical certificate issued in Italy."
+      ]
+    },
+    {
+      "heading": "National championship teams and withdrawals (arts. 4–5)",
+      "paragraphs": [
+        "A club entering the national championship had to name its foreign players by 31 January. For each competition day it had to nominate at least two members as player-referees. The championship could run in one or two stages, with a single national title at the end. A club entering several teams had to designate seven fixed players on each team. The number of entries determined the format after registration closed.",
+        "A registered team that withdrew still owed the organiser €175. FIPSAS required at least thirty days’ notice of withdrawal. Missing that deadline could add €50 to the fee. These obligations applied even to a team that never reached the pool."
       ]
     },
     {
@@ -62,7 +63,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the indexed original April revision PDF, including its cover, contents and hockey chapter on printed pages 85–87.",
+    "method": "Read the April revision's cover, general provisions and complete hockey chapter E, printed pages 85–89, articles 1–8.",
     "note": "The direct URL now returns an error; the indexed original preserves the season-specific text. Retrieved 404 https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf via 2 HTTP requests."
   },
   "attribution": {
@@ -75,5 +76,12 @@
     "article:rules",
     "cmas-rules-v13"
   ],
-  "scale": "major"
+  "pageCount": 5,
+  "containerPageCount": 120,
+  "itemPages": [
+    [
+      85,
+      89
+    ]
+  ]
 }

@@ -13,18 +13,6 @@
   "summary": "Mike Davis’s presentation compares the available physiology literature with the questions that remain about underwater hockey. Several slides carefully distinguish observations made in other sports, a particular hockey player’s response and research proposals that had yet to produce measurements.",
   "sections": [
     {
-      "heading": "A curve from one player is not a team standard",
-      "paragraphs": [
-        "The slide on carbon dioxide response places a comparison curve beside the curve for an international underwater hockey player, citing work by Davis and colleagues from 1987. The lecturer specifically warns that not all breath-hold divers show that low response. Other slides distinguish hockey from underwater rugby and compare results from other breath-hold disciplines. On the respiratory, cardiovascular and metabolic response slide, the material on artistic swimming is accompanied by an explicit note about the absence of equivalent hockey data. That note is important to anyone quoting a value from the slides. A result in another sport may suggest a question, but does not become a measurement in hockey simply by appearing in a lecture about it."
-      ]
-    },
-    {
-      "heading": "Measurements the lecturer would like to see",
-      "paragraphs": [
-        "The investigation slide separates a laboratory comparison of elite athletes and matched controls from observations during a game. In play, it proposes examining the pattern of submersions, the surface interval, cumulative submerged time and possible differences by playing position. It also asks about heart rate, oxygen saturation and other physiological changes. The question mark beside differences by position is a useful indication that this is a research agenda. In the injury slides the lecturer notes that loss of consciousness can occur without a descent and that oxygen levels can change rapidly. The comparison offers no basis for targets for children or adults. Never practise breath holds alone, hyperventilate or try to match a duration from a chart. Study averages do not set safety limits for an individual."
-      ]
-    },
-    {
       "heading": "Which populations appear in the slides (slides 2–10)",
       "paragraphs": [
         "Mike Davis first places underwater hockey beside underwater rugby. Both involve a team returning repeatedly to the surface for air, but the sports use different playing areas, depths and equipment. The lecture then introduces examples from marine mammals and human breath-hold diving to explain changes that can accompany immersion. These examples do not all come from hockey players. In particular, the ascent illustrations concern pressure changes during a dive; a pool match has different depth and activity patterns.",
@@ -42,6 +30,24 @@
       "heading": "Proposed observations during competition (final research slides)",
       "paragraphs": [
         "The proposed laboratory design compares elite players with matched athletes and considers both women and men. The proposed match study looks at individual submersions, surface intervals, total time below the surface, playing position, heart rate and oxygen saturation. These are suggestions for measurements under research conditions. A measured submersion is never a safe duration target for a player. Its slides carry a June 2023 date while the association's listing describes the presentation as a SPUMS ASM 2022 talk."
+      ]
+    },
+    {
+      "heading": "What immersion changes (slides 3–6)",
+      "paragraphs": [
+        "Davis opens the physiology section with an elephant seal and asks how an air-breathing animal can spend so much time beneath the surface. He separates larger oxygen stores, buffering of the products of metabolism and changes in blood distribution. He describes a reduction in cellular metabolism as a hypothesis. The human examples that follow concern the circulatory response to immersion. Changes can affect the heart rate, cardiac output and peripheral vessels, and cold water can intensify the response. An irregular beat is visible in one tracing. Davis lists redistribution of blood towards the chest and increased vagal activity among the possible contributors."
+      ]
+    },
+    {
+      "heading": "Why ascent can change the outcome (slides 7–10)",
+      "paragraphs": [
+        "A diagram compares two hypothetical dives to the same depth. The longer dive reaches the steep part of the relationship between oxygen pressure and haemoglobin saturation during ascent. A small further drop in pressure there corresponds to a much greater loss of saturation. The comparison illustrates how quickly dangerous hypoxia can develop. The lecturer also points out that a person can lose consciousness without first descending to depth. A shallow pool therefore still calls for direct supervision. Players should breathe normally, never hyperventilate, never train breath holds alone and avoid time or distance targets."
+      ]
+    },
+    {
+      "heading": "Equipment and injuries (slides 12 and 20)",
+      "paragraphs": [
+        "In the hockey example the stick is hard plastic, the lead-alloy puck has a plastic coating and the cap has cups over the ears. Eye and face protection have a different job from the padded glove on the playing hand. The injury slide singles out the nose, teeth and lips and also discusses pressure injuries of the sinuses and middle ear. It identifies loss of consciousness during training as a particular concern. These observations explain the interest in both equipment and the conditions of supervision when investigating incidents at the pool."
       ]
     }
   ],
@@ -62,7 +68,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the Australian-hosted slide PDF, including the physiological comparisons, investigation proposal and injury slides.",
+    "method": "Read the Australian-hosted slide PDF, including the physiological comparisons, investigation proposal and injury slides. Re-read the 21-slide SPUMS presentation, especially the mammalian comparison, ascent figure and injury examples.",
     "note": "Retrieved 200 https://underwaterhockeyaustralia.org.au/assets/documents/policies/Underwater_hockey_talk_SPUMS_ASM_2022.pdf via 1 HTTP request."
   },
   "attribution": {

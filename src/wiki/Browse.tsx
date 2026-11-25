@@ -180,7 +180,7 @@ export function Browse({
           {[
             ['wk-source-list', 'Source pages'],
             ['wk-local-guides', 'Local guides'],
-            ['wk-research-groups', 'Research collections'],
+            ['wk-research-groups', 'Collections'],
           ]
             .filter(
               ([id]) =>

@@ -85,5 +85,6 @@
     "atlantis-support",
     "article:puck-control"
   ],
-  "scale": "major"
+  "scale": "major",
+  "pageCount": 6
 }

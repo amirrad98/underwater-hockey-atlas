@@ -27,9 +27,9 @@
       ]
     },
     {
-      "heading": "What changes for a heavier team order",
+      "heading": "North American and European club parcels",
       "paragraphs": [
-        "A club ordering from Canada can follow the USA and Canada column down the table. The published figures rise from €25 for 1–2 kg to €42 for 2–5 kg and €58 for 5–10 kg. Above that the 10–15 kg row jumps to €144. For the same 10–15 kg weight the EU column gives €30. The destination and packed weight both affect the comparison."
+        "At five to ten kilograms the shop quoted €58 to the United States or Canada, €25 inside the EU and €34 elsewhere in Europe. In the next band, ten to fifteen kilograms, those figures became €144, €30 and €41. A North American club ordering a heavy item could therefore cross a much larger price step than a club receiving the same parcel in Europe. In the highest published band, 25–30 kilograms, North American delivery was €260 and the rest-of-world rate was €106."
       ]
     }
   ],
@@ -39,8 +39,8 @@
       "fact": "The lightest US and Canada band lists thirteen euros."
     },
     {
-      "locator": "Shipping table, destination heading",
-      "fact": "The US and Canada share a single column."
+      "locator": "5–10 kg, EU countries",
+      "fact": "The five-to-ten kilogram EU rate was €25."
     },
     {
       "locator": "Opening paragraphs",

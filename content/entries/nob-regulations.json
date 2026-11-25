@@ -76,5 +76,6 @@
     "cmas-rules-v13",
     "article:rules"
   ],
-  "scale": "major"
+  "scale": "major",
+  "pageCount": 20
 }

@@ -50,6 +50,20 @@
       "paragraphs": [
         "During a game a captain or team official approaches the chief referee about its conduct. The chief can stop play and consult the water referees. A post-match claim follows a separate procedure. For a particular dispute the commissioner appoints three referees officiating at the event, preferably from different regional committees when possible. A fresh committee is constituted for the next dispute. The pages after these procedures cover discipline and forfeits before the historical change tables. All these details are from the October 2026 successor. The inaccessible edition named by the original federation link remains identified in the limits section."
       ]
+    },
+    {
+      "heading": "Hosting a national competition (October 2026 successor, §2.2, p. 8)",
+      "paragraphs": [
+        "A host submits an itemised budget that balances costs against confirmed funding. The proposal names the organising group and describes the pool, hours, accommodation, catering and safety arrangements. The federation handles national sponsorship through the CNHS. Entry fees and any competition penalties also go to the commission through its commissioners. Filming requires approval. For continuous coverage the host supplies the underwater personnel, and can agree extra expenditure such as a large screen with the national commissioner.",
+        "The organiser suggests accommodation and meals, while the participants arrange and pay for their own stay. If the organiser books on their behalf, participants must have a firm deadline and pay a deposit. Equipment that a host cannot provide, including goals, signals or scoring equipment, can be requested from the CNHS. The written confirmation must reach it at least two months before the competition."
+      ]
+    },
+    {
+      "heading": "Registration and the officiating team (§§2.3–2.4, pp. 9–11)",
+      "paragraphs": [
+        "A late or incomplete national registration file carries a surcharge equal to the original entry fee. The file includes proof of payment and the season's list of players and cap numbers. The team cannot take part nationally until the penalty is paid. In youth categories other than juniors, a list of fourteen can be reduced to twelve on competition day. A registration or youth pre-registration of the kinds listed in the rules commits the club to paying even if it subsequently withdraws.",
+        "The national referees’ college designates the head of officiating for each round. Working under the commissioner, this official appoints referees, prepares their assignments and chairs the officiating committee. Three members consider appeals referred by the commissioner. For a national event the preference is for international referees, otherwise level-two officials from different regions. The head normally selects people who are neither playing nor coaching in a simultaneous round at the same pool. The commissioner can grant an exception if numbers are insufficient. At the end of each match the captains and referees sign the match sheet for validation."
+      ]
     }
   ],
   "keyFacts": [
@@ -69,7 +83,7 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Historical URL returned 404 in Chromium. Read the French successor, particularly §§2.3–2.8 and amendment tables on pp. 46–47.",
+    "method": "Historical URL returned 404 in Chromium. Read the French successor, particularly §§2.3–2.8 and amendment tables on pp. 46–47. Re-read pp. 8–11 of the October 2026 successor for the host budget, entry file and appointment of officials.",
     "note": "Successor PDF, 47 pages: https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf"
   },
   "attribution": {
@@ -83,5 +97,9 @@
     "ffessm-vol2"
   ],
   "scale": "major",
-  "pageCount": 47
+  "pageCount": 47,
+  "fullTextUnavailable": true,
+  "fullTextUnavailableReason": "The September 2025 original could not be read in full and its length is unknown. The 47 measured pages belong to the October 2026 successor.",
+  "extentEdition": "October 2026 successor, version 14",
+  "extentUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf"
 }

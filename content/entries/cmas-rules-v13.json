@@ -24,7 +24,7 @@
     {
       "heading": "From an infringement to the restart",
       "paragraphs": [
-        "The severity of the foul determines the personal sanction under rule 17.1. A minor incident can draw a caution. The referee can also send a player out for one, two or five minutes, or dismiss the player for the rest of the match. Table 17.7.1 relates the offence to intent and repetition. For example, standing on the playing area accidentally on a first infringement calls for a caution in the table, while a deliberate first infringement carries a minute.",
+        "An official who stops play identifies the incident and the team responsible, then communicates how the game will restart. A foul can affect both the individual and the whole team’s court position. A first accidental instance of standing on the playing area can draw a caution. If the same act was deliberate the indicative table assigns a minute out on the first occurrence.",
         "The scoring opportunity matters separately. When a foul within the three-metre goal area prevents a likely goal, rule 17.8 stops the clock for a penalty shot. Two eligible attackers face one defender. Under 17.9 a severe foul that denies an almost certain goal can instead produce a penalty goal, even when the offence took place away from the trough."
       ]
     },
@@ -52,8 +52,26 @@
     {
       "heading": "Match time and a delayed decision",
       "paragraphs": [
-        "The ordinary international match consists of two fifteen-minute periods with three minutes between them. Teams exchange ends during that interval. Rule 14.2.3 identifies circumstances where the chief referee can stop timed play. Its first subclause changes the clock treatment near the end of the match, including an exception for a goal. Time shown on a video recording therefore cannot always be treated as match-clock time.",
+        "The international game normally has two fifteen-minute periods separated by a three-minute interval, when the teams change ends. In the final two minutes of the match and of the second overtime period, the clock stops at every break in play except a goal. The same stoppage rule applies throughout sudden death. If play has already stopped when the clock counts down to two minutes, the timekeeper stops it at that point. It starts again on the chief referee's sound signal.",
         "Rule 16.1 lets a referee preserve an opportunity when blowing immediately would disadvantage the team that suffered an infringement. The reference point is the playing situation that team could have expected without the foul. If the advantage disappears, a delayed penalty may be awarded at the original location. For a major infringement, a time penalty may instead follow at the next stoppage after allowing advantage, with the restart determined by that stoppage. These distinctions explain why allowing play to continue can still lead to a subsequent sanction."
+      ]
+    },
+    {
+      "heading": "Rejoining after a time penalty (rule 17.3, pp. 43–44)",
+      "paragraphs": [
+        "The route back into play is part of the penalty procedure. A player returns at the centre line by sliding gently into the water feet first from a seated position. An illegal entry brings a one-minute penalty. If the penalty expires during a stoppage, the player waits for either side to touch the puck before entering. The expiry of the time and the permission to enter can therefore occur at different moments. A total dismissal works differently. The player stays in the designated penalty box through the end of the match, including overtime. A substitute cannot restore the team to full strength."
+      ]
+    },
+    {
+      "heading": "Selecting a sanction (rule 17.7, pp. 48–49)",
+      "paragraphs": [
+        "The table arranges offences by their nature, whether the action could have been accidental, and whether the player or team has infringed before. It pairs each row with the relevant hand signal. For an illegal substitution, the example of a substitution used to prevent a breakaway goal changes the severity of the response. The decision diagram separates a minor infringement, where the advantage puck can suffice, from a moderate offence that calls for a minute out and a team warning. A major offence can warrant two or five minutes. A serious offence can remove a player for the rest of the game. The table is a guide to that judgement, not a substitute for identifying what actually happened in the water."
+      ]
+    },
+    {
+      "heading": "Completing a penalty shot (rule 17.8, p. 51)",
+      "paragraphs": [
+        "The water referees allow five seconds for an attacker to take possession. Failure to do so is a successful defence. After possession, either attacker may play the puck within the shooting area. If either side sends it completely beyond that area, the defence has succeeded. An attacking foul cancels the shot even when a goal enters before the official can stop it. An infringement by the defender instead awards the goal. The water referees indicate the result to the chief. The game and penalty clocks stop on the award and the attempt takes place even if match time has expired."
       ]
     }
   ],
@@ -78,7 +96,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read PDF text on pp. 1–5, 12–14 and the pages containing rules 14.2 and 16.1; checked figure 1A labels. Reviewed rules 13.1 and 15.4. Reviewed rules 17.1 and 17.7–17.9. Reviewed rules 3.3.2–3.3.7.",
+    "method": "Read PDF text on pp. 1–5, 12–14 and the pages containing rules 14.2 and 16.1; checked figure 1A labels. Reviewed rules 13.1 and 15.4. Reviewed rules 17.1 and 17.7–17.9. Reviewed rules 3.3.2–3.3.7. Re-read the sanction table and decision diagram on pp. 48–49, and return and penalty-shot procedures on pp. 43–44 and 51.",
     "note": "Australian federation mirror of the 53-page CMAS v13.0 edition approved 8 February 2025. Retrieved 200 https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf via 1 HTTP request."
   },
   "attribution": {

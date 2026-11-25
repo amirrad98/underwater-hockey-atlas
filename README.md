@@ -74,3 +74,5 @@ Pages eligibility was confirmed in GitHub Settings and GitHub Actions was enable
 ## Review evidence
 
 See the [desktop/mobile screenshots](docs/SCREENSHOTS.md) and [verification record](docs/VERIFICATION.md). Evidence from the foundation is historical until replaced or supplemented by feature-branch checks. The site bundles its reading material and source metadata; report bundle sizes from the final build rather than carrying forward an earlier measurement.
+
+Five major sources have incomplete access. Four are paid coaching or refereeing books with public retail descriptions. The historical French procedures volume is unavailable in full. Its 47-page October 2026 successor is identified separately in Evidence. Document and collection extents are listed in [the extent register](docs/evidence/source-extents.json).

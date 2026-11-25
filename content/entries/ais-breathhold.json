@@ -15,36 +15,27 @@
   "summary": "The Australian Institute of Sport position statement examines deliberate breath-hold training in aquatic sport. It explains why loss of consciousness underwater is a serious hazard, questions the evidence for performance gains, and asks sporting organizations to take responsibility for supervision, screening and education.",
   "sections": [
     {
-      "heading": "Why a swimmer’s experience is insufficient protection",
+      "heading": "What the evidence measures (printed p. 1)",
       "paragraphs": [
-        "The statement describes hypoxic blackout as a loss of consciousness when the brain receives too little oxygen. A swimmer can then drown. It explains that hyperventilation reduces carbon dioxide and can undermine the urge to breathe that would otherwise prompt a return to the surface. The danger is particularly acute underwater, where taking the next breath requires reaching air. The authors explicitly discourage hyperventilation before any underwater effort.",
-        "The paper also draws attention to the circumstances between efforts. A person who has just surfaced may begin another effort under different physiological conditions from the first. Blackout can occur on a later dive even after an earlier dive ended without incident. The statement warns that even an experienced swimmer can lose consciousness with little warning."
+        "The institute considers static and moving activities, on land or in water, from a single breath hold to repeated efforts. Studies have proposed changes in muscle oxygen extraction, lactate handling and oxygen transport in the blood. A short-lived rise in haemoglobin after the spleen contracts does not by itself demonstrate a lasting performance gain. The authors describe uncertainty about maximal oxygen uptake and cite a swimming study in which an improvement in respiratory muscle fatigue did not translate to improved performance."
       ]
     },
     {
-      "heading": "What responsibility looks like at club level",
+      "heading": "Blackout and repeated efforts (p. 2)",
       "paragraphs": [
-        "The recommendations address organizations as well as individuals. They call for clear protocols, education of athletes and support staff, and medical oversight in relevant sporting environments. The statement says swimmers should never carry out breath-hold training alone. It specifically rejects breath-holding games and challenges and tells athletes to respond to the need to breathe.",
-        "For underwater hockey, the distinction between rehearsing a sport skill and extending a breath hold is important. Practising a pass under qualified supervision has a tactical purpose. Adding a contest to see who stays down longest changes the task and introduces the very incentive the authors warn against. The document gives a risk-management position for high-performance settings. A club should not derive maximum-duration targets from time averages in match research."
+        "If the brain receives too little oxygen a swimmer can lose consciousness underwater and drown. Hyperventilation before immersion lowers carbon dioxide, delaying the urge to breathe even as oxygen falls. A previous successful effort offers no protection. The next one may begin with reduced oxygen and altered breathing after resurfacing. Even experienced swimmers can black out with little warning. Never hyperventilate or ignore the urge to breathe."
       ]
     },
     {
-      "heading": "What the researchers mean by breath-hold training (p. 1)",
+      "heading": "Who should train and what to practise (pp. 2–3)",
       "paragraphs": [
-        "The AIS authors use the term for a family of activities. A person may be moving or stationary, on land or in water, and the activity may involve a single effort or repeated efforts. The introduction distinguishes the reason an athlete might attempt this training from evidence that it improves a particular sporting result. The paper reviews proposed effects on muscle oxygen use and the blood's capacity to transport oxygen. A short-lived change in a blood measurement and a lasting improvement in an athlete's performance are different outcomes. The authors describe uncertainty about an improvement in maximal oxygen uptake. They also cite a swimming study in which a change in respiratory muscle fatigue did not translate into different performance outcomes."
+        "The institute advises against breath-hold training for juniors and recreational athletes in most sports. Evidence of benefit in children is lacking and a young swimmer may not recognize or respond to an emergency. The authors also advise against this practice for older athletes, finding no evidence that it reverses age-related loss of lung capacity. In underwater hockey practise the sport skill without testing or increasing breath-hold duration. Breath-hold games, challenges and duration targets have no place in a session. The paper also rejects breath-hold work as mindfulness training for land-based athletes."
       ]
     },
     {
-      "heading": "Why the urge to breathe is an unreliable warning (p. 2)",
+      "heading": "Responsibilities in high-performance programmes (p. 3)",
       "paragraphs": [
-        "The blackout discussion follows two processes. Oxygen supplies the brain during activity, while increasing carbon dioxide contributes to the urge to take a breath. Hyperventilation before submersion can lower carbon dioxide and delay that warning. Consciousness can then be lost in water, creating a drowning emergency. The swimmer may start a subsequent effort with reduced oxygen and altered breathing after the previous effort. The fact that a previous swim ended without difficulty cannot predict what will happen on the next one.",
-        "For a hockey player the immediate practical point is to surface when air is needed. Do not hyperventilate, practise breath-holding alone or set duration targets. The statement explicitly opposes breath-holding games and challenges. A coach can assess whether a pass reaches a teammate, or whether a player spots an open lane, while leaving the decision to surface with the swimmer."
-      ]
-    },
-    {
-      "heading": "Who needs a different approach (pp. 2–3)",
-      "paragraphs": [
-        "The authors distinguish junior and recreational sport from medically supported high-performance programmes. They note the lack of evidence for benefit in juniors and the difficulty a young person may have recognising or responding to an emergency. They also report no evidence that breath-hold training reverses age-related changes in lung capacity. In a sport where submersion is part of play, their advice is to keep testing or increasing breath-hold capacity out of the training objectives. The high-performance section calls for sport-specific protocols, medical screening, education for support staff as well as athletes and appropriate supervision."
+        "A sport using breath-hold training needs written protocols, comprehensive medical screening and education for athletes, coaches and support personnel. Education includes the risk of permanent brain injury or death. Nobody should practise alone. The supervising programme must avoid unnecessary risk and match progression to the athlete's physical and technical development. AIS specifies at least two minutes of recovery between breath holds in this supervised context. That is a minimum rest provision, never clearance for another dive. Wherever possible, conduct sport-specific skill work in shallow water so athletes can stand and breathe freely when needed."
       ]
     }
   ],
@@ -78,6 +69,5 @@
     "article:safety",
     "uwh-submersion-study-2023"
   ],
-  "scale": "major",
   "pageCount": 6
 }

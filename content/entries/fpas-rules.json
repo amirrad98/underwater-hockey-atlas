@@ -75,5 +75,6 @@
     "article:history",
     "article:rules"
   ],
-  "scale": "major"
+  "scale": "major",
+  "pageCount": 8
 }

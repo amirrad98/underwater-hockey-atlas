@@ -47,7 +47,7 @@
       "url": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "Checked on 25 November 2026. CMAS lists the championship broadcast on its own player. Only the event listing was available for this article. The match footage and commentary could not be viewed, so the teams on screen, goals and individual plays could not be confirmed."
+      "reason": "Checked on 25 November 2026. Watching this replay requires a CMAS TV account. The public programme confirms the day and court. The teams on screen, goals and commentary could not be checked."
     },
     {
       "entry": "cmas-tv",
@@ -55,7 +55,7 @@
       "url": "https://tv.cmas.org/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "Checked on 25 November 2026. CMAS listed its hockey tutorial. No schedule of matches or playable match recording was available to confirm the broadcast times or viewing conditions."
+      "reason": "Checked on 25 November 2026. The championship replay listings were public. Watching the fourth-day second-court recording required an account, so its individual matches and commentary could not be confirmed."
     },
     {
       "entry": "core-pucks",
@@ -119,7 +119,9 @@
       "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026, the September 2025 edition was unavailable. The later edition identifies earlier changes on pages 2 and 46–47, but the complete wording of the September text could not be compared."
+      "reason": "On 25 November 2026, the September 2025 edition was unavailable. The later edition identifies earlier changes on pages 2 and 46–47, but the complete wording of the September text could not be compared.",
+      "fullTextUnavailable": true,
+      "extentReason": "The September 2025 original could not be read in full and its length is unknown. The 47 measured pages belong to the October 2026 successor."
     },
     {
       "entry": "flick-research",
@@ -143,7 +145,9 @@
       "url": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026, the school coaching guide is sold as a download. Only the shop description was public. The price, intended audience, length and advertised topics come from the seller. The individual drills and advice inside the book could not be checked."
+      "reason": "On 25 November 2026, only the shop description was public. The 46-page school coaching manual is sold as a download and was not read.",
+      "fullTextUnavailable": true,
+      "extentReason": "The retailer sells the 46-page manual. Only its public product description was read."
     },
     {
       "entry": "instagram-profile",
@@ -215,7 +219,9 @@
       "url": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026, only the bookseller’s description of the 2021 English edition was public. Checking a particular example, the ruling the author proposes or the edition of the rule cited would require the book itself. The dates matter when comparing a decision with a match played under the February 2025 rules."
+      "reason": "On 25 November 2026, only the English retail description was public. The 80-page book is paid and was not read.",
+      "fullTextUnavailable": true,
+      "extentReason": "Only the English retail description was public. The 80-page book is paid and was not read."
     },
     {
       "entry": "treatise-fouls-es",
@@ -223,7 +229,9 @@
       "url": "https://www.amazon.com/dp/B09NR5R2MP",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026, the Spanish edition is sold as a book. Its retail description was public, but the worked examples and the rules cited for individual decisions could not be checked."
+      "reason": "On 25 November 2026, only the Spanish retail description was public. The 92-page book is paid and was not read.",
+      "fullTextUnavailable": true,
+      "extentReason": "Only the Spanish retail description was public. The 92-page book is paid and was not read."
     },
     {
       "entry": "treatise-fouls-fr",
@@ -231,7 +239,9 @@
       "url": "https://www.amazon.com/dp/B096TTTYPH",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026, the French edition is available to purchase. Only the bookseller’s description was public. The explanation of a particular foul and the rule used to decide it could not be confirmed."
+      "reason": "On 25 November 2026, only the French retail description was public. The 88-page book is paid and was not read.",
+      "fullTextUnavailable": true,
+      "extentReason": "Only the French retail description was public. The 88-page book is paid and was not read."
     },
     {
       "entry": "uha-videos",

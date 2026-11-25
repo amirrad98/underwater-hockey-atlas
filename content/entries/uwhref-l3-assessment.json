@@ -14,18 +14,6 @@
   "summary": "A public assessment grid breaks referee performance into observable actions across several roles. Its scoring columns sit alongside descriptions of the standard and guidance about what an assessor should look for, including duties performed out of the water.",
   "sections": [
     {
-      "heading": "An assessment record has more than a numeric mark",
-      "paragraphs": [
-        "The grid places the relevant standard beside a description of how it is assessed. Performance columns run from six down to one and there is space for an action plan. That arrangement allows an assessor to distinguish what is expected from the observation that supports a rating and the work a candidate might do next. One historically dated fitness row distinguishes the format for round-robin duties from the format for playoff and finals duties. Its accompanying note explicitly discusses the 2023 championship and a change to the opening lengths of the test. Treating those figures as a current personal training prescription would lose their date and their purpose. The sheet assesses official duties and is especially informative about the division of work between different members of a referee team."
-      ]
-    },
-    {
-      "heading": "What the deck assistants contribute",
-      "paragraphs": [
-        "The timekeeper section puts communication alongside accuracy. It asks the official to repeat relevant calls, alert the chief if a timeout request from the water was missed, and keep the chief informed about remaining time in the match and penalty box. The last two minutes and timeouts receive specific mention. The scorer section has a different documentary responsibility. It calls for a completed score sheet and necessary signatures, and for keeping track of warnings and identifying repeat offenders to the chief so escalation can be considered. Both assistants are asked to watch for substitution problems and false starts. A good assessment therefore looks for information travelling from the assistants back to the chief as well as instructions travelling from the chief to them."
-      ]
-    },
-    {
       "heading": "How to use a row in the assessment (English sheet, updated May 17, 2026)",
       "paragraphs": [
         "Read the standard, the assessor's observation and the action plan together. The scale runs from one for unsatisfactory through three for satisfactory to six for excellent. The form also uses pass or fail for a fitness requirement. A fitness result belongs in its own row. It cannot replace an observation about a referee's positioning, clarity of communication or control of a difficult passage of play. The form distinguishes round-robin water referee fitness from the requirement for playoffs and finals. It also explains a change in the number of lengths in the beep test, useful when comparing an older score sheet with the version on screen."
@@ -74,6 +62,5 @@
   "related": [
     "article:rules",
     "wuha-l1-standard"
-  ],
-  "scale": "major"
+  ]
 }

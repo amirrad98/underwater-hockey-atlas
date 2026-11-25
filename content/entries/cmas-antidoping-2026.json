@@ -19,22 +19,16 @@
       ]
     },
     {
-      "heading": "Follow a matter through the document",
-      "paragraphs": [
-        "Article two defines violations and includes the athlete’s personal responsibility for what enters their body. Article four covers the prohibited list and includes provisions relating to therapeutic-use exemptions. Testing and investigations sit in article five and analysis of samples in article six. The following sections distinguish initial review, notice and provisional suspension from a hearing and its decision. Later chapters separately cover appeals, confidentiality, education and the responsibilities of athletes and support personnel. A club contact looking for the process after notice should therefore consult the results-management provisions, while an athlete with a medication question needs the applicable list, professional advice and the appropriate exemption process. The published framework identifies the 2026 edition and the organisation of the rules for that year."
-      ]
-    },
-    {
       "heading": "Responsibility, evidence and the annual list (articles 2–4)",
       "paragraphs": [
         "The rules distinguish the presence of a prohibited substance in a sample from other violations, including use, possession and interference with the process. Under article 2.1 the starting question is what the sample contains. Intention does not have to be shown to establish that particular violation. Article three deals with proof and presumptions. The rules governing proof of a violation and those governing its consequences appear in different chapters. A sanction cannot be inferred just from finding the name of a substance on a list.",
-        "Article four incorporates the prohibited list and sets out how therapeutic use exemptions are handled. It directs international-level competitors to CMAS for an application. A different route applies to someone outside that international group through their national organisation. An athlete who already holds a national exemption may need recognition from CMAS. The document provides for a therapeutic use exemption committee to evaluate requests. These provisions distinguish a grant or recognition decision from the medical decision to prescribe a treatment."
+        "The prohibited list is incorporated by article four. For an athlete who needs treatment, a medical prescription and a therapeutic use exemption serve different functions. A therapeutic use exemption committee evaluates applications under the international standard. The athlete’s level of competition determines where to apply."
       ]
     },
     {
       "heading": "Testing, analysis, a hearing and an appeal (articles 5–8 and 13)",
       "paragraphs": [
-        "Article five describes who can test and investigate, including the authority of WADA and arrangements where CMAS delegates testing to a national anti-doping organisation. Article six then addresses laboratory analysis. It permits further analysis in circumstances described in the rules, including before the athlete has been notified that a sample forms the basis of a possible violation. Collection, analysis and notification are therefore different stages. Article seven deals with results management, followed by the hearing provisions in article eight.",
+        "CMAS may delegate testing tasks to a national anti-doping organisation. Where the case involves a sample, results management normally rests with the organisation that initiated and directed collection. Without a sample the usual starting point is the organisation that gave the first notice of the possible violation and diligently pursued it. These allocations determine which organisation manages the case before a hearing or an appeal.",
         "An appeal is a further stage. Article 13 separates international-level matters and cases arising from international events from other cases. For the international category it identifies the parties entitled to bring a case before the Court of Arbitration for Sport. Those parties can include the person concerned, the other party, CMAS and the relevant national anti-doping organisation. The rules also address how decisions and notices are communicated. The person responsible for the original test is not necessarily the authority deciding a later appeal."
       ]
     },
@@ -42,6 +36,33 @@
       "heading": "Duties extending beyond the athlete (articles 18 onward)",
       "paragraphs": [
         "The final chapters assign duties to national federations and other participants in the sport. National federations must support compliance through their own arrangements, including using proper authority for testing. The definitions at the end govern terms used throughout, including classifications that affect where an application or appeal goes. For a federation officer handling a case, establish the competition level, the applicable list and the stage of the procedure before identifying who is responsible for the next decision."
+      ]
+    },
+    {
+      "heading": "When a national medical exemption travels (article 4.4, p. 14)",
+      "paragraphs": [
+        "An international-level athlete with a therapeutic use exemption from a national organisation may need CMAS to recognise it for international competition. CMAS assesses it against the international exemption standard. If CMAS declines recognition, it must promptly give its reasons to both the athlete and the national body. Either can refer the refusal to WADA within twenty-one days of notification. While WADA considers a timely referral, the national exemption continues for national competition and out-of-competition testing, but the athlete cannot rely on it for an international event. Without a referral the national organisation has a further decision to make about continuing domestic validity if the athlete ceases international-level participation."
+      ]
+    },
+    {
+      "heading": "Whereabouts and further laboratory analysis (articles 5.5 and 6.5–6.6, pp. 19–23)",
+      "paragraphs": [
+        "Joining the registered testing pool creates an ongoing whereabouts obligation. It ends when the athlete gives CMAS written notice of retirement or CMAS tells the athlete they no longer meet the pool criteria. Organisations authorised to test the athlete can use the shared information to plan testing and for the investigation and proceedings described in the rule. That access carries a duty of confidentiality.",
+        "The timing of a charge affects who can authorise further work on a sample. Before CMAS tells an athlete that the sample forms the basis of a presence charge, a laboratory can repeat or extend its analysis. After notice, further analysis by CMAS requires the athlete’s agreement or approval from a hearing body. A sample initially reported negative can also be stored. The body that directed collection or WADA can order another analysis. Another body with testing authority needs permission from one of those two."
+      ]
+    },
+    {
+      "heading": "Procedural rights and disclosure (articles 7.4 and 14.3–14.5, pp. 26, 50)",
+      "paragraphs": [
+        "A person facing provisional suspension must have access to a provisional hearing before or promptly after imposition, or a timely expedited hearing on the underlying case. The appeal process also allows expedited review of a decision to impose or withhold the provisional measure. The rules distinguish the public outcome of an individual case from the reporting needed to administer the testing programme. For minors, protected persons and recreational athletes there is an exception to mandatory public disclosure. Any optional disclosure has to be proportionate to the circumstances.",
+        "CMAS sends WADA an annual public statistical report. It also uses ADAMS to share individual testing information with the organisations responsible for anti-doping. The categories include athlete biological passport data, testing-pool whereabouts, therapeutic exemption decisions and results management decisions. Entering doping control forms for both competition and out-of-competition tests helps organisations coordinate their testing plans."
+      ]
+    },
+    {
+      "heading": "Sanctions against federations (article 12, pp. 42–43)",
+      "paragraphs": [
+        "CMAS can act against a sporting body that fails to enforce the anti-doping rules within its jurisdiction. Four or more affiliated-person violations in twelve months, excluding article 2.4 whereabouts violations, allow a ban on participation in CMAS activities for up to two years for some or all members, a fine of up to €20,000, or both. A further group of four qualifying violations can bring a suspension of the organisation for up to four years.",
+        "If more than one person affiliated with the body commits a violation during an international event, the maximum organisational fine under article 12.2.3 is €10,000. Failure to make diligent efforts to supply requested whereabouts information can cost the body up to €1,000 per athlete in addition to reimbursing testing costs. CMAS can also withhold financial or other support."
       ]
     }
   ],
@@ -62,7 +83,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the 66-page 2026 PDF, focusing on contents, articles 2, 4 and 11 and the results-management structure.",
+    "method": "Read the 66-page 2026 PDF, focusing on contents, articles 2, 4 and 11 and the results-management structure. Re-read articles 4.4, 5.5, 6.5–6.6, 7.4 and 14.3–14.5 in the 2026 PDF.",
     "note": "Retrieved 200 https://www.cmas.org/images/cmas_articles/84/CMAS-Anti-doping-Rules-2026.pdf via 1 HTTP request."
   },
   "attribution": {

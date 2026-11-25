@@ -41,8 +41,8 @@
       "fact": "The same evening window is printed for Monday and Wednesday."
     },
     {
-      "locator": "Holy Squid",
-      "fact": "The Bilzen listing contains consecutive time slots rather than a single start time."
+      "locator": "Bilzen, pool and practice times",
+      "fact": "The Wednesday Bilzen sessions at De Kimpel begin at 20:00 and 21:00."
     }
   ],
   "access": {

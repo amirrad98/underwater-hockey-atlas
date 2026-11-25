@@ -22,7 +22,7 @@
     {
       "heading": "From observation to a teaching situation",
       "paragraphs": [
-        "The reasoning model on pages 15–16 puts the demands of the task alongside the resources the player already has. A tactical instruction can be understood perfectly and still be impossible for the learner to carry out. Part two follows that idea from the balance between opponents and the directions and distances of play down to individual actions such as carrying, protecting, passing, receiving and feinting. Part three gives the coach a way to turn that analysis into a session. Decide what change you want to see, identify something observable, specify how to tell when it succeeds, and consider an adjustment if the activity produces a different result. Evaluating the session includes looking at the coach’s own conduct. The sequence makes individual technique part of the collective problem it is intended to solve."
+        "The reasoning model on pages 15–16 puts the demands of the task alongside the resources the player already has. A tactical instruction can be understood perfectly and still be impossible for the learner to carry out. Part three gives the coach a way to turn that analysis into a session. Decide what change you want to see, identify something observable, specify how to tell when it succeeds, and consider an adjustment if the activity produces a different result. Evaluating the session includes looking at the coach’s own conduct. The sequence makes individual technique part of the collective problem it is intended to solve."
       ]
     },
     {
@@ -43,6 +43,25 @@
       "paragraphs": [
         "The player’s own assessment is a separate source of information. The coach can compare the player’s impression of a passage of play with the behaviour observed during it. A disagreement can prompt a question about which opponent the player saw or what they expected a teammate to do. The annexes give the coach a session evaluation sheet and examples of player self-assessment sheets. The distinction changes what gets revised for the next practice. A poorly chosen exercise or an unclear instruction can hide a skill that a player already has. Repeating the same task would give little information about that player’s next learning need."
       ]
+    },
+    {
+      "heading": "Reading a sequence from restart to whistle (p. 14)",
+      "paragraphs": [
+        "The author divides a match at several different scales. A sequence begins when officials put the puck into play and ends at the next stoppage. Inside that sequence, a block or individual contest can arrest the puck while the match continues. A coach who treats every pause as a new possession will miss what the other five players are doing. During open movement, the direction and speed of players and puck give teammates clues about where to go. During a struggle for a stationary puck, shoulders, distances and the shape of the opposition become more informative. Players away from the contest can reposition before the puck is released. This vocabulary lets a coach describe a specific moment on video without attributing an entire failed attack to the player who lost the last tackle."
+      ]
+    },
+    {
+      "heading": "Choosing the start of an exercise (pp. 55, 74)",
+      "paragraphs": [
+        "Before releasing the puck the coach decides what balance between attackers and defenders the players should encounter. A simultaneous start can give the two groups equal access. Delaying one group, choosing an audible or visual cue, swimming toward one end or passing the puck to a particular player changes that balance. The guide advises leaving a few seconds for players to picture their task. The exercise then begins close to the problem being taught. A group working on supporting a break needs different starting conditions from a group learning to recover against an overload.",
+        "After a stoppage, asking everyone what happened can produce six reasonable answers and six different pictures of what to try next. The coach identifies one shared action to concentrate on when play resumes. The next attempt shows whether the players understood the task and whether they have the skill to execute it. A player who reads the opening correctly but cannot yet make the pass needs a different intervention from one who never saw the receiver. Sometimes the coach simply observes. Intervening at every attempt would conceal what the players can already solve together."
+      ]
+    },
+    {
+      "heading": "Running a team through a season (p. 63)",
+      "paragraphs": [
+        "Attendance, holidays, selection, the appointment of a captain and the team's response to disputed decisions need discussion away from the pressure of a match. The author cautions against announcing an absolute attendance rule that the coach cannot apply consistently when player numbers change. The team can share work by function. One player or parent can handle entry fees, licences and permissions, another travel and accommodation. Someone needs to take charge of equipment and match sheets and someone needs to keep families informed. Sharing those jobs is especially important for a coach who also plays. The example the coach sets includes how they address the referee after a decision they think was wrong."
+      ]
     }
   ],
   "keyFacts": [
@@ -62,7 +81,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read extracted French PDF text, including the preamble, contents and reasoning model. Read the July 2021 PDF, Parts 1–4 and the evaluation sheets in the annexes.",
+    "method": "Read extracted French PDF text, including the preamble, contents and reasoning model. Read the July 2021 PDF, Parts 1–4 and the evaluation sheets in the annexes. Re-read Part 1 p. 14 and Part 3 pp. 55, 63 and 74 for match analysis, starting conditions and team administration.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf via 1 HTTP request."
   },
   "attribution": {

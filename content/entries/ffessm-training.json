@@ -41,8 +41,8 @@
       "fact": "Both validation documents in this item are explicitly labelled MEF1."
     },
     {
-      "locator": "Items 4–5",
-      "fact": "The second-grade booklets and the grade-specific payment links appear in different parts of the procedure."
+      "locator": "MEF2 training",
+      "fact": "Second-grade trainees have two MEF2 training booklets."
     }
   ],
   "access": {

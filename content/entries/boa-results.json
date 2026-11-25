@@ -11,41 +11,47 @@
     "nationals",
     "league results"
   ],
-  "summary": "The BOA index organizes archived competition results by event and edition. Its junior regional entries can be as specific as a month, while other headings use years. A separate link at the top is for readers looking for live results.",
+  "summary": "Yorkshire A won the 2026 British national championship in Sheffield and London Ladies won the women’s first division in Leeds. The British Octopush Association publishes separate standings for championship finalists, qualification events, junior competitions and the national league.",
   "sections": [
     {
-      "heading": "Choose the competition before the year",
+      "heading": "National championship finals, Sheffield, 6–7 June 2026",
       "paragraphs": [
-        "The National Championship Finals and National Championship Qualifiers each have their own series. Both show links for 2018 and 2019 and then for every year from 2022 through 2026. A search by year alone can therefore land on the wrong stage of the competition. The Nautilus National League has a separate run that includes 2021. A separate Nautilus Qualification heading contains a 2025 link. The labels matter more than their position relative to one another in the list.",
-        "Women’s Nationals and Junior Nationals have distinct histories in this index too. The women’s list includes 2020; the junior national list goes from 2019 to 2022. Missing links are gaps in what this page indexes. They do not, on their own, explain what happened to a competition that season."
+        "Yorkshire A placed first in the championship, with Southsea A second and TSW A third. West London A finished fourth, ahead of Manchester A and West Wickham A. Clubs could have several squads in the competition. TSW B placed seventh in the championship, followed by Dunstable A. The eight highest-ranked qualifiers had been split into two groups before the knockout rounds.",
+        "Pembroke A won the Plate ahead of Yorkshire B and Southsea B. Glasgow came fourth, Bristol A fifth and Bournemouth and Southampton sixth. West London B and West Wickham B completed the Plate standings. Yorkshire C took first in the Bowl, ahead of Sussex, Isle of Wight, St Albans and Guildford. The Yorkshire A, B and C placings were therefore earned in three different divisions."
       ]
     },
     {
-      "heading": "Look beyond the national finals",
+      "heading": "Women’s Nationals, Leeds, 28 March 2026",
       "paragraphs": [
-        "Junior Regionals offers the clearest example of why the edition label must travel with a citation. It lists both March and September in 2022 and both May and November in 2026. Recording only the year would leave the result ambiguous. Student Nationals listings run from 2022 through 2026. The Veterans’ Championship has links for 2018, 2019, 2022 and 2026.",
-        "The final group also points to the 2021 restart tournament and a 2024 winter fours event. These sit outside the main championship series. The BOA page records an update on 15 November 2026. What can be verified from the index is the organization and availability of these references; individual scores belong to the event records they identify."
+        "London Ladies won all seven of their Group A games. They scored 26 goals without conceding and took 21 points. Yorkshire Ladies won six of their seven, scored sixteen and conceded two. Wickham Ladies and Southsea Ladies followed them in the group. The final Division 1 order began with London Ladies, Yorkshire Ladies and Wickham Ladies.",
+        "Dalriada took the Division 2 title, with Pembroke second and Plym Ladies third. Spectrum Angels topped Division 3 ahead of Dunstable Ladies and Islington. In the opening session Islington had faced Plym Ladies and lost 11–0, before the teams went into their separate playoff competitions."
+      ]
+    },
+    {
+      "heading": "Other British competitions",
+      "paragraphs": [
+        "The BOA published separate May and November editions of the 2026 Junior Regionals. Its earlier editions include junior regional tournaments in March and September 2022. Student Nationals have a run of results from 2022 through 2026. The association also lists a 2021 restart tournament and the 2024 winter fours. National championship qualifiers have their own results in addition to the Sheffield finals."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "National Championship headings",
-      "fact": "Qualifying rounds and finals have separate results pages."
+      "locator": "2026 Championship Finals, Comp rows 46–54",
+      "fact": "Yorkshire A won the Championship and Pembroke A won the Plate."
     },
     {
-      "locator": "Junior Regionals",
-      "fact": "Two different regional editions are listed for 2026."
+      "locator": "2026 Championship Finals, Bowl standings",
+      "fact": "Yorkshire C placed first in the Bowl."
     },
     {
-      "locator": "Others",
-      "fact": "The archive includes a winter fours entry for 2024."
+      "locator": "2026 Women’s Nationals, Comp rows 26–45",
+      "fact": "London Ladies, Dalriada and Spectrum Angels topped the three divisions in Leeds."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the linked 2026 Finals and Women’s Nationals worksheets including group scores and final placings. Finals: https://docs.google.com/spreadsheets/d/1oKcwY-rnA-O9zledoHw7hCg442Y-LgClzvun49EQeVw/edit ; women: https://docs.google.com/spreadsheets/d/1k8l3Wl-x2Dn3P3TC_9mlYN0lI4ehvAGmWKyXOmqAYUE/edit",
     "note": "Retrieved 200 https://www.gbuwh.co.uk/page/competition-results via 1 HTTP request."
   },
   "attribution": {

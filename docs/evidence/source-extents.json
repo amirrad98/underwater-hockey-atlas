@@ -1,0 +1,313 @@
+{
+  "ais-breathhold": {
+    "pageCount": 6,
+    "source": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Breath-Hold-Training-Position-Statement.pdf",
+    "basis": "Read the Australian-hosted PDF, printed pp. 1–3 including the blackout discussion and recommendations."
+  },
+  "atlantis-level2": {
+    "pageCount": 6,
+    "source": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2",
+    "basis": "Six web pages: course introduction and the five linked lesson blocks.",
+    "multiChapter": true
+  },
+  "auf-breath-hold-statement": {
+    "pageCount": 6,
+    "source": "https://auf.com.au/wp-content/uploads/2024/12/AIS-Breath-Hold-Training-Position-Statement-October-2020.pdf",
+    "basis": "Read the AUF-hosted AIS PDF, particularly the risk discussion and the recreational, junior and high-performance sections."
+  },
+  "aufq-concussion-2024": {
+    "pageCount": 6,
+    "source": "https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf",
+    "basis": "Read the six-page PDF returned at the catalogued Queensland URL; verified its title, date and issuing body in the document."
+  },
+  "brazil-acre-study": {
+    "pageCount": 10,
+    "source": "https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419",
+    "basis": "Read the journal record and full ten-page original PDF, pp. 874–883."
+  },
+  "cmas-antidoping-2026": {
+    "pageCount": 66,
+    "source": "https://www.cmas.org/images/cmas_articles/84/CMAS-Anti-doping-Rules-2026.pdf",
+    "basis": "Read the 66-page 2026 PDF, focusing on contents, articles 2, 4 and 11 and the results-management structure. Re-read articles 4.4, 5.5, 6.5–6.6, 7.4 and 14.3–14.5 in the 2026 PDF."
+  },
+  "cmas-citizenship-2025": {
+    "pageCount": 11,
+    "source": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+    "basis": "Read all 11 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026."
+  },
+  "cmas-clean-education": {
+    "pageCount": 6,
+    "source": "https://www.cmas.org/media/pdf/Clean%20Sport%20Education%20requirements%20for%20National%20Federations.pdf",
+    "basis": "Read the CMAS letter PDF, introduction and sections 1–6."
+  },
+  "cmas-concussion": {
+    "pageCount": 1,
+    "source": "https://www.cmas.org/document/cmas-uwh-concussion-policy/download.html",
+    "basis": "Read all of the one-page CMAS policy PDF linked under Concussion Policy by uwhreferees.org."
+  },
+  "cmas-corner": {
+    "pageCount": 5,
+    "source": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+    "basis": "Read all 5 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026."
+  },
+  "cmas-development-2022": {
+    "pageCount": 1,
+    "source": "https://www.cmas.org/media/pdf/CMAS%20UWH%20Development%20Committee%202022%20-%202024.pdf",
+    "basis": "Read the one-page CMAS development committee PDF and compared named columns and numbered rows."
+  },
+  "cmas-eligibility": {
+    "pageCount": 11,
+    "source": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
+    "basis": "Read all 11 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026."
+  },
+  "cmas-equipment-download": {
+    "pageCount": 1,
+    "source": "https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html",
+    "basis": "Rendered and visually read the single-page June 2024 CMAS PDF from the Czech national hockey document library."
+  },
+  "cmas-equipment-record": {
+    "pageCount": 1,
+    "source": "https://www.cmas.org/document/cmas-uwh-equipment-guide.html",
+    "basis": "Read CMAS document metadata and inspected the rendered single-page PDF retrieved via the Czech hockey association."
+  },
+  "cmas-internal-2024": {
+    "pageCount": 14,
+    "source": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+    "basis": "Read all 14 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026."
+  },
+  "cmas-ref-code-2025": {
+    "pageCount": 4,
+    "source": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+    "basis": "Read all 4 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026."
+  },
+  "cmas-ref-course": {
+    "pageCount": 12,
+    "source": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+    "basis": "Read all 12 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026."
+  },
+  "cmas-ref-overview": {
+    "pageCount": 6,
+    "source": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+    "basis": "Read all 6 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026."
+  },
+  "cmas-ref-standards": {
+    "pageCount": 5,
+    "source": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
+    "basis": "Read all 5 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026."
+  },
+  "cmas-rules-v13": {
+    "pageCount": 53,
+    "source": "https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf",
+    "basis": "Read PDF text on pp. 1–5, 12–14 and the pages containing rules 14.2 and 16.1; checked figure 1A labels. Reviewed rules 13.1 and 15.4. Reviewed rules 17.1 and 17.7–17.9. Reviewed rules 3.3.2–3.3.7. Re-read the sanction table and decision diagram on pp. 48–49, and return and penalty-shot procedures on pp. 43–44 and 51."
+  },
+  "cmas-tiebreak-2023": {
+    "pageCount": 8,
+    "source": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+    "basis": "Read all 8 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026."
+  },
+  "cmas-tournament-v1": {
+    "pageCount": 24,
+    "source": "https://www.cmas.org/document/cmas-underwater-hockey-tournament-regulations-feb-2025-02/download.html",
+    "basis": "Read version 1 PDF from the UWHNZ referee resources page, pp. 1–4, 20–21. Reviewed February 2025 mirror, PDF p. 10, clause 2.4.4 in https://www.sporty.co.nz/asset/downloadasset?id=f2d50e2d-4edf-4473-9f12-3bcd0eb160e2."
+  },
+  "czech-safety-2026": {
+    "pageCount": 1,
+    "source": "https://www.uwh.cz/wp-content/uploads/2026/01/Pravidla-bezpecneho-chovani-UWH-2026.pdf",
+    "basis": "Rendered and visually read the complete Czech single-page PDF, dated in its printed header 15 January 2026."
+  },
+  "fedas-spanish-historical": {
+    "pageCount": 48,
+    "source": "https://fedas.es/wp-content/uploads/2015/05/Hockeysub-Reglas-Internacionales-II.pdf",
+    "basis": "Read printed pages 1–3, 9 and the signal sections of the 48-page Spanish historical PDF. Checked the Madrid edition equipment illustration, pages 7–8, and possession definitions on page 22."
+  },
+  "ffessm-advantage": {
+    "pageCount": 1,
+    "source": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/07/d63774fae1620598cb93a4e8b87bcd2a309cee94.pdf",
+    "basis": "Read the single-page PDF in French, including both numbered exception examples."
+  },
+  "ffessm-guide": {
+    "pageCount": 111,
+    "source": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf",
+    "basis": "Read extracted French PDF text, including the preamble, contents and reasoning model. Read the July 2021 PDF, Parts 1–4 and the evaluation sheets in the annexes. Re-read Part 1 p. 14 and Part 3 pp. 55, 63 and 74 for match analysis, starting conditions and team administration."
+  },
+  "ffessm-ie": {
+    "pageCount": 13,
+    "source": "https://hockeysub.ffessm.fr/initiateur-entraineur",
+    "basis": "Read the article body in the publisher’s HTML. Read the linked 13-page March 2025 volume 0 qualification manual, especially §§UV1–3 and UC1–4: https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/19fde856e3aadfb7ea1f9662a9db424b7e2d2445.pdf."
+  },
+  "ffessm-rifahs": {
+    "pageCount": 6,
+    "source": "https://hockeysub.ffessm.fr/rifahs",
+    "basis": "Read the article body in the publisher’s HTML. Read the linked training manual, pp. 1–6, including equivalences, the quality charter and all seven assessment rows: https://hockeysub.ffessm.fr/uploads/media/docs/0001/01/1ad89e69a2fa172bf1036da095f468ed820a0be7.pdf.",
+    "multiChapter": true
+  },
+  "ffessm-rules": {
+    "pageCount": 79,
+    "source": "https://hockeysub.ffessm.fr/regle-du-jeu",
+    "basis": "Read the article body in the publisher’s HTML. Reviewed linked Règle du jeu, pp. 5–6 in https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/5edbdf846b9693b7381e88a9ac8d101c9b7af387.pdf. Re-read the federation index and the linked October 2026 v13 French rulebook, §§1–4 and 13–17, including domestic corner provisions."
+  },
+  "ffessm-vol0": {
+    "pageCount": 47,
+    "source": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf",
+    "basis": "The September 2025 original could not be read in full and its length is unknown. The 47 measured pages belong to the October 2026 successor.",
+    "originalSource": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+    "edition": "October 2026 successor, version 14"
+  },
+  "ffessm-vol1": {
+    "pageCount": 27,
+    "source": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/e74b8c7b6d5c0a2bb308584969a5227b6f6dd344.pdf",
+    "basis": "Read the French PDF, including front matter, revision table and section 1 on the playing area. Read sections 1–4, figures 1A–2A, team provisions and puck specifications in the 27-page federation PDF."
+  },
+  "ffessm-vol2": {
+    "pageCount": 55,
+    "source": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
+    "basis": "Read the complete matching edition from the alternate federation address. Checked sections 13–17 and the edition history. Rechecked signals and decisions against numbered clauses in the 55-page edition. Compared the French and international timing clauses on page 33 and the separate endings of a penalty shot and out-of-bounds play on pages 46–48."
+  },
+  "fipsas-circular-2025-26": {
+    "pageCount": 5,
+    "source": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+    "basis": "Section E, from its chapter contents on p. 85 through the end of article 8 on p. 89.",
+    "containerPageCount": 120,
+    "itemPages": [
+      [
+        85,
+        89
+      ]
+    ]
+  },
+  "fipsas-hockey": {
+    "pageCount": 24,
+    "source": "https://fipsas.it/agonismo-subacqueo/hockey-subacqueo/",
+    "basis": "Read the federation discipline page and the title page and contents of its linked Italian national regulation. Reviewed national hockey regulation, PDF p. 4, sections 2 and 2.1 in https://fipsas.it/wp-content/uploads/2026/02/Regolamento_Nazionale_Hockey_Subacqueo.pdf. Read linked 24-page Regolamento Nazionale, resolution 77 of 17 January 2020, sections 2–5 and the rules of play."
+  },
+  "fpas-rules": {
+    "pageCount": 8,
+    "source": "https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/",
+    "basis": "Read the article body in the publisher’s HTML. Reviewed 2026 Open regulations, PDF p. 6, articles 7–8 in https://fpas.pt/wp-content/uploads/2026/11/Regulamento_Open_Nacional_Hoquei_Subaquatico_2026.pdf. Read the federation index and linked Open Nacional regulation, articles 1–12, including registration, staffing, cancellation and medals.",
+    "multiChapter": true
+  },
+  "france-directory-2023": {
+    "pageCount": 18,
+    "source": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/9a458d31c19a64c2fff8d6735eeaa529ce5de92c.pdf",
+    "basis": "Read the French national PDF directory, including the column headings and detailed Auvergne Rhône-Alpes entries."
+  },
+  "hydro-school-guide": {
+    "pageCount": 46,
+    "source": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
+    "basis": "The retailer sells the 46-page manual. Only its public product description was read."
+  },
+  "italian-manual": {
+    "pageCount": 84,
+    "source": "https://www.circoloinzani.it/wp/wp-content/uploads/2020/02/LEONE-TAROZZI-UWH-FOR-DUMMIES.pdf",
+    "basis": "Read the 2015 Italian PDF, including the historical account, almanac, contents and positional material. Reviewed sections 7.3–7.6, PDF pp. 65–66. Read the manual’s chapter structure and the handling, training and substitution chapters (§§5–8) in the linked Italian PDF. Compared the early tournament narrative and winners on pp. 10–14, the fin history on p. 45 and centre play on p. 74."
+  },
+  "nob-regulations": {
+    "pageCount": 20,
+    "source": "https://onderwaterhockey.nl/competitie/reglement/",
+    "basis": "Read the article body in the publisher’s HTML. Reviewed 2017–18 wedstrijdreglement, article 24, PDF p. 15 in https://onderwaterhockey.nl/wp-content/uploads/2018/03/competitie-2017-2018-wedstrijdreglement-v6.0.pdf. Read the 2017–18 Dutch competition regulations, arts. 9–18 and 23–33, with the English and Dutch edition listings."
+  },
+  "nz-concussion-2019": {
+    "pageCount": 8,
+    "source": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/uwhnz_concussion_protocols.pdf",
+    "basis": "Read UWHNZ’s PDF, including title information and sections A, B and C on pages 2–4."
+  },
+  "sauwhf-concussion-2024": {
+    "pageCount": 11,
+    "source": "https://sauwhf.co.za/wp-content/uploads/2025/01/Concussion-protocol-final.pdf",
+    "basis": "Read the South African 11-page protocol, including its document control, tournament conditions, first aid and reporting sections."
+  },
+  "science-hemoptysis": {
+    "pageCount": 2,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26029522/",
+    "basis": "Read PubMed PMID 26029522 and the Introduction, Case report and Discussion in the linked PMC full text via NCBI EFetch."
+  },
+  "science-submersion": {
+    "pageCount": 6,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37583744/",
+    "basis": "Read indexed PubMed citation and abstract and cross-checked the published full-text methods."
+  },
+  "treatise-fouls-en": {
+    "pageCount": 80,
+    "source": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
+    "basis": "Only the English retail description was public. The 80-page book is paid and was not read."
+  },
+  "treatise-fouls-es": {
+    "pageCount": 92,
+    "source": "https://www.amazon.com/dp/B09NR5R2MP",
+    "basis": "Only the Spanish retail description was public. The 92-page book is paid and was not read."
+  },
+  "treatise-fouls-fr": {
+    "pageCount": 88,
+    "source": "https://www.amazon.com/dp/B096TTTYPH",
+    "basis": "Only the French retail description was public. The 88-page book is paid and was not read."
+  },
+  "tuha-beginners": {
+    "pageCount": 16,
+    "source": "https://www.underwaterhockey.com.au/uploads/1/0/4/3/10438895/beginners_guide_to_underwater_hockey.pdf",
+    "basis": "Read the association’s 2019 beginner PDF, including the equipment and illustrated technique explanations."
+  },
+  "unbc-history": {
+    "pageCount": 2,
+    "source": "https://www.unbc.ca/sites/default/files/sections/governance/2024-10-04-board-public-session-meeting-package-minus-minutes-corrected.pdf",
+    "basis": "Award motion and terms, printed pp. 185–186 in the corrected board packet.",
+    "containerPageCount": 313,
+    "itemPages": [
+      [
+        180,
+        181
+      ]
+    ]
+  },
+  "usoa-training": {
+    "pageCount": 16,
+    "source": "https://www.underwater-society.org/uwhreftraining",
+    "basis": "Read the article body in the publisher’s HTML. Reviewed 2022 referee training programme, Definitions p. 7 and Basic Referee Quality Standards in https://cdn4.sportngin.com/attachments/document/474e-2712378/USOA_Referee_Training_Program_for_Underwater_Hockey.pdf. Read the training page and the linked 16-page May 2022 USOA training plan, certification levels and course descriptions: https://cdn4.sportngin.com/attachments/document/474e-2712378/USOA_Referee_Training_Program_for_Underwater_Hockey.pdf."
+  },
+  "uwh-injury-study-2024": {
+    "pageCount": 8,
+    "source": "https://link.springer.com/article/10.1007/s42978-024-00280-1",
+    "basis": "Read the article body in the publisher’s HTML."
+  },
+  "uwh-spums-2022": {
+    "pageCount": 21,
+    "source": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Underwater_hockey_talk_SPUMS_ASM_2022.pdf",
+    "basis": "Read the Australian-hosted slide PDF, including the physiological comparisons, investigation proposal and injury slides."
+  },
+  "uwh-submersion-study-2023": {
+    "pageCount": 6,
+    "source": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Measured-Submersion-Times-in-Underwater.pdf",
+    "basis": "Read the six-page PDF, with detailed review of the abstract, measurement methods, results and limitations on pp. 1–4."
+  },
+  "wa-junior-coaches": {
+    "pageCount": 12,
+    "source": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+    "basis": "Read the complete searchable text of the original 12-page UWHWA version 2.3 (14 January 2024), from Purpose to the final Coaching Skillset section. The direct host failed DNS; web retrieval exposed all 357 numbered lines. Compared the later version 3.1 and the association’s separate chaperone guidance."
+  },
+  "wada-list": {
+    "pageCount": 26,
+    "source": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf?embed=true",
+    "originalSource": "https://www.wada-ama.org/en/prohibited-list",
+    "edition": "2026 Prohibited List",
+    "basis": "Printed index ends on p. 25; physical p. 26 is the back cover."
+  },
+  "wuha-l1-quickref": {
+    "pageCount": 10,
+    "source": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_referee_-_quick_reference_guide_v5.pdf",
+    "basis": "Read the PDF cover, Part A, restart and hand-signal sections and Part D heading."
+  },
+  "wuha-l1-standard": {
+    "pageCount": 8,
+    "source": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_standard_uwh-referee-level-1.pdf",
+    "basis": "Read the Level 1 standard PDF, Part A, role overview, sections 5 and 9. Inspected all eight pages, including Part A and Part B sections 1–13."
+  },
+  "wuha-manual": {
+    "pageCount": 51,
+    "source": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/word_wuha_manual_6.pdf",
+    "basis": "Read the cover, contents and sections 2 and 6 of the 51-page school coaching PDF. Reviewed pp. 37–38, sections 9.1.2–9.3.4. Re-read the manual Introduction and chapters 2–13, including the session objectives, flick progression, team tactics, nutrition and checklist. Re-read chapters 2, 9, 10 and the player contribution in chapter 14."
+  },
+  "wuha-signals-course": {
+    "pageCount": 50,
+    "source": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+    "basis": "Read the PDF training slides, particularly Section 5 opening restart examples and Part One on hand signals. Inspected the examples and subsequent answers in slides 9–22 and 33–50."
+  }
+}

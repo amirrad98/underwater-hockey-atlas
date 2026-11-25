@@ -521,7 +521,7 @@ test('in-page links use the destination name on every reading surface', async ({
     }
     await page.locator('main details').evaluateAll(nodes => nodes.forEach(d => d.setAttribute('open', '')));
     const reading = await page.locator('main').innerText();
-    const internal = reading.match(/\bcatalog(?:ue)?(?:s|d|ued)?\b|research record|\bindexed\b|geocod\w*|unpinned|crowd.map|version conflict|\bthe record\b|\bthis entry\b|parts of the research|led researchers|(?:supplier|source) reviewers?|should be attributed|reproducible citation|is evidence of|as evidence of|direct evidence of|a (?:history )?researcher can cite|when citing (?:this page|the document)/i);
+    const internal = reading.match(/\bcatalog(?:ue)?(?:s|d|ued)?\b|research record|\bindexed\b|geocod\w*|unpinned|crowd.map|version conflict|\bthe record\b|\bthis entry\b|recent crawl|chatbot-like|NOVA crowd record|focused pass|supplier research gaps|parts of the research|led researchers|(?:supplier|source) reviewers?|should be attributed|reproducible citation|is evidence of|as evidence of|direct evidence of|a (?:history )?researcher can cite|when citing (?:this page|the document)/i);
     if (internal) errors.add(href + ' contains ' + reading.slice(Math.max(0, internal.index! - 30), internal.index! + 60));
     for (const link of await page.locator('a[href^="#/"]').evaluateAll(nodes => nodes.map(a => ({
       href: a.getAttribute('href')!, label: (a.querySelector('h3,strong')?.textContent || a.getAttribute('aria-label') || a.textContent || '').trim(),

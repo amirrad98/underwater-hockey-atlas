@@ -13,38 +13,37 @@
   "summary": "Canada’s bilingual underwater games landing page gives hockey, rugby and football separate places to start. Its banner directs players to the Canadian Underwater Games Association’s official site, where each sport has its own introduction and club directory.",
   "sections": [
     {
-      "heading": "Finding the Canadian association",
+      "heading": "A volunteer national association",
       "paragraphs": [
-        "The bilingual banner on cuga.ca describes the page as experimental and points visitors to cuga.org. On the official home page, a player can choose English or French, join the association or look up a particular sport. Underwater hockey, underwater rugby and underwater football each have their own navigation group. The association also provides separate routes to its documents, donations and membership information. The English and French membership links sit together on the home page.",
-        "The About page linked by the experimental site dates the Canadian association to 1984. It describes a non-profit amateur athletic association run by volunteers across Canada and identifies CMAS as its international federation. That page describes the national organisation. For a pool address or practice time, take the hockey-specific club route on the official site."
+        "The Canadian Underwater Games Association dates its foundation to 1984. Volunteers run the non-profit amateur athletic association across Canada. It identifies CMAS as its international federation. The three underwater team games it represents are hockey, rugby and football. Canadian players can join the association, and its membership information is available in English and French. The experimental cuga.ca site directs members to cuga.org for the official association website."
       ]
     },
     {
-      "heading": "Three games and two tasks for each",
+      "heading": "Hockey clubs across Canada",
       "paragraphs": [
-        "On the experimental landing page, each sport has two choices. The first, labelled Comment jouer in French and How to play in English, introduces the game. The second pairs Où/Quand with Where/When for players looking for a location. All three sports use the same labels, so choose the hockey group before selecting a link.",
-        "The experimental links still use unfinished section targets. The association’s official navigation labels the corresponding hockey choices What is the sport and Where to play. Someone who already knows the rules can go directly to the second option. Membership sits in a separate section for people ready to join."
+        "Saskatoon Seals gave the YMCA as its venue. It listed Monday and Friday evenings from 8 to 9, with the Friday session moving to 7:30–8:30 in summer. Sherbrooke named Centre sportif Yvon-Lamarche for Tuesday night hockey, from 8 to 9:30. Rimouski listed Pool Pierre-Harvey, with Friday hockey from eight until nine in the evening. The association also identifies Gatineau–Ottawa and Montréal CAMO as distinct groups.",
+        "Ontario includes university clubs as well as city organisations. Guelph gave the Gold pool in the University of Guelph Athletic Centre and a Monday session from 10 to 11 at night. Its Thursday session ran from 8:30 to 9:30. The Vancouver listing gave UBC Aquatic Centre and Tuesday and Thursday sessions from 8:45 to 9:45. These are the times published when the clubs were checked in November 2026. Players arranging a visit can confirm the pool and session with the club itself."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Opening notice",
-      "fact": "The page explicitly identifies cuga.org as the official site."
+      "locator": "CUGA, About",
+      "fact": "The association was founded in 1984 and is run by volunteers."
     },
     {
-      "locator": "Sport panels",
-      "fact": "Hockey, rugby and football each appear as a distinct underwater game."
+      "locator": "Canadian underwater sports",
+      "fact": "CUGA represents hockey, rugby and football."
     },
     {
-      "locator": "Hockey panel",
-      "fact": "A how-to-play link is separate from the where-and-when route."
+      "locator": "CUGA, Where to play",
+      "fact": "The Vancouver hockey listing names the UBC Aquatic Centre."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Also read the bilingual landing links, https://cuga.ca/about.html and the association home at https://cuga.org.",
+    "method": "Read the article body in the publisher’s HTML. Also read the bilingual landing links, https://cuga.ca/about.html and the association home at https://cuga.org. Inspected the association and hockey clubs through the official destinations and the Canadian directory, including Saskatoon, Sherbrooke, Guelph and Vancouver.",
     "note": "Retrieved 200 https://cuga.ca/ via 1 HTTP request."
   },
   "attribution": {

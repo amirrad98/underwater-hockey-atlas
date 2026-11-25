@@ -19,30 +19,32 @@
       ]
     },
     {
-      "heading": "Which rows have usable venue evidence?",
+      "heading": "Boland and the Cape",
       "paragraphs": [
-        "The Bredasdorp entry supplies a named contact but explicitly marks its venue address unavailable. Winelands has a contact and an address on High Street in Paarl. Elsewhere the site names the Van Riebeeck Park Swimming Pool and identifies Cape Town Underwater Club with Long Street Swimming Pool. These establish different levels of precision. A named pool and city can support a location search, whereas a regional contact with no venue should remain a location lead. Contact the group directly for the next practice time and venue. It should not become a pin on a street guessed from the province name. The directory’s regional structure also makes it possible to seek a representative when a named local club’s contact or venue has changed since publication."
+        "Winelands Underwater Hockey listed High Street in Paarl, while Worcester gave 1 Distillery Street in Worcester. Bredasdorp supplied a club contact but did not publish its pool address. My Underwater Hockey Club listed Rhenish Girls High School. These are separate Boland clubs even where the provincial representative can help a visitor reach several of them.",
+        "Cape Town Underwater Club listed Long Street Swimming Pool. On the West Coast, Langebaan Underwater Hockey Club gave Curro School. School and municipal pools both appear as venues. The federation provides club contacts who can confirm arrangements for a particular session."
       ]
     },
     {
-      "heading": "Three Boland listings",
+      "heading": "University, club and school pools",
       "paragraphs": [
-        "Bredasdorp has a named club contact but no published venue. The Winelands listing gives High Street in Paarl, while Worcester provides a street number on Distillery Street. The province also supplies a representative contact. Someone trying to organise a visit to Bredasdorp can therefore start with the club or provincial contact before making travel arrangements."
+        "Rhodes University Underwater Club gave the Diocesan School for Girls as its venue. The Nelson Mandela Metropolitan University club listed its South Campus. Bloem Sub Aqua used Stadium Swimming Pool. In Gauteng, Normal Air Underwater Club named Wahoo Aquatic Centre and Christ Church named its schools pool complex. The Gauteng North section includes TUKS Aquatic Centre and the Pretoria club at Afrikaanse Hoër Meisieskool.",
+        "In KwaZulu-Natal, Durban Underwater Club identified Kings Park Swimming Pool, while the Pietermaritzburg club identified Pietermaritzburg Girls’ High School. The Mpumalanga group gave the Van Riebeeck Park pool in Nelspruit. Rustenburg and Potchefstroom had separate North West entries, including a municipal pool on Beyers Naude in Potchefstroom."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Boland header",
-      "fact": "The provincial representative is shown before the individual clubs."
+      "locator": "Western Cape, Cape Town Underwater Club",
+      "fact": "Cape Town Underwater Club gives Long Street Swimming Pool as its venue."
     },
     {
-      "locator": "Bredasdorp",
-      "fact": "The listing gives no venue address."
+      "locator": "KwaZulu-Natal",
+      "fact": "Durban Underwater Club plays at Kings Park Swimming Pool."
     },
     {
-      "locator": "Winelands",
-      "fact": "The pool address field names High Street in Paarl."
+      "locator": "Boland, Winelands",
+      "fact": "Winelands lists a pool on High Street in Paarl."
     }
   ],
   "access": {

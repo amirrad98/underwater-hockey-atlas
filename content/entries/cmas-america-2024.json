@@ -13,15 +13,16 @@
   "summary": "The regional federation reports final placings from the first CMAS Americas club hockey cup in Medellín. Its short result list distinguishes men’s and women’s club competitions and identifies the two countries from which participating teams came.",
   "sections": [
     {
-      "heading": "The competition and the two podiums",
+      "heading": "The 2024 men’s and women’s podiums",
       "paragraphs": [
-        "CMAS Zona América identifies itself and FEDECAS as the organisers. It places the first cup for clubs in Medellín, Colombia, from 19 to 22 September 2024, with entries from Colombia and Argentina. Under the men’s final positions the names appear in the order Cardumen A, Aletas and Galápagos. The women’s order begins with Cardumen A as well, then Galápagos and Malbec. Cardumen A therefore heads both lists. Galápagos appears in both but with a different placing. These are finishes credited to clubs. Turning them into medals for particular national teams would change the competition the source reports. The text names the participating countries but does not explicitly assign a nationality to every named entry in the podium block."
+        "CMAS Zona América identifies itself and FEDECAS as the organisers. It places the first cup for clubs in Medellín, Colombia, from 19 to 22 September 2024, with entries from Colombia and Argentina. Under the men’s final positions the names appear in the order Cardumen A, Aletas and Galápagos. The women’s order begins with Cardumen A as well, then Galápagos and Malbec. Cardumen A therefore heads both lists. Galápagos appears in both but with a different placing. The country flags on the federation's standings identify all three men's medal teams as Colombian. In the women's competition the first two represented Colombian clubs, while Malbec represented Argentina."
       ]
     },
     {
-      "heading": "How to reuse the result without adding a fixture",
+      "heading": "An earlier interclub tournament in Medellín",
       "paragraphs": [
-        "The result post distinguishes the final positions, further result imagery and an official invitation hosted by FEDECAS. The invitation and results have different evidentiary roles. An invitation can establish what was planned, while the federation’s retrospective text says the event actually took place. A podium, in turn, gives the ordering at the end but is insufficient evidence for a final-game score, a goal scorer or the route a team took through the draw. The neighbouring post navigation includes a rugby club cup in Cali. The words club cup and Colombia are common to both, so preserving the sport and city is important when archiving either event. For this hockey result the identifying combination is Medellín, September 2024, first regional club cup and the sex division."
+        "Medellín had also hosted the 2018 CMAS América Interclubes. That event combined apnea, underwater rugby and underwater hockey over a programme running from 21 to 30 September. The hockey report from that cup describes entries from Colombian clubs. The Liga Antioqueña de Actividades Subacuáticas supplied all six medal teams. Cardumen fielded three separate men's sides from Medellín, and those A, B and C squads filled the entire men's podium.",
+        "In the 2018 women's event Aletas de Copacabana finished between Cardumen A and Cardumen B. Six years later Cardumen A again led both hockey divisions, but Galápagos had entered the medal places on both sides of the competition. The 2024 event lasted four days and the federation identified a visiting Argentine club on the women's podium. These are finishes by individual club squads. Different sides from one organisation could appear in the same set of standings."
       ]
     }
   ],
@@ -42,7 +43,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the indexed original CMAS América result post and its named podiums; the live application returned no article body.",
+    "method": "Read the indexed original CMAS América result post and its named podiums; the live application returned no article body. Compared country flags with the official indexed 2024 result and the separate CMAS América 2018 hockey report: https://www.cmasamerica.org/resultados-hockey-subacuatico-1ra-copa-america-cmas-interclubes-medellin-colombia-septiembre-2018/.",
     "note": "Retrieved 503 https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/ via 2 HTTP requests."
   },
   "attribution": {

@@ -14,42 +14,44 @@
   "summary": "The euro-priced shop lists several sticks with similar names and different designs. The same page includes a mask, a glove and a puck. Its product count includes all three.",
   "sections": [
     {
-      "heading": "Reading the model name before comparing the price",
+      "heading": "P7 and Alien sticks",
       "paragraphs": [
-        "The first shopping page showed twelve of twenty-four results, with the latest additions first. A soft P7 275 and a P7 275 appeared separately. Their displayed prices were 48 and 37 euros respectively. The listing also included a P7 290 at 37 euros, so a buyer searching only for P7 would have multiple matches. Likewise a soft Classic Alien 285 and a Classic Alien 285 appeared as distinct lines. The number and model family need to be kept with the softness designation when recording an order or asking a teammate which stick they used. The differences in the product titles are visible evidence. For a model comparison, the shop separates the standard and soft versions into their own listings, each with a product page."
+        "Core listed both the P7 275 and the P7 290 at €37. The soft version of the P7 275 was €48. In the Classic Alien range the 285 cost €37 in standard form and €48 in soft form. The separate Soft Alien 285 also cost €48. The common 285 label therefore included more than one named design.",
+        "The Soft Axe 278 and Soft M-Type 280 both appeared at €48. The shop also showed the Soft Axe 266 without a price alongside its name. The numbers are part of the model names. The displayed price applied to the particular model and version, and the 266 cannot simply be priced by analogy with the 278."
       ]
     },
     {
-      "heading": "Gear beyond sticks and stock uncertainty",
+      "heading": "Masks, gloves and pucks",
       "paragraphs": [
-        "The Minisub mask, Core underwater hockey glove and an underwater hockey puck appear among the same twelve results. The glove offered selectable options, while the puck presented a direct add-to-cart action. The soft Axe 266 showed a read-more action and the soft Axe 278 showed a price with selectable variants. Those interface differences tell a visitor where more decisions or information may be needed. The Minisub mask and the soft Axe 266 both have links to further details. Other items, such as the puck, show a direct basket control. Shoppers can also sort the items by popularity, rating or price. Changing the sort order changes which products may appear together on the first page, so the total, visible range and selected ordering should accompany any snapshot used for comparing equipment."
+        "Core priced the Minisub mask at €32, a playing glove at €40 and a puck at €44. A Slovenian Euro Glove was also €40. The shop offered a wide-bore snorkel at €16, marked down from €18, a mouthguard for €12, and fin keepers for €10. The last two were separate purchases from the snorkel and fins.",
+        "The shop also supplied equipment for the court itself. Core listed the single-piece stainless goal model at €1,200 and the two-piece model at €1,400. These were separate configurations, with a €200 difference in their published prices. A school or club sourcing goals would therefore have a different order from an individual choosing a stick, mask and glove."
       ]
     },
     {
-      "heading": "Soft and standard versions",
+      "heading": "Shorter sticks and soft versions",
       "paragraphs": [
-        "Core offers both the P7 275 and a Soft P7 275, and lists a separate P7 290. Its Classic Alien 285 also appears in both standard and soft versions. The same shop includes individually listed gloves, a puck and the Minisub mask, so a product family name on a stick does not identify a complete kit."
+        "The Mini Axe was €30. Standard Axe 266 and Axe 278 sticks were each €37, as was the standard M-Type 280. Core listed the soft M-Type 280 at €48. The P7 range also had a Soft P7 290 at €48. Matching both the model number and the soft or standard designation identifies the corresponding product when comparing an existing stick with a replacement."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Results header",
-      "fact": "The first view covered twelve of twenty-four results."
+      "locator": "P7 275 range",
+      "fact": "The standard P7 275 was €37 and the soft model was €48."
     },
     {
-      "locator": "P7 family",
-      "fact": "Standard and soft P7 275 listings appeared separately."
+      "locator": "Minisub and Core accessories",
+      "fact": "The mask was €32 and the playing glove was €40."
     },
     {
-      "locator": "Non-stick equipment",
-      "fact": "The same page listed a Core glove and a Minisub mask."
+      "locator": "Puck",
+      "fact": "Core listed a single underwater hockey puck at €44."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the second shop page, https://coreuwhgear.com/page/2/, for goals, snorkel, mouthguard, fin keepers and sticks.",
     "note": "Retrieved 200 https://coreuwhgear.com/ via 1 HTTP request."
   },
   "attribution": {

@@ -115,7 +115,7 @@ export function Collections({ category, selected }: { category: CategoryId; sele
   if (!groups.length) return null;
   return (
     <section className="wk-collections">
-      <h2>Research collections</h2>
+      <h2>Collections</h2>
       {groups.map((group) => (
         <details
           className="wk-collection"

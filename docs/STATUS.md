@@ -234,3 +234,12 @@ Rater changes for round 4:
 - The handoff now runs final guardian gates 7–8 in the same round when the provisional score is ≥ 90, so the guardian cap is decided on evidence.
 - Disk: the builder clears its own build/test artefacts and keeps progress screenshots to at most four per checkpoint.
 Supervising amendment gate 1/2 PASS, R4-5 focused PASS (report 22). Two screenshots delivered to owner, message 6419e5da-9a2d-45e4-bea0-1d809f58c691.
+R4-2 clarification received from the independent rater. Actual extent remains visible for major non-read works, with documented missing text and the existing status-based minimum.
+Guardian gate 1 PASS for the non-read major clarification (report 23). The rater also clarified the treatment of a discrete hockey item in a multidisciplinary collection. Record the whole container and the hockey item's page range, applying the coverage floor to the latter.
+Collection extent gate 1 PASS (report 24). UNBC physical pages 180–181 correspond to printed pages 185–186. FIPSAS chapter E extends through p. 89.
+Interim M1 source comparison FAIL (report 25). PG-R4-02 identifies repeated sanction, laboratory, edition, mask and possession passages, incomplete late-clock and penalty-shot conditions, and commentary on the French rules index. PG-R4-03 requires the October 2026 successor's measured extent and URL to be distinct from the original edition's unknown extent. R4-2 and C4 remain open.
+Remediation gate 1 PASS (report 26). Interim findings await independent recheck.
+
+PG-R4-02 corrections address sanctions, reanalysis, the Spanish kit, French techniques, late-game timing and penalty shots. PG-R4-03 now labels the French procedures successor in evidence, the reader interface and the extent inventory. The five unavailable major works retain individual reasons. The read-content thresholds use the hockey item's own pages in unrelated collections. See docs/evidence/source-extents.json.
+
+Owner progress checkpoints 66–78 cover the world labels, search, nine CMAS documents, podium notice, gap notes, diagram sizing, supplier names, editorial prose, results and products, duplicate detection, major documents, further club results and expanded collections. Checkpoints 76–78 each have four images at 1440px and 390px. Checkpoints 77 and 78 were delivered in owner messages cfeb4d1b-732e-42b2-b014-94d2f2d5d8d7 and 5990e528-cb62-4a87-9ca5-bd1792eb9223. The current diff affects 134 of the 241 source entries. The route observations are in docs/evidence/round4-reader-walk.md.

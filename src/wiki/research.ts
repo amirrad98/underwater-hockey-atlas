@@ -1,3 +1,4 @@
+import { directoryConsequences } from './collection-copy';
 import { articleTitle } from '../data';
 import { resolveArticleId } from './catalog';
 import coaching from '../../research/uwh_coaching_equipment.json' with { type: 'json' };
@@ -43,7 +44,7 @@ export const collectionItems = (c: Collection) =>
 export function recordTitle(item: Raw | string) {
   if (typeof item === 'string') return item;
   if (typeof item.id === 'string' && wiki.chapters.some(ch => ch.id === item.id)) return articleTitle(resolveArticleId(item.id));
-  if (item.id === 'q-web-failures') return 'Directory availability';
+  if (typeof item.id === 'string' && directoryConsequences[item.id]) return directoryConsequences[item.id];
   if (item.topic === 'Do not treat old manuals as current rulebooks') return 'Rule editions in older manuals';
   if (typeof item.supplierId === 'string') return citedSource('suppliers', item.supplierId)?.title ?? item.supplierId.replaceAll('-', ' ');
   for (const key of [

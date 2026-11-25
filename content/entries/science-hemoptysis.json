@@ -14,32 +14,22 @@
   "summary": "A 2014 case report describes a competitive underwater hockey player who coughed blood after strenuous games. The authors distinguish their patient’s observed history from their proposed explanation involving pressure changes in the lung’s small blood vessels.",
   "sections": [
     {
-      "heading": "What happened in the reported case",
+      "heading": "Bleeding after strenuous games (case report, p. 16)",
       "paragraphs": [
-        "A 34-year-old man presented to an emergency department after coughing up bright red blood following a demanding game. He recalled two similar episodes after earlier games. The authors describe him as a nonsmoker with no history of respiratory disease. At presentation his vital signs and physical examination were unremarkable. The article reports normal blood tests and a normal chest radiograph; the CT angiogram showed no evidence of pulmonary embolism. These findings are part of the clinical investigation of one patient and cannot determine the cause of similar symptoms in somebody else.",
-        "The repeated association with intense games was an important feature of this history. It gave the authors a reason to consider exertion and immersion together. There was no comparison group of players with or without symptoms. A case report therefore cannot supply an incidence rate for the sport."
+        "A 34-year-old competitive player sought emergency care after coughing up about four teaspoons of bright red blood following a game. He recalled two earlier episodes, each after hockey. He had never experienced chest pain or breathlessness on exercise, did not smoke and reported no history of respiratory disease. At the hospital his vital signs and examination were normal.",
+        "The investigation found no clot on CT angiography, no underlying lung or vascular abnormality and no abnormal finding on the chest radiograph. Haemoglobin was 155 g/L and his platelet count and clotting tests were normal. Bronchoscopy found mildly red mucosa with no visible source of bleeding or lesion. The fluid collected by lavage was unremarkable."
       ]
     },
     {
-      "heading": "The authors’ proposed explanation",
+      "heading": "Pressure at rest and on exercise (case report, pp. 16–17)",
       "paragraphs": [
-        "The discussion proposes that several demands acting together stressed the pulmonary capillaries. Strenuous exercise increased the circulation required, immersion redistributed blood centrally and pressure changes in the chest may have contributed. The authors present capillary stress failure as their explanation for the case. They did not measure each proposed mechanism during the symptomatic games.",
-        "The article compares reports from other aquatic activities while preserving differences in how each sport is practised. Its research value is the description of a clinical presentation and a mechanism to investigate. It gives no player-specific thresholds for exertion or time underwater and supplies no basis for reproducing the conditions as an exercise."
+        "An ultrasound examination found borderline concentric thickening of the left ventricle with normal diastolic function. The estimated right ventricular systolic pressure was 35 mmHg, at the upper end of normal. In a separate stress examination the pressure rose from 40 to 50 mmHg after fourteen minutes of exercise. The clinicians reported the stress echo as normal. He left their care without a definite diagnosis. Seventeen years later he was referred back for an incidental pulmonary nodule. He told them he had stopped playing and the bleeding had never recurred."
       ]
     },
     {
-      "heading": "Investigating recurrent bleeding (Case report, p. 16)",
+      "heading": "A proposed explanation (discussion, p. 17)",
       "paragraphs": [
-        "The patient was a thirty-four-year-old man who reported bright red blood in his sputum after a strenuous match. He recalled two similar occasions, both after underwater hockey. He did not describe chest pain or shortness of breath on exertion and had no history of respiratory disease or smoking. The history was therefore an important part of the investigation. What brought him to hospital was an event after exertion rather than a sign the clinicians could immediately reproduce in the consulting room.",
-        "The authors describe laboratory testing, a chest radiograph and CT angiography. The CT showed neither pulmonary emboli nor an abnormality of the lung tissue or vessels that explained the bleeding. Bronchoscopy found mildly reddened mucosa but no active bleeding and no visible endobronchial lesion. Analysis of the lavage fluid was also unremarkable. He left the clinic without a definite explanation at that time. Those findings describe the work-up of this patient. They do not provide a way for another player to identify the cause of coughing up blood without assessment.",
-        "Resting echocardiography placed right ventricular systolic pressure at the upper limit of normal, 35 mmHg. During the separate stress echo it rose from 40 to 50 mmHg after fourteen minutes of exercise."
-      ]
-    },
-    {
-      "heading": "What changed at follow-up (Case report and Discussion, pp. 16–17)",
-      "paragraphs": [
-        "Seventeen years later the patient was referred back because a pulmonary nodule had been noticed incidentally. He told the clinicians he had stopped playing underwater hockey and had experienced no further episodes of coughing up blood. That later history prompted the authors to revisit the original illness in light of reports about immersion and strenuous exercise. The later referral was for a different finding; it was not another observed attack during a game.",
-        "The authors discuss pressure across the fine blood vessels in the lungs and the possibility that these vessels can leak under high stress. They compare strenuous swimming, scuba diving and breath-hold diving while taking account of differences in how each sport changes pressure and blood distribution. Their proposed combination of strenuous exercise and immersion helps explain the timing of the episodes. They did not measure the patient's pulmonary pressures during a hockey match or establish a rate of bleeding among players. The case calls attention to a symptom requiring medical assessment. It gives no training threshold or safe exposure time for other swimmers."
+        "The authors connect the episodes to stress on the thin barrier between pulmonary capillary blood and air in the alveoli. Strenuous exertion increases cardiac output. Immersion shifts blood centrally and voluntary diaphragmatic contractions against a closed airway can reduce pressure inside the chest. Together these effects could raise the pressure difference across that barrier enough to injure it. The explanation was retrospective and the pressure across the capillary wall was never measured during a game. The paper describes one clinical history and offers no estimate of how often bleeding occurs in players."
       ]
     }
   ],
@@ -73,6 +63,5 @@
     "uwh-injury-study-2024",
     "article:safety"
   ],
-  "scale": "major",
   "pageCount": 2
 }

@@ -15,13 +15,14 @@
     {
       "heading": "Identify the right broadcast",
       "paragraphs": [
-        "The public listing names the event, fourth day and second court. The hockey homepage also lists day four on court one and day three on court two. All three labels describe related but distinct recordings. The federation calendar places the Asian championship in Bogor Regency, Indonesia, from 5 through 8 August 2026. The stream heading identifies the championship, day and court together. The programme metadata says nothing about which team appears in a particular minute, the final score or whether commentary is present throughout."
+        "The public listing names the event, fourth day and second court. The hockey homepage also lists day four on court one and day three on court two. All three labels describe related but distinct recordings. The federation calendar places the Asian championship in Bogor Regency, Indonesia, from 5 through 8 August 2026. The stream heading identifies the championship, day and court together. The programme metadata says nothing about which team appears in a particular minute, the final score or whether commentary is present throughout.",
+        "The Cisarua programme brings the Asian championship, Asian Masters Federation championship and Asian age-group tournament together. Its eight replay choices pair two courts with four days of competition."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "Checked on 25 November 2026. CMAS lists the championship broadcast on its own player. Only the event listing was available for this article. The match footage and commentary could not be viewed, so the teams on screen, goals and individual plays could not be confirmed."
+        "Checked on 25 November 2026. Watching this replay requires a CMAS TV account. The public programme confirms the day and court. The teams on screen, goals and commentary could not be checked."
       ]
     }
   ],
@@ -35,14 +36,14 @@
       "fact": "The regional event is located in Bogor Regency."
     },
     {
-      "locator": "Player link",
-      "fact": "The public listing points to a CMAS-hosted player wrapper."
+      "locator": "CMAS programme title",
+      "fact": "The recording identifies day four of the Asian championship in Indonesia."
     }
   ],
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Read indexed video metadata and followed its official player link; attempted direct playback inspection. Rechecked in Chromium on 25 November 2026.",
+    "method": "Read indexed video metadata and followed its official player link; attempted direct playback inspection. Rechecked in Chromium on 25 November 2026. Opened the court-two day-four replay at https://tv.cmas.org/sportitem/6a60d60aac66fc321d9e6988 and observed the login requirement.",
     "note": "Programme labels verified; no supported player ID or match footage verified. Retrieved 403 https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html via 2 HTTP requests."
   },
   "attribution": {

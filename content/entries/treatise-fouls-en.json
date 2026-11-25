@@ -16,13 +16,14 @@
     {
       "heading": "What the bibliographic details establish",
       "paragraphs": [
-        "Amazon lists Don Mathews III as author and John Kulsa as contributor. The paperback details show 7 February 2021 as the publication date, English as the language and 979-8704961499 as the ISBN-13. The description addresses players, referees, coaches and managers and says the guide uses examples, interpretations and rule references to explain why officials make decisions. The same description links two other product identifiers for translations. Those links let a reader distinguish the English item from other versions of the title."
+        "Amazon lists Don Mathews III as author and John Kulsa as contributor. The paperback details show 7 February 2021 as the publication date, English as the language and 979-8704961499 as the ISBN-13. The description addresses players, referees, coaches and managers and says the guide uses examples, interpretations and rule references to explain why officials make decisions. The same description links two other product identifiers for translations. Those links let a reader distinguish the English item from other versions of the title.",
+        "The paperback is independently published. Amazon assigns it product number B08VYR2B8T. The companion Spanish paperback credits Mónica L Rojas Peña as translator, while the French edition credits Hélène Soleille."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026, only the bookseller’s description of the 2021 English edition was public. Checking a particular example, the ruling the author proposes or the edition of the rule cited would require the book itself. The dates matter when comparing a decision with a match played under the February 2025 rules."
+        "On 25 November 2026, only the English retail description was public. The 80-page book is paid and was not read."
       ]
     }
   ],
@@ -55,5 +56,9 @@
   "related": [
     "article:rules",
     "cmas-rules-v13"
-  ]
+  ],
+  "pageCount": 80,
+  "scale": "major",
+  "fullTextUnavailable": true,
+  "fullTextUnavailableReason": "Only the English retail description was public. The 80-page book is paid and was not read."
 }

@@ -15,7 +15,7 @@
     {
       "heading": "Belgian records and their neighbours",
       "paragraphs": [
-        "The Belgian heading for BEFOS-FEBRAS identifies CMAS Belgium. Its sport list includes hockey alongside finswimming, freediving, target shooting and visual activity. A second Belgian body, GBRS, is identified by its scientific underwater research name. Keeping the acronym beside the country is important if an atlas is going to link a hockey resource to a particular federation. A similar concern arises for countries with several entries elsewhere in the list. Bosnia and Herzegovina, Bulgaria and Croatia each appear under more than one organisational heading in the reviewed section. Those headings are evidence of distinct organisations. Their mere presence cannot be converted into a count of hockey federations, teams or players."
+        "The Belgian heading for BEFOS-FEBRAS identifies CMAS Belgium. Its sport list includes hockey alongside finswimming, freediving, target shooting and visual activity. A second Belgian body, GBRS, is identified by its scientific underwater research name. Keeping the acronym beside the country is important if an atlas is going to link a hockey resource to a particular federation. A similar concern arises for countries with several entries elsewhere in the list. Bosnia and Herzegovina, Bulgaria and Croatia each appear under more than one organisational heading in the reviewed section. Those headings are evidence of distinct organisations."
       ]
     },
     {
@@ -25,9 +25,24 @@
       ]
     },
     {
-      "heading": "Two Belgian entries",
+      "heading": "Hockey organisations around Europe",
       "paragraphs": [
-        "For Belgium the sport commissions under BEFOS-FEBRAS include underwater hockey alongside finswimming, target shooting and underwater photography or video (listed as Visual). The separate GBRS row lists a scientific affiliation. A player looking for hockey should use the former. Nearby entries for Austria and Belarus illustrate other combinations of committees and sporting disciplines."
+        "The following CMAS members represent hockey. Some are associations devoted to a single game. Others also represent underwater rugby, swimming disciplines or visual competition."
+      ],
+      "bullets": [
+        "France — French Underwater Federation. Other commissions include finswimming, freediving, orienteering, spearfishing, sport diving, targetshooting, underwater rugby, visual.",
+        "Germany — Verband Deutscher Sporttaucher E.V.. Other commissions include finswimming, freediving, orienteering, underwater rugby, visual.",
+        "Great Britain — Sub-Aqua Association. Other commissions include finswimming, freediving, spearfishing.",
+        "Hungary — Hungarian Divers Federation. Other commissions include finswimming, freediving, orienteering, spearfishing, visual.",
+        "Ireland — Diving Ireland. Other commissions include freediving.",
+        "Italy — Federazione Italiana Pesca Sportiva E Attivita Subacquee. Other commissions include aquathlon, finswimming, freediving, orienteering, spearfishing, sport diving, targetshooting, underwater rugby, visual.",
+        "Poland — Polish Underwater Hockey Association. Hockey is the only sport commission named.",
+        "Portugal — Federation Portugaise D'Activites Subaquatiques. Other commissions include freediving, spearfishing, sport diving, targetshooting, visual.",
+        "Serbia — Serbian Underwater Association. Other commissions include finswimming, freediving, orienteering, sport diving, visual.",
+        "Spain — Federación Española De Actividades Subacuáticas. Other commissions include finswimming, freediving, spearfishing, sport diving, underwater rugby, visual.",
+        "Switzerland — Schweizer Unterwasser-Sport-Verband. Other commissions include finswimming, freediving, underwater rugby, visual.",
+        "The Netherlands — Underwater Federation. Other commissions include finswimming, freediving, visual.",
+        "Türkiye — Turkish Underwater Sports Federation. Other commissions include finswimming, freediving, spearfishing, underwater rugby, visual."
       ]
     }
   ],

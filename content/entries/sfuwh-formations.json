@@ -16,23 +16,9 @@
   "summary": "San Francisco explains formation numbers from front to back, introduces its beginner 3-3, then describes the club’s 2-3-1 in detail. The latter uses paired forwards, an angled midfield and a stopper who needs cover whenever play gets behind the line.",
   "sections": [
     {
-      "heading": "The angle that holds the middle together",
-      "paragraphs": [
-        "Read the three numbers as forwards, midfielders and backs. A two-number formation leaves out the midfield line. In the club’s beginner shape three forwards work ahead of three backs. Its training account of the 2-3-1 changes the problem: two forwards need service from two wings and a center, and a single stopper protects the space behind them. The club describes the midfield line as angled about thirty degrees back from lateral. The near wing and center stay close, with a little more space toward the far wing.",
-        "The paired forwards seek the outside edges of the opposition. The near wing helps the drive on the puck side; the far wing guards the outside and keeps the line’s shape. The center takes available space before distributing the puck and moves into cover when another player engages. If the stopper has to play the puck, the center provides the cover behind that engagement.",
-        "The same guide starts new players in three forward and three back positions. It gives Canadian terminology for that shape as wings, center, pivots and swing."
-      ]
-    },
-    {
-      "heading": "Follow the puck through a channel",
-      "paragraphs": [
-        "San Francisco calls for a narrow route forward along the wall or through open water. In open water its example channel is ten to twelve feet wide. Players direct a pass into space and follow it so that the opposition must turn while the attacking group keeps its orientation. Near goal, a diagonal change of direction can bring the whole group off its original line.",
-        "At the defending end, the same players have different jobs. The final house-rules paragraph assigns restarts to particular roles and changes the shape after a player leaves. Those assignments describe how this club trains its system."
-      ]
-    },
-    {
       "heading": "Matching the names to the six jobs (Formations and The roles)",
       "paragraphs": [
+        "Read formation numbers from the front towards the back. With three numbers the middle one counts midfielders. With two numbers, the formation has just a forward and a back line. In the midfield V the centre connects the wings, with the far wing holding a little more width than the one supporting the play.",
         "San Francisco starts with three forwards and three backs for beginners. It lists the Canadian terms for this same shape, wings, centre, pivots and swing. Count from the front towards the team's own end to read a formation name. Its two-three-one therefore has two forwards, three players across midfield and a single stopper. If the stopper engages, the centre must drop back. Simply counting the players ahead of the puck at a particular instant can conceal who owes that cover.",
         "The forwards work as a pair in front of their wings. On the puck side the strong wing drives play and protects the route between the puck and the wall. The weak wing stays wider and keeps the outside route covered. The centre takes open water ahead, distributes sideways through a wing and cycles behind a teammate who engages. Those jobs connect the three lines even when a particular player is surfacing. A player must always surface when needed; an instruction to work together is never a breath-hold target."
       ]
@@ -74,6 +60,5 @@
   "related": [
     "atlantis-132",
     "article:formations"
-  ],
-  "scale": "major"
+  ]
 }

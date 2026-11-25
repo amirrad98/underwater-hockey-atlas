@@ -76,3 +76,5 @@ Anton, Archivo and Archivo Black (supplied with the UNBC TimberWhales brand kit)
 4. Keep historical schedules and unknown leadership visibly qualified. Public roster labels explicitly requested for this profile must retain source context and the undated/current-status limits; do not infer identities, assemble private rosters, identify juniors or collect private contacts.
 5. Add coordinates only with a source and explicit precision; unknowns stay null. Confirm actual pool use separately from a map coordinate.
 6. Regenerate content, run build/type/lint/content tests, and review navigation and mobile/keyboard behavior. Restricted sources may be cataloged; their bodies are not automatically licensed for republication.
+
+Five major sources have incomplete access. Four are paid coaching or refereeing books with public retail descriptions. The historical French procedures volume is unavailable in full. Its 47-page October 2026 successor is identified separately in Evidence. Document and collection extents are listed in [the extent register](evidence/source-extents.json).

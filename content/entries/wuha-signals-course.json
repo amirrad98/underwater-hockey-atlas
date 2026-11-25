@@ -23,15 +23,7 @@
     {
       "heading": "Three questions a signal has to answer",
       "paragraphs": [
-        "The opening hand-signals guidance separates the type of infringement, the team against which it is called and the action the referee intends to take. A trainee who recognizes the gesture for a foul still has to communicate the direction and outcome. The presentation asks for clear, prompt movements so that players and the other officials can follow the decision.",
-        "As an exercise in reading the material, a trainee can describe a stoppage in those three parts before looking at the corresponding example. That approach uses the slides to understand officiating communication without treating a historical training deck as a substitute for the current rulebook."
-      ]
-    },
-    {
-      "heading": "From a wall start to a free puck (opening slides and advantage-puck diagrams)",
-      "paragraphs": [
-        "Before a start the deck referee checks that the starting players have a visible hand on the end wall. The substitutes are in their designated area and the water referees take up their positions before signalling that they are ready. The presentation gives different warnings for the start of a half and the end of a timeout. For a restart after a goal the players again line up at the wall. At an advantage puck they instead prepare around the point chosen for the restart. Two officials establish the line for the offending team while a third official covers the puck.",
-        "The later diagrams trace repeated infringements on the same court. Black crosses the line early in the worked example. The next diagram shows the changed position and where Black must now line up. The sequence then shows a further early start and another infringement. Follow the letter marking each foul before looking at the new line. The team, the spot and the distance the defending players must give up are all part of the decision, even though the observer sees a similar-looking restart several times."
+        "The opening hand-signals guidance separates the type of infringement, the team against which it is called and the action the referee intends to take. A trainee who recognizes the gesture for a foul still has to communicate the direction and outcome. The presentation asks for clear, prompt movements so that players and the other officials can follow the decision."
       ]
     },
     {
@@ -45,6 +37,31 @@
       "heading": "Penalty shot or penalty goal (slides headed Penalty Goal Process)",
       "paragraphs": [
         "The course distinguishes a likely goal prevented by an infringement from an almost certain one. In the latter case it illustrates a penalty goal, which may arise from an offence anywhere in the playing area. The slides break the communication into a series of separate signals so officials and players can see the stoppage, the offence and the award. For an actual penalty shot the next task is physical setup, including the spot, the two attackers, the single defender and the officials' positions around the goal."
+      ]
+    },
+    {
+      "heading": "Where to place the puck (slides 9–11 and 33–39)",
+      "paragraphs": [
+        "At an advantage puck, two water referees mark the line the defending side must stay behind. The third covers the puck. The team awarded possession can start anywhere on court and its players can be on the surface or below it. Once play restarts, one of them has five seconds to take possession. If nobody does, the referees set up an equal puck.",
+        "The course gives three placement problems with different answers. A foul close to both the end and the side puts the puck at the intersection of the five-metre and two-metre lines. For an offence too close to the end only, move straight out to the five-metre line. For one too close to a side only, move straight out to the two-metre line. A referee who moves every puck out of a corner diagonally would change the point of the restart in the latter two examples."
+      ]
+    },
+    {
+      "heading": "Repeated early starts (slides 40–47)",
+      "paragraphs": [
+        "In the worked sequence Black commits a foul. The referees position Black on the side of their line nearest Black’s own goal. Black then crosses the line early. When Black does it again, the diagram places the puck in the middle of the five-metre line. The last example distinguishes what happens to the puck from what happens to the team. With the puck already centred it cannot be advanced farther in that direction. The course illustrates a team caution for a first false start in that situation and a time penalty if the offence recurs. Knowing where the puck was before the latest whistle is essential to understanding the referee’s decision."
+      ]
+    },
+    {
+      "heading": "What makes a substitution complete (slides 21, 48–49)",
+      "paragraphs": [
+        "In the in-water arrangement six players can be on court with four in the substitution area. Officials must be able to see the cap and snorkel of a waiting substitute at the surface. The player coming off must reach the box completely and bring cap and snorkel to the surface before their replacement leaves. If someone goes early the course assigns the penalty to the player who entered. It also asks referees to consider advantage before interrupting a promising move by the opponents. Players can change freely after a goal or during a team timeout. An infringement stoppage by itself gives no such permission. A pool using changes from the deck or end wall needs the tournament’s instructions for that arrangement."
+      ]
+    },
+    {
+      "heading": "Stick, glove and barrier decisions (slides 12–22)",
+      "paragraphs": [
+        "Sliding an open hand along the barrier differs from gripping it to gain leverage while defending the puck. Similarly, a player who uses the glove to push the puck up a wall advances it illegally, while someone who uses a fin to arrest the puck can be penalised even if they did not intend to stop it. In the stick example the official must see which object the tackler contacted first. Knocking the opponent’s stick away before touching the puck produces a different decision from a tackle on the puck. The obstruction illustrations include both teammates screening the carrier and an opponent using an arm or stick to slow that carrier."
       ]
     }
   ],
@@ -65,7 +82,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the PDF training slides, particularly Section 5 opening restart examples and Part One on hand signals.",
+    "method": "Read the PDF training slides, particularly Section 5 opening restart examples and Part One on hand signals. Inspected the examples and subsequent answers in slides 9–22 and 33–50.",
     "note": "Retrieved 200 https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf via 1 HTTP request."
   },
   "attribution": {

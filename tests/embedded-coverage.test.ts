@@ -394,15 +394,51 @@ test('entry reading fields and attributions avoid internal source terminology', 
 test('major documents contain located, sustained coverage in section prose', () => {
   const required = ['ffessm-vol1','ffessm-vol2','ffessm-guide','atlantis','wuha-l1-standard','tssf-coaching','wuha-manual','italian-manual','atlantis-level2','usoa-training','fipsas-hockey','nob-regulations','fpas-rules','ffessm-rules','boa-rules','czech-library'];
   const additional = ["wa-junior-coaches", "ais-breathhold", "atlantis-132", "auf-breath-hold-statement", "aufq-concussion-2024", "berlin-technique", "brazil-acre-study", "chicago-drills", "cmas-antidoping-2026", "cmas-clean-education", "cmas-ref-course", "cmas-citizenship-2025", "cmas-eligibility", "cmas-internal-2024", "cmas-rules-v13", "cmas-tournament-v1", "fedas-spanish-historical", "ffessm-ie", "ffessm-ref-training", "ffessm-rifahs", "ffessm-vol0", "fipsas-circular-2025-26", "nz-concussion-2019", "quebec-instructors", "sauwhf-concussion-2024", "science-hemoptysis", "science-submersion", "sfuwh-formations", "singapore-constitution", "tuha-beginners", "tuha-training", "uwh-injury-study-2024", "uwh-spums-2022", "uwh-submersion-study-2023", "uwhref-l3-assessment", "wada-list", "wuha-l1-course", "wuha-l1-quickref", "wuha-signals-course"];
-  for (const id of [...required, ...additional]) assert.equal(entries.find(e => e.id === id)?.scale, 'major', id);
-  for (const entry of entries.filter(e => e.scale === 'major')) {
-    const size = words(entry.sections.flatMap(s => [...s.paragraphs,...s.bullets ?? []]).join(' ')).length;
-    assert.ok(size >= 600, entry.id + ' has ' + size + ' section-body words');
-    const body = entry.sections.flatMap(section => [...section.paragraphs, ...(section.bullets ?? [])]);
-    assert.ok(body.join(' ').trim().split(/\s+/u).length >= 600, entry.id);
-    assert.ok(entry.keyFacts.every(fact => fact.locator?.trim()), entry.id);
-    if (entry.pageCount !== undefined) assert.ok(Number.isInteger(entry.pageCount) && entry.pageCount > 0);
+  // Check locators even on shorter works in the original inspection cohort.
+  for (const id of [...required, ...additional]) {
+    const entry = entries.find(e => e.id === id)!;
+    assert.ok(entry.keyFacts.every(fact => fact.locator?.trim()), id);
   }
+  type Extent = {pageCount: number; source: string; edition?: string; originalSource?: string; basis: string; multiChapter?: boolean; containerPageCount?: number; itemPages?: [number, number][]};
+  const extents: Record<string, Extent> = read('docs/evidence/source-extents.json');
+  for (const entry of entries) {
+    const extent = extents[entry.id];
+    assert.equal(entry.pageCount, extent?.pageCount, entry.id);
+    const major = !!extent && (extent.pageCount >= 10 || extent.multiChapter === true);
+    assert.equal(entry.scale, major ? 'major' : undefined, entry.id);
+    if (!extent) continue;
+    assert.equal(extent.source, entry.extentUrl ?? entry.attribution.url);
+    if (extent.originalSource) {
+      assert.equal(extent.originalSource, entry.attribution.url);
+      assert.notEqual(extent.source, extent.originalSource);
+      assert.equal(entry.extentEdition, extent.edition);
+    }
+    assert.ok(extent.basis && Number.isInteger(extent.pageCount) && extent.pageCount > 0, entry.id);
+    assert.deepEqual(entry.itemPages, extent.itemPages);
+    assert.equal(entry.containerPageCount, extent.containerPageCount);
+    if (extent.itemPages || extent.containerPageCount) {
+      const pages = new Set<number>();
+      for (const [first, last] of extent.itemPages!) {
+        assert.ok(Number.isInteger(first) && Number.isInteger(last) && first >= 1 && last >= first && last <= extent.containerPageCount!);
+        for (let page = first; page <= last; page++) pages.add(page);
+      }
+      assert.equal(pages.size, entry.pageCount, entry.id);
+    }
+    if (!major) continue;
+    assert.ok(entry.keyFacts.every(fact => fact.locator?.trim()), entry.id);
+    if (entry.access.status !== 'read') {
+      assert.equal(entry.fullTextUnavailable, true, entry.id);
+      assert.ok(entry.fullTextUnavailableReason?.trim(), entry.id);
+      assert.ok(entry.sections.some(section => section.heading === 'What we could not verify' && section.paragraphs[0]?.length), entry.id);
+      continue;
+    }
+    assert.equal(entry.fullTextUnavailable, undefined, entry.id);
+    const body = entry.sections.flatMap(section => [...section.paragraphs, ...(section.bullets ?? [])]).join(' ');
+    const floor = extent.pageCount >= 40 ? 900 : 600;
+    assert.ok(Math.min(words(body).length, body.trim().split(/\s+/u).length) >= floor, entry.id + ' needs ' + floor + ' body words');
+  }
+  for (const id of ['ffessm-guide','italian-manual','cmas-antidoping-2026','ffessm-vol2','cmas-rules-v13','wuha-manual','wuha-signals-course','fedas-spanish-historical','ffessm-vol0','france-directory-2023','hydro-school-guide','treatise-fouls-en','treatise-fouls-es','treatise-fouls-fr']) assert.ok(extents[id]?.pageCount >= 10, id);
+
 });
 
 test('editorial commentary is confined to one short access limitation', () => {

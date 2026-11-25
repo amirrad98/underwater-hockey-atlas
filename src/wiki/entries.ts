@@ -5,6 +5,12 @@ export interface Entry {
   title: string;
   scale?: 'major';
   pageCount?: number;
+  extentEdition?: string;
+  extentUrl?: string;
+  containerPageCount?: number;
+  itemPages?: [number, number][];
+  fullTextUnavailable?: true;
+  fullTextUnavailableReason?: string;
   inventoryIds: string[];
   category: CategoryId;
   subcategory?: string;

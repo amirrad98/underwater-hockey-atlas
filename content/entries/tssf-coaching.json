@@ -14,18 +14,6 @@
   "summary": "The Istanbul timetable for July 2024 shows how a first-level practical course for assistant coaches distributed sport-specific teaching, rules, lifesaving and examination across a week. Parallel schedules for other sports make the discipline heading important.",
   "sections": [
     {
-      "heading": "Reading the hockey timetable",
-      "paragraphs": [
-        "The heading designates Istanbul, 22 through 28 July 2024, and the first level of practical education for assistant underwater hockey coaches. The columns identify the date, time, subject and instructor. Hüseyin Cavlı is named against technical and tactical sport instruction at the beginning of the week. Repetition marks carry the instructor name into subsequent cells. On 23, 24 and 25 July the morning and afternoon blocks are again devoted to this subject, with a lunch break between them. Someone extracting a particular instructor or a particular day should therefore read vertically within the hockey table before moving to the schedules that follow. The document repeats a very similar layout for finswimming and freediving, where the subject labels may look identical but the instructor and discipline change."
-      ]
-    },
-    {
-      "heading": "The change of subject near the end of the week",
-      "paragraphs": [
-        "The morning of 26 July opens with rules from 08:30 to 10:30 under Muhammed Ali Eyüpoğlu, then switches to specialised training. The following day puts more specialised training in the morning and lifesaving in the water in the afternoon. The 28 July row returns to lifesaving in the morning and lists the examination for 13:30 to 17:30. This sequencing shows that practical preparation included more than teaching stick skills. The federation devoted named blocks to rules and water rescue before assessment. The table is an example of delivery on specific dates. It supplies neither the examination questions nor an account of which candidates passed. Its value for a club comparing training systems is the explicit allocation of subjects and people to a particular programme."
-      ]
-    },
-    {
       "heading": "Following the hockey instructor across the week (hockey timetable, 22–28 July)",
       "paragraphs": [
         "The federation prints a fresh date for each morning. Within a date, quotation marks in the instructor column continue the name already given above. On the first four days that name is Hüseyin Cavlı. The Monday starts with sport-specific technical and tactical instruction and resumes after the lunch interval, from 13:30 to 17:30. The table prints no starting time in Monday’s first technical row. It gives a separate arrival instruction below the three programmes. On Tuesday, Wednesday and Thursday the first technical period runs from 08:30 to 12:30. Each of these dates has a midday break and a second four-hour technical period ending at 17:30. The same subject occupies both periods throughout those three days.",
@@ -68,6 +56,5 @@
   "related": [
     "article:rules",
     "article:first-session"
-  ],
-  "scale": "major"
+  ]
 }

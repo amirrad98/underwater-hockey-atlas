@@ -10,41 +10,41 @@
     "CMAS",
     "competitions"
   ],
-  "summary": "The CMAS television service opens as a JavaScript application powered by Sportall. Its public interface exposes sport navigation, an underwater hockey tutorial listing and account actions, but the anonymous session did not establish a hockey-specific schedule or identify a playable hockey recording.",
+  "summary": "CMAS TV carries underwater hockey tutorials and championship replays. Its Asian championship series separates each day by court, while the world age-group and intercontinental events carry the host city and competition dates.",
   "sections": [
     {
-      "heading": "What the public application displayed",
+      "heading": "Asian and world championship replays",
       "paragraphs": [
-        "An ordinary text fetch returned only a request to enable JavaScript. Loading the published site in Chromium brought up a home link, freediving and finswimming sections, and account actions for login and sign-up. The footer identified Sportall and linked its help centre, privacy policy and terms. This distinguishes the general television platform from a single hockey broadcast for a named court. The separate CMAS hockey media pages identify their specific events and are a better source for the title of a known piece of coverage.",
-        "The tutorial area groups underwater hockey with introductory programmes for underwater rugby, spearfishing, finswimming and other disciplines. Above it, replay collections organise finswimming by finals day and depth freediving by competition day. The programme labels distinguish an introduction to a sport from footage of an individual match."
+        "CMAS lists the 2026 Asian underwater hockey championships in Cisarua, Bogor Regency, Indonesia, from 4 to 8 August. The event groups its games into eight replay programmes. For each of the four competition days a viewer can choose court one or court two. The fourth-day court-two programme asks viewers to sign in. The listing identifies the coverage at court level, without allocating individual teams to particular timestamps.",
+        "The age-group world championships in Kocaeli/Gebze, Türkiye, ran from 17 to 25 July 2026. The previous year’s intercontinental coverage includes Europe/Africa in Dordrecht in the Netherlands and Asia/Oceania in Kuala Lumpur, Malaysia. The service also lists the eighth Asian Cup and the sixth age-group world championships in 2024. These events sit alongside the separate hockey tutorial for people getting acquainted with the sport."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "Checked on 25 November 2026. CMAS listed its hockey tutorial. No schedule of matches or playable match recording was available to confirm the broadcast times or viewing conditions."
+        "Checked on 25 November 2026. The championship replay listings were public. Watching the fourth-day second-court recording required an account, so its individual matches and commentary could not be confirmed."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Rendered navigation",
-      "fact": "Freediving and finswimming were explicitly named."
+      "locator": "Asian championship replay schedule",
+      "fact": "The Bogor programme has two court choices on each of four days."
     },
     {
-      "locator": "Account controls",
-      "fact": "The rendered page displayed both login and sign-up."
+      "locator": "World championship event listing",
+      "fact": "The 2026 age-group championship coverage is identified with Kocaeli/Gebze."
     },
     {
-      "locator": "Service footer",
-      "fact": "The television interface credits Sportall."
+      "locator": "Intercontinental replay events, 2025",
+      "fact": "CMAS lists hockey competition in Dordrecht and Kuala Lumpur."
     }
   ],
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Fetched the static application twice, checked the indexed page and rendered the anonymous application in Chromium. Rechecked in Chromium on 25 November 2026.",
-    "note": "No verifiable hockey player or specific hockey schedule in the observed public view. Retrieved 200 https://tv.cmas.org/ via 2 HTTP requests."
+    "method": "Fetched the static application twice, checked the indexed page and rendered the anonymous application in Chromium. Rechecked in Chromium on 25 November 2026. Read the live Sportall programme names and event card dates on 25 November.",
+    "note": "Inspected https://tv.cmas.org/sportitemset/6a59ff02bbeb39066cc5ac38 and https://tv.cmas.org/sportitem/6a60d60aac66fc321d9e6988 in Chromium on 25 November. The requested replay displayed a login wall."
   },
   "attribution": {
     "publisher": "CMAS",

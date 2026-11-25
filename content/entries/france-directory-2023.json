@@ -13,21 +13,35 @@
   "summary": "The 2022–23 French national hockey directory is a historical table of regional commissions, clubs, pool addresses, responsible people and training times. Its remarks column can qualify what looks like a regular weekly listing.",
   "sections": [
     {
-      "heading": "Belleville illustrates why the remarks matter",
+      "heading": "Belleville and Clermont-Ferrand (2022–23 directory, p. 1)",
       "paragraphs": [
-        "The Auvergne Rhône-Alpes row for Aqua Bulles Beaujolaises identifies the club with the abbreviation ABB and locates it at the intercommunal pool in Belleville, on Avenue de Verdun. The table places training on Friday from 20:30 to 22:00 and a Saturday youth slot from 16:00 to 17:30. Its remarks then identify the hockey activity as recreational and very irregular. Quoting only the two time fields would therefore give a stronger impression of guaranteed access than the source itself supports. The notes also distinguish formation of the club in June 2002 from the beginning of hockey in 2018, linked to Maxime Dooms. A multi-activity club can have a history that predates its hockey programme by many years."
+        "Aqua Bulles Beaujolaises was founded in June 2002. Maxime Dooms introduced hockey in 2018. At Belleville’s intercommunal pool on Avenue de Verdun the club listed a Friday session from 20:30 to 22:00 and a Saturday youth session from 16:00 to 17:30. Despite those weekly slots the club described its recreational hockey as very irregular. Clermont Hockey Sub had a competitive programme at Stade Nautique Pierre de Coubertin. Founded by Pascal Baupertuis and Alexandre Fuster in 2003, it listed Tuesday and Thursday evenings and a separate Sunday youth session from 09:00 to 10:30."
       ]
     },
     {
-      "heading": "How to use the other columns",
+      "heading": "Seasonal venues in Grenoble and on Lake Geneva (p. 1)",
       "paragraphs": [
-        "The directory provides separate columns for a hockey contact and additional responsible people. Clermont Hockey Sub, abbreviated CHS, appears in the same region and is associated with Stade Nautique Pierre de Coubertin. A youth responsibility is explicitly identified on that row. A coach researching a historical programme can use the club abbreviation and the regional commission to distinguish it from a similarly named pool elsewhere. For a contemporary visit the academic-season label at the top matters more than the fact that the PDF can still be downloaded. Contacts can change roles, facilities can change operating arrangements and a named youth session may no longer run. Preserve the original season as part of the citation and confirm present arrangements through the club or current federation contact."
+        "Grenoble’s Club de Plongée Okéanos traced its hockey activity to Didier Sintes in 2008. Between September and June its venues included Les Dauphins and the Clos d’Or pool. Children trained early on Monday evening at Clos d’Or, with another session there late on Friday. The summer programme moved to Piscine Jean Bron on Tuesday and Thursday evenings. Club Subaquatique du Léman also changed venues with the season. From October to April it listed the Cité de l’Eau in Publier, and from May to September the municipal beach at Thonon-les-Bains. An introductory event in Thonon in 2018 led to a section made up mainly of young players.",
+        "The Lyon programme also used more than one municipality. On Monday and Thursday it listed the centre in Vénissieux, and on Tuesday a pool in Bron. At Le Puy-en-Velay the Vulcains Sub Vellave trained at La Vague. Children's slots on Wednesday and Thursday began at 17:30, with a Saturday lunchtime option as well."
       ]
     },
     {
-      "heading": "Two Auvergne Rhône-Alpes clubs",
+      "heading": "Brittany, the Loire and the east (pp. 2–4)",
       "paragraphs": [
-        "Aqua Bulles Beaujolaises records the start of hockey in 2018, long after the club's creation in 2002. Its row distinguishes a Friday evening session from a Saturday youth slot and warns that recreational hockey was irregular. Another row puts Clermont Hockey Sub at Stade Nautique Pierre de Coubertin and names a separate youth responsibility. These details belong to the 2022–23 season."
+        "In Nantes, the hockey section of Centre Subaquatique Nantais played at Piscine Léo Lagrange on the Île-Gloriette. Brest’s club played at Piscine de Recouvrance. It scheduled a Thursday evening and a Saturday youth session before the Saturday main session. In Quimper the Diaouliged Bro Gerne row names Piscine de Kerlan Vian, while Combourg Suba used Centre Aquatique Aquacia. Dinan-Quévert listed two venues on the same club row, the Pommiers pool in Léhon and Caneton in Dinan. In the Grand Est, Aquatic Club d’Alsace et de Lorraine was based in Strasbourg but used the Schiltigheim sports centre. Oxygène, based in Théding, identified the aquatic park in Freyming-Merlebach. In Épernay the Hommes Grenouille de Champagne played at Piscine Bulléo in Parc Roger Menu."
+      ]
+    },
+    {
+      "heading": "Paris, western France and the Mediterranean (pp. 5–9)",
+      "paragraphs": [
+        "Association Sportive Diderot XII gave Piscine Jean Boiteux on rue Antoine-Julien Hénard as its Paris venue. Farther east the Lagny-sur-Marne club played at the Marne et Gondoire centre on rue Jean Mermoz. In Nouvelle Aquitaine the Niort group identified Piscine de Champommier and Jeunesse Sportive Astérienne listed Piscine Gimel in Saint-Astier. At Pessac the Tuesday session was at Caneton. Thursday and Saturday training and Friday youth practice used the Stade Nautique. The directory traced the local programme through earlier Bordeaux-area clubs to the group called Les Cracoy in 1997 and the USSAP name in 2001.",
+        "Montpellier Manchots Subaquatiques, founded in 2009, played at Centre Nautique Neptune in the Mosson district. Its Monday and Wednesday sessions were followed by a separate Friday youth practice. In Perpignan the Daulphy club used Espace Aquatique du Moulin à Vent. The Leucate group described occasional games with Perpignan. At Cagnes-sur-Mer the MOANA club described its hockey at Piscine des Canebiers as recreational."
+      ]
+    },
+    {
+      "heading": "Marseille and Hyères (p. 9)",
+      "paragraphs": [
+        "The two Marseille organisations shared one venue but had different histories. Mars Hockey Subaquatique began in September 2009 and trained at Saint Charles on Thursday evenings. Massilia Sub, founded as an apnea and hockey club in September 2001, listed Saint Joseph on Tuesdays and Saint Charles on Thursdays. Its members traced previous hockey activity through two Marseille associations back to May 1988. At Hyères the directory names an earlier group playing from November 2000 and a dedicated club founded in July 2004. Its programme included early weekday starts, youth sessions after school and a Saturday session at 07:30. These were the clubs’ arrangements for the 2022–23 season."
       ]
     }
   ],
@@ -60,5 +74,7 @@
   "related": [
     "article:world-guide",
     "article:first-session"
-  ]
+  ],
+  "pageCount": 18,
+  "scale": "major"
 }

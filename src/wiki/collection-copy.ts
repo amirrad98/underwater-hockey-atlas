@@ -1,4 +1,14 @@
 export const collectionNotes: Record<string,string[]> = {
+  coverageGaps: [
+    'The equipment suppliers listed here are based outside Asia.',
+    'ASAP gives shipping information for Canada. Several other shops advertise regional or worldwide delivery.',
+    'For custom equipment or a team order, ask the supplier about quantities and lead times.',
+  ],
+  importantCorrections: [
+    'CanAm gives a United States business contact address.',
+    'ASAP says Canadian production of the Bentfish Armoury stick designs began in 2025.',
+    'More-Sport offers goals for lease and for purchase. The price depends on the arrangement.',
+  ],
   gaps_and_next_checks: [
     'CMAS document coverage varies by edition. The source pages identify available federation copies.',
     'The Czech library has conflicting translation listings.',
@@ -52,4 +62,16 @@ export const directoryConsequences: Record<string,string> = {
   'q-rights':'Reusing directory material',
   'q-science':'Interpreting research findings',
   'q-web-failures':'Checking availability',
+};
+
+export const directoryNotes: Record<string, string> = {
+  'q-counts': 'The UWH Map counts clubs contributed by its users. Some listed clubs may no longer play.',
+  'q-france': 'The French federation directory lists clubs for the 2022–23 season. Contact the club for its current pool and practice night.',
+  'q-brazil': 'CMAS lists CBES for Brazilian underwater hockey and marks CBPDS as suspended.',
+  'q-nova': 'The Canadian association places NOVA at UBC Aquatic Centre. A community map points to Vancouver Aquatic Centre, a different pool.',
+  'q-canada-duplicates': 'Gatineau–Ottawa appears twice in the Canadian directory. Guelph and Waterloo share Instagram text there.',
+  'q-national-local': 'A national federation can enter international competitions. Contact the local club for its next practice.',
+  'q-rights': 'The British Octopush Association limits use of its graphics to members. CMAS reserves rights in its material.',
+  'q-science': 'Match observations measure play, laboratory studies measure responses under set conditions, and case reports describe individual patients.',
+  'q-web-failures': 'Contact the club before travelling when its website or interactive map is unavailable.',
 };

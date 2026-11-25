@@ -15,19 +15,19 @@
     {
       "heading": "Follow an official through a restart",
       "paragraphs": [
-        "The title page identifies volume two of two as the playing rules. The companion volume covers tournament organisation and requirements for the playing area. On printed page nine, section 12.3.2 assigns several shared duties to the water referees. Before play, they inspect player and team equipment. When a goal or an infringement requires a stoppage, they communicate with the chief referee. They are also responsible for determining appropriate sanctions and for checking the puck’s position before indicating readiness to restart. Correct alignment of the goals is expressly included. This sequence is useful to readers of old match notes because the same officials have responsibilities before the buzzer, during the decision and again before the next restart."
+        "The title page identifies volume two of two as the playing rules. The companion volume covers tournament organisation and requirements for the playing area. On printed page nine, section 12.3.2 assigns several shared duties to the water referees. Before play, they inspect player and team equipment. When a goal or an infringement requires a stoppage, they communicate with the chief referee. They are also responsible for determining appropriate sanctions and for checking the puck’s position before indicating readiness to restart. Correct alignment of the goals is expressly included."
       ]
     },
     {
-      "heading": "Signals and the edition boundary",
+      "heading": "Signals for stoppages and injuries (§§12.3 and 13)",
       "paragraphs": [
-        "The signal list numbers a goal separately from no goal or a successfully defended penalty shot. A penalty shot is distinguished from a penalty goal, and a team timeout has another numbered signal. Later entries distinguish obstruction and physical interference from illegally stopping the puck and stick infringements. Section 12.3.2.8 also addresses a stoppage following an accident or injury and assistance to the injured player at the pool edge. A Spanish-speaking reader can use this grouping to interpret older reports that refer only to a signal name or a tenth-edition clause. The original label is volume two, version 10.00. Contemporary version thirteen combines material differently, so a 2011 article number should stay attached to its edition whenever carried into a historical citation."
+        "The signal list numbers a goal separately from no goal or a successfully defended penalty shot. A penalty shot is distinguished from a penalty goal, and a team timeout has another numbered signal. Later entries distinguish obstruction and physical interference from illegally stopping the puck and stick infringements. Section 12.3.2.8 also addresses a stoppage following an accident or injury and assistance to the injured player at the pool edge."
       ]
     },
     {
       "heading": "Reading a 2011 team sheet and officiating roster (§§11–12)",
       "paragraphs": [
-        "Section 11 distinguishes the group named for an international tournament from the players selected for a match. A federation could name up to twelve per division before the first game. Personal equipment, the playing stick and team identification follow composition in the same section. The mask provision describes separate lenses. The drawings belong to the equipment requirements of the tenth edition and should be read alongside its text. This was volume two in a two-volume rules system, so the numbering of its first section follows the earlier volume.",
+        "Section 11 distinguishes the group named for an international tournament from the players selected for a match. A federation could name up to twelve per division before the first game. A federation's tournament group and the team sheet used by the officials at a particular match therefore need not contain identical names.",
         "Section 12 names the chief referee, the water officials, a timekeeper and a scorer. For international play it preferred three water officials but also described the use of two. The chief could designate additional assistants. The game clock, goal decisions and communication with the teams involve different people. The signals chapter that follows gives the common means by which an official in the water can convey a decision to the deck. Checking who made a signal helps explain why a second official appears in a drawing of the same event."
       ]
     },
@@ -40,7 +40,27 @@
     {
       "heading": "What follows the infringement (§17)",
       "paragraphs": [
-        "The chapter separates warnings, time penalties and final dismissal from the method of restarting play. Under §17.3 the penalty clock begins when the offending player reaches the penalty area beside the timekeeper. A substitute cannot replace that player during the suspension. An equal puck and an advantage puck each have a court drawing; later sections distinguish a penalty shot from a penalty goal. In the shot procedure the defender keeps a hand on the end wall until the attacker gains possession, after which the defender can leave it. The historical July 2011 footer identifies the edition containing these instructions."
+        "The chapter separates warnings, time penalties and final dismissal from the method of restarting play. Under §17.3 the penalty clock begins when the offending player reaches the penalty area beside the timekeeper. A substitute cannot replace that player during the suspension. An equal puck and an advantage puck each have a court drawing; later sections distinguish a penalty shot from a penalty goal. In the shot procedure the defender keeps a hand on the end wall until the attacker gains possession, after which the defender can leave it. If the suspension expired during a stoppage, the player had to wait until either team touched the puck before re-entering the water (§17.3.1.2.3)."
+      ]
+    },
+    {
+      "heading": "What the officials checked before play (2011 §§11.3–11.3.7, figure 11A)",
+      "paragraphs": [
+        "A player's mask could have two lenses or a single lens with a central frame support. A cap had to protect the ears. Soft knee or elbow protection was allowed, while weight belts and wetsuits were excluded. The hand protection had to be free of rigid reinforcement and sharp material. Webbing that could assist swimming was forbidden. Colour also had a purpose. The glove had to stand apart from the player's stick, the puck and the water referees’ gloves. A colour that worked with one puck could cause confusion in a tournament using another.",
+        "An official checking a stick could put it into a box with inside dimensions of 100 by 350 by 50 millimetres. Passing the box test was only the first condition. The edges had to be rounded and the perimeter had a minimum radius of ten millimetres. The whole stick had to be black or white. The drawing allowed shapes other than the one illustrated, including projections, but a stick could neither enclose the hand nor hold the puck captive. A design wrapping around more than half of the puck was outside the permitted shape."
+      ]
+    },
+    {
+      "heading": "Possession and changing hands (§14.1)",
+      "paragraphs": [
+        "In the Spanish text, possession required continuous contact between the playing surface of a stick and the puck while the player held the stick. The handle extending beyond the little finger and the surface covered by the hand in a normal grip were excluded from the playing area. The player could pass or push in any direction subject to the delay provisions. Carrying the puck balanced on the stick was forbidden. If it happened accidentally the player had to let it fall immediately.",
+        "A swimmer approaching the centre puck could streamline with both hands around the stick. A player could also use two hands while retrieving a dropped stick, and could switch the stick between hands during play. Once the player had possession, the free hand could no longer support the playing hand, arm or stick. These distinctions explain why seeing two hands together in a photograph is insufficient to decide a foul without knowing where the puck was."
+      ]
+    },
+    {
+      "heading": "Extra time and a captain’s timeout (2011 §§14.2.4–14.2.6)",
+      "paragraphs": [
+        "When a drawn game required a winner, the teams had three minutes before two extra periods of five minutes. They began at their original ends and changed ends during the one-minute interval between those periods. Extra time belonged to the same match. Only the players entered at the start were eligible. If scores were still level after the two periods, a one-minute break preceded sudden death. This time the teams stayed at the same ends. A captain or coach could request the team timeout at a natural break in play by attracting an official’s attention and making the overhead signal."
       ]
     }
   ],
@@ -61,7 +81,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read printed pages 1–3, 9 and the signal sections of the 48-page Spanish historical PDF.",
+    "method": "Read printed pages 1–3, 9 and the signal sections of the 48-page Spanish historical PDF. Checked the Madrid edition equipment illustration, pages 7–8, and possession definitions on page 22.",
     "note": "Retrieved 200 https://fedas.es/wp-content/uploads/2015/05/Hockeysub-Reglas-Internacionales-II.pdf via 1 HTTP request."
   },
   "attribution": {

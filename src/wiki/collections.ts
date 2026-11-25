@@ -70,13 +70,13 @@ export const collections: Collection[] = [
   {
     catalog: 'world',
     key: 'data_quality_flags',
-    title: 'Location verification notes',
+    title: 'Understanding club locations',
     category: 'world',
   },
   {
     catalog: 'world',
     key: 'coverage_gaps',
-    title: 'World directory gaps',
+    title: 'Where the directory reaches',
     category: 'world',
   },
   {
@@ -88,7 +88,7 @@ export const collections: Collection[] = [
   {
     catalog: 'club',
     key: 'open_questions',
-    title: 'Club research questions',
+    title: 'Questions about joining',
     category: 'clubs',
   },
   {
@@ -136,7 +136,7 @@ export const collections: Collection[] = [
   {
     catalog: 'suppliers',
     key: 'suppliers',
-    title: 'Supplier directory records',
+    title: 'Equipment suppliers',
     category: 'equipment',
   },
   {
@@ -148,13 +148,13 @@ export const collections: Collection[] = [
   {
     catalog: 'suppliers',
     key: 'importantCorrections',
-    title: 'Supplier corrections',
+    title: 'Brands and product ranges',
     category: 'equipment',
   },
   {
     catalog: 'suppliers',
     key: 'coverageGaps',
-    title: 'Supplier research gaps',
+    title: 'Ordering and delivery',
     category: 'equipment',
   },
 ];

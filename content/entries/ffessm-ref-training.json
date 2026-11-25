@@ -13,25 +13,6 @@
   "summary": "French referee training combines licensing, first-aid preparation, classroom work and practical officiating. The federation identifies the authority for regional and national grades, minimum ages and the difference between a required qualification and recommended competitive experience.",
   "sections": [
     {
-      "heading": "First level in the region",
-      "paragraphs": [
-        "Candidates need federation membership, an appropriate competition licence during placements and examinations, the hockey first-aid qualification RIFAHS, and the age and experience specified for the grade. The first French level, AN1, is identified with CMAS level one and authorises club, departmental and regional competition. Regional committees organise training. One or more level-two officials provide theory using the current rules or material from the national referee body. A trainee also works in paired practical officiating with an AN2 at training or at an eligible competition. The examination can assess rules orally or in writing and also includes a physical test and practical refereeing in competition. The candidate must be sixteen on the examination date, a concrete condition distinct from the federation’s suggested competition experience."
-      ]
-    },
-    {
-      "heading": "What changes at national level",
-      "paragraphs": [
-        "AN2 adds national competition and participation in training referees at grades one and two. The national body designates the instructors. The page separately recommends four to five years as a competitive player and two to three years of competitive refereeing. It asks for the application to be emailed to the person responsible for national training before 30 October of each season. Candidate resources include theoretical instruction on regulation and playing decisions, a sheet for evaluating officials, and physical-test scales for both twenty-five- and fifty-metre pools. The page describes three French grades altogether. A local organiser should identify the target grade before using an assessment sheet or assuming a regional course qualifies an official for national competition.",
-        "The national course includes a scoring scale for the physical tests in both twenty-five and fifty metre pools. Its theory materials cover competition regulations as well as playing rules."
-      ]
-    },
-    {
-      "heading": "What changes after regional qualification",
-      "paragraphs": [
-        "AN2 extends the regional referee's brief to national competitions and permits participation in training level one and level two candidates. The federation separates regulatory theory from game rules and officiating practice, with exercises and results forms for the candidate and trainer. AN3 adds international competition and is aligned with CMAS level three."
-      ]
-    },
-    {
       "heading": "First assessment and local practice (AN1 pathway)",
       "paragraphs": [
         "The French pathway requires an FFESSM licence, a valid competition licence for courses and examinations and the RIFAHS hockey first-aid qualification. AN1 training is organised regionally. One or more level two referees teach the theory using the playing rules and the national referee college's material. The candidate then works alongside a level two official during training or at club, departmental or regional competition. That gives the trainee an opportunity to make and communicate decisions in the presence of a more experienced water official.",
@@ -42,7 +23,8 @@
       "heading": "National and international responsibility (AN2 and AN3)",
       "paragraphs": [
         "For national-level training the CNA designates the trainers and organises the course. On the examination date the candidate must be eighteen or older and have held AN1 for at least a year. These recommendations are separate from the minimum age and qualification requirements. The AN2 resources include a guide to remaining active, registration, theoretical exercises and separate materials on regulations and game decisions.",
-        "For progression to AN3, the CNA selects from level two referees who have demonstrated motivation and involvement and can be available for international events. The French page aligns this responsibility with CMAS level three. Its sequence therefore describes a change in the level of competition and the responsibilities of the official, including the contribution an AN2 referee can make to the development of other referees."
+        "For progression to AN3, the CNA selects from level two referees who have demonstrated motivation and involvement and can be available for international events. The French page aligns this responsibility with CMAS level three. Its sequence therefore describes a change in the level of competition and the responsibilities of the official, including the contribution an AN2 referee can make to the development of other referees.",
+        "The practical examination includes physical scoring tables for both 25-metre and 50-metre pools."
       ]
     }
   ],
@@ -75,6 +57,5 @@
   "related": [
     "article:rules",
     "ffessm-ie"
-  ],
-  "scale": "major"
+  ]
 }

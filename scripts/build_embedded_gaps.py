@@ -27,6 +27,8 @@ def build():
                 "status": access["status"],
                 "checkedOn": access["checkedOn"],
                 "reason": " ".join(explanation["paragraphs"]),
+                **({"fullTextUnavailable": True, "extentReason": entry["fullTextUnavailableReason"]}
+                   if entry.get("fullTextUnavailable") else {}),
             })
     missing = sorted({r["canonicalKey"] for r in rows if r["inventoryId"] not in covered})
     return {"canonicalSources": inventory["counts"]["canonicalKeys"], "accessCounts": counts,

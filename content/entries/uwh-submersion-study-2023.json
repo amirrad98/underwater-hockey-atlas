@@ -14,35 +14,28 @@
   "summary": "How closely do estimates of time underwater match what happens in a game? This 2023 paper compares underwater video measurements with estimates from players and aquatics directors. Its findings describe the recorded games and the limitations of timing a swimmer through a moving camera.",
   "sections": [
     {
-      "heading": "What counted as one observation",
+      "heading": "Timing a drop (methods, p. 2)",
       "paragraphs": [
-        "The researchers timed two thousand drops across footage ranging from club scrimmages to championship play. A drop began when the head or snorkel disappeared below the surface and ended when it emerged again. Both endpoints had to be visible. A momentary submersion without entering the field of play was excluded. Times were rounded to the nearest second, and the reviewer recorded whether the swimmer touched the puck. The denominator is therefore a count of measurable drops. The same individual may appear in more than one observed submersion."
+        "A reviewer timed a player from the submersion of the head or snorkel to its return above water, rounding to the nearest second. Brief dips without entering the field of play were excluded. The ten recorded games ranged from club scrimmages to the US nationals in Orlando and the world championships in Quebec. A swimmer had to remain identifiable at both ends of a drop. Limited camera range, other players, bubbles and cloudy water could all hide an endpoint."
       ]
     },
     {
-      "heading": "Comparing the clock with the estimates",
+      "heading": "Measured play (results and table 1, pp. 2–3)",
       "paragraphs": [
-        "Across the measured drops the mean was 11.0 seconds. The group with puck contact averaged 12.1 seconds and the group without contact averaged 9.3. The survey included 150 competitive players and 44 aquatics directors. Table 1 compares their estimates of a typical drop: players averaged 15.2 seconds and directors averaged 22.7 seconds. The absolute difference between the directors’ estimate and the overall measured mean is 11.7 seconds. That difference concerns perception; it does not set a target for any swimmer.",
-        "The camera also determines which observations are possible. If a player moved out of view, another player obscured the return to the surface or visibility was poor, the reviewer could not reliably count that drop. In the discussion the authors acknowledge that a longer submersion could have gone undocumented. A facility can use the study to distinguish impressions of typical play from measured examples, while keeping supervision and emergency planning grounded in its own operating conditions. No observed mean or extreme supplies an individual safety limit. Never practise breath holds alone or hyperventilate before going underwater."
+        "The 2,000 recorded drops ranged from 4 to 27 seconds. The longest was by an elite male player in a world championship game. The overall mean was 11.0 seconds with a standard deviation of 3.7. Puck contact distinguished 1,194 active drops from the remainder. Active drops averaged 12.1 seconds (SD 3.7), compared with 9.3 seconds (SD 3.0) without puck contact. The authors found a statistically significant association between contact and duration. Because only fully visible drops could be measured, the longest observation places no upper bound on the rest of the games."
       ]
     },
     {
-      "heading": "Which dives could be measured (Methods, pp. 2–3)",
+      "heading": "Estimates from the pool deck (tables 1–2, p. 3)",
       "paragraphs": [
-        "Observers worked from underwater footage of ten regional, national and world championship matches. They selected individual swimmers whose dives could be followed. The resulting two thousand observations are individual submersions, not two thousand participants. Researchers classified each by whether the swimmer actively played the puck. There were 1,194 observations in the active group. A swimmer in the other group was still on the court and could be in position to support a teammate.",
-        "A separate survey asked for estimates of the duration of a typical drop, one during active play and one without the puck. One hundred fifty competitive players and forty-four aquatics directors responded. Players also identified their level, from less experienced and club-level groups through age-group or masters competition to elite international representation. The researchers could compare perception with video observations without asking a participant to demonstrate a maximum breath hold."
+        "The 44 aquatics directors estimated an overall average of 22.7 seconds. They were asked a single question about typical play. Only seven had played hockey. Median estimates differed with familiarity (p = 0.04). The highest median, 25 seconds, came from those who had played. Directors who had heard of the game but never seen it gave the lowest median, 15 seconds.",
+        "Players answered three questions. Their mean estimates were 15.2 seconds overall, 14.7 during active play and 13.8 without contact. Table 1 reports p < 0.001 for the comparisons of means with observed times. These are group comparisons across different sets of respondents and recorded players."
       ]
     },
     {
-      "heading": "Different comparisons in the results (Tables 1 onward)",
+      "heading": "Sex and experience (table 3, p. 4)",
       "paragraphs": [
-        "The observed overall mean was eleven seconds. The standard deviation of 3.7 seconds describes variation in the observations. The two puck-involvement groups had different means, 12.1 seconds with the puck and 9.3 without. The observed range was four to twenty-seven seconds. The aquatics directors estimated an overall average of 22.7 seconds. Comparing that estimate with the eleven-second overall observation addresses how people judged match activity from outside it. Comparing the two puck-involvement groups instead addresses what the swimmers were doing."
-      ]
-    },
-    {
-      "heading": "What the camera missed (Discussion)",
-      "paragraphs": [
-        "Other players could obstruct the camera. Bubbles and water clarity could also prevent an observer from seeing the full length of a drop. Consequently the longest visible drop cannot be taken as the longest that happened in a match. The authors discuss differences between swimming in a race and contesting possession in a team whose players can change position and substitute. They challenge the classification of ordinary hockey as an extreme apneic sport on the basis of these observations. They did not measure the point at which any player's oxygen supply became unsafe. Neither a study average nor an observed extreme is a safety limit. Surface whenever needed, never train breath holds alone and do not hyperventilate."
+        "The survey included 116 men and 34 women. Men estimated 15.0 seconds overall, 14.2 with the puck and 13.5 without it. Women estimated 15.8, 16.6 and 14.9 seconds respectively. Differences by sex did not reach statistical significance in any of the three comparisons (p = 0.21, 0.50 and 0.70). Neither playing level nor years of experience showed a significant association with estimated times. These are perceptions reported by questionnaire. Match averages and individual observations are never safety limits or targets for practice."
       ]
     }
   ],
@@ -76,6 +69,5 @@
     "article:safety",
     "cmas-rules-v13"
   ],
-  "scale": "major",
   "pageCount": 6
 }

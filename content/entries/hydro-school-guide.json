@@ -16,13 +16,14 @@
     {
       "heading": "What is described in the listing",
       "paragraphs": [
-        "The product brings two levels of planning together. At the season level the description includes assessment, goals and coaching philosophy. At the practice level it mentions running sessions, developing puck skills and selecting drills. Basic snorkelling, fitness, mental skills and formations appear among the listed subjects. The seller says it includes examples for individuals and groups as well as sample training sessions. That combination would make the advertised scope relevant to a teacher planning a term of activity as well as to someone looking up a single session idea."
+        "The product brings two levels of planning together. At the season level the description includes assessment, goals and coaching philosophy. At the practice level it mentions running sessions, developing puck skills and selecting drills. Basic snorkelling, fitness, mental skills and formations appear among the listed subjects. The seller says it includes examples for individuals and groups as well as sample training sessions. That combination would make the advertised scope relevant to a teacher planning a term of activity as well as to someone looking up a single session idea.",
+        "Hydro priced the download at twenty-five New Zealand dollars. It advertises dozens of exercises across the individual and group work."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026, the school coaching guide is sold as a download. Only the shop description was public. The price, intended audience, length and advertised topics come from the seller. The individual drills and advice inside the book could not be checked."
+        "On 25 November 2026, only the shop description was public. The 46-page school coaching manual is sold as a download and was not read."
       ]
     }
   ],
@@ -55,5 +56,9 @@
   "related": [
     "boa-coaching",
     "article:first-session"
-  ]
+  ],
+  "pageCount": 46,
+  "scale": "major",
+  "fullTextUnavailable": true,
+  "fullTextUnavailableReason": "The retailer sells the 46-page manual. Only its public product description was read."
 }

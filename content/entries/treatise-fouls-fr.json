@@ -28,7 +28,7 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026, the French edition is available to purchase. Only the bookseller’s description was public. The explanation of a particular foul and the rule used to decide it could not be confirmed."
+        "On 25 November 2026, only the French retail description was public. The 88-page book is paid and was not read."
       ]
     }
   ],
@@ -61,5 +61,9 @@
   "related": [
     "article:rules",
     "cmas-rules-v13"
-  ]
+  ],
+  "pageCount": 88,
+  "scale": "major",
+  "fullTextUnavailable": true,
+  "fullTextUnavailableReason": "Only the French retail description was public. The 88-page book is paid and was not read."
 }

@@ -10,45 +10,47 @@
     "hockey development",
     "clubs"
   ],
-  "summary": "The short FEDAS hockey URL resolves to a gallery item published in October 2015. Its navigation identifies a separate technical committee page, a hockey news category and season-labelled Spanish championship results, each with a different evidentiary role.",
+  "summary": "Spain’s federation introduces the sport and publishes the national championship results. Its 2021–25 records name the winning teams in five seasons and give individual scores, standings and, for the Elche championship, competition points.",
   "sections": [
     {
-      "heading": "Identify which part of FEDAS you reached",
+      "heading": "The Spanish championship in Logroño, 2025",
       "paragraphs": [
-        "The page’s visible title is Hockey and its publication line identifies FEDAS and 2 October 2015. The underlying gallery route and the image description identify underwater hockey. Navigation separately offers the sport committee page and a route to the hockey news category. The category count in the reviewed view is twenty, while underwater rugby has its own category. That number counts items under a classification in the website. It does not tell a reader that there are twenty affiliated clubs or twenty active competitions in Spain. A comment form and a sitewide search also appear on the gallery page. Neither provides a technical regulation or a match report simply because the current page is titled Hockey."
+        "On 18 and 19 October the teams met at Centro de Tecnificación Deportiva Javier Adarraga in Logroño, La Rioja. Madrid 1 won the men’s competition ahead of Madrid A and ISB A. Nereida, ISB 1 and Sevilla completed the standings. Madrid A beat Madrid 1 by three goals to one in game ten, even though Madrid 1 finished higher in the final standings. Earlier, the two sides had taken different results against ISB A. Madrid A drew 2–2 and Madrid 1 won 2–1.",
+        "Madrid F won the women’s championship ahead of Nereida F and Barcelona F. The published standings repeat Nereida F on the fourth line, so only the first three distinct placings can be identified from that table."
       ]
     },
     {
-      "heading": "Where competition evidence appears",
+      "heading": "Championships from 2021 to 2024",
       "paragraphs": [
-        "The page’s links identify Spanish championship results files by year, including 2023 and 2025. A reader researching an event finish should preserve the championship and year and consult the results document, not infer a placing from the gallery image. The presence of later result links on a page with a 2015 publication line illustrates why website navigational material must be dated separately from the individual item. The route to the hockey committee, similarly, is the appropriate place to pursue current governance or organisational questions. The archive link specifically named Hockey ’15 belongs to the gallery context. The shorter address leads to the gallery. The individual item has its own page within it."
+        "ISB 1 led the final 2021 standings with 22 points from eight games. Miramadrid finished on 21 and CMadrid H.S. on 19. ISB 1 scored 24 goals and conceded two. In Elche on 19 and 20 November 2022, Madrid Femenino took six points in the women’s event, ahead of Sevilla Femenino on three and Barcelona Femenino on zero. Madrid beat Barcelona 4–0 and Sevilla 5–0. Sevilla beat Barcelona 1–0.",
+        "In the 2023 championships ISB 1 won the men’s title and Miramadrid finished second. Murlocks F won the women’s competition, followed by SVQ F and ISB F. The next year MHS A and MHS 1 occupied the top two men’s places. The first three women’s teams in 2024 were MHS F, CDHSS F and ISB F."
       ]
     },
     {
-      "heading": "Comparing Spanish championship editions",
+      "heading": "How FEDAS introduces the game",
       "paragraphs": [
-        "The federation keeps the national championship results under individual year headings. The 2021 through 2025 editions each have their own download. Its historical overview is separate from those results, so each season can be opened directly from the hockey page."
+        "The federation describes a 1.5-kilogram plastic-covered lead puck and a three-metre goal at each end. Teams start against opposite end walls, with the puck at centre. Each has six in the water and four substitutes on the side. A player can pass in any direction. A free hand cannot be used to hold an opponent back and the puck may not be carried on the glove or balanced on top of the stick."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Publication byline",
-      "fact": "The date displayed on the gallery item is 2 October 2015."
+      "locator": "2025 results, pp. 1–2",
+      "fact": "Madrid 1 and Madrid F won the 2025 men’s and women’s championships."
     },
     {
-      "locator": "Hockey navigation",
-      "fact": "The technical committee and news category have distinct paths."
+      "locator": "2022 results, annex V",
+      "fact": "Madrid, Sevilla and Barcelona occupied the women’s podium at Elche."
     },
     {
-      "locator": "Linked championship documents",
-      "fact": "The result links identify individual years, including 2023 and 2025."
+      "locator": "2021 final standings",
+      "fact": "ISB 1 finished one point ahead of Miramadrid in 2021."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the rendered gallery item and inspected its metadata and official links.",
+    "method": "Read the rendered gallery item and inspected its metadata and official links. Read the five official Resultados PDF files linked from fedas.es/hockey/, seasons 2021–25, including final standings and Elche annex V.",
     "note": "Retrieved 200 https://fedas.es/hockey/ via 1 HTTP request."
   },
   "attribution": {

@@ -388,7 +388,7 @@ test('the home page orients readers and navigation uses one name per destination
   }
   await go(page,'atlas');
   await expect(page.locator('.wk-home')).toBeVisible();
-  const search=page.getByLabel('Search atlas and wiki');
+  const search=page.getByLabel('Search UWH Wiki');
   await expect(search).toBeInViewport();
   await expect(page.locator('.wk-home')).toContainText('first pool session');
   await expect(page.locator('.wk-home')).toContainText('Featured reading');
@@ -647,5 +647,17 @@ test('category lists give each destination its title without a repeated subject 
     await expect(list.locator('li')).toHaveText(suppliers.map(item => item.title));
     await expect(list.locator('li a')).toHaveText(suppliers.map(item => item.title));
     await expect(list.getByRole('heading')).toHaveCount(1);
+  }
+});
+
+test('reading surfaces use the wiki name across categories, search and the footer', async ({page}) => {
+  for (const route of ['atlas/search', 'atlas/search?q=Chicago', 'atlas/wiki/category/equipment', 'atlas/wiki/category/skills-coaching']) {
+    await go(page, route);
+    if (route.includes('/category/')) {
+      await page.locator('.wk-collection').first().waitFor({state: 'attached'});
+      await page.locator('main details').evaluateAll(nodes => nodes.forEach(node => (node as HTMLDetailsElement).open = true));
+    }
+    await expect(page.getByRole('textbox', {name:'Search UWH Wiki',exact:true}).first()).toBeVisible();
+    expect(await page.locator('body').innerText()).not.toMatch(/\batlas\b/i);
   }
 });

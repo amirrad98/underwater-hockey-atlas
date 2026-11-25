@@ -294,7 +294,7 @@ const starterArticles: Article[] = [
         body: "For a first viewing, choose one simple question: where can the player with the puck go next? Look for a teammate nearby and space beyond the immediate contest.",
       },
       {
-        heading: "Find your way through the atlas",
+        heading: "Find your way through UWH Wiki",
         body: "Begin with a supervised first session, learn the equipment, then use the rules reference to understand what is allowed. The skill and formation pages offer conceptual ways to discuss play with a coach. Every article connects back to its sources so you can distinguish official requirements from local teaching choices.",
       },
     ],
@@ -341,7 +341,7 @@ const starterArticles: Article[] = [
       },
       {
         heading: "Dimensions need their context",
-        body: "Do not use an introductory webpage or this conceptual atlas to certify a playing area. The CMAS overview summarizes pool dimensions; the supplied research flags that summary as potentially misleading without the rulebook’s full context. Exact dimensions, depths, tolerances and equipment specifications require a clause-level check before publication here.",
+        body: "Do not use an introductory webpage or a wiki diagram to certify a playing area. The CMAS overview summarizes pool dimensions; the supplied research flags that summary as potentially misleading without the rulebook’s full context. Exact dimensions, depths, tolerances and equipment specifications require a clause-level check before publication here.",
       },
     ],
   },
@@ -360,7 +360,7 @@ const starterArticles: Article[] = [
       },
       {
         heading: "Try before committing",
-        body: "Chicago Underwater Hockey offers beginners club equipment and recommends trying different pieces before buying. Its page describes local preferences, including sticks and fins. Treat these as experience from a club, not a universal shopping list or an endorsement by this atlas.",
+        body: "Chicago Underwater Hockey offers beginners club equipment and recommends trying different pieces before buying. Its page describes local preferences, including sticks and fins. Treat these as experience from a club, not a universal shopping list or a product endorsement.",
       },
       {
         heading: "A practical inspection",
@@ -378,7 +378,7 @@ const starterArticles: Article[] = [
     sections: [
       {
         heading: "Build a vocabulary",
-        body: "Chicago’s drill index includes standard and reverse curls, push-pull patterns, figure patterns and an introduction to the flick. These names offer a useful vocabulary for asking a coach what to demonstrate. Linked videos are a starting point for discussion; they have not all been reviewed by this atlas.",
+        body: "Chicago’s drill index includes standard and reverse curls, push-pull patterns, figure patterns and an introduction to the flick. These names offer a useful vocabulary for asking a coach what to demonstrate. Linked videos are a starting point for discussion; they have not all been reviewed for UWH Wiki.",
       },
       {
         heading: "A conceptual progression",
@@ -424,7 +424,7 @@ const starterArticles: Article[] = [
     sections: [
       {
         heading: "What the diagrams mean",
-        body: "The atlas diagrams are original schematic teaching aids. A 3–3 board groups six markers into two lines; a 2–2–2 board groups them into three. They are not a CMAS recommendation, a measured pool plan or a claim about how every team uses those names. Teams can define their roles differently.",
+        body: "The wiki diagrams are original schematic teaching aids. A 3–3 board groups six markers into two lines; a 2–2–2 board groups them into three. They are not a CMAS recommendation, a measured pool plan or a claim about how every team uses those names. Teams can define their roles differently.",
       },
       {
         heading: "Ask about relationships",
@@ -447,7 +447,7 @@ const starterArticles: Article[] = [
     sections: [
       {
         heading: "Keep learning supervised",
-        body: "Use organized, appropriately supervised sessions and follow the pool and club’s safety procedures. This atlas does not provide breath-hold training: do not practise underwater breath-holding alone, hyperventilate before submerging, or turn a drill into a maximum-duration contest. Ask the session leader how supervision and emergency response work before joining in.",
+        body: "Use organized, appropriately supervised sessions and follow the pool and club’s safety procedures. Never practise underwater breath-holding alone, hyperventilate before submerging, or turn a drill into a maximum-duration contest. Ask the session leader how supervision and emergency response work before joining in.",
       },
       {
         heading: "Know the local process",

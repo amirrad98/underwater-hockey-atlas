@@ -5,7 +5,7 @@ import { suppliers } from '../src/suppliers'
 test('shared search opens references and browser history remains usable', async ({ page }) => {
   await page.goto('/underwater-hockey-atlas/#/atlas')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  const search = page.getByRole('textbox', { name: 'Search atlas and wiki' })
+  const search = page.getByRole('textbox', { name: 'Search UWH Wiki' })
   await search.fill('equipment')
   await search.press('Enter')
   await expect(page).toHaveURL(/#\/atlas\/search\?q=equipment/)

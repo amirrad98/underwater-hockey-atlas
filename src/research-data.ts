@@ -10019,7 +10019,7 @@ export const importedArticles: Article[] = [
       },
       {
         "heading": "Leave high-risk systems to specialists",
-        "body": "This atlas does not provide lead-smelting, underwater electrical-buzzer, or load-bearing goal-construction instructions. Pool operators and qualified specialists should approve systems used in the pool."
+        "body": "Lead smelting, underwater electrical work and load-bearing goal construction require qualified specialists. Pool operators and qualified specialists should approve systems used in the pool."
       }
     ],
     "sourceIds": [

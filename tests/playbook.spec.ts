@@ -90,7 +90,7 @@ test('drill filtering and shared search open local lessons, drills and boards', 
   await expect(page.getByRole('heading', { name: 'No matching drills', exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Reset drill filters' }).click();
   await expect(page.locator('.article-grid a')).toHaveCount(drills.length);
-  const search = page.getByRole('textbox', { name: 'Search atlas and wiki' });
+  const search = page.getByRole('textbox', { name: 'Search UWH Wiki' });
   await search.fill('support'); await search.press('Enter');
   await expect(page.locator('main a[href^="#/atlas/wiki/"]').first()).toBeVisible();
   await expect(page.locator('main a[href^="#/atlas/drills/"]').first()).toBeVisible();

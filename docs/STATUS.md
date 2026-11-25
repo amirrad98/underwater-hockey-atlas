@@ -292,3 +292,5 @@ P2 gates 3–6 PASS in [38-p2-collection-pass](evidence/guardian/38-p2-collectio
 P3 gates 3–6 PASS in [39-p3-category-list-pass](evidence/guardian/39-p3-category-list-pass.md). Group labels sit above the list, with clean item names. Progress pair 88 delivered.
 
 E1 gates 3–6 PASS in [40-e1-rulebook-pass](evidence/guardian/40-e1-rulebook-pass.md). All 24 rule 16.3 clauses checked against CMAS v13. Progress pair 89 delivered.
+
+E2 gates 3–6 PASS in [42-e2-wiki-name-pass](evidence/guardian/42-e2-wiki-name-pass.md). Use UWH Wiki throughout reader-facing navigation and text. Screenshot pair 90 delivered.

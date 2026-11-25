@@ -55,8 +55,8 @@ export const earlierReferences: Record<string, EarlierReference> = {
       'The original host returned HTTP 406 on 25 November 2026. A separate retrieval also failed.',
     headings: ['The original club-site citation', 'What we could not verify'],
     paragraphs: [
-      'The earlier Atlas world guide identifies this address as the Canadian Underwater Games Association. The older site citation is retained here alongside the separately reviewed Canadian club directory. That directory supplies local information about participating communities.',
-      'The security response exposed no association homepage text. This record therefore preserves the identification from the earlier Atlas and makes no claim about current office holders, fees or services at the blocked address. The related entry identifies precisely which Canadian directory the editors could read.',
+      'The earlier world guide identifies this address as the Canadian Underwater Games Association. The older site citation is retained here alongside the separately reviewed Canadian club directory. That directory supplies local information about participating communities.',
+      'The security response exposed no association homepage text. This record therefore preserves the identification from the earlier world guide and makes no claim about current office holders, fees or services at the blocked address. The related entry identifies precisely which Canadian directory the editors could read.',
     ],
     related: 'cuga-clubs',
   },

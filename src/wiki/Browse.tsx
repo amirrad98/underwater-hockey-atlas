@@ -338,7 +338,7 @@ export function WikiSearch({ query }: { query: string }) {
   return (
     <div className="wk-page">
       <div className="wk-kicker">Wiki search</div>
-      <h1>{needle ? 'Results for “' + query + '”' : 'Search the atlas'}</h1>
+      <h1>{needle ? 'Results for “' + query + '”' : 'Search UWH Wiki'}</h1>
       <label className="wk-filter-query">
         <Search size={18} />
         <input

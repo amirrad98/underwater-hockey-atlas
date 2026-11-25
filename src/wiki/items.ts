@@ -35,7 +35,7 @@ export const items: WikiItem[] = [
     return {
       id,
       title: resource.title,
-      type: 'Earlier Atlas references',
+      type: 'Earlier wiki references',
       category: ref.category,
       subcategory: ref.category === 'equipment' ? 'Equipment guidance and specifications' : ref.category === 'competition' ? 'Events and results' : ref.category === 'world' ? 'North America' : 'Game introductions',
       href: earlierHref(id),

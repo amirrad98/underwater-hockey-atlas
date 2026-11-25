@@ -1350,7 +1350,7 @@
         },
         {
           "heading": "Leave high-risk systems to specialists",
-          "text": "This atlas does not provide lead-smelting, underwater electrical-buzzer, or load-bearing goal-construction instructions. Pool operators and qualified specialists should approve systems used in the pool."
+          "text": "Lead smelting, underwater electrical work and load-bearing goal construction require qualified specialists. Pool operators and qualified specialists should approve systems used in the pool."
         }
       ],
       "diagramIds": [
@@ -2600,7 +2600,7 @@
       ]
     },
     {
-      "title": "Equipment atlas",
+      "title": "Equipment guide",
       "components": [
         "Supplier map by region",
         "Product-category chips",

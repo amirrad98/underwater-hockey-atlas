@@ -128,7 +128,7 @@ function App() {
         >
           <Search size={17} />
           <input
-            aria-label="Search atlas and wiki"
+            aria-label="Search UWH Wiki"
             placeholder="Search the wiki"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -203,7 +203,7 @@ function App() {
           <a href="mailto:timberwhales@unbc.ca">timberwhales@unbc.ca</a>
         </nav>
         <p className="footer-note">
-          UNBC TimberWhales, Prince George, British Columbia. Atlas diagrams are original; sources stay in view.
+          UNBC TimberWhales, Prince George, British Columbia. UWH Wiki diagrams are original.
         </p>
       </footer>
     </>

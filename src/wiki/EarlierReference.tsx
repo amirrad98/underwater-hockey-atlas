@@ -15,7 +15,7 @@ export default function EarlierReference({ id }: { id: string }) {
     <article className="wk-page wk-entry">
       <div className="wk-kicker">
         <a href={categoryHref(record.category)}>{taxonomy[record.category]}</a>{' '}
-        / Earlier Atlas reference
+        / Earlier wiki reference
       </div>
       <h1>{resource.title}</h1>
       <p className="wk-mut">
@@ -32,7 +32,7 @@ export default function EarlierReference({ id }: { id: string }) {
       <section className="wk-attribution">
         <h2>Attribution</h2>
         <p>
-          {record.method} Original Atlas summary. Rights to the source remain
+          {record.method} Original UWH Wiki summary. Rights to the source remain
           with its publisher.
         </p>
         <a href={resource.url} target="_blank" rel="noreferrer">

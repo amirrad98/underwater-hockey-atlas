@@ -52,7 +52,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the CMAS regulations list via the web index after two direct HTTP failures.",
+    "method": "Read the CMAS regulations list via the web index after two direct HTTP failures. COR 1/24 referee decision at https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
     "note": "Public list retrieved from CMAS via indexed HTML. Retrieved 403 https://www.cmas.org/hockey/how-to-regulations.html via 2 HTTP requests."
   },
   "attribution": {

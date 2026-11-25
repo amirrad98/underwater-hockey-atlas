@@ -50,7 +50,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the indexed publisher homepage after direct requests returned HTTP 403. Re-read the full home page, November feature, fin selector guidance and the service and maintenance page.",
+    "method": "Read the indexed publisher homepage after direct requests returned HTTP 403. Re-read the full home page, November feature, fin selector guidance and the service and maintenance page. Service terms at https://www.uwhshop.com/servicing-maintenance/",
     "note": "Retrieved 403 https://www.uwhshop.com/ via 2 HTTP requests."
   },
   "attribution": {

@@ -37,4 +37,4 @@ Production preview in Chromium at 1440 × 900 and 390 × 844. The walker opened 
 
 All sixty visits fit within the viewport. The first walk uncovered research wording inside the expanded World and supplier collections. The repeated walk includes the replacement copy. Progress images are in checkpoints 66–78.
 
-After report 27, the production reader walk opened the disclosures and checked the full Reading view at 1440 and 390 pixels for 60 revised source pages. Every view contained its key facts and fit the viewport. The new two-width browser assertions also check the French advantage decision, USOA protest deposit, Enlace-adjacent Anchor products, UWHSHOP fin price, Tasmania’s preliminary score and the New Zealand schools list.
+After report 27, the production reader walk opened the disclosures and checked the full Reading view at 1440 and 390 pixels for 60 revised source pages. Every view contained its key facts and fit the viewport. The new two-width browser assertions also check the French advantage decision, USOA protest deposit, the Anchor Sports mask price, UWHSHOP fin price, Tasmania’s preliminary score and the New Zealand schools list.

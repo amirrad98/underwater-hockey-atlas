@@ -394,8 +394,8 @@
   },
   "cmas-results": {
     "url": "https://www.cmas.org/hockey/results.html",
-    "decision": "expanded",
-    "detail": "Added the eighth Asian Cup and the different continental series, days and placings documents in 2025.",
+    "decision": "retained",
+    "detail": "The archive identifies the tournaments and matchdays. Two federation reports supply a cross-section of medals and individual scores without repeating the archive navigation.",
     "baselineBodyWords": 246
   },
   "core-goals": {
@@ -551,7 +551,7 @@
   "ffessm-video": {
     "url": "https://hockeysub.ffessm.fr/direct-video",
     "decision": "retained",
-    "detail": "The publisher announces one Sarcelles Division 1 weekend and six broadcast choices, split by Saturday/Sunday and commentary/courts.",
+    "detail": "The six Sarcelles feeds have individual descriptions; the national competition instructions supply the round structure and entry terms.",
     "baselineBodyWords": 238
   },
   "ffessm-vol1": {
@@ -799,7 +799,7 @@
   "spearmaster-home": {
     "url": "https://spearmaster.co.za/",
     "decision": "retained",
-    "detail": "The supplier's home page provides a single hockey department link and a general custom manufacturing contact; product details have a dedicated entry.",
+    "detail": "Three puck compounds, five blade colours and separate pockets and straps cover the maker’s hockey department. The homepage adds its manufacturing and contact details.",
     "baselineBodyWords": 245
   },
   "spearmaster-uwh": {

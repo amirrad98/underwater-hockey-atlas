@@ -11,39 +11,45 @@
     "suppliers",
     "equipment"
   ],
-  "summary": "Spearmaster’s South African homepage presents underwater hockey as a distinct product department within a broader marine equipment business. It provides a manufacturer contact and distinguishes hockey from a separate grouping for fin blades and masks.",
+  "summary": "Spearmaster makes marine equipment on the South African coast. Its underwater hockey range pairs three puck compounds with different playing surfaces and offers fibreglass blades, separate foot pockets and replacement straps for fins.",
   "sections": [
     {
-      "heading": "Following the hockey category",
+      "heading": "Hockey pucks for tiled pools",
       "paragraphs": [
-        "The shop’s prominent department links place underwater hockey alongside a fin blades and masks section and several departments for other aquatic activities. Its navigation also has separate general products, gallery, events and FAQ routes. For a player, the hockey department is the strongest starting point because a general fin item can be designed for an activity with different requirements. Choose the underwater hockey department for the hockey range. The general manufacturing contact also handles enquiries about the company’s other marine products. It does not imply that every item manufactured by the company is a hockey item or that the company makes every piece required to outfit a team."
+        "Spearmaster identifies its pucks by both colour and hardness. The orange model is hard. The green puck uses a medium compound which the company recommends for relatively smooth floors, such as pools with medium-sized tiles. The pink model is soft and is intended for a smooth bottom made of large tiles. These surface descriptions come from the manufacturer. For a club replacing a familiar puck, the colour distinguishes the compound even when two models look similar on deck."
       ]
     },
     {
-      "heading": "How to read the business information",
+      "heading": "Fin blades, pockets and straps",
       "paragraphs": [
-        "The page gives a South African telephone number and a company email for enquiries. The business is associated with Park Rynie on the KwaZulu-Natal south coast. The introductory text emphasises the company’s manufacturing work in its wider market. A reference to asking about custom production is framed in that wider context, and should not be converted into a promise to manufacture a bespoke hockey stick or puck for any individual buyer. The shop’s department structure matters more to that question than the broad brand description. The hockey range identifies the puck and fins by product name. Contact the company with those names for a current quote. The landing page supplies a route and a publisher identity, while the individual category supplies the model details."
+        "The company describes its hockey blades as smaller than its other fibreglass blades and builds a protective rubber edge around them. Buyers can choose black, blue, red, green or white. The hockey range also includes O.M.E.R. foot pockets and straps secured with hook-and-loop fastenings. The straps come in three sizes and use non-stretch webbing 25 millimetres wide. The pockets, blades and retaining straps are sold as separate product types."
+      ]
+    },
+    {
+      "heading": "The Park Rynie business",
+      "paragraphs": [
+        "Spearmaster is based in Park Rynie on the south coast of KwaZulu-Natal. Its wider business makes spearfishing spears and speargun spares and sells masks, blades and gear for rock lobster fishing. The company invites enquiries about production runs of spearfishing equipment and considers their quantities before taking them on. For a hockey enquiry the published business telephone number is +27 39 978 2166 and the email is info@spearmaster.co.za."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Department grid",
-      "fact": "Underwater hockey has its own product link."
+      "locator": "Medium green",
+      "fact": "The manufacturer associates medium firmness with medium-sized tiles."
     },
     {
-      "locator": "Neighbouring category",
-      "fact": "Fin blades and masks are grouped separately."
+      "locator": "Soft pink",
+      "fact": "Spearmaster calls pink its best-selling puck."
     },
     {
-      "locator": "Contact block",
-      "fact": "The business provides a South African number and a company enquiry address."
+      "locator": "Fin straps",
+      "fact": "The available straps are small, medium and large."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the indexed original publisher page after the direct HTTP fetch failed.",
+    "method": "Read the indexed original publisher page after the direct HTTP fetch failed. Reviewed puck models, fibreglass blades, straps and foot pockets at https://www.spearmaster.co.za/pg/108149/underwater-hockey.",
     "note": "Retrieved 200 https://spearmaster.co.za/ via 2 HTTP requests."
   },
   "attribution": {

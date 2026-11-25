@@ -502,3 +502,15 @@ test('source prose omits commentary about how to report the subject', () => {
   for (const e of entries)
     assert.doesNotMatch(e.sections.flatMap(s => s.paragraphs).join(' '), /would misstate|does not turn|serve different purposes|merely writing|this explains why counting|does not give a production time/i,e.id);
 });
+
+test('results, manufacturers and broadcasts identify their subject in concrete terms', () => {
+  for (const [id, details] of Object.entries({
+    'cmas-results': [/5–4 in sudden death/, /China won three golds/],
+    'spearmaster-home': [/pink model is soft/i, /webbing 25 millimetres/],
+    'ffessm-video': [/Division 1/, /Sarcelles/],
+  })) {
+    const e = entries.find(s => s.id === id)!;
+    for (const pattern of details) assert.match(e.sections.flatMap(s => s.paragraphs).join(' '), pattern,id);
+    assert.doesNotMatch(e.keyFacts.map(k => k.fact).join(' '), /icon|microphone line|product link/i,id);
+  }
+});

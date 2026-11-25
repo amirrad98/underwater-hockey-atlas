@@ -15,37 +15,43 @@
   "summary": "The federation’s direct-video page provides six feeds for the opening round of French division one at Sarcelles. Each day has a commentary option and separate coverage for courts one and two, so a viewer can choose a day and playing area.",
   "sections": [
     {
-      "heading": "Choosing the broadcast for one day of play",
+      "heading": "Opening round of French Division 1",
       "paragraphs": [
-        "FFESSM groups the first round of the Division 1 championship in Sarcelle by day. On Saturday the first choice is the commentary programme. Under it are two other links, one for the first court and one for the second. For a particular match, choose the playing area on which the teams are scheduled. For the competition commentary choose the microphone-labelled link at the top of the Saturday group. The swimmer symbols identify the two court feeds. Each selection opens a distinct broadcast. Switching to the second playing area on Saturday keeps the same day but changes the recording.",
-        "Sunday has its own commentary programme and its own two court recordings. To continue following play on the first court on the second day, select the first court under the Sunday heading. To hear the commentary programme for that day choose the first link in the Sunday group. The numbering of the courts starts again with one under each day. The federation gives six choices across the two days."
+        "The French federation presents the first round of the national Division 1 championship from Sarcelles. The video titles identify the 2026–27 season. Play is covered on two courts over a Saturday and a Sunday. A person following one court through the weekend has two recordings to choose from, one for each competition day. The commentary programme is an additional production with a different focus from a fixed court feed."
       ]
     },
     {
-      "heading": "Identifying the championship and season",
+      "heading": "Saturday and Sunday programmes",
       "paragraphs": [
-        "The public video titles identify the French Division 1 championship, the 2026–27 season and its first round. Within that round the titles give a day number and then either commentary or a court number. The federation article itself carries a publication line of 28 March 2025. The season comes from the broadcast titles. Alongside the broadcast selection the federation links the national competition calendars for 2025–26 and 2024–25, and photographs from the 2024 Masters championship. The Masters photographs concern a different event from the Division 1 coverage."
+        "On day one the federation offers the Saturday commentary and the two Saturday court broadcasts. The next day has its own commentary team feed and coverage of the two playing areas. A viewer interested in following the whole first round can move between the courts on a given day or follow the commentary for that day. The federation does not give a match-by-match list of teams and start times alongside these recordings."
+      ]
+    },
+    {
+      "heading": "Other French competition coverage",
+      "paragraphs": [
+        "The federation also points to national competition calendars for the 2025–26 and 2024–25 seasons and to a photographic account of the 2024 Masters championship. The photographs concern masters competition, a separate event from the Division 1 round. The publication line on the federation article is 28 March 2025. The season attached to the six recordings comes from the individual broadcast titles.",
+        "The 2026–27 national championship instructions list three rounds for men’s and women’s Division 1. Clubs entering any of those rounds had to provide their coaching and supervision information by 23:59 on 18 October 2026. The adult championship registration fee was €180, payable through the registration form."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Article header",
-      "fact": "The heading places the championship round at Sarcelles."
+      "locator": "Saturday broadcasts",
+      "fact": "Saturday is day one of the championship round."
     },
     {
-      "locator": "Saturday, first day",
-      "fact": "The microphone line is separate from both court links."
+      "locator": "Sunday broadcasts",
+      "fact": "Both playing areas have dedicated coverage on the second day."
     },
     {
-      "locator": "Sunday, second day",
-      "fact": "The page provides two pool icons for the separate court feeds."
+      "locator": "Programme titles",
+      "fact": "The federation identifies the venue as Sarcelles in the French national championship."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the federation broadcast listing and retrieved oEmbed titles for all six video destinations.",
+    "method": "Read the federation broadcast listing and retrieved oEmbed titles for all six video destinations. Read national competition arrangements, quotas and Division 1 rounds at https://hockeysub.ffessm.fr/saison-2026-2027 .",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/direct-video via 1 HTTP request."
   },
   "attribution": {

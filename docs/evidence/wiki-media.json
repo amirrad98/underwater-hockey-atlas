@@ -132,14 +132,16 @@
       {
         "provider": "youtube",
         "id": "41rIT8VbG_U",
-        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=41rIT8VbG_U",
-        "label": "Curl - Standard"
+        "basis": "Read companion source on 25 November 2026: Description and drill instructions. https://wiki.atlantissports.org/players/evasive_maneuvers/standard_curl",
+        "label": "Curl - Standard",
+        "companionNotes": "https://wiki.atlantissports.org/players/evasive_maneuvers/standard_curl"
       },
       {
         "provider": "youtube",
         "id": "9loYrH5YTYw",
-        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=9loYrH5YTYw",
-        "label": "Curl - Reverse"
+        "basis": "Read companion source on 25 November 2026: Description and drill instructions. https://wiki.atlantissports.org/players/evasive_maneuvers/reverse_curl",
+        "label": "Curl - Reverse",
+        "companionNotes": "https://wiki.atlantissports.org/players/evasive_maneuvers/reverse_curl"
       },
       {
         "provider": "youtube",
@@ -150,32 +152,37 @@
       {
         "provider": "youtube",
         "id": "kGBsOe6LR4I",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=kGBsOe6LR4I",
-        "label": "Star Drill A D V1"
+        "basis": "Read companion source on 25 November 2026: Description and drill instructions. https://wiki.atlantissports.org/players/individual_drills/star-drill",
+        "label": "Star Drill A D V1",
+        "companionNotes": "https://wiki.atlantissports.org/players/individual_drills/star-drill"
       },
       {
         "provider": "youtube",
         "id": "uoCUA65tuy0",
-        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=uoCUA65tuy0",
-        "label": "Deep V - Stick Hand Side to Free Hand Side"
+        "basis": "Read companion source on 25 November 2026: Description and drill instructions. https://wiki.atlantissports.org/players/evasive_maneuvers/deep_v_1",
+        "label": "Deep V - Stick Hand Side to Free Hand Side",
+        "companionNotes": "https://wiki.atlantissports.org/players/evasive_maneuvers/deep_v_1"
       },
       {
         "provider": "youtube",
         "id": "oeJEav7kSak",
-        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=oeJEav7kSak",
-        "label": "Deep V - Free Hand Side to Stick Hand Side"
+        "basis": "Read companion source on 25 November 2026: Description and drill instructions. https://wiki.atlantissports.org/players/evasive_maneuvers/deep_v_2",
+        "label": "Deep V - Free Hand Side to Stick Hand Side",
+        "companionNotes": "https://wiki.atlantissports.org/players/evasive_maneuvers/deep_v_2"
       },
       {
         "provider": "youtube",
         "id": "IoZ6z6d_uWg",
-        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=IoZ6z6d_uWg",
-        "label": "Hockey drills"
+        "basis": "Read companion source on 25 November 2026: Description and drill instructions. https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/tic-tac",
+        "label": "Hockey drills",
+        "companionNotes": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/tic-tac"
       },
       {
         "provider": "youtube",
         "id": "ZyjaqC9nLBo",
-        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=ZyjaqC9nLBo",
-        "label": "Figure 6 - Free Hand Side to Stick Hand Side"
+        "basis": "Read companion source on 25 November 2026: Description and drill instructions. https://wiki.atlantissports.org/players/evasive_maneuvers/figure_6",
+        "label": "Figure 6 - Free Hand Side to Stick Hand Side",
+        "companionNotes": "https://wiki.atlantissports.org/players/evasive_maneuvers/figure_6"
       },
       {
         "provider": "youtube",
@@ -470,8 +477,9 @@
       {
         "provider": "youtube",
         "id": "ywsCHKXi_mI",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=ywsCHKXi_mI",
-        "label": "The Kit"
+        "basis": "Read companion source on 25 November 2026: 4.5.2–3. https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf",
+        "label": "The Kit",
+        "companionNotes": "https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf"
       },
       {
         "provider": "youtube",
@@ -483,32 +491,37 @@
       {
         "provider": "youtube",
         "id": "p5D5WwRsGo4",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=p5D5WwRsGo4",
-        "label": "The Scoring Process"
+        "basis": "Read companion source on 25 November 2026: Section 5, The Scoring Process. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "The Scoring Process",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
         "id": "mj4l-zj1FJU",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=mj4l-zj1FJU",
-        "label": "Equal Puck"
+        "basis": "Read companion source on 25 November 2026: Section 5, Equal Puck. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "Equal Puck",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
         "id": "Hr8XxlIDVAc",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=Hr8XxlIDVAc",
-        "label": "Advantage Puck"
+        "basis": "Read companion source on 25 November 2026: Section 5, Advantage Puck. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "Advantage Puck",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
         "id": "EKDFSvj7LK0",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=EKDFSvj7LK0",
-        "label": "Breaking (False Start)"
+        "basis": "Read companion source on 25 November 2026: Section 5, Breaking (False Start). https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "Breaking (False Start)",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
         "id": "ndw4lyVxDlk",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=ndw4lyVxDlk",
-        "label": "Illegal Advancement"
+        "basis": "Read companion source on 25 November 2026: Section 5, Illegal Advancement. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "Illegal Advancement",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
@@ -527,8 +540,9 @@
       {
         "provider": "youtube",
         "id": "d-YHqMC97EQ",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=d-YHqMC97EQ",
-        "label": "Puck out of Bounds"
+        "basis": "Read companion source on 25 November 2026: Section 5, Puck out of Bounds. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "Puck out of Bounds",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
@@ -554,8 +568,9 @@
       {
         "provider": "youtube",
         "id": "4nZUjTNwvdU",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=4nZUjTNwvdU",
-        "label": "Illegal Substitution"
+        "basis": "Read companion source on 25 November 2026: Section 5, Illegal Substitution. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "Illegal Substitution",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
@@ -567,26 +582,30 @@
       {
         "provider": "youtube",
         "id": "fhYjlDVpuKE",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=fhYjlDVpuKE",
-        "label": "Unsportsmanlike Conduct"
+        "basis": "Read companion source on 25 November 2026: Section 5, Unsportsmanlike Conduct. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "Unsportsmanlike Conduct",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
         "id": "Re7Q20rzx-4",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=Re7Q20rzx-4",
-        "label": "Penalty Shot"
+        "basis": "Read companion source on 25 November 2026: Section 5, Penalty Shot. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "Penalty Shot",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
         "id": "pW3Jg3Q_6Rg",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=pW3Jg3Q_6Rg",
-        "label": "Penalty Goal"
+        "basis": "Read companion source on 25 November 2026: Section 5, Penalty Goal. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "Penalty Goal",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       },
       {
         "provider": "youtube",
         "id": "9RBVe2-Chlo",
-        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=9RBVe2-Chlo",
-        "label": "The Sin Bin"
+        "basis": "Read companion source on 25 November 2026: Section 5, The Sin Bin. https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+        "label": "The Sin Bin",
+        "companionNotes": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf"
       }
     ]
   },
@@ -597,8 +616,9 @@
       {
         "provider": "youtube",
         "id": "wRuHvpEWvW4",
-        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=wRuHvpEWvW4",
-        "label": "Jihočeská televize 8. 5. 2017"
+        "basis": "Read companion source on 25 November 2026: Publicita a média, JTV report. https://www.uwh.cz/dokumenty-a-odkazy/",
+        "label": "Jihočeská televize 8. 5. 2017",
+        "companionNotes": "https://www.uwh.cz/dokumenty-a-odkazy/"
       },
       {
         "provider": "vimeo",
@@ -645,8 +665,9 @@
       {
         "provider": "youtube",
         "id": "_6H79OXCbAM",
-        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=_6H79OXCbAM",
-        "label": "UBC Aquatic Centre"
+        "basis": "Read companion source on 25 November 2026: How to Get Here. https://recreation.ubc.ca/aquatics/contact/",
+        "label": "UBC Aquatic Centre",
+        "companionNotes": "https://recreation.ubc.ca/aquatics/contact/"
       }
     ]
   },

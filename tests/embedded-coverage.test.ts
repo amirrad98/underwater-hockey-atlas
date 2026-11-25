@@ -355,3 +355,12 @@ test('source relevance rejects fluent unrelated hockey prose even with authentic
   })) };
   assert.throws(() => assertRelevant(changed), /insufficient source-specific terms/);
 });
+
+test('Chicago and Wellington video notes connect each topic with instruction', () => {
+  for (const id of ['chicago-drills', 'wuha-l1-course']) {
+    for (const video of entries.find(e => e.id === id)!.embeds!) {
+      assert.doesNotMatch(video.summary, /title was available|topic only|promotional links only/);
+      assert.ok(words(video.summary).length >= 9);
+    }
+  }
+});

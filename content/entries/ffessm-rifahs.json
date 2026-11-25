@@ -13,15 +13,15 @@
   "summary": "RIFAHS is the French federation’s hockey-specific first-aid training. It prepares participants to help someone injured during hockey until emergency responders take over, and appears as an entry requirement in several otherwise different coaching and officiating pathways.",
   "sections": [
     {
-      "heading": "Where first aid enters a hockey qualification",
+      "heading": "Who can take the course",
       "paragraphs": [
-        "The federation expands the abbreviation as training in reactions and intervention when an underwater accident occurs, adapted specifically to hockey. The objective covers both knowledge and practical ability to carry out actions that preserve the injured person’s physical integrity before rescue services assume care. Its stated endpoint is therefore a handover to responders. The course description specifies who receives the qualification and how the club documents assessment. It explains the purpose of formal instruction. A volunteer interested in teaching novices and one interested in officiating may arrive at this page for different reasons, but they share the need for preparation for an accident at a hockey session."
+        "RIFAHS is the hockey-specific first aid qualification described by the French underwater federation. Its January 2019 overview connects it to the initiator, MEF1, MEF2 and referee pathways. The training covers the interval between an accident at hockey and the arrival of the emergency services. The accompanying training manual sets out seven capabilities for that interval. Applicants need a current federation licence and must be at least sixteen years old. Applicants under eighteen also need written permission from their legal representative. The qualification can be validated across several sessions or in a single session. The timetable must still allow at least eight hours in total for capabilities four, five and six."
       ]
     },
     {
-      "heading": "Training document and validation record",
+      "heading": "Practice and assessment (training manual, pp. 1–2)",
       "paragraphs": [
-        "The French index identifies RIFAHS as a prerequisite for initiator training, the federal coaching grades MEF1 and MEF2 and training as a referee. The downloads distinguish a document describing the training from a separate validation sheet. One is the place to look for the detailed programme and the other is the administrative instrument that records validation. Reading the short web overview supplies neither practical experience nor a validation record. That distinction also explains why the later French initiator page mentions RIFA HS when describing responsibility for safe club practice. At a club, confirming who holds the appropriate qualification and who is taking responsibility for the session are concrete organisational questions. The January 2019 article supplies the name and role of the qualification that should appear in that discussion."
+        "The manual combines demonstrations, practice and simulated incidents. It specifies who can teach and validate each group of capabilities. For the first three, the minimum is a federation-licensed EF1 or BEES1 instructor. The fifth and sixth require a different qualification. The manual gives alternatives including a suitably qualified instructor with first aid and ANTEOR credentials, a licensed first aid or workplace first aid instructor with ANTEOR, and a federation doctor. For the fourth and seventh capabilities it accepts either group of evaluators. A club arranging a course can therefore use the numbered capabilities to work out which instructors it needs. The federation also provides a separate validation form. The course document describes what instructors assess, while the form lets them register the resulting qualification for a particular candidate."
       ]
     }
   ],
@@ -42,7 +42,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the linked training manual, pp. 1–2, eligibility, organisation and validation: https://hockeysub.ffessm.fr/uploads/media/docs/0001/01/1ad89e69a2fa172bf1036da095f468ed820a0be7.pdf.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/rifahs via 1 HTTP request."
   },
   "attribution": {

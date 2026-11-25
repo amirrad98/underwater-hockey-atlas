@@ -13,15 +13,16 @@
   "summary": "The TimberWhales’ own homepage dates the UNBC team to fall 2023 and identifies both the university and Prince George as its community. The page links the team roster, a practice-and-events calendar, highlights and a direct contact.",
   "sections": [
     {
-      "heading": "The club’s account of its beginnings",
+      "heading": "A university team takes shape",
       "paragraphs": [
-        "The team describes its formation in fall 2023 and its intention to establish hockey in the UNBC and Prince George communities. The roster adds a more personal account of players coming together, including a player who heard about the sport at a September biochemistry gathering. Those two accounts support a description of the current university team’s formation. They do not establish the first date anyone ever played underwater hockey in the city. The home page uses the team name and the Swim As One phrase, then provides a route to meet the team. For someone recording club history, the organisation’s own dating and the separately attributed player recollections are useful at different levels of detail."
+        "The TimberWhales date their founding to fall 2023. Their home page describes a team working to grow underwater hockey both at UNBC and in the wider Prince George community. The roster gives individual accounts of how players found their way to the pool. One member first heard about underwater hockey at a September biochemistry gathering. Another says they joined the TimberWhales in December 2023. A lifeguard from Williams Lake also remembers joining in 2023. Those starting points put people behind the season named on the club home page. The roster identifies co-captains and includes a short biography beside each published profile."
       ]
     },
     {
-      "heading": "Calendar, highlights and contact",
+      "heading": "Finding a practice or a club update",
       "paragraphs": [
-        "The events area displayed a November 2026 month grid during review. The extracted month contains dates without named sessions or confirmed pool bookings. Counting calendar cells as scheduled practices would invent information the club did not provide. The neighbouring featured-highlights section presents a video player and sharing controls. A highlight is evidence of how the club presents itself, not a dated programme of upcoming activities. The homepage also offers updates, a contact invitation and the public team email at UNBC. Prospective players can use that route to ask about a specific session. For pool access, the City’s own aquatics page distinguishes its leisure pool and the renovation closure of the Prince George Aquatic Centre. Neither source by itself establishes a recurring TimberWhales booking during the closure."
+        "The events area contains a month calendar and a list of upcoming activities. In the November 2026 display the month grid showed dates without a named session. The club also has a dedicated schedule and waiver page for people preparing to join. The waiver belongs with that participation information. For facility information the City of Prince George lists Canfor Leisure Pool separately from Prince George Aquatic Centre, whose renovation affects access. Check the pool name on the club’s announcement when planning a visit.",
+        "The home page brings together a featured highlights player, a team introduction and an invitation to receive hockey updates. The update form is for news, match updates and team announcements. To contact the club about attending, the homepage gives the team address at UNBC. Send the enquiry to timberwhales@unbc.ca. The team also links its roster from the introduction for visitors who want to meet the people behind the programme."
       ]
     }
   ],
@@ -42,7 +43,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Reread the linked team biographies and club schedule alongside the home page: https://timberwhales.wixsite.com/unbc-timberwhales/team and https://timberwhales.wixsite.com/unbc-timberwhales/schedule.",
     "note": "Retrieved 200 https://timberwhales.wixsite.com/unbc-timberwhales via 1 HTTP request."
   },
   "attribution": {

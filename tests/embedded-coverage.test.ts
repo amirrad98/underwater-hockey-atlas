@@ -381,3 +381,15 @@ test('major documents contain located, sustained coverage in section prose', () 
     if (entry.pageCount !== undefined) assert.ok(Number.isInteger(entry.pageCount) && entry.pageCount > 0);
   }
 });
+
+test('editorial commentary is confined to one short access limitation', () => {
+  const phrase = /(?:this|that|the|those) distinctions? matters?|is evidence for|(?:a|the) (?:visitor|reader|coach) looking for|does not establish/i;
+  for (const entry of entries) {
+    const matches = entry.sections.flatMap(s => s.paragraphs.filter(p => phrase.test(p)).map(text => ({heading:s.heading,text})));
+    assert.ok(matches.length <= 1, entry.id);
+    for (const m of matches) {
+      assert.equal(m.heading,'What we could not verify',entry.id);
+      assert.ok(words(m.text).length <= 80,entry.id);
+    }
+  }
+});

@@ -468,15 +468,9 @@ function World({initialPlace}: {initialPlace:string|null}) {
                   <summary>Source evidence</summary>
                   {p.sourceIds.map((id) => {
                     const source = resources.find((r) => r.id === id);
-                    return source ? (
-                      <a
-                        href={source.url}
-                        key={id}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        {source.title} · {source.status} · {source.date}
-                      </a>
+                    const local = source && sourceForUrl(source.url);
+                    return local ? (
+                      <p key={id}><a href={entryHref(local.id)}>{local.title}</a> · {local.publisher}</p>
                     ) : null;
                   })}
                 </details>

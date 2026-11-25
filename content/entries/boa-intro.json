@@ -14,9 +14,9 @@
   "summary": "The catalog identifies this British Octopush Association address as an introductory training course. Following it during this review reached the association’s account sign-in page. The publicly visible controls establish how members reach the service while leaving the course details unconfirmed.",
   "sections": [
     {
-      "heading": "The public landing page",
+      "heading": "The association’s public membership route",
       "paragraphs": [
-        "A returning visitor is offered an account login, a remember-me option and password recovery. Someone without an account is directed toward community registration, described on the page as free. That description applies to joining the online community. It does not establish a fee for taking the course named in the catalog."
+        "The BOA address for the introductory course opens the community login page. Returning members can enter their account details, choose whether the site remembers the login or use the password recovery link. A separate link invites new visitors to create a community account for free. The association also publishes a different Level 1 coaching programme, with six modules and practical delivery in a local pool. That teaching qualification has its own public course page."
       ]
     },
     {
@@ -43,7 +43,7 @@
   "access": {
     "status": "restricted",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Rechecked in Chromium on 25 November 2026.",
+    "method": "Read the article body in the publisher’s HTML. Rechecked in Chromium on 25 November 2026. For separately attributed context, read https://www.gbuwh.co.uk/page/coaching (British Octopush Association coaching scheme).",
     "note": "The public page requires member sign-in to continue. Retrieved 200 https://www.gbuwh.co.uk/login?ref=%2Fpage%2Fintroductory-training-course via 2 HTTP requests."
   },
   "attribution": {

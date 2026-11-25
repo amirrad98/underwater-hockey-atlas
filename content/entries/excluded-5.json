@@ -13,9 +13,9 @@
   "summary": "SA Underwater Sports Gear appears in the research because an indexed product catalog included underwater hockey equipment. The supplier reviewers could not inspect a readable storefront and kept that distinction visible in their exclusions.",
   "sections": [
     {
-      "heading": "What the catalog records",
+      "heading": "An indexed equipment listing",
       "paragraphs": [
-        "A product in a search index can outlast the page where it originally appeared. Here the earlier researcher specifically recorded seeing underwater hockey products in indexed material, then finding no readable material on the direct page. The source record contains the lead for future verification without identifying any individual item as available for purchase."
+        "The supplier archive attributes an underwater hockey product listing at sausgear.com to SA Underwater Sports Gear. Its evidence is a search index that described equipment in the catalogue. A buyer can compare that discovery record with the local page for Core, where the manufacturer lists a puck and a glove individually and gives model names for its sticks. The two records illustrate different stages in finding kit, from identifying a possible retailer to selecting a particular product."
       ]
     },
     {
@@ -42,7 +42,7 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026.",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026. For the product-listing comparison, reviewed https://coreuwhgear.com/en/ (puck, glove and stick listings).",
     "note": "The sausgear.com host could not be resolved on either attempt on 25 November 2026. This review could therefore check neither the indexed products nor a current means of ordering them. Its account of what the search catalog showed is drawn from the earlier exclusion record. No HTTP response from https://sausgear.com/ via 2 HTTP requests."
   },
   "attribution": {
@@ -52,7 +52,7 @@
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."
   },
   "related": [
-    "article:equipment",
-    "article:world-guide"
+    "core-home",
+    "article:equipment"
   ]
 }

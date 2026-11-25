@@ -4,6 +4,15 @@ function Marker({x,y,label}:{x:number;y:number;label:string}) {
   return <g><circle cx={x} cy={y} r="7" fill="#18666c"/><text x={x} y={y+16} textAnchor="middle">{label}</text></g>;
 }
 function Drawing({spec}:{spec:Diagram}) {
+  if(spec.id==='gear-system' && spec.nodes) {
+    return <>{spec.nodes.map((node,i)=>{
+      if(typeof node==='string') return null;
+      const x=8+(i%2)*147, y=12+Math.floor(i/2)*51;
+      return <g key={node.label}><rect x={x} y={y} width="137" height="44" rx="5" fill="#cde4e7"/>
+        <text x={x+68} y={y+17} textAnchor="middle">{node.label}</text>
+        <text x={x+68} y={y+33} textAnchor="middle">{node.group}</text></g>;
+    })}</>;
+  }
   if(spec.nodes){
     const nodes = spec.nodes.map(n=>typeof n === 'string' ? n : n.label);
     if(spec.kind==='cycle'){
@@ -47,5 +56,5 @@ function Drawing({spec}:{spec:Diagram}) {
 export function CoachingDiagram({id}:{id:string}) {
  const spec=coaching.diagramSpecs.find(d=>d.id===id);
  if(!spec)return null;
- return <figure className="wk-diagram"><svg role="img" aria-label={spec.alt} viewBox={'0 0 300 '+(spec.kind==='cycle' ? 180 : spec.nodes ? spec.nodes.length*30+10 : spec.frames ? 136 : 180)}><Drawing spec={spec}/></svg><figcaption>{spec.caption}</figcaption>{spec.annotations && <ul>{spec.annotations.map(n=><li key={n}>{n}</li>)}</ul>}</figure>;
+ return <figure className="wk-diagram"><svg role="img" aria-label={spec.id==='gear-system' ? 'Six groups of playing equipment paired with their purposes, from vision to protection and movement.' : spec.id==='source-confidence' ? 'Six source types including official rules, research studies and vendor information.' : spec.alt} viewBox={'0 0 300 '+(spec.kind==='cycle' ? 180 : spec.nodes ? spec.nodes.length*30+10 : spec.frames ? 136 : 180)}><Drawing spec={spec}/></svg><figcaption>{spec.id==='gear-system' ? 'Compare the purpose of each piece of kit. Check your event rules for equipment requirements.' : spec.caption}</figcaption>{spec.annotations && <ul>{spec.annotations.map(n=><li key={n}>{n}</li>)}</ul>}</figure>;
 }

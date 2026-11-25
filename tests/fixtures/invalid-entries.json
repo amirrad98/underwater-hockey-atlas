@@ -26,5 +26,10 @@
   {
     "mutation": "random-hockey-words",
     "message": "lacks English sentence structure"
+  },
+  {
+    "mutation": "repeated-short-sentences",
+    "message": "duplicate paragraph within entry",
+    "name": "numbered eight-word paragraphs with two short sentences"
   }
 ]

@@ -13,9 +13,9 @@
   "summary": "The supplier catalog keeps Bentfish USA distinct from the former UK reference and from the Canadian acquisition of Bentfish designs. Its inclusion in the research documents an unsuccessful storefront check and does not establish a current North American dealer.",
   "sections": [
     {
-      "heading": "What the catalog records",
+      "heading": "Separating the US storefront from the Canadian designs",
       "paragraphs": [
-        "The exclusion note makes a specific distinction about attribution. Evidence about what happened to a set of designs in Canada cannot establish what happened to the separate US website. The shared brand name is the reason to take care when reconciling the records, rather than evidence of a transfer of this particular store."
+        "The supplier archive records Bentfish USA under its own US trading name and web address. Another business, ASAP Underwater Hockey, describes what happened to the Bentfish Armoury designs in Canada. ASAP says it acquired those designs in 2025, brought production to Canada and began using Bentfish methods to develop new equipment. Its shop places Bentfish Armoury sticks alongside categories for fins, masks, gloves and snorkels. The acquisition statement names the designs and their Canadian maker."
       ]
     },
     {
@@ -42,7 +42,7 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026.",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026. For separately attributed context, read https://asapmotorsport.com/uwh-about-us (ASAP Underwater Hockey: about and category navigation).",
     "note": "On 25 November 2026 neither DNS lookup through the two storefront requests located the named host. The account here relies on the supplier catalog’s USA exclusion. A successor, current product availability and any relationship to the Canadian operation remain unverified. No HTTP response from https://www.bentfishusa.com/ via 2 HTTP requests."
   },
   "attribution": {

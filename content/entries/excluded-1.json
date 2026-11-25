@@ -13,9 +13,9 @@
   "summary": "My Octopush entered the supplier research as a lead from a manufacturer’s dealer listing. The catalog records the lead separately from verified suppliers because researchers could not confirm a working shop at the named address.",
   "sections": [
     {
-      "heading": "What the catalog records",
+      "heading": "How the shop entered the directory",
       "paragraphs": [
-        "The source of the name matters here. A dealer directory records a manufacturer’s reference to a business, while a storefront can supply evidence about what an individual buyer can actually order. The catalog gives the former as the reason for investigating My Octopush and explicitly leaves its own verification unfinished."
+        "A manufacturer’s dealer directory identified a retailer called My Octopush and supplied the myoctopush.com address. The supplier archive groups that lead with other former or unconfirmed listings. A dealer directory provides a different route into the sport’s equipment network from a manufacturer’s own store. For comparison, Dorsal’s public directory names Hydro for Elite sticks in New Zealand, GBUWH in England and True Blue in Australia. Those examples illustrate the regional scope of a manufacturer’s list."
       ]
     },
     {
@@ -42,7 +42,7 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026.",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026. For separately attributed context, read https://www.dorsalgear.co.nz/where-to-buy.html (Dorsal Gear: where to buy).",
     "note": "The domain myoctopush.com failed DNS resolution twice on 25 November 2026. No shop body was available from which to check its relationship to the manufacturer, equipment range or service area. The earlier exclusion note is the basis for identifying this retailer lead. No HTTP response from https://myoctopush.com/ via 2 HTTP requests."
   },
   "attribution": {

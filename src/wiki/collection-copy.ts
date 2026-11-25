@@ -18,6 +18,16 @@ export const collectionNotes: Record<string,string[]> = {
     'Access to individual videos and document editions varies by publisher.',
     'The directory describes organisations and venues. Club membership lists are outside its scope.',
   ],
+  quality_findings: [
+    'For an international match, rule 1.1.2 gives the playing width as 12–15 metres. The short CMAS sport introduction gives a different range.',
+    'France numbers its domestic procedures and playing rules separately. The October 2026 procedures are edition 14. The equipment and play documents have their own edition labels.',
+    'The Dutch directory still offers a 2012 translation and 2018 English texts. The historical Spanish translation is tenth edition. The event regulations identify the edition in use.',
+    'Wellington presents its course videos with a credit to the 2019 championship team, course slides from 2021 and rules links dated February 2025.',
+    'The 2026 international referee recordings had a July expiry. The training hub lists future fitness material and a draft management plan alongside completed resources.',
+    'Several CMAS downloads lead to account sign-in. Individual source pages identify the passages available through federation copies, public indexes or direct access.',
+    'The Czech directory has circulated with both 2022 and 2025 file labels. The edition on a downloaded document determines which text the reader has.',
+    'The Australian federation lists a submersion study in its policy library. The researchers report observations of players and pool staff. Their measurements cannot establish safe time limits.',
+  ],
   qualityFlags: [
     'Two versions of the fifth Atlantis block describe different subjects, support play and formation under pressure.',
     'An older German manual encourages suppressing the urge to breathe. Follow the supervised safety guidance in this wiki.',
@@ -30,4 +40,16 @@ export const collectionNotes: Record<string,string[]> = {
     'Asian and African coaching materials have limited representation in this collection.',
     'Some training platforms restrict access to registered participants.',
   ],
+};
+
+export const directoryConsequences: Record<string,string> = {
+  'q-counts':'Estimating participation',
+  'q-france':'Planning a visit in France',
+  'q-brazil':'Identifying the Brazilian governing body',
+  'q-nova':'Choosing the Vancouver pool',
+  'q-canada-duplicates':'Counting Canadian clubs',
+  'q-national-local':'Finding an active session',
+  'q-rights':'Reusing directory material',
+  'q-science':'Interpreting research findings',
+  'q-web-failures':'Checking availability',
 };

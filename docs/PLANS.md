@@ -163,3 +163,14 @@ Each criterion reopens the corresponding previously approved work for gate 6. Th
 - R2-review (M3/M4). Walk all 18 route types named in the supplemental brief at both widths, record issues and fixes, run all six commands after a clean install, obtain affected gate-6 passes, then submit a candidate to the independent rater. Only a provisional score of at least 90 permits gates 7–8.
 - R2-F3 verification. Test every entry against the controlled topic set. The rules section distinguishes international rules and regulations, CMAS determinations and interpretations, national rules and documents, referee education and assessment, and commentary.
 - R2-progress. At each part boundary before starting the next part, take 2–6 real-build Playwright PNGs at ~1440 and ~390 px, in docs/screenshots/progress/ (numbered from 24). Send all absolute paths, what works, source-page count, guardian state and visible unfinished items immediately to d30450c9-5255-403c-92a8-5b6bed7c84a5 using t3_thread_send auto. Log receipts in STATUS. These are reporting records only.
+
+### Round 2 audit corrections (revision 6)
+
+These regression criteria implement findings PG-R2-03 through PG-R2-08. All revision 5 criteria still apply.
+
+- R2-F1 also rejects repeated normalized paragraphs of at least eight words when every constituent sentence is shorter than eight words.
+- R2-F2/A2 expands every reader collection after it mounts. Known issues explain the consequences for readers. The gear-system and source-confidence diagrams agree with their accessible descriptions.
+- R2-A2/A4 opens world directory citations on desktop and phone and verifies local destinations, human-readable publication/review dates and absence of catalogue status codes.
+- R2-A5 checks the link-label bijection across category, subcategory and breadcrumb navigation as well as the home and club surfaces.
+- R2-F6 inspects restricted and unavailable entries together with their gap paragraphs. Source limitations are consolidated in the dated gap, with other sections giving positive, attributed context.
+- R2-progress reconciles earlier screenshots 24–26 against actual receipts. If an original receipt cannot be recovered, an explicitly retrospective delivery records the historical limitation.

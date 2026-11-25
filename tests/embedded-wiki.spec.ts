@@ -368,13 +368,15 @@ test('all wiki route families have category navigation and a breadcrumb, and art
 });
 
 test('the home page orients readers and navigation uses one name per destination', async ({page,isMobile})=>{
+  test.setTimeout(90000);
   await page.setViewportSize({width:isMobile?390:1440,height:isMobile?844:900});
   for (const item of items) expect(Object.keys(topics[item.category])).toContain(item.subcategory);
   const labels=new Map<string,string>(), paths=new Map<string,string>();
-  for(const route of ['join','atlas']){
+  for(const route of ['join','atlas',...Object.entries(topics).flatMap(([id,groups])=>['atlas/wiki/category/'+id,...Object.keys(groups).map(g=>'atlas/wiki/category/'+id+'/'+g.toLowerCase().replace(/[^a-z0-9]+/g,'-'))])]){
     await go(page,route);
     await expect(page.locator('main h1')).toBeVisible();
-    const nav=page.locator('nav:not(.wk-crumbs) a');
+    if(route.includes('/category/')) await page.locator('.wk-subgroups').waitFor();
+    const nav=page.locator('nav a');
     for(const link of await nav.all()){
       const href=await link.getAttribute('href'), label=(await link.textContent())!.trim();
       if(!href) continue;
@@ -383,6 +385,8 @@ test('the home page orients readers and navigation uses one name per destination
       labels.set(href,label); paths.set(label,href);
     }
   }
+  await go(page,'atlas');
+  await expect(page.locator('.wk-home')).toBeVisible();
   const search=page.getByLabel('Search atlas and wiki');
   await expect(search).toBeInViewport();
   await expect(page.locator('.wk-home')).toContainText('first pool session');
@@ -397,15 +401,21 @@ test('the home page orients readers and navigation uses one name per destination
 
 test('reading pages including expanded citations have reader-facing copy',async({page})=>{
   test.setTimeout(180000);
-  const routes=['join','about','atlas/resources',...Object.keys(taxonomy).map(id=>'atlas/wiki/category/'+id),...articles.filter(a=>a.id!=='timber-whales').map(a=>'atlas/wiki/'+a.id),...index.filter((_,i)=>i%9===0).map(s=>'atlas/wiki/source/'+s.id+'?view=reading')];
+  const routes=['join','about','atlas/world','atlas/resources',...Object.keys(taxonomy).map(id=>'atlas/wiki/category/'+id),...articles.filter(a=>a.id!=='timber-whales').map(a=>'atlas/wiki/'+a.id),...index.filter((_,i)=>i%9===0).map(s=>'atlas/wiki/source/'+s.id+'?view=reading')];
   const issues:string[]=[];
   for(const route of routes){
     await page.goto('/underwater-hockey-atlas/#/'+route);
     await page.locator('main h1').waitFor();
-    if(route.includes('/category/'))await page.locator('.wk-collections').count();
+    if(collections.some(group => route.endsWith('/category/'+group.category))) await page.locator('.wk-collection').first().waitFor({state:'attached'});
     await page.locator('main details').evaluateAll(els=>els.forEach(e=>e.setAttribute('open','')));
+    if(route==='atlas/world'){
+      const citations=page.locator('.place-evidence a');
+      expect(await citations.count()).toBeGreaterThan(20);
+      for(const href of await citations.evaluateAll(as=>as.map(a=>a.getAttribute('href')))) expect(href).toMatch(/^#\/atlas\/wiki\/source\//);
+      for(const text of await page.locator('.place-evidence').allTextContents()) expect(text).not.toMatch(/Indexed|See source notes|\d{4}-\d{2}-\d{2}/);
+    }
     const body=await page.locator('main').innerText();
-    const bad=body.match(/Original research catalogue|Link the original|do not (?:invent|reproduce|redistribute|claim|publish|copy)|verified_(?:content|current)|Source Ids|Original true|DOM timestamp|\d{4}-\d\d-\d\dT\d\d:\d\d|↗Read/i);
+    const bad=body.match(/preserve individual dates|current-version badge|Original research catalogue|Link the original|do not (?:invent|reproduce|redistribute|claim|publish|copy)|verified_(?:content|current)|Source Ids|Original true|DOM timestamp|\d{4}-\d\d-\d\dT\d\d:\d\d|↗Read/i);
     for (const match of body.matchAll(/(?:^|[.!?]\s+|\n)(Do not\b[^.!?\n]+)/g)) {
       const safety = /^(?:Do not use maximum-hold challenges|Do not add contested sprint starts|Do not infer skin suitability|Do not infer that a material is safe on skin)/;
       if (!safety.test(match[1])) issues.push(route+' — '+match[1]);
@@ -419,6 +429,10 @@ test('coaching diagrams and practice cards expose their teaching content',async(
   const group=page.locator('[data-collection="coaching:diagramSpecs"]');
   await group.locator('>summary').click();
   await expect(group.locator('svg[role="img"][aria-label]')).toHaveCount(18);
+  const gear = group.locator('[data-record]').filter({has:page.locator('svg[aria-label*="paired with their purposes"]')});
+  await expect(gear.locator('text')).toContainText(['Mask', 'vision','Snorkel + mouthguard','breathing / protection']);
+  const sources = group.locator('svg[aria-label^="Six source types"]');
+  await expect(sources.locator('text')).toHaveCount(6);
   for(const card of await group.locator('[data-record]').all()){
     await card.locator('summary').click();
     await expect(card.locator('svg')).toBeVisible();

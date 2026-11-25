@@ -2,7 +2,7 @@ import { CoachingDiagram } from './CoachingDiagram';
 import { citedSource, type Raw, type Value } from './research';
 import {entryHref} from './navigation';
 import {resolveArticleId,wikiCatalog} from './catalog';
-import {collectionNotes} from './collection-copy';
+import {collectionNotes, directoryConsequences} from './collection-copy';
 
 const list = (v?: Value):string[] => Array.isArray(v) ? v.filter((x):x is string=>typeof x==='string') : [];
 const str = (v?: Value) => typeof v==='string' ? v : '';
@@ -19,8 +19,8 @@ export function CollectionItem({record:r,kind,catalog,index,href}:{record:Raw;ki
     case 'equipmentChecklist':body=<><p>{str(r.function)}</p><Bullets value={r.compare}/></>;break;
     case 'wiki_sections':body=<><p>{str(r.intro)}</p><Bullets value={r.subtopics}/></>;break;
     case 'qualityFlags':body=<p><strong>{str(r.severity)} priority</strong> · {collectionNotes.qualityFlags[index]}</p>;break;
-    case 'quality_findings':body=<p><strong>{str(r.severity)} priority</strong> · {str(r.evidence).split(/ (?=Cite |Avoid |Do not |Use |Label |Keep |Treat |Check )/)[0]}</p>;break;
-    case 'data_quality_flags':body=<p>Directory coverage · {str(r.finding)}</p>;break;
+    case 'quality_findings':body=<p><strong>{str(r.severity)} priority</strong> · {collectionNotes.quality_findings[index]}</p>;break;
+    case 'data_quality_flags':body=<p><strong>{directoryConsequences[str(r.id)]}</strong> · {str(r.finding)}</p>;break;
     case 'national_organizations':case 'representative_locations': {
       const rows=kind==='national_organizations'?[['Federation',r.umbrella_organization],['Hockey organisation',r.hockey_organization],['Directory listing',r.status]]:[['City',r.city],['Country',r.country],['Venue',r.venue_or_area],['Location precision',r.coordinate_precision],['Activity',r.status]];
       body=<table><tbody>{rows.filter(([,v])=>str(v)).map(([k,v])=><tr key={str(k)}><th scope="row">{str(k)}</th><td>{str(v)}</td></tr>)}</tbody></table>;break;

@@ -64,6 +64,7 @@ function checkSentences(id: string, blocks: string[], seen: Map<string, string>)
 const functionWords = new Set('a an the with for from on at of in as to and or is are that can by it its they this those these has have be but which was were their not before after than between when if one both into under through over while who where'.split(' '));
 function checkEntryProse(blocks: string[]) {
   const seen = new Set<string>();
+  const paragraphs = new Set<string>();
   for (const block of blocks) {
     const unlabelled = block.replace(/^\s*(?:(?:point|section|item|paragraph|note|step|example)\s+)?(?:\d+|[a-z]|[ivxlcdm]+)[.):–—-]\s*/i, '');
     for (const sentence of unlabelled.split(/[.!?。！？]+[”’"'»)]*(?:\s|$)/u)) {
@@ -72,6 +73,12 @@ function checkEntryProse(blocks: string[]) {
       const key = normalized.join(' ');
       assert.ok(!seen.has(key), 'duplicate sentence within entry');
       seen.add(key);
+    }
+    const paragraph = words(unlabelled.replace(/^.{1,36}?:\s+/, ''));
+    if (paragraph.length >= 8) {
+      const key = paragraph.join(' ');
+      assert.ok(!paragraphs.has(key), 'duplicate paragraph within entry');
+      paragraphs.add(key);
     }
   }
   for (const block of blocks) {
@@ -197,6 +204,12 @@ for (const fixture of read('tests/fixtures/invalid-entries.json')) {
         assert.throws(() => validate(second, seen), /repeated sentence/); return;
       }
       case 'long-quote': e.quotes = [{text: 'word '.repeat(31), locator: 'Opening'}]; break;
+      case 'repeated-short-sentences': {
+        const page = structuredClone(entries.find(item => item.id === 'boa-rules')!);
+        for (const n of [1,2]) page.sections[0].paragraphs.push('Point '+n+': The players move together. The puck travels forward.');
+        assert.throws(() => validate(page, seen), /duplicate paragraph within entry/);
+        return;
+      }
       case 'numbered-repetition':
       case 'random-hockey-words': {
         const bad = structuredClone(entries.find(item => item.id === 'boa-rules')!);

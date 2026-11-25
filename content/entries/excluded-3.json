@@ -13,9 +13,9 @@
   "summary": "Hockeysub is a supplier lead whose website could not be verified in either review. The earlier catalog describes a failure while resolving robots information. The present requests reached a different technical obstacle before any store content could be inspected.",
   "sections": [
     {
-      "heading": "What the catalog records",
+      "heading": "Identifying the retail lead",
       "paragraphs": [
-        "The exclusion record preserves the business label and website so that later work can distinguish this lead from other sites with hockey in their name. Its stated reason for omission concerns access to evidence. It contains no supported judgment about product quality or a buyer’s experience."
+        "The supplier archive pairs the name Hockeysub with the hockeysub.com address. The grouping is significant for an equipment search because national federations also use hockeysub in their web addresses. For example, the French federation uses hockeysub.ffessm.fr for its rules collection. The French page presents the domestic procedures and playing rules as separate documents. By contrast, the hockeysub.com reference entered this collection as a retail lead under its trading name."
       ]
     },
     {
@@ -42,7 +42,7 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Retried the original URL and separately inspected its generic host landing page without certificate verification. Rechecked in Chromium on 25 November 2026.",
+    "method": "Retried the original URL and separately inspected its generic host landing page without certificate verification. Rechecked in Chromium on 25 November 2026. For separately attributed context, read https://hockeysub.ffessm.fr/regle-du-jeu (Règles du jeu).",
     "note": "The response with certificate checks disabled was an unrelated hosting notice. No Hockeysub products could be read."
   },
   "attribution": {

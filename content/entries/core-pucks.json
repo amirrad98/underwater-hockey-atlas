@@ -14,9 +14,9 @@
   "summary": "The Core source record describes an earlier quantity-order option for underwater hockey pucks. It was preserved as evidence for club purchasing. The linked product now resolves to a missing page, so the earlier quantity and colour details remain historical.",
   "sections": [
     {
-      "heading": "What the earlier observation supports",
+      "heading": "A group purchase in the earlier listing",
       "paragraphs": [
-        "The supplier research records a listing for orders of six or more pucks. It also notes that other colours were available by request. These details explain why a single product page was cited in an account of buying equipment for a group. They do not establish a bulk unit price or the number of pucks that can be ordered today."
+        "The earlier supplier review recorded a listing specifically for an order of six or more hockey pucks. The listing mentioned additional colours on request, a practical detail for a club ordering several sets. Core’s shop overview offers another view of the product range. Alongside an individual underwater hockey puck it lists a glove, a Minisub mask and several stick models, with separate controls for direct orders and products that have selectable options."
       ]
     },
     {
@@ -43,7 +43,7 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Fetched original URL twice and followed both redirects; secondary retrieval failed. Rechecked in Chromium on 25 November 2026.",
+    "method": "Fetched original URL twice and followed both redirects; secondary retrieval failed. Rechecked in Chromium on 25 November 2026. For separately attributed context, read https://coreuwhgear.com/en/ (Core UWH Gear: English catalog).",
     "note": "Retrieved 404 https://coreuwhgear.com/product/6x-underwater-hockey-puck/ via 2 HTTP requests."
   },
   "attribution": {

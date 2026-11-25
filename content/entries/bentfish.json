@@ -14,9 +14,9 @@
   "summary": "Bentfish Design appears in two parts of the research. Clubs and older equipment lists supplied a lead for the coaching catalog, while the supplier review retained the UK address as an exclusion after checking the history of the designs.",
   "sections": [
     {
-      "heading": "What the catalog records",
+      "heading": "Bentfish designs and the UK shop",
       "paragraphs": [
-        "For someone looking for equipment made to a Bentfish design, the design history and the old shop address answer different questions. The supplier catalog cites the Canadian business ASAP for its statement that it acquired Bentfish Armoury and its designs in 2025. That statement concerns the designs. The UK storefront remains a separate record because no current sale there was verified."
+        "The Bentfish Design UK address appears in older equipment references and in the supplier archive. There is also a Canadian account of the designs’ history. ASAP says that in 2025 it acquired Bentfish Armoury together with its designs, then began bringing them back into production in Canada. The shop now identifies Bentfish Armoury sticks by name in its hockey catalogue. The historic UK storefront and the Canadian maker each have their own page here."
       ]
     },
     {
@@ -43,7 +43,7 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026.",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026. For separately attributed context, read https://asapmotorsport.com/uwh-about-us (ASAP Underwater Hockey: about and category navigation).",
     "note": "Chromium returned a generic page after earlier certificate failures. No identifiable UK hockey shop was visible."
   },
   "attribution": {

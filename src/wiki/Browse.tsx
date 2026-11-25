@@ -190,7 +190,7 @@ export function Browse({
             href={categoryHref(category)}
             aria-current={!sub ? 'page' : undefined}
           >
-            All topics
+            {taxonomy[category]}
           </a>
           {groups.map((group) => (
             <a

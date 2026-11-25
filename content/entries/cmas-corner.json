@@ -13,9 +13,9 @@
   "summary": "The federation’s list of hockey rulings names a determination concerning delay of game in a corner. The record gives referees a specific interpretation to look for when consulting CMAS material, but its decision text was unavailable during this review.",
   "sections": [
     {
-      "heading": "Identifying the corner determination",
+      "heading": "The corner in the rules index",
       "paragraphs": [
-        "In the regulations list this interpretation appears as a document of its own. The catalog describes it as international and records no edition date for the listing. A referee comparing an incident with the ruling needs to identify the interpretation itself; a coaching description of how to defend a corner addresses a different question."
+        "CMAS lists a separate determination dealing with play in the corner. The international playing rules provide a useful starting point for identifying the situation. In edition 13, rule 16.2.2 discusses two teammates in succession holding the puck in a corner. Rule 16.2.1.1 includes the marked arc in that area. The separately indexed determination is the commission item to request when tracing its interpretation of corner play."
       ]
     },
     {
@@ -42,7 +42,7 @@
   "access": {
     "status": "restricted",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026. For separately attributed context, read https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf (International Rules for Underwater Hockey: Rules of Play).",
     "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. The earlier catalog identifies a login gate. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception. Retrieved 403 https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html via 2 HTTP requests."
   },
   "attribution": {

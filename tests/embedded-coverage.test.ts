@@ -40,6 +40,30 @@ function raw(row: Row) {
   assert.ok(record, row.inventoryId);
   return record;
 }
+// Score section prose alone: leaving the correct title and key facts on a
+// substituted body must not provide matches on the body side of the check.
+const sourceTerms = new Map(entries.map(entry => {
+  const records = entry.inventoryIds.map(id => raw(byId.get(id)!));
+  const evidence = [...records.flatMap(strings), ...entry.keyFacts.flatMap(f => [f.locator, f.fact])];
+  return [entry.id, new Set(evidence.flatMap(words).filter(w => w.length >= 4 || /[0-9]/.test(w)))];
+}));
+const documentFrequency = new Map<string, number>();
+for (const terms of sourceTerms.values()) {
+  for (const term of terms) documentFrequency.set(term, (documentFrequency.get(term) ?? 0) + 1);
+}
+// Terms common in the sport or in everyday prose carry little identifying information.
+const bodyFrequency = new Map<string, number>();
+for (const entry of entries) {
+  const terms = new Set(entry.sections.flatMap(s => [...s.paragraphs, ...(s.bullets ?? [])]).flatMap(words));
+  for (const term of terms) bodyFrequency.set(term, (bodyFrequency.get(term) ?? 0) + 1);
+}
+function assertRelevant(entry: Entry) {
+  const sectionText = new Set(entry.sections.flatMap(s => [...s.paragraphs, ...(s.bullets ?? [])]).flatMap(words));
+  const matches = [...sourceTerms.get(entry.id)!].filter(term =>
+    sectionText.has(term) && (bodyFrequency.get(term) ?? 0) <= entries.length * 0.18 && documentFrequency.get(term)! <= entries.length * 0.12);
+  assert.ok(matches.length >= 3, entry.id + ': insufficient source-specific terms: ' + matches.join(', '));
+}
+
 function nonblank(s: unknown) {
   assert.ok(typeof s === 'string' && s.trim(), 'nonempty text required');
 }
@@ -145,6 +169,7 @@ function validate(e: Entry, seen: Map<string, string>) {
   checkEntryProse(blocks);
   const proseWords = words(e.sections.flatMap(section => section.paragraphs).join(' '));
   assert.ok(new Set(proseWords).size >= proseWords.length * 0.24, 'insufficient vocabulary diversity');
+  assertRelevant(e);
   let quoted = 0;
   for (const q of e.quotes ?? []) {
     nonblank(q.text); nonblank(q.locator);
@@ -318,4 +343,15 @@ test('edition dates and the apnea experiment retain their primary-source context
 test('entry titles identify the subject and edition without editorial notes', () => {
   for (const entry of entries) assert.doesNotMatch(entry.title, /version conflict|research note|unverified|could not verify/i);
   assert.equal(entries.find(e => e.id === 'atlantis-support')?.title, 'Atlantis Level 2: support after a pass');
+});
+
+test('source relevance rejects fluent unrelated hockey prose even with authentic BOA facts', () => {
+  const boa = entries.find(e => e.id === 'boa-rules')!;
+  assertRelevant(boa);
+  const sentences: string[] = read('tests/fixtures/unrelated-hockey-prose.json');
+  assert.equal(new Set(sentences).size, 20);
+  const changed = { ...boa, sections: boa.sections.map((s, i) => ({
+    heading: s.heading, paragraphs: sentences.filter((_, j) => j % boa.sections.length === i),
+  })) };
+  assert.throws(() => assertRelevant(changed), /insufficient source-specific terms/);
 });

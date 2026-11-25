@@ -1,0 +1,58 @@
+{
+  "id": "dorsal-dealers",
+  "title": "Dorsal Gear: where to buy",
+  "inventoryIds": [
+    "suppliers:sources:dorsal-dealers"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Dorsal’s directory gives different buying routes for New Zealand, North America, England, Australia and continental Europe. The regional labels are useful, although the France and Europe entry contains inconsistent text and a visibly malformed web address.",
+  "sections": [
+    {
+      "heading": "Which seller is listed for which region",
+      "paragraphs": [
+        "The New Zealand line points buyers of Elite sticks to Hydro UWH. The Wellington entry instead names Dive and Ski HQ in Petone and provides a telephone contact as well as a website. This is a useful local distinction. A Wellington player looking for a shop contact has a different lead from a buyer elsewhere in New Zealand seeking that named model. For North America and the USA the listing identifies Sean Donovan and a dedicated Dorsal sticks domain. England is associated with GBUWH and the association shop. For Australia the text identifies Dean Niclasen and True Blue UWH Supplies. These entries show how the manufacturer describes its distribution at the time the page was read. They do not say which stick colours, handedness or sizes each dealer currently holds."
+      ]
+    },
+    {
+      "heading": "Interpreting the European listing",
+      "paragraphs": [
+        "The France and Europe block includes the name GBUWH but shows an OKsub address with a doubled web prefix. Its social links also refer to OKsub. These clues should be kept together instead of silently treating a malformed address as a verified checkout route, or assuming that the English and French operations are the same business. Someone wishing to purchase through that contact would need to confirm the destination and availability independently. The named regions also serve a different purpose from the longer list of countries where the manufacturer says its sticks are used. Use by players is broader than an assertion of an active local retailer. This buying page gives specific commercial leads rather than a worldwide list of playing communities."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "New Zealand",
+      "fact": "Hydro UWH is specifically associated with Elite sticks."
+    },
+    {
+      "locator": "Wellington",
+      "fact": "The named local business is Dive and Ski HQ Petone."
+    },
+    {
+      "locator": "France and Europe",
+      "fact": "The printed website has a duplicated prefix and the social labels name OKsub."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.dorsalgear.co.nz/where-to-buy.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Dorsal Gear",
+    "url": "https://www.dorsalgear.co.nz/where-to-buy.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

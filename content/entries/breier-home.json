@@ -1,0 +1,58 @@
+{
+  "id": "breier-home",
+  "title": "Breier: manufacture and customization",
+  "inventoryIds": [
+    "suppliers:sources:breier-home"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Breier’s homepage describes a French workshop that makes composite fins for distinct aquatic activities. It identifies underwater hockey as a separate fin range and explains how materials, stiffness and foot pockets contribute to the choices available to a buyer.",
+  "sections": [
+    {
+      "heading": "Where hockey fits in the range",
+      "paragraphs": [
+        "The navigation distinguishes fins for underwater hockey from finswimming, underwater rugby, freediving, riverboarding and other water sports. A reader searching only for composite fins could otherwise assume that any item with that material is intended for a hockey game. The maker presents products for a range of indoor and outdoor uses, including people who compete and those who take part more occasionally. Its homepage also directs the visitor towards advice about model and stiffness. Those categories make the sporting purpose the first selection and the individual configuration a further step. They do not publish a single mandatory stiffness for all hockey players or promise that one blade works equally well for all these distinct activities."
+      ]
+    },
+    {
+      "heading": "What can be customised",
+      "paragraphs": [
+        "Breier says it designs and manufactures its fins at its workshop in France. In describing the overall offer it names four materials, six stiffness choices and several kinds of foot pocket available across sizes. These numbers describe the breadth of the manufacturer’s range. They do not demonstrate that every combination can be ordered for every hockey model, so a player should identify the particular model when enquiring about an option. A foot pocket also affects the fit in a way that specifying the material alone cannot describe. The brand refers to more than twenty years of experience in the account and provides a contact route for advice. That is manufacturer background rather than a dated delivery promise, an independent comparison of blades or evidence of federation approval for a selected configuration."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Sport-specific navigation",
+      "fact": "Underwater hockey and underwater rugby have separate fin categories."
+    },
+    {
+      "locator": "Customisation paragraph",
+      "fact": "The manufacturer identifies four materials and six levels of stiffness."
+    },
+    {
+      "locator": "Manufacture",
+      "fact": "Breier says design and production take place in its French workshop."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.breier-sports.com/en/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Breier – La Compagnie des Palmes",
+    "url": "https://www.breier-sports.com/en/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

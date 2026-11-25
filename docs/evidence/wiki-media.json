@@ -1,0 +1,680 @@
+{
+  "atlantis": {
+    "source": "https://wiki.atlantissports.org/",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "SAukrpTEvZA",
+        "basis": "Publisher HTML link or player",
+        "label": "It’s Hockey, But Underwater"
+      }
+    ]
+  },
+  "atlantis-flick": {
+    "source": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "B1sn26T6ZQc",
+        "basis": "Publisher HTML link or player",
+        "label": "Flick - Introduction"
+      },
+      {
+        "provider": "youtube",
+        "id": "azT0YnmXvak",
+        "basis": "Publisher HTML link or player",
+        "label": "G237 - EW USA vs. COL - 20th CMAS Underwater Hockey World Championships"
+      },
+      {
+        "provider": "youtube",
+        "id": "z7FpsMQHGmc",
+        "basis": "Publisher HTML link or player",
+        "label": "G271 - EW NZL vs. GBR - 20th CMAS Underwater Hockey World Championships"
+      }
+    ]
+  },
+  "atlantis-strike": {
+    "source": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "YLJ3Jmb9D9c",
+        "basis": "Publisher HTML link or player",
+        "label": "Strikes - Reaching the Puck (4/4)"
+      },
+      {
+        "provider": "youtube",
+        "id": "oh4yo2anixA",
+        "basis": "Publisher HTML link or player",
+        "label": "G100 - MM ZAF vs. GBR - 20th CMAS Underwater Hockey World Championships"
+      }
+    ]
+  },
+  "tuha-training": {
+    "source": "https://www.underwaterhockey.com.au/training.html",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "uh7H0yqzAPw",
+        "basis": "Publisher HTML link or player",
+        "label": "Starting Play"
+      },
+      {
+        "provider": "youtube",
+        "id": "juI7DgWQaPc",
+        "basis": "Publisher HTML link or player",
+        "label": "Delay of Game (The Corner Rule)"
+      },
+      {
+        "provider": "youtube",
+        "id": "PrEQ_oZ6JdU",
+        "basis": "Publisher HTML link or player",
+        "label": "Illegal use of Free Arm"
+      },
+      {
+        "provider": "youtube",
+        "id": "Ek16ZqHqDv8",
+        "basis": "Publisher HTML link or player",
+        "label": "Holding the Barrier"
+      },
+      {
+        "provider": "youtube",
+        "id": "IkxwFAPZZbg",
+        "basis": "Publisher HTML link or player",
+        "label": "Illegally Stopping the Puck"
+      },
+      {
+        "provider": "youtube",
+        "id": "v_Dy-izUZ_w",
+        "basis": "Publisher HTML link or player",
+        "label": "Stick Infringement"
+      },
+      {
+        "provider": "youtube",
+        "id": "kuns2RVBvp8",
+        "basis": "Publisher HTML link or player",
+        "label": "Obstruction and Barging"
+      }
+    ]
+  },
+  "quebec-instructors": {
+    "source": "https://quebecsubaquatique.ca/en/diving-resources-and-regulations/underwater-activities/underwater-hockey/",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "UzhO5trZ7oE",
+        "basis": "Publisher HTML link or player",
+        "label": "À la découverte du hockey sous-marin"
+      }
+    ]
+  },
+  "chicago-drills": {
+    "source": "https://www.chicagounderwaterhockey.us/drills/",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "41rIT8VbG_U",
+        "basis": "Publisher HTML link or player",
+        "label": "Curl - Standard"
+      },
+      {
+        "provider": "youtube",
+        "id": "9loYrH5YTYw",
+        "basis": "Publisher HTML link or player",
+        "label": "Curl - Reverse"
+      },
+      {
+        "provider": "youtube",
+        "id": "sqsDU2xQe0s",
+        "basis": "Publisher HTML link or player",
+        "label": "PushPull Through"
+      },
+      {
+        "provider": "youtube",
+        "id": "kGBsOe6LR4I",
+        "basis": "Publisher HTML link or player",
+        "label": "Star Drill A D V1"
+      },
+      {
+        "provider": "youtube",
+        "id": "uoCUA65tuy0",
+        "basis": "Publisher HTML link or player",
+        "label": "Deep V - Stick Hand Side to Free Hand Side"
+      },
+      {
+        "provider": "youtube",
+        "id": "oeJEav7kSak",
+        "basis": "Publisher HTML link or player",
+        "label": "Deep V - Free Hand Side to Stick Hand Side"
+      },
+      {
+        "provider": "youtube",
+        "id": "IoZ6z6d_uWg",
+        "basis": "Publisher HTML link or player",
+        "label": "Hockey drills"
+      },
+      {
+        "provider": "youtube",
+        "id": "ZyjaqC9nLBo",
+        "basis": "Publisher HTML link or player",
+        "label": "Figure 6 - Free Hand Side to Stick Hand Side"
+      },
+      {
+        "provider": "youtube",
+        "id": "B1sn26T6ZQc",
+        "basis": "Publisher HTML link or player",
+        "label": "Flick - Introduction"
+      },
+      {
+        "provider": "youtube",
+        "id": "K7Uu7SPvLps",
+        "basis": "Publisher HTML link or player",
+        "label": "Dryland Puckwork"
+      }
+    ]
+  },
+  "hydro-analysis": {
+    "source": "https://hydrouwh.com/collections/resources/products/video-analysis-service",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "wvN_U16Zmhk",
+        "basis": "Publisher HTML link or player",
+        "label": "You provide the footage,  and our resident Video Analysis geek (Liam) will do a video analysis session with it and send the footage back to you with coaching cues, technical advice or trouble-shooting"
+      }
+    ]
+  },
+  "ffessm-video": {
+    "source": "https://hockeysub.ffessm.fr/direct-video",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "eBDjFJQQbPg",
+        "basis": "Publisher HTML link or player",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Commentaires"
+      },
+      {
+        "provider": "youtube",
+        "id": "lnqFz5lJRkA",
+        "basis": "Publisher HTML link or player",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Terrain 1"
+      },
+      {
+        "provider": "youtube",
+        "id": "Tz-io958rJM",
+        "basis": "Publisher HTML link or player",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Terrain 2"
+      },
+      {
+        "provider": "youtube",
+        "id": "5Z9qmi8LDCA",
+        "basis": "Publisher HTML link or player",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Commentaires"
+      },
+      {
+        "provider": "youtube",
+        "id": "WH0vgpjkwCc",
+        "basis": "Publisher HTML link or player",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Terrain 1"
+      },
+      {
+        "provider": "youtube",
+        "id": "USHWOtB_Xcg",
+        "basis": "Publisher HTML link or player",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Terrain 2"
+      }
+    ]
+  },
+  "uwhnews": {
+    "source": "https://www.youtube.com/@UWHNEWS/streams",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "3B42Jw0XIEM",
+        "basis": "Publisher stream listing",
+        "label": "ON AVOINE !! L'EMISSION QUI NE MANQUE PAS D'AIR !! Saison 5 - Emission #2"
+      },
+      {
+        "provider": "youtube",
+        "id": "WH0vgpjkwCc",
+        "basis": "Publisher stream listing",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Terrain 1"
+      },
+      {
+        "provider": "youtube",
+        "id": "USHWOtB_Xcg",
+        "basis": "Publisher stream listing",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Terrain 2"
+      },
+      {
+        "provider": "youtube",
+        "id": "5Z9qmi8LDCA",
+        "basis": "Publisher stream listing",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Commentaires"
+      },
+      {
+        "provider": "youtube",
+        "id": "eBDjFJQQbPg",
+        "basis": "Publisher stream listing",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Commentaires"
+      },
+      {
+        "provider": "youtube",
+        "id": "lnqFz5lJRkA",
+        "basis": "Publisher stream listing",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Terrain 1"
+      },
+      {
+        "provider": "youtube",
+        "id": "Tz-io958rJM",
+        "basis": "Publisher stream listing",
+        "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Terrain 2"
+      },
+      {
+        "provider": "youtube",
+        "id": "2wjvpWvnfO4",
+        "basis": "Publisher stream listing",
+        "label": "[Le Puy - Jour 2 - Terrain 1] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique (6x6)"
+      },
+      {
+        "provider": "youtube",
+        "id": "XOaouFyC0Qk",
+        "basis": "Publisher stream listing",
+        "label": "[Le Puy - Jour 2 - Terrain 2] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique (6x6)"
+      },
+      {
+        "provider": "youtube",
+        "id": "r28WjxFteoQ",
+        "basis": "Publisher stream listing",
+        "label": "[Le Puy - Jour 2 - Commentaires] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique"
+      },
+      {
+        "provider": "youtube",
+        "id": "K_3I4dILrLw",
+        "basis": "Publisher stream listing",
+        "label": "[Le Puy - Jour 1 - Commentaires] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique"
+      },
+      {
+        "provider": "youtube",
+        "id": "qUxHk7KvGkM",
+        "basis": "Publisher stream listing",
+        "label": "[Le Puy - Jour 1 - Terrain 1] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique (6x6)"
+      },
+      {
+        "provider": "youtube",
+        "id": "wWY-l76Rl6E",
+        "basis": "Publisher stream listing",
+        "label": "[Le Puy - Jour 1 - Terrain 2] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique (6x6)"
+      },
+      {
+        "provider": "youtube",
+        "id": "VIOVeGV1daU",
+        "basis": "Publisher stream listing",
+        "label": "[Cahors - Jour 2] Ligue des Opens More-Sport UWH - Saison 6 - Etape 1 (3v3)"
+      },
+      {
+        "provider": "youtube",
+        "id": "jLQ1EGVHxtI",
+        "basis": "Publisher stream listing",
+        "label": "[Cahors - Jour 1] Ligue des Opens More-Sport UWH - Saison 6 - Etape 1 (3v3)"
+      },
+      {
+        "provider": "youtube",
+        "id": "ELaxJm4Ubiw",
+        "basis": "Publisher stream listing",
+        "label": "ON AVOINE !! L'EMISSION QUI NE MANQUE PAS D'AIR !! Saison 5 - Emission #1"
+      },
+      {
+        "provider": "youtube",
+        "id": "GmkVgphq6uU",
+        "basis": "Publisher stream listing",
+        "label": "[Ile-de-France - France] Championnat Régional - Barrage Division B / Sivision C - Chelles"
+      },
+      {
+        "provider": "youtube",
+        "id": "BNAULXXdJG4",
+        "basis": "Publisher stream listing",
+        "label": "[Podiums] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
+      },
+      {
+        "provider": "youtube",
+        "id": "0Gxf2Udi8iw",
+        "basis": "Publisher stream listing",
+        "label": "[UWH - Commentaires - Jour 2] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
+      },
+      {
+        "provider": "youtube",
+        "id": "frl_3T-Op_E",
+        "basis": "Publisher stream listing",
+        "label": "[UWH - Benjamins - Jour 2] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
+      },
+      {
+        "provider": "youtube",
+        "id": "hfEAATDC_6o",
+        "basis": "Publisher stream listing",
+        "label": "[UWH - Cadets - Jour 2] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
+      },
+      {
+        "provider": "youtube",
+        "id": "05d5W0DQris",
+        "basis": "Publisher stream listing",
+        "label": "[UWH - Benjamins - Jour 1] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
+      },
+      {
+        "provider": "youtube",
+        "id": "dpeOGPQ4z4I",
+        "basis": "Publisher stream listing",
+        "label": "[UWH - Commentaires - Jour 1] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
+      },
+      {
+        "provider": "youtube",
+        "id": "E3mjNnH0Jg4",
+        "basis": "Publisher stream listing",
+        "label": "[UWH - Cadets - Jour 1] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
+      },
+      {
+        "provider": "youtube",
+        "id": "FZ2LK1fXa3M",
+        "basis": "Publisher stream listing",
+        "label": "[TDL SARCELLES - Jour 2 - Commentaires] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
+      },
+      {
+        "provider": "youtube",
+        "id": "ce50-wpQnx0",
+        "basis": "Publisher stream listing",
+        "label": "[TDL SARCELLES - Jour 2 - Terrain 2] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
+      },
+      {
+        "provider": "youtube",
+        "id": "C9de2yHWdIk",
+        "basis": "Publisher stream listing",
+        "label": "[TDL SARCELLES - Jour 2 - Terrain 1] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
+      },
+      {
+        "provider": "youtube",
+        "id": "5nfjxF8FXkg",
+        "basis": "Publisher stream listing",
+        "label": "[TDL SARCELLES - Jour 1 - Terrain 2] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
+      },
+      {
+        "provider": "youtube",
+        "id": "2knFhCelTPE",
+        "basis": "Publisher stream listing",
+        "label": "[TDL SARCELLES - Jour 1 - Terrain 1] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
+      },
+      {
+        "provider": "youtube",
+        "id": "3WQvFZUzHUg",
+        "basis": "Publisher stream listing",
+        "label": "[TDL SARCELLES - Jour 1 - Commentaires] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
+      }
+    ]
+  },
+  "canam": {
+    "source": "https://www.canamuwhgear.com/",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "f8l_wT4OeNE",
+        "basis": "Publisher HTML link or player",
+        "label": "CAMO Montreal 6v6, Sponsored by CANAM Underwater Hockey"
+      }
+    ]
+  },
+  "stirling-diy": {
+    "source": "https://suhc.wordpress.com/stirling-underwater-hockey-club-faq/",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "HS9nJ5JeWgA",
+        "basis": "Publisher HTML link or player",
+        "label": "UWH Glovemaking Step 1 - The Base Layer"
+      }
+    ]
+  },
+  "wuha-l1-course": {
+    "source": "https://www.wuha.org.nz/referee-l1-course-videos-and-documents.html",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "UbSKrg2W_XU",
+        "basis": "Publisher HTML link or player",
+        "label": "The Referee's"
+      },
+      {
+        "provider": "youtube",
+        "id": "ywsCHKXi_mI",
+        "basis": "Publisher HTML link or player",
+        "label": "The Kit"
+      },
+      {
+        "provider": "youtube",
+        "id": "uh7H0yqzAPw",
+        "basis": "Publisher HTML link or player",
+        "label": "Starting Play"
+      },
+      {
+        "provider": "youtube",
+        "id": "p5D5WwRsGo4",
+        "basis": "Publisher HTML link or player",
+        "label": "The Scoring Process"
+      },
+      {
+        "provider": "youtube",
+        "id": "mj4l-zj1FJU",
+        "basis": "Publisher HTML link or player",
+        "label": "Equal Puck"
+      },
+      {
+        "provider": "youtube",
+        "id": "Hr8XxlIDVAc",
+        "basis": "Publisher HTML link or player",
+        "label": "Advantage Puck"
+      },
+      {
+        "provider": "youtube",
+        "id": "EKDFSvj7LK0",
+        "basis": "Publisher HTML link or player",
+        "label": "Breaking (False Start)"
+      },
+      {
+        "provider": "youtube",
+        "id": "ndw4lyVxDlk",
+        "basis": "Publisher HTML link or player",
+        "label": "Illegal Advancement"
+      },
+      {
+        "provider": "youtube",
+        "id": "v_Dy-izUZ_w",
+        "basis": "Publisher HTML link or player",
+        "label": "Stick Infringement"
+      },
+      {
+        "provider": "youtube",
+        "id": "kuns2RVBvp8",
+        "basis": "Publisher HTML link or player",
+        "label": "Obstruction and Barging"
+      },
+      {
+        "provider": "youtube",
+        "id": "d-YHqMC97EQ",
+        "basis": "Publisher HTML link or player",
+        "label": "Puck out of Bounds"
+      },
+      {
+        "provider": "youtube",
+        "id": "Ek16ZqHqDv8",
+        "basis": "Publisher HTML link or player",
+        "label": "Holding the Barrier"
+      },
+      {
+        "provider": "youtube",
+        "id": "IkxwFAPZZbg",
+        "basis": "Publisher HTML link or player",
+        "label": "Illegally Stopping the Puck"
+      },
+      {
+        "provider": "youtube",
+        "id": "juI7DgWQaPc",
+        "basis": "Publisher HTML link or player",
+        "label": "Delay of Game (The Corner Rule)"
+      },
+      {
+        "provider": "youtube",
+        "id": "4nZUjTNwvdU",
+        "basis": "Publisher HTML link or player",
+        "label": "Illegal Substitution"
+      },
+      {
+        "provider": "youtube",
+        "id": "PrEQ_oZ6JdU",
+        "basis": "Publisher HTML link or player",
+        "label": "Illegal use of Free Arm"
+      },
+      {
+        "provider": "youtube",
+        "id": "fhYjlDVpuKE",
+        "basis": "Publisher HTML link or player",
+        "label": "Unsportsmanlike Conduct"
+      },
+      {
+        "provider": "youtube",
+        "id": "Re7Q20rzx-4",
+        "basis": "Publisher HTML link or player",
+        "label": "Penalty Shot"
+      },
+      {
+        "provider": "youtube",
+        "id": "pW3Jg3Q_6Rg",
+        "basis": "Publisher HTML link or player",
+        "label": "Penalty Goal"
+      },
+      {
+        "provider": "youtube",
+        "id": "9RBVe2-Chlo",
+        "basis": "Publisher HTML link or player",
+        "label": "The Sin Bin"
+      }
+    ]
+  },
+  "czech-library": {
+    "source": "https://www.uwh.cz/dokumenty-a-odkazy/",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "wRuHvpEWvW4",
+        "basis": "Publisher HTML link or player",
+        "label": "Jihočeská televize 8. 5. 2017"
+      },
+      {
+        "provider": "vimeo",
+        "id": "141181443",
+        "basis": "Publisher HTML link or player",
+        "label": "BUD PIG CUP 2015"
+      }
+    ]
+  },
+  "boa-clubs": {
+    "source": "https://www.gbuwh.co.uk/clubs",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "5fF30E82qQA",
+        "basis": "Publisher HTML link or player",
+        "label": "The underwater hockey sport that you may not have heard of"
+      }
+    ]
+  },
+  "nova-club": {
+    "source": "https://www.novauwh.com/vancouver.html",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "SAukrpTEvZA",
+        "basis": "Publisher HTML link or player",
+        "label": "It’s Hockey, But Underwater"
+      },
+      {
+        "provider": "youtube",
+        "id": "JoiUTu4emcE",
+        "basis": "Publisher HTML link or player",
+        "label": "This is underwater hockey !"
+      }
+    ]
+  },
+  "ubc-facility": {
+    "source": "https://recreation.ubc.ca/aquatics/contact/",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "_6H79OXCbAM",
+        "basis": "Publisher HTML link or player",
+        "label": "UBC Aquatic Centre"
+      }
+    ]
+  },
+  "city-aquatics": {
+    "source": "https://www.princegeorge.ca/parks-recreation/aquatics",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "BOR-n8rH08g",
+        "basis": "Publisher HTML link or player",
+        "label": "Canfor Leisure Pool - Accessibility Tour"
+      }
+    ]
+  },
+  "dorsal-contact": {
+    "source": "https://www.dorsalgear.co.nz/contact.html",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "NZhyocxR3Co",
+        "basis": "Publisher HTML link or player",
+        "label": "Underwater Hockey (1967)"
+      }
+    ]
+  },
+  "dorsal": {
+    "source": "https://www.dorsalgear.co.nz/",
+    "checkedOn": "2026-11-25",
+    "items": [
+      {
+        "provider": "youtube",
+        "id": "56avnlsMZuo",
+        "basis": "Publisher HTML link or player",
+        "label": "Underwater Hockey Freestyle 3 - Ocean Edition"
+      },
+      {
+        "provider": "youtube",
+        "id": "suIUd1aOTtQ",
+        "basis": "Publisher HTML link or player",
+        "label": "Underwater Hockey freestyle"
+      },
+      {
+        "provider": "youtube",
+        "id": "QCxGtEP1h8I",
+        "basis": "Publisher HTML link or player",
+        "label": "Underwater Hockey Freestyle II"
+      }
+    ]
+  }
+}

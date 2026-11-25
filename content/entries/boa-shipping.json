@@ -1,0 +1,58 @@
+{
+  "id": "boa-shipping",
+  "title": "BOA Shop: delivery and shipping",
+  "inventoryIds": [
+    "suppliers:sources:boa-shipping"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "The association shop’s shipping policy explains how volunteers process orders, what affects the choice of carrier and how a buyer with a tournament deadline should contact the shop. It also points to separate clauses governing warranties and returns.",
+  "sections": [
+    {
+      "heading": "How a parcel leaves the shop",
+      "paragraphs": [
+        "The processing section allows up to three days for dispatch because volunteers operate the shop. It says same-day dispatch may be possible when an order arrives before 16:30 GMT, without promising it for every such order. The shipping section refers to six geographic zones in section fourteen of the terms. Its UK free-delivery threshold is an order over 150 pounds. For most UK orders it describes Royal Mail signed second class, with size and weight affecting the choice. Other domestic and international parcels can be booked through Parcel2go or Parcel Monkey. These are comparison services, so their names do not identify the particular carrier that will bring every parcel to the buyer."
+      ]
+    },
+    {
+      "heading": "Deadlines, border charges and returns",
+      "paragraphs": [
+        "The usual courier option described on the page is two to five days. The shop may choose a faster or slower option depending on what is available and the shipping cost at the time. Courier handling and customs can delay arrival after dispatch. For a fixed date the buyer is asked both to mention the deadline in the order comments and to email the shop to establish whether it can be met. An estimated transit interval alone would omit the time needed for volunteers to process the order. The import section says charges imposed by the destination country are the buyer’s responsibility and directs readers to that government’s information. For a different kind of question, the refunds section identifies clause eight for warranty and liability and clause nine for returns."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Processing Time",
+      "fact": "The volunteer shop allows up to three days before dispatch."
+    },
+    {
+      "locator": "Shipping",
+      "fact": "Six zones determine shipping charges under the terms."
+    },
+    {
+      "locator": "Deadline note",
+      "fact": "The shop asks for the required date in both the order comments and an email."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://shop.gbuwh.co.uk/delivery-shipping/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association Shop",
+    "url": "https://shop.gbuwh.co.uk/delivery-shipping/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

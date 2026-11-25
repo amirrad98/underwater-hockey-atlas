@@ -1,0 +1,58 @@
+{
+  "id": "uwrco-caps",
+  "title": "UWR Colombia: customized UWH/UWR/waterpolo caps",
+  "inventoryIds": [
+    "suppliers:sources:uwrco-caps"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "UWR Colombia’s cap designer connects a three-dimensional preview with three flat fabric panels. Its instructions explain which details can be moved, where the player number stays fixed and what is intentionally omitted from a production printout.",
+  "sections": [
+    {
+      "heading": "How the model maps to the fabric",
+      "paragraphs": [
+        "The designer gives each side panel as nineteen by twenty-five centimetres and the central panel as seventeen by forty centimetres. These are print panel dimensions, not a measurement of a finished player’s head. The dotted boundary identifies the part expected to remain visible once sewn. The same artwork positions feed the rotating view and the flat panels, so moving a crest in the designer affects both representations. The instructions say the production PDF omits guide lines, the ear protector oval and the player number, with the number instead noted in the label. A reader comparing a preview with that printout should therefore expect deliberate differences in these manufacturing annotations rather than trying to add them back into the artwork."
+      ]
+    },
+    {
+      "heading": "Controllable details and ordering",
+      "paragraphs": [
+        "The player number appears on both sides above the ear protector in a fixed position and size. Other text and images can be selected, moved, enlarged, recoloured or duplicated. Options for the base colour, ear protection, edging and cords are separate. The interface mentions contacting the shop for additional edge colours on orders of at least six matching caps. It offers a crest upload, a mascot option and adjustable background patterns. Saving to an account is optional and the shop says the design can travel in an order message without an account. The production PDF control is marked for administration. For a team purchase, deciding the common crest and colours separately from individual player numbers makes the distinction between repeated artwork and personalised identification concrete."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Print panels",
+      "fact": "The centre panel is seventeen by forty centimetres."
+    },
+    {
+      "locator": "Player number",
+      "fact": "Both sides use the same fixed placement above the ear protection."
+    },
+    {
+      "locator": "Additional edging colours",
+      "fact": "The stated enquiry threshold is six matching caps."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwrcolombia.com/gorros-personalizados via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWR Colombia",
+    "url": "https://uwrcolombia.com/gorros-personalizados",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

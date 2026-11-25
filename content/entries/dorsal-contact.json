@@ -1,0 +1,67 @@
+{
+  "id": "dorsal-contact",
+  "title": "Dorsal Gear: location and company background",
+  "inventoryIds": [
+    "suppliers:sources:dorsal-contact"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Dorsal’s family account traces its injection-moulded hockey sticks to the difficulty of reproducing a favourite wooden stick. It distinguishes where the first design was produced from the Auckland location listed for business enquiries.",
+  "sections": [
+    {
+      "heading": "Why the team wanted a repeatable shape",
+      "paragraphs": [
+        "The account describes players making individual wooden sticks and adjusting them to taste. This created variety, but reproducing a particular shape took time. A family with several players also faced repeated requests for replacements and the work of repainting or dealing with splintered wood. The design team wanted a reproducible stick that floated and still allowed players to choose their own bevel, edge, grip, texture and lanyard arrangement. According to the page, five members of the Hocking family worked on the problem, testing prototypes through puck skills and exposure to chlorinated water. The maker describes combining synthetic plastic for strength with natural rubber for flex and grip. It does not disclose a manufacturing recipe or claim that independent laboratory tests compared every proposed material."
+      ]
+    },
+    {
+      "heading": "Wellington origins and Auckland enquiries",
+      "paragraphs": [
+        "The original model is dated to 2005 in Wellington. The family says it began with generous dimensions so an individual could adapt the final shape. The later Elite model added designs for both right-handed and left-handed players. The contact block names Auckland as the business base, which answers a different question from where the original was developed. The page lists twenty countries where sticks were being used and reports more than ten thousand in circulation. Those are the company’s own distribution figures, not a list of current dealers with inventory. The address to use for buying locally belongs in the separate supplier directory. Jane Hocking signs the design story, making the perspective of the family team explicit."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "About Dorsal",
+      "fact": "The first stick is dated to Wellington in 2005."
+    },
+    {
+      "locator": "The Dorsal Story",
+      "fact": "Five Hocking family members participated in development."
+    },
+    {
+      "locator": "Contact",
+      "fact": "The business identifies Auckland as its base for enquiries."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.dorsalgear.co.nz/contact.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Dorsal Gear / Jane Hocking",
+    "url": "https://www.dorsalgear.co.nz/contact.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Underwater Hockey (1967)",
+      "summary": "Dorsal presents this as a historical film about underwater hockey from 1967. The date and subject are in the provider title and the surrounding heading.",
+      "watchUrl": "https://www.youtube.com/watch?v=NZhyocxR3Co",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/NZhyocxR3Co"
+    }
+  ]
+}

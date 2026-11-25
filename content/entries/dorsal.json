@@ -1,0 +1,81 @@
+{
+  "id": "dorsal",
+  "title": "Dorsal Gear",
+  "inventoryIds": [
+    "suppliers:suppliers:dorsal"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Dorsal’s landing page presents its hockey stick as an answer to maintenance and durability problems with earlier equipment. Its short design statement and references to elite use provide context for the longer family design history and dealer list.",
+  "sections": [
+    {
+      "heading": "What Dorsal wanted to change",
+      "paragraphs": [
+        "The manufacturer describes a brief that combined durability, no repainting, freedom from splinters, adaptability and comfort. That combination is more informative than a simple claim of strength. A production stick could be made repeatably yet still allow its user to alter the shape to suit their hand or preferred playing edge. The goals address both the time spent maintaining a stick and the control a player wants over its shape. The homepage states the intended result in broad language. It does not give blade dimensions, a numerical material hardness, a test protocol for durability or the precise alterations that would remain legal at a particular competition. Those questions require more specific model information and the rules in effect for the event."
+      ]
+    },
+    {
+      "heading": "Who the company says uses its sticks",
+      "paragraphs": [
+        "Under its result heading the company mentions elite, club and beginner players. A further heading associates the sticks with Turkish players in a world final. The homepage uses that reference to illustrate adoption of the product. It gives no score, date, division or evidence that every player in an entire championship chose the same model. A result archive would need additional event evidence before attaching the reference to a particular final. The navigation directs readers separately to sticks, a where-to-buy list and a contact page. Those routes answer different questions for a player who likes a design seen in footage. First identify the model and handedness, then look for a regional seller and check availability for that specific choice."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Our Challenge",
+      "fact": "Avoiding repainting and splinters appear in the design goals."
+    },
+    {
+      "locator": "The Result",
+      "fact": "The company names beginners, club players and elite players."
+    },
+    {
+      "locator": "World final heading",
+      "fact": "Dorsal associates its sticks with Turkish players."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.dorsalgear.co.nz/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Dorsal Gear",
+    "url": "https://www.dorsalgear.co.nz/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Underwater Hockey Freestyle 3 - Ocean Edition",
+      "summary": "The title identifies an ocean edition of the third underwater hockey freestyle film. Dorsal places it among its hockey features.",
+      "watchUrl": "https://www.youtube.com/watch?v=56avnlsMZuo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/56avnlsMZuo"
+    },
+    {
+      "provider": "youtube",
+      "title": "Underwater Hockey freestyle",
+      "summary": "The video is labelled as underwater hockey freestyle, distinct from a competitive fixture in the manufacturer’s other references.",
+      "watchUrl": "https://www.youtube.com/watch?v=suIUd1aOTtQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/suIUd1aOTtQ"
+    },
+    {
+      "provider": "youtube",
+      "title": "Underwater Hockey Freestyle II",
+      "summary": "Provider metadata identifies the second underwater hockey freestyle film in the series shown on the Dorsal homepage.",
+      "watchUrl": "https://www.youtube.com/watch?v=QCxGtEP1h8I",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/QCxGtEP1h8I"
+    }
+  ]
+}

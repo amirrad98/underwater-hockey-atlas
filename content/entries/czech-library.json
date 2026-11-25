@@ -55,5 +55,21 @@
   "related": [
     "article:rules",
     "cmas-equipment-download"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Jihočeská televize 8. 5. 2017",
+      "summary": "The linked South Bohemian television item is dated 8 May 2017 in its published programme title. The hockey directory identifies it as related media.",
+      "watchUrl": "https://www.youtube.com/watch?v=wRuHvpEWvW4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/wRuHvpEWvW4"
+    },
+    {
+      "provider": "vimeo",
+      "title": "BUD PIG CUP 2015",
+      "summary": "The media listing and provider metadata identify the 2015 Bud Pig Cup tournament.",
+      "watchUrl": "https://vimeo.com/141181443",
+      "embedUrl": "https://player.vimeo.com/video/141181443"
+    }
   ]
 }

@@ -1,0 +1,59 @@
+{
+  "id": "spearmaster-home",
+  "title": "Spearmaster: manufacturer and product navigation",
+  "inventoryIds": [
+    "suppliers:sources:spearmaster-home",
+    "suppliers:suppliers:spearmaster"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Spearmaster’s South African homepage presents underwater hockey as a distinct product department within a broader marine equipment business. It provides a manufacturer contact and distinguishes hockey from a separate grouping for fin blades and masks.",
+  "sections": [
+    {
+      "heading": "Following the hockey category",
+      "paragraphs": [
+        "The shop’s prominent department links place underwater hockey alongside a fin blades and masks section and several departments for other aquatic activities. Its navigation also has separate general products, gallery, events and FAQ routes. For a player, the hockey department is the strongest starting point because a general fin item can be designed for an activity with different requirements. The homepage is therefore evidence for including a South African commercial lead in the hockey atlas even though much of the business is devoted to other products. It does not imply that every item manufactured by the company is a hockey item or that the company makes every piece required to outfit a team."
+      ]
+    },
+    {
+      "heading": "How to read the business information",
+      "paragraphs": [
+        "The page gives a South African telephone number and a company email for enquiries. The business is associated with Park Rynie on the KwaZulu-Natal south coast. The introductory text emphasises the company’s manufacturing work in its wider market. A reference to asking about custom production is framed in that wider context, and should not be converted into a promise to manufacture a bespoke hockey stick or puck for any individual buyer. The shop’s department structure matters more to that question than the broad brand description. In particular a reader can use the separate hockey catalogue to identify the actual puck and fin products discussed there, then use the company contact for a current quote. The landing page supplies a route and a publisher identity, while the individual category supplies the model details."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Department grid",
+      "fact": "Underwater hockey has its own product link."
+    },
+    {
+      "locator": "Neighbouring category",
+      "fact": "Fin blades and masks are grouped separately."
+    },
+    {
+      "locator": "Contact block",
+      "fact": "The business provides a South African number and a company enquiry address."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed original publisher page after the direct HTTP fetch failed.",
+    "note": "Retrieved 200 https://spearmaster.co.za/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Spearmaster",
+    "url": "https://spearmaster.co.za/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

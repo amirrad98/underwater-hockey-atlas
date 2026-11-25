@@ -55,5 +55,14 @@
   "related": [
     "article:world-guide",
     "article:history"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "UWH Glovemaking Step 1 - The Base Layer",
+      "summary": "The linked tutorial covers the base layer as the first stage of making a hockey glove, according to its published title and the club’s equipment notes.",
+      "watchUrl": "https://www.youtube.com/watch?v=HS9nJ5JeWgA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/HS9nJ5JeWgA"
+    }
   ]
 }

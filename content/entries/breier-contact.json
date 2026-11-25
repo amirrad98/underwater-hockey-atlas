@@ -1,0 +1,58 @@
+{
+  "id": "breier-contact",
+  "title": "Breier: contact",
+  "inventoryIds": [
+    "suppliers:sources:breier-contact"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Breier’s contact form puts a French office address, telephone contact and two subject choices on one page. It gives a player or club a direct way to reach customer service about a fin, or the webmaster about the website.",
+  "sections": [
+    {
+      "heading": "Using the right contact",
+      "paragraphs": [
+        "The office block identifies Breier as La Compagnie des Palmes. It gives the street as 21 rue Yann Fanch Kemener in the ZA du Poteau Nord area of Saint-Avé and gives the French postal code 56890. The telephone number shown begins with the French domestic prefix 02. These details identify the contact page’s own office listing. They do not establish a retail shop open to unannounced visitors or the address to which a buyer should post a return without instructions. The subject selector is particularly useful here. It distinguishes customer service from the webmaster, allowing a report about the operation of the site to go to a different destination from an enquiry about an item of equipment."
+      ]
+    },
+    {
+      "heading": "What information the form can carry",
+      "paragraphs": [
+        "The form asks for the sender’s email address and message and provides an optional attachment. A buyer can therefore describe the model in writing and, if appropriate, include a relevant document or picture. The page does not require an attachment for every message or say that including one constitutes an approved claim. A notice in French explains that information from the form is passed to staff responsible for processing the message and links the company’s data protection policy. It also identifies a route to exercise rights concerning the submitted information. For a club equipment organiser this is a direct communication channel to the fin manufacturer. The shop’s catalogue and its terms each have a different role from this address and message form."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Office address",
+      "fact": "The listed office is in Saint-Avé, postcode 56890."
+    },
+    {
+      "locator": "Subject",
+      "fact": "Customer service and webmaster are distinct choices."
+    },
+    {
+      "locator": "Attachment",
+      "fact": "The contact page explicitly marks the attachment as optional."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.breier-sports.com/en/contact-us via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Breier – La Compagnie des Palmes",
+    "url": "https://www.breier-sports.com/en/contact-us",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

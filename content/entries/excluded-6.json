@@ -1,0 +1,58 @@
+{
+  "id": "excluded-6",
+  "title": "Anchor Sports / Anchorage Trading",
+  "inventoryIds": [
+    "suppliers:notIncluded:excluded-6"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Anchor Sports describes itself as a UK retailer for several water sports, including underwater hockey. Its front page displays junior and adult diving or snorkelling goods and explains a price promise, giving narrower evidence than a specialist hockey product catalogue.",
+  "sections": [
+    {
+      "heading": "What is identifiable from the front page",
+      "paragraphs": [
+        "The introductory line places underwater hockey alongside diving equipment, snorkelling gear, other water sports and inflatable boat fenders. Individual products shown in the reviewed view include junior Mares masks and goggles, mask-and-snorkel combinations, Cressi Agua and Clio junior fins and a black Cressi Superocchio mask. The separate blue and yellow Clio listings illustrate how one model can generate several catalogue lines through colour choices. A count of visible products therefore cannot be treated as a count of different hockey designs. The presence of children’s sizes is evidence that the shop serves younger customers in its broader water-sports range. It does not establish that the retailer offers a complete junior hockey kit with a stick, puck, cap and glove."
+      ]
+    },
+    {
+      "heading": "How to interpret the price promise and directory status",
+      "paragraphs": [
+        "The store describes a price match against a UK-based company if the competing item is in stock and shipping is included in the comparison. It directs the shopper to a dedicated promise page for full information. Comparing a headline price in another currency or ignoring delivery would drop conditions that the store itself identifies. A contact form appears below the products and asks for agreement to the handling of information for contact purposes. The original atlas supplier research omitted the retailer from its specialist starter directory because the item-level hockey catalogue had not been confirmed. Reading the front page supports the general retailer and named mask and fins evidence, while leaving that earlier distinction between general stock and a specialist hockey range intact."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Store introduction",
+      "fact": "The business explicitly includes underwater hockey in a wider water-sports range."
+    },
+    {
+      "locator": "Junior products",
+      "fact": "Cressi Clio fins appear in separate colours."
+    },
+    {
+      "locator": "Anchor Promise",
+      "fact": "The stated comparison requires a UK seller, availability and shipping costs."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.anchoragetrading.co.uk/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Anchor Sports / Anchorage Trading",
+    "url": "https://www.anchoragetrading.co.uk/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

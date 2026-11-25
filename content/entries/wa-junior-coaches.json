@@ -45,7 +45,7 @@
     "status": "partial",
     "checkedOn": "2026-11-25",
     "method": "Read cached PDF pp. 1–2 through web retrieval; two direct requests failed DNS.",
-    "note": "The remainder of the 12-page PDF was not accessible for review. Retrieved 000 https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf via 2 HTTP requests."
+    "note": "The remainder of the 12-page PDF was not accessible for review. No HTTP response from https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "WA Underwater Hockey",

@@ -54,5 +54,14 @@
   "related": [
     "article:world-guide",
     "article:history"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "The underwater hockey sport that you may not have heard of",
+      "summary": "The linked video introduces underwater hockey to people unfamiliar with the sport, according to its provider title. The link is listed in the club directory.",
+      "watchUrl": "https://www.youtube.com/watch?v=5fF30E82qQA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/5fF30E82qQA"
+    }
   ]
 }

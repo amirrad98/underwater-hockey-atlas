@@ -1,0 +1,58 @@
+{
+  "id": "hydro-school",
+  "title": "Hydro: schools starter packs",
+  "inventoryIds": [
+    "suppliers:sources:hydro-school"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Hydro’s school catalogue separates a basic pack without fins from a full starter bundle with fins. It also includes premium equipment choices, individual fins and downloadable coaching booklets, so a school can distinguish player purchases from teaching materials.",
+  "sections": [
+    {
+      "heading": "Choosing between two similarly named bundles",
+      "paragraphs": [
+        "In the observed listing the basic pack without fins was 130 New Zealand dollars and the full version with fins was 170. The difference between the displayed bundle prices was therefore forty New Zealand dollars. That comparison answers a specific procurement question for a pupil who already has suitable fins. It does not identify every other component or establish that any pair of existing fins is suitable for a particular pool. Both starter descriptions say the standard equipment is unnamed and refer readers to named alternatives. The premium pack was listed at 290 New Zealand dollars and its teaser specifically mentioned the option of putting a name on the glove. A teacher arranging a shared kit would have a different reason to choose that option from a family buying for one child."
+      ]
+    },
+    {
+      "heading": "Teaching material in the same collection",
+      "paragraphs": [
+        "The catalogue places downloadable UwhTrainer material alongside physical equipment. Its first fundamentals booklet is offered as a paid PDF and is described as suitable for coaching or introducing new players. A second listing concerns skills. Buying a coaching download will not supply equipment for the learner, even though the catalogue offers both in one school department. The separate Wettie fins listing identifies a local brand and a range of sizes. Its price, like the bundle amounts, is a snapshot of the reviewed listing. Stock counts and the availability filters are especially time sensitive. The collection helps identify the questions to settle before ordering, including whether fins, names or teaching materials are needed, while the selected product page determines the actual choice of options."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Basic Starter Pack",
+      "fact": "The title specifically excludes fins."
+    },
+    {
+      "locator": "Full Starter Pack",
+      "fact": "The reviewed listing including fins showed 170 New Zealand dollars."
+    },
+    {
+      "locator": "UwhTrainer 1",
+      "fact": "Fundamentals is sold as a downloadable coaching booklet."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hydrouwh.com/collections/schools-starter-packs via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Hydro Underwater Hockey",
+    "url": "https://hydrouwh.com/collections/schools-starter-packs",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

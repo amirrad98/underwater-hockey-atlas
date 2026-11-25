@@ -1,0 +1,58 @@
+{
+  "id": "uwhshop-contact",
+  "title": "UWHSHOP / VMcoaching: contact",
+  "inventoryIds": [
+    "suppliers:sources:uwhshop-contact"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "UWHSHOP’s Belgian contact page distinguishes advice on equipment from orders, custom Breier configurations and servicing. It identifies VM Coaching, gives business details for Kraainem and provides both a general enquiry address and a named contact.",
+  "sections": [
+    {
+      "heading": "Who receives the request",
+      "paragraphs": [
+        "The page identifies UWHSHOP as operated by VM Coaching, gives a location at Karel Verhaegenlaan 55 in Kraainem, Belgium, and publishes a VAT number. It lists a general information address and a separate one for Valérian. These details let a club distinguish the Belgian shop handling an enquiry from a brand whose fins the shop supplies. The address is a business contact, with no showroom appointment or opening time specified in this entry. One useful reason to contact this particular shop is a made-to-measure Breier configuration. Someone who has already chosen a product but needs dimension or option advice can describe that configuration instead of sending a general question about all the brands in the catalogue."
+      ]
+    },
+    {
+      "heading": "What the form asks for",
+      "paragraphs": [
+        "The message form requires a name, email address, subject and message. A telephone field is present but is not marked required in the reviewed form. Its subject prompt gives four examples, including an order, equipment advice, a Breier repair and Cressi servicing. The latter two refer to particular brands and jobs. They should not be broadened into an assertion that any equipment bought anywhere automatically qualifies for repair or a free warranty replacement. Other navigation leads to order tracking and service and maintenance. A buyer tracing a parcel has a more specific path than a player choosing a custom fin. The site also covers several aquatic disciplines, but underwater hockey appears as its own navigation item and the contact information identifies the sporting retailer behind that section."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Business block",
+      "fact": "VM Coaching identifies the shop with Kraainem in Belgium."
+    },
+    {
+      "locator": "Contact form",
+      "fact": "Name, email, subject and message are marked required."
+    },
+    {
+      "locator": "Subject prompt",
+      "fact": "Breier repair and Cressi servicing are separately named."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed original publisher page after the direct HTTP fetch failed.",
+    "note": "Retrieved 403 https://www.uwhshop.com/contact-2/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "UWHSHOP / VM Coaching",
+    "url": "https://www.uwhshop.com/contact-2/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

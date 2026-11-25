@@ -1,0 +1,58 @@
+{
+  "id": "boa-faq",
+  "title": "BOA Shop: international ordering FAQ",
+  "inventoryIds": [
+    "suppliers:sources:boa-faq"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "The British shop’s FAQ explains how a paid association member obtains a discount despite the shop having a separate account system. It also distinguishes dispatch, transit, missing orders and the deadline for reporting an incorrect or damaged delivery.",
+  "sections": [
+    {
+      "heading": "Connecting membership to a purchase",
+      "paragraphs": [
+        "The shop serves people who are interested in underwater hockey as well as BOA members, so it maintains accounts separately from the main association website. It describes a standard ten percent discount as a benefit of paid annual membership. Its suggested arrangement is to register with the same email address at the shop and on the association site. Someone wishing to use two addresses is asked to contact the shop for help. The FAQ also describes resetting a forgotten password through a link sent to the address associated with the account. These instructions concern account identification and the discount. They do not say that creating a shopping account by itself creates a paid association membership."
+      ]
+    },
+    {
+      "heading": "After checkout or at a tournament",
+      "paragraphs": [
+        "The shop says it aims to dispatch within one to two days and gives a further two to three days for UK delivery after dispatch. International timing depends on the country. For a missing order the FAQ asks buyers to allow five working days unless they have been told of a delay. For an incorrect or damaged delivery it asks them to report the problem within five working days of receiving it. The two five-day references start at different points and concern different problems. The shop also describes bringing stock to tournaments, where players may inspect equipment outside the pool. Exposure to water may change whether an item counts as unused. Someone hoping to see a specific item at an event should first check whether the shop plans to attend."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Membership discount",
+      "fact": "Paid BOA membership carries a stated ten percent shop discount."
+    },
+    {
+      "locator": "Damaged goods",
+      "fact": "The shop asks for contact within five working days of receipt."
+    },
+    {
+      "locator": "Tournament purchases",
+      "fact": "Handling an item for inspection is distinguished from trying it in water."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://shop.gbuwh.co.uk/faq/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association Shop",
+    "url": "https://shop.gbuwh.co.uk/faq/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

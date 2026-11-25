@@ -1,38 +1,13 @@
 {
   "canonicalSources": 241,
   "accessCounts": {
-    "read": 176,
+    "read": 200,
     "partial": 22,
     "restricted": 9,
     "unavailable": 10
   },
-  "representedRecords": 272,
-  "missingCanonicalKeys": [
-    "https://anchoragetrading.co.uk/",
-    "https://breier-sports.com/en",
-    "https://breier-sports.com/en/contact-us",
-    "https://breier-sports.com/en/p/3-general-terms-conditions-",
-    "https://canamuwhgear.com/Articles.php?ID=250",
-    "https://canamuwhgear.com/category-s/1826.htm",
-    "https://coreuwhgear.com/en",
-    "https://dorsalgear.co.nz/",
-    "https://dorsalgear.co.nz/contact.html",
-    "https://dorsalgear.co.nz/where-to-buy.html",
-    "https://enlacetienda.com/en/collections/uwh/hockey-subacuatico",
-    "https://hydrouwh.com/collections/schools-starter-packs",
-    "https://hydrouwh.com/pages/about-us",
-    "https://hydrouwh.com/pages/shipping",
-    "https://shop.gbuwh.co.uk/about",
-    "https://shop.gbuwh.co.uk/delivery-shipping",
-    "https://shop.gbuwh.co.uk/faq",
-    "https://spearmaster.co.za/",
-    "https://spearmaster.co.za/pg/108149/underwater-hockey",
-    "https://uwhshop.com/contact-2",
-    "https://uwhstore.more-sport.com/en",
-    "https://uwrcolombia.com/",
-    "https://uwrcolombia.com/acerca-de.html",
-    "https://uwrcolombia.com/gorros-personalizados"
-  ],
+  "representedRecords": 301,
+  "missingCanonicalKeys": [],
   "gaps": [
     {
       "entry": "agm-2026",

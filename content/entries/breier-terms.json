@@ -1,0 +1,58 @@
+{
+  "id": "breier-terms",
+  "title": "Breier: delivery zones in sales terms",
+  "inventoryIds": [
+    "suppliers:sources:breier-terms"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Breier’s general terms set out who sells through its website, how an order becomes confirmed and how customers can raise problems. Several later articles use different mediation references, a reason to preserve their article numbers when citing the document.",
+  "sections": [
+    {
+      "heading": "From selecting options to order confirmation",
+      "paragraphs": [
+        "Article 1 identifies the trading company and confines these conditions to non-commercial individuals. A club placing a trade order should therefore establish the applicable arrangements separately. Article 2 starts with the basket and recognises that custom products may involve selecting several options. The buyer can still alter the order at the completion screen. Finalising it requires a customer account with an email identifier and password and confirmation of the delivery details. The buyer accepts the terms and confirms checkout. The shop says it takes the order into account only after payment confirmation and then sends an order confirmation email. Putting an item into a basket is therefore a materially different stage from receiving the confirmation described in the terms."
+      ]
+    },
+    {
+      "heading": "Returns, records and customer service",
+      "paragraphs": [
+        "The returns text describes the response to goods validated as defective or nonconforming. It distinguishes refunding the affected goods and return costs from the treatment of outward shipping when the entire order is returned. Article 12 describes the use of customer information and cookies. Article 13 names the AMBO mediation body, while article 15 contains a separate FEVAD reference and mentions PARADE. Those details warrant checking directly with the seller before relying on a particular dispute route. Article 17 lists weekday telephone service from ten in the morning to five in the afternoon and supplies a Vannes postal contact. This is a summary of what the published terms say, with their specific article locations, rather than a determination of a buyer’s current legal entitlement."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Article 1",
+      "fact": "The conditions identify non-commercial individuals as their intended customers."
+    },
+    {
+      "locator": "Article 2",
+      "fact": "Order confirmation follows confirmation of payment."
+    },
+    {
+      "locator": "Article 17",
+      "fact": "The customer service section gives a weekday telephone window."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.breier-sports.com/en/p/3-general-terms-conditions- via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Breier – La Compagnie des Palmes",
+    "url": "https://www.breier-sports.com/en/p/3-general-terms-conditions-",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

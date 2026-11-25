@@ -1,0 +1,58 @@
+{
+  "id": "uwrco-about",
+  "title": "UWR Colombia: about its cap workshop",
+  "inventoryIds": [
+    "suppliers:sources:uwrco-about"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "UWR Colombia explains why Colombian participants in rugby, hockey and water polo started making customised protective caps locally. The company describes the digital design process and how clubs can order numbered home and away sets with a common identity.",
+  "sections": [
+    {
+      "heading": "The problem the workshop set out to solve",
+      "paragraphs": [
+        "According to the company, imported team caps with ear protection could be expensive, slow to arrive, incorrectly numbered or missing the appearance a club wanted. Its founders identify themselves as participants in underwater rugby, underwater hockey and water polo. They describe learning the dimensions of the patterns used by sports garment makers and building a three-dimensional designer around them. A player can choose colours, add a number and name, and include a club crest or mascot before inspecting a rotating preview. The account presents the digital pattern and local workshop as parts of one production process. It is a statement of the company’s intended correspondence between the preview and the finished cap, rather than an independent assessment of every fabric colour or print result."
+      ]
+    },
+    {
+      "heading": "Ordering a coordinated team set",
+      "paragraphs": [
+        "The company describes team sets using the same design with a different number for each player and white and black versions for home and away use. That distinction matters to a club organiser. Repeating a single design is useful, but repeating one player’s number across the entire order defeats an important purpose of a team set. The page describes design as free and gives a price of 105,000 Colombian pesos for a customised cap if ordered. It separately offers masks, snorkels, fin retainers and other protection, along with free introductory rugby guides. The manufacturing claim on this page concerns caps made in Colombia. The presence of other products in the store does not establish that the same workshop manufactures every product sold there."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Founders’ story",
+      "fact": "The founders identify experience in hockey, rugby and water polo."
+    },
+    {
+      "locator": "Team sets",
+      "fact": "The same design can be produced in different numbers and two team colours."
+    },
+    {
+      "locator": "Design and purchase",
+      "fact": "The page distinguishes free design from ordering a finished cap."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwrcolombia.com/acerca-de.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWR Colombia",
+    "url": "https://uwrcolombia.com/acerca-de.html",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

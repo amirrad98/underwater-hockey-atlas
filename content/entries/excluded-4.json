@@ -1,0 +1,58 @@
+{
+  "id": "excluded-4",
+  "title": "Enlace Tienda",
+  "inventoryIds": [
+    "suppliers:notIncluded:excluded-4"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Enlace Tienda’s Colombian hockey-tagged collection contains recognisable mask and fin models alongside general dive products. Reading the indexed category now adds product-level detail to a regional lead the original supplier research left outside its confirmed list.",
+  "sections": [
+    {
+      "heading": "What the category actually contains",
+      "paragraphs": [
+        "The page reported thirty items and allowed filtering by type, brand, colour and size. The named listings included Cressi Superocchio, Technisub Stratos FP, Cressi Reaction Pro and Aqualung Sphera X. A visitor can therefore find individual model names in the hockey-tagged collection rather than only a general link to the store. The same collection included a Suunto Ocean computer, a mesh bag and Scubapro dry bags. The total of thirty is a count of catalogue results returned under the tag, which is quite different from thirty equipment items made specifically for playing underwater hockey. An organiser seeking sticks or pucks should check for those actual items instead of assuming that any shop with a hockey tag supplies a complete team kit."
+      ]
+    },
+    {
+      "heading": "Regional ordering information and the older research decision",
+      "paragraphs": [
+        "The page displays prices in Colombian pesos and identifies Colombian delivery in the store banner. Its menu distinguishes hockey masks, fins and snorkels from diving, swimming and underwater rugby categories. Some combinations and equipment accessories appear under more than one sport. This helps explain how a general diving retailer can serve hockey players without being a specialist hockey manufacturer. The older supplier inventory held this lead back because direct category access had failed. The indexed original page inspected for this entry now shows named products and its own category total. That finding concerns what the storefront lists. It does not establish live stock of a specific size, a delivery date for a club order, or a track record of supplying a national team."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Category result count",
+      "fact": "Thirty items were displayed for the filtered collection."
+    },
+    {
+      "locator": "Named models",
+      "fact": "Technisub Stratos FP and Cressi Reaction Pro appear in the results."
+    },
+    {
+      "locator": "Broader inventory",
+      "fact": "The hockey-tagged list also includes dry bags and a dive computer."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed original publisher page after the direct HTTP fetch failed.",
+    "note": "Retrieved 200 https://www.enlacetienda.com/en/collections/uwh/hockey-subacuatico via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Enlace Tienda",
+    "url": "https://www.enlacetienda.com/en/collections/uwh/hockey-subacuatico",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

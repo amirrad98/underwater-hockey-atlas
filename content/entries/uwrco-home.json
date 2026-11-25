@@ -1,0 +1,59 @@
+{
+  "id": "uwrco-home",
+  "title": "UWR Colombia: store",
+  "inventoryIds": [
+    "suppliers:sources:uwrco-home",
+    "suppliers:suppliers:uwr-colombia"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "UWR Colombia’s storefront specialises in underwater rugby and describes local handover in Medellín as well as delivery elsewhere in Colombia. Hockey players may recognise shared equipment, although the shop’s selection advice on this page is explicitly written for rugby.",
+  "sections": [
+    {
+      "heading": "What the shop actually offers",
+      "paragraphs": [
+        "The storefront leads with low-volume masks, snorkels, fin retainers and protection. It says players have selected or tested the equipment for underwater rugby, and offers chat advice based on the customer’s playing level and position. Its guide explains the rugby setting as a deep pool in which players use a sinking ball filled with salt water. That detail matters for someone arriving from a hockey search. Shared mask and fin terminology does not turn a rugby product guide into a set of hockey rules or a puck catalogue. The guide emphasises a secure seal and peripheral vision in selecting a low-volume mask. Those are specific considerations the store highlights for its own customers, rather than a guarantee that one mask fits all faces or sports."
+      ]
+    },
+    {
+      "heading": "Getting the equipment in Colombia",
+      "paragraphs": [
+        "The shop offers free handover at the Medellín aquatic complex and also mentions the Floresta metro station. For deliveries outside Medellín it says the carrier price depends on the destination and what is ordered and is shown before payment. It lists online card payments and Colombian payment services, with WhatsApp as a further way to arrange an order. Thus the free local handover and national delivery claim describe separate arrangements. A buyer elsewhere in the country should not budget on the assumption that a local collection offer also pays their freight. The storefront also points to an interactive three-dimensional player for trying the visual combination of equipment. That visual feature cannot establish the physical fit of a mask purchased for pool use."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Local delivery",
+      "fact": "The Medellín aquatic complex and Floresta station are named."
+    },
+    {
+      "locator": "Rugby guide",
+      "fact": "The guide describes the game’s salt-water-filled ball."
+    },
+    {
+      "locator": "Mask selection",
+      "fact": "The seller emphasises seal and peripheral vision for rugby."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwrcolombia.com/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWR Colombia",
+    "url": "https://uwrcolombia.com/",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "spearmaster-uwh",
+  "title": "Spearmaster: underwater-hockey catalog",
+  "inventoryIds": [
+    "suppliers:sources:spearmaster-uwh"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Spearmaster’s hockey department distinguishes three pucks by colour and hardness and relates two of them to tiled pool surfaces. It also describes hockey fin blades, retention straps and separate foot pockets for assembling or replacing parts.",
+  "sections": [
+    {
+      "heading": "Match the puck description to the floor",
+      "paragraphs": [
+        "The orange puck is labelled hard. The medium green listing associates that version with relatively smooth surfaces such as medium-sized tiles. The soft pink puck is presented for smooth pools with large tiles. The catalogue therefore offers a more useful basis for a club enquiry than colour preference alone. A buyer can describe the pool bottom and identify the hardness and colour of the model they have used. The brief hard orange listing does not supply an equivalent floor recommendation, so it would be unwarranted to complete a three-row suitability table by guessing the missing condition. The seller calls the pink version a best seller, a commercial description that provides no independent ranking of how it performs on another pool’s surface."
+      ]
+    },
+    {
+      "heading": "Blades, straps and foot pockets",
+      "paragraphs": [
+        "The fibreglass blades are described as smaller blades designed for hockey with protective rubber around the edge. The listed colours are black, blue, red, green and white. They appear separately from O.M.E.R. foot pockets and from attachment straps. The straps use twenty-five-millimetre webbing that the shop describes as non-stretching. The listed strap sizes are small, medium and large. A player replacing a strap therefore needs to know which part is missing, as a blade entry neither supplies a strap measurement nor establishes that every size is packed with the blade. The three equipment families give an organiser a practical way to inventory spare parts. The page describes catalogue options and seller claims, not a live guarantee of every colour and size in stock."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Medium Green Puck",
+      "fact": "Its surface example is medium-sized smooth tile."
+    },
+    {
+      "locator": "Hockey blades",
+      "fact": "The maker describes a protective rubber edge."
+    },
+    {
+      "locator": "Fin straps",
+      "fact": "Three sizes of non-stretch webbing straps are listed."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed original publisher page after the direct HTTP fetch failed.",
+    "note": "Retrieved 200 https://spearmaster.co.za/pg/108149/underwater-hockey via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Spearmaster",
+    "url": "https://www.spearmaster.co.za/pg/108149/underwater-hockey",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

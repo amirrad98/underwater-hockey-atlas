@@ -163,3 +163,32 @@ test('reject missing, duplicated, foreign and misgrouped records and invalid dat
   }
   assert.throws(() => validate({...sample, access: {...sample.access, checkedOn: '2026-02-30'}}, new Map()), /invalid check date/);
 });
+
+test('each source-discovered player and catalogued video has a local presentation', () => {
+  const ledger = read('docs/evidence/wiki-media.json') as Record<string, { source: string; items: { id: string; provider: string; basis: string }[] }>;
+  for (const [slug, observation] of Object.entries(ledger)) {
+    const entry = entries.find(e => e.id === slug)!;
+    assert.equal(entry.attribution.url, observation.source);
+    const players = new Set(entry.embeds?.map(video => video.provider + ':' + new URL(video.embedUrl).pathname.split('/').pop()));
+    assert.deepEqual(players, new Set(observation.items.map(item => item.provider + ':' + item.id)), slug);
+    observation.items.forEach(item => nonblank(item.basis));
+  }
+  for (const entry of entries.filter(e => e.embeds?.length)) assert.ok(ledger[entry.id]);
+});
+
+test('published access counts and gaps agree with every local source', () => {
+  const gaps = read('research/embedded-gaps.json');
+  assert.deepEqual(gaps.missingCanonicalKeys, []);
+  assert.equal(gaps.representedRecords, inventory.length);
+  const expected = entries.filter(e => e.access.status !== 'read');
+  assert.deepEqual(gaps.gaps.map((g: {entry: string}) => g.entry).sort(), expected.map(e => e.id).sort());
+  for (const status of ['read', 'partial', 'restricted', 'unavailable']) {
+    assert.equal(gaps.accessCounts[status], entries.filter(e => e.access.status === status).length);
+  }
+  for (const entry of expected) {
+    const gap = gaps.gaps.find((g: {entry: string}) => g.entry === entry.id);
+    assert.equal(gap.reason, entry.sections.find(s => s.heading === 'What we could not verify')!.paragraphs.join(' '));
+    assert.equal(gap.checkedOn, entry.access.checkedOn);
+    assert.equal(gap.status, entry.access.status);
+  }
+});

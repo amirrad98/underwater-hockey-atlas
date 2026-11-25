@@ -57,5 +57,14 @@
   "related": [
     "article:equipment",
     "article:first-session"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "CAMO Montreal 6v6, Sponsored by CANAM Underwater Hockey",
+      "summary": "The publisher’s title identifies six-a-side footage from CAMO Montréal and names CanAm as sponsor.",
+      "watchUrl": "https://www.youtube.com/watch?v=f8l_wT4OeNE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/f8l_wT4OeNE"
+    }
   ]
 }

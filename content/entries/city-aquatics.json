@@ -54,5 +54,14 @@
   "related": [
     "article:world-guide",
     "article:first-session"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Canfor Leisure Pool - Accessibility Tour",
+      "summary": "The city identifies a guided tour of accessibility features at Canfor Leisure Pool. The description comes from the municipal link and the provider title.",
+      "watchUrl": "https://www.youtube.com/watch?v=BOR-n8rH08g",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/BOR-n8rH08g"
+    }
   ]
 }

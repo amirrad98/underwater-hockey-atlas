@@ -1,0 +1,58 @@
+{
+  "id": "canam-contact",
+  "title": "CanAm: contact",
+  "inventoryIds": [
+    "suppliers:sources:canam-contact"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "The CanAm contact page identifies a US equipment business in Remington, Virginia. It gives buyers a telephone number, a postal address and distinct routes for account, order, shipping and returns questions, alongside its specialist equipment departments.",
+  "sections": [
+    {
+      "heading": "Contacting the business behind the catalogue",
+      "paragraphs": [
+        "CanAm identifies the business using the LLC name and gives 23231 Hubbards Road in Remington, Virginia, with ZIP code 22734. The telephone number on the page uses a 224 area code. For directory purposes the address supplied by the shop is the geographic evidence. Inferring a different home state solely from the telephone prefix would contradict that address. The retailer also presents a web form route. This page provides a way to enquire about products, but it gives no opening hours for a showroom and does not invite walk-in fittings. Someone planning a visit or a collection should ask whether that service is actually available at the published address before making travel arrangements."
+      ]
+    },
+    {
+      "heading": "Matching the enquiry to the department",
+      "paragraphs": [
+        "An existing buyer can use order status, account help, shipping or returns from the site navigation. A volunteer outfitting a school has a different starting point in the school and club starter kits department. There are separate categories for sticks, gloves, snorkels and mouth guards, and for ear protection and water polo caps. The contact page links colour swatches and training materials too. Those categories are evidence that the business addresses a range of hockey questions. They are not itemised promises of stock, bundle quantities or delivery dates. For a question about a club order, the most useful identifying details are therefore the particular kit or department and whether the buyer is tracing an existing order or asking about a future one."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Business identification",
+      "fact": "The shop gives Remington, Virginia, as its postal location."
+    },
+    {
+      "locator": "Help menu",
+      "fact": "Order status and returns have separate destinations."
+    },
+    {
+      "locator": "Products navigation",
+      "fact": "School and club starter kits appear separately from individual sticks."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.canamuwhgear.com/Articles.php?ID=250 via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CanAm Underwater Hockey Gear, LLC",
+    "url": "https://www.canamuwhgear.com/Articles.php?ID=250",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

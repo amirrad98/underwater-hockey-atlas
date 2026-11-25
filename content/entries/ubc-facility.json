@@ -54,5 +54,14 @@
   "related": [
     "article:world-guide",
     "article:first-session"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "UBC Aquatic Centre",
+      "summary": "The university labels this film as a presentation of the UBC Aquatic Centre. The facility link supplies the identification and does not specify hockey practice coverage.",
+      "watchUrl": "https://www.youtube.com/watch?v=_6H79OXCbAM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/_6H79OXCbAM"
+    }
   ]
 }

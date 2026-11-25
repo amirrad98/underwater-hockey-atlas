@@ -1,0 +1,58 @@
+{
+  "id": "canam-club",
+  "title": "CanAm: school/club starter kits",
+  "inventoryIds": [
+    "suppliers:sources:canam-club"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "CanAm’s school and club department contains individual caps, a club stick set, a basic starter kit and less conventional listings. The product names and displayed prices distinguish a complete purchase enquiry from a search for a single replacement.",
+  "sections": [
+    {
+      "heading": "Comparing the named sets",
+      "paragraphs": [
+        "The retrieved list showed a club stick set at a sale price of 195 dollars against a displayed regular price of 245. Its stated saving of fifty dollars is consistent with those two numbers. A different line for the water polo cap set showed 320 dollars and a basic starter kit showed 375 dollars. These are prices displayed in the reviewed catalogue and should be checked again before a club submits a purchase request. In particular, putting the words starter kit on a requisition does not specify the stick set. The shop presents them as distinct listings. The category overview does not enumerate the number of sticks, caps or sizes in the basic kit, so it cannot by itself establish that a single purchase equips an entire school class."
+      ]
+    },
+    {
+      "heading": "Items that can distort a comparison",
+      "paragraphs": [
+        "The same department includes a referee or rookie cap at fifteen dollars and an embroidery charge at thirteen. Embroidery is listed as a charge, which is a different sort of line item from a wearable cap. A gift certificate and a specially named order also appear. A tally of all the rows would therefore overstate the number of distinct physical starter kits. The visible sort options include price and availability. Sorting can help locate a listing, but a low-priced line may represent a service or an individual item. A club comparing suppliers should begin with the set it actually needs, obtain its contents, and compare quantities and sizes before using these category prices to estimate cost per player."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "CanAm Club Stick Set",
+      "fact": "The list displays a fifty-dollar reduction for the set."
+    },
+    {
+      "locator": "Basic Starter Kit",
+      "fact": "The reviewed price was 375 dollars."
+    },
+    {
+      "locator": "Individual cap listing",
+      "fact": "The referee or rookie cap is distinct from the water polo cap set."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.canamuwhgear.com/category-s/1826.htm via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CanAm Underwater Hockey Gear",
+    "url": "https://www.canamuwhgear.com/category-s/1826.htm",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

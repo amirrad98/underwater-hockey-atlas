@@ -43,7 +43,7 @@
     "status": "read",
     "checkedOn": "2026-11-25",
     "method": "Read the journal record and full ten-page original PDF, pp. 874–883.",
-    "note": "Verified on the journal’s current URL https://periodicos.ufac.br/index.php/SAJEBTT/article/view/2419 after the test hostname failed. Retrieved 000 https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419 via 2 HTTP requests."
+    "note": "Verified on the journal’s current URL https://periodicos.ufac.br/index.php/SAJEBTT/article/view/2419 after the test hostname failed. No HTTP response from https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419 via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "South American Journal of Basic Education, Technical and Technological / UFAC",

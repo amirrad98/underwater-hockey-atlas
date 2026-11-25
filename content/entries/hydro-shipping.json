@@ -1,0 +1,58 @@
+{
+  "id": "hydro-shipping",
+  "title": "Hydro: shipping, taxes and returns",
+  "inventoryIds": [
+    "suppliers:sources:hydro-shipping"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Hydro separates manufacturing time, transit and import costs in its ordering guidance. It also explains why a puck can attract extra freight, which fins it keeps within New Zealand and how it handles manufacturing defects in sticks.",
+  "sections": [
+    {
+      "heading": "Allow for production before transit",
+      "paragraphs": [
+        "Hydro explains that some gloves and sticks, especially customised items, may need as much as four weeks of manufacturing before shipping starts. The reference to same-day handling at the other end of the range describes the fastest case. A club counting back from a tournament therefore needs two intervals, production and carrier transit. Inside New Zealand the listed courier generally takes one to three days, does not operate at weekends and needs a street address because it cannot deliver to a post office box. For most overseas orders the shop identifies NZ Post Economy tracked service and offers DHL Express at an additional charge. Those options concern the journey after dispatch and cannot remove time required to make the equipment."
+      ]
+    },
+    {
+      "heading": "Weight, length and post-purchase questions",
+      "paragraphs": [
+        "Hydro assigns extra shipping charges to pucks because of their weight. For certain long fins, such as Stratos, the issue is the economics of sending the item outside New Zealand. The page says these fins are unavailable for overseas shipment. It also warns buyers that the destination may collect taxes separately. Its examples and dated carrier notice belong to the shop’s explanation and are not a current customs calculation for every country. The warranty section says Hydro will replace sticks with manufacturing defects for up to three months after purchase and asks for photographs of the affected area. It explicitly distinguishes gloves, whose materials and protective function lead the maker to use a different policy. Keep the product and nature of the fault together when contacting the shop."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Production time",
+      "fact": "Custom equipment can take up to four weeks to manufacture."
+    },
+    {
+      "locator": "Shipping",
+      "fact": "NZ couriers on this page require a street address."
+    },
+    {
+      "locator": "Warranty",
+      "fact": "The three-month manufacturing defect replacement described here applies to sticks."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hydrouwh.com/pages/shipping via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Hydro Underwater Hockey",
+    "url": "https://hydrouwh.com/pages/shipping",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

@@ -43,7 +43,7 @@
     "status": "read",
     "checkedOn": "2026-11-25",
     "method": "Read the six-page PDF returned at the catalogued Queensland URL; verified its title, date and issuing body in the document.",
-    "note": "Two certificate-verified requests failed because the host certificate had expired. A separate read-only retrieval without certificate validation returned the PDF. Retrieved 000 https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf via 2 HTTP requests."
+    "note": "Two certificate-verified requests failed because the host certificate had expired. A separate read-only retrieval without certificate validation returned the PDF. No HTTP response from https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "Australian Underwater Federation Queensland",

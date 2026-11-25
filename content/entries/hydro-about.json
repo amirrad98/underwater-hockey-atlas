@@ -1,0 +1,58 @@
+{
+  "id": "hydro-about",
+  "title": "Hydro: about",
+  "inventoryIds": [
+    "suppliers:sources:hydro-about"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "Hydro’s account of its workshop explains who designs its hockey equipment and why it uses modelling and prototyping. The manufacturer connects its gloves and sticks with the playing, coaching and equipment-making experience of Liam Watson in New Zealand.",
+  "sections": [
+    {
+      "heading": "How the maker describes the design process",
+      "paragraphs": [
+        "Hydro singles out gloves and sticks as items it manufactures. It uses three-dimensional modelling and prototypes to try changes and develop new shapes quickly. In practical terms, a prototype gives the maker a way to examine a change before settling on a design. The page presents fast development as a benefit of the process. It does not give a production time for any particular custom order, a dimensional tolerance for a stick or test results for a glove. A buyer comparing two pieces of equipment therefore has both a positive identification of the manufacturer and a reason to consult the model-specific description before relying on a claim about fit or performance."
+      ]
+    },
+    {
+      "heading": "The playing experience behind Hydro",
+      "paragraphs": [
+        "The profile identifies Liam Watson as a former captain and coach of New Zealand’s elite men, a three-time world champion and a coach of international teams. It says he began making hockey equipment at fourteen. His early work involved adapting materials himself, years before the formal modelling process described on the same page. That history places the origin of the company’s design interest within the game rather than in a general diving catalogue. It also explains why the shop invites suggestions from players and points to its social feed for product updates. Hydro states an ambition to serve people at different levels and to keep prices accessible. Neither ambition gives a particular buyer their size, a final delivered price or the date by which a product can be supplied."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Manufacturing description",
+      "fact": "Hydro identifies gloves and sticks as products it makes."
+    },
+    {
+      "locator": "Profile of Liam Watson",
+      "fact": "The account says he began making equipment at fourteen."
+    },
+    {
+      "locator": "Player feedback",
+      "fact": "A public feedback address and a product-update channel are provided."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hydrouwh.com/pages/about-us via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Hydro Underwater Hockey",
+    "url": "https://hydrouwh.com/pages/about-us",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "more-home",
+  "title": "UWH Store / More-Sport: catalog",
+  "inventoryIds": [
+    "suppliers:sources:more-home",
+    "suppliers:suppliers:more-sport"
+  ],
+  "category": "equipment",
+  "subcategory": "Shops, manufacturers and ordering",
+  "tags": [
+    "suppliers",
+    "equipment"
+  ],
+  "summary": "More-Sport’s shop places hockey pucks and gloves next to rental fins, protective items and small accessories. Its listings explain how club quantities work for pucks, what can be changed on rented fins and why hand measurements matter when choosing a glove.",
+  "sections": [
+    {
+      "heading": "A club puck order and a personal fin rental",
+      "paragraphs": [
+        "The puck listing describes a lead core with a plastic covering and gives a mass of 1.2 kilograms. It offers quantity choices of six or thirteen pucks. The displayed price beside the listing should not be multiplied or interpreted as the price for a particular pack until the buyer selects that option. The Breier fin listing concerns rental. It advertises changes of blade and foot pocket, and describes a year at the cost of ten months. A made-to-measure foot pocket has a stated rental term starting at one year and requires measurements entered under product customisation. That is a different purchase decision from choosing the number of pucks a club needs for several practice pools."
+      ]
+    },
+    {
+      "heading": "Choosing hand protection and replacement parts",
+      "paragraphs": [
+        "Two glove listings give different information. The shop describes its own More-Sport glove in terms of impact protection, comfort and feel on the stick. The Hydro T2 listing specifically identifies a silicone design with extra protection over the finger bones and asks the buyer to measure the hand before choosing a size. These are product descriptions from the seller, not independent comparisons of how much impact either glove absorbs. The mask strap listing describes nylon ribbon, a side fastening and an adjustable buckle, with several colour choices. A buyer replacing a strap therefore needs to identify the fastening as well as a colour. Taken together the entries show why a bulk puck purchase, a fin rental and a fitted piece of protection require different information at checkout."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Puck listing",
+      "fact": "Club offers include six-puck and thirteen-puck choices."
+    },
+    {
+      "locator": "Breier rental",
+      "fact": "A made-to-measure foot pocket requires measurements and at least a year’s rental."
+    },
+    {
+      "locator": "Hydro T2",
+      "fact": "The listing asks the buyer to measure their hand before purchase."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwhstore.more-sport.com/en/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "More-Sport / UWH Store",
+    "url": "https://uwhstore.more-sport.com/en/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

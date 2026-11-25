@@ -269,3 +269,16 @@ Report 32, final gate 7 PASS at fabb109. All 79 mandatory rows are traced. Six a
 Report 33, final gate 8 PASS. M4 marking and completion-commit gates passed. The guardian approved the local documentation-only commit after Opus confirms its final score against this verdict. R-PROC-2 is verified. The product tree matches fabb109.
 
 Opus independently checked both final reports and confirmed 95/100 final, PASS. The full confirmation is in docs/evidence/round4-rating-receipt.md. R-PROC-3 is VERIFIED. All 79 mandatory rows now have guardian-authorized VERIFIED status. Round four is complete on the local feature branch.
+
+## Rater scorecard: round 4 (Opus, 2026-11-25, candidate fabb109; completion commit 2a888a6)
+
+Full scorecard: [opus-round-4](evidence/opus-round-4.md). **Final total 95/100: PASS.** The final guardian gates 7 and 8 passed (reports 32 and 33), and no cap applies.
+
+| D1 Coverage | D2 Accuracy | D3 Nav/search | D4 Design | D5 Technical | D6 Provenance | D7 Regressions | Total |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 19/20 | 23/25 | 15/15 | 10/12 | 10/10 | 10/10 | 8/8 | 95 |
+
+All six commands pass in the rater's clean run on a separate export (56 unit; 93 UI + 1 pre-existing skip; 10 offline). R4-1..R4-5 and C1..C6 are fixed. Non-blocking notes:
+- steering residue on four pages;
+- collections two levels deep;
+- repeated subcategory suffixes in link lists.

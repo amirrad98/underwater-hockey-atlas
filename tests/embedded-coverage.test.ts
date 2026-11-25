@@ -294,7 +294,7 @@ test('each source has a distinct title in search and the library', () => {
 
 test('every entry has a controlled topic and beginning players have a dedicated starting collection', () => {
   const topics = read('src/wiki/topics.json');
-  const beginners = ['atlantis', 'atlantis-beginners', 'boa-intro', 'brazil-cbpds', 'club-gear', 'fvas-course', 'stirling-diy', 'tuha-beginners', 'uha-videos'];
+  const beginners = ['atlantis', 'atlantis-beginners', 'boa-intro', 'brazil-cbpds', 'club-gear', 'fvas-course', 'stirling-diy', 'tuha-beginners', 'uha-faq-safety', 'uha-videos'];
   assert.deepEqual(entries.filter(e => e.category === 'learn').map(e => e.id).sort(), beginners.sort());
   for (const e of entries) {
     assert.ok(Object.keys(topics[e.category]).length <= 8);

@@ -141,3 +141,4 @@ Rater changes for round 3:
 - Lifting the caps alone is not a pass: B1–B4 and R3-1..R3-9 are each scored and listed fixed / not fixed.
 Gate 1 re-audit and reopened M1–M3 pre-start PASS (report 15, 55073d0). No implementation approved at this stage.
 R3-6 progress delivered: 38-source-accuracy, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:c7374329-971b-45ba-ab48-44972f3d3c9e.
+R3-4 progress delivered: 39-beginner-path, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:4cc6df6e-24fd-4ec2-a991-3d6875f5ab75.

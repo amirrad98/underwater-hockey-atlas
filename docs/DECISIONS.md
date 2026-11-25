@@ -63,3 +63,5 @@ Learn the game groups introductions, first sessions, beginner FAQs and introduct
 - skills-coaching — Individual technique, Team play and analysis, Coach education and manuals.
 - safety-health — Breath-hold safety, Concussion and medical response, Clean sport, Club welfare and travel.
 - history-science — History and development, Research studies.
+
+The Brazilian federation’s CBPDS introduction belongs in Game introductions because it teaches the objective, six-player game and basic kit. Stirling’s FAQ belongs in First sessions and courses because it follows a newcomer from the swimming warm-up to a game and explains loan gear and trial sessions. Its glove-making video is supplementary. The Australian safety FAQ also belongs in First sessions and courses, where a newcomer can find its advice on goggles, supervision and breathing between turns. Its source page retains the safety notice.

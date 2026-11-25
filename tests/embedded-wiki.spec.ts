@@ -103,6 +103,8 @@ test('evidence payload matches every raw record on a duplicate and view choice s
   await go(page, 'atlas/wiki/source/' + s.id);
   await page.getByRole('button', { name: 'Evidence', exact: true }).click();
   await expect(page).toHaveURL(/view=evidence/);
+  const source = entry(s.id);
+  for (const value of [source.access.checkedOn, source.access.method, source.access.note]) await expect(page.locator('.wk-access')).toContainText(value);
   for (const id of s.inventoryIds) {
     const card = page.locator('[data-evidence-id="' + id + '"]');
     await card.locator('> summary').click();
@@ -337,4 +339,29 @@ test('original catalogue filters and search keep their own shareable state', asy
   await page.getByRole('button',{name:'Reset filters'}).click();
   await expect(page).toHaveURL(/resources\?status=partial$/);
   await expect(page.locator('.resource-grid .source a[href^="#/atlas/wiki/source/"]').first()).toBeVisible();
+});
+
+test('all wiki route families have category navigation and a breadcrumb, and article contents moves focus', async ({page,isMobile}) => {
+  const drill=items.find(i=>i.type==='Drills')!;
+  const sequence=items.find(i=>i.type==='Sequences')!;
+  const glossary=wikiCatalog.conceptGlossary[0];
+  for(const [route,label] of [
+    ['atlas','UWH Wiki'],['atlas/wiki','Articles'],['atlas/wiki/passing',articles.find(a=>a.id==='passing')!.title],
+    ['atlas/resources','Source library'],['atlas/world','World map'],['atlas/suppliers','Supplier directory'],
+    ['atlas/board','Tactical board'],[sequence.href.slice(2),sequence.title],
+    ['atlas/drills','Practice drills'],[drill.href.slice(2),drill.title],
+    ['atlas/glossary','Glossary'],['atlas/glossary/'+glossary.id,glossary.title],
+    ['atlas/search?q=equipment','Search'],['atlas/wiki/category/equipment','Equipment & suppliers'],
+    ['atlas/wiki/category/equipment/suppliers','suppliers'],
+  ]){
+    await go(page,route);
+    await expect(page.getByRole('navigation',{name:'Breadcrumb'})).toContainText(label);
+    if(isMobile)await page.getByRole('button',{name:'Browse wiki'}).click();
+    await expect(page.getByRole('navigation',{name:'Wiki categories'}).locator('a[href*="/wiki/category/"]')).toHaveCount(Object.keys(taxonomy).length);
+    if(isMobile)await page.getByRole('button',{name:'Browse wiki'}).click();
+  }
+  await go(page,'atlas/wiki/passing');
+  const target=articles.find(a=>a.id==='passing')!.sections[0].heading;
+  await page.locator('.article-contents').getByRole('button',{name:target,exact:true}).click();
+  await expect(page.locator('#article-section-0')).toBeFocused();
 });

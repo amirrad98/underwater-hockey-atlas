@@ -31,7 +31,9 @@ def build():
             raw = items[int(row['originalId'].split('-')[1])] if row['collection'] in ('mediaLinks','notIncluded') else next(item for item in items if item['id'] == row['originalId'])
             authority = raw.get('authority') or raw.get('publisherType') or raw.get('publisher_type') or row['type']
             authorities.add(str(authority))
-        sub = e['subcategory'].replace('-', ' ').capitalize() if e['subcategory'].islower() else e['subcategory']
+        sub = e.get('subcategory') or 'General references'
+        if sub.islower():
+            sub = sub.replace('-', ' ').capitalize()
         if e['category'] == 'world':
             sub = REGIONS.get(e['id'], 'Worldwide')
         entries.append(dict(id=e['id'], title=e['title'], summary=e['summary'], category=e['category'], subcategory=sub,

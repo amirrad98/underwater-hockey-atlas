@@ -179,3 +179,18 @@ These regression criteria implement findings PG-R2-03 through PG-R2-08. All revi
 
 - PG-R2-09, R2-A2/A4. Every expanded world citation displays its publisher, local source link and a labelled review date matching the source entry's access record. Check the rendered date and its meaning at both widths.
 - PG-R2-10, R2-F2. Render and inspect separate solid puck and dashed player paths in the passing sequence, a visible coach feedback loop in the learning path, and identifiable pass and carry routes in the two-against-one drawing. Verify the visible labels, paths and styles against their descriptions at both widths.
+
+## Round 3 remediation (revision 8)
+
+- R3-1 (M1). Mark every major book, regulation, manual, coaching guide, course and study after inventory review, including all sixteen named in the scorecard. Record page extent where known. Require ≥600 body words and located coverage of each main subject after direct source inspection. Cover BOA linked signals and time penalties and FFESSM volume 1 equipment; identify limits of volume 2.
+- R3-2 (M1). Inspect each title-only video and its publisher’s related teaching resources. Attribute specific instruction or document unsuccessful searches, especially Chicago and WUHA.
+- R3-3 (M2/M3). Assert one canonical link name per navigation destination across all in-page links and one title per lesson/article in lists and headings. One breadcrumb and canonical category eyebrow per detail page.
+- R3-4 (M1). Apply the documented beginner policy to brazil-cbpds, stirling-diy and uha-faq-safety and verify all three placements.
+- R3-5 (M1). Review 241 entries, replace editorial padding with sourced details, retaining at most one short limits paragraph. Enforce a per-entry phrase cap.
+- R3-6 (M1). Verify printed equipment version and month, amendment year for 2.4.2.5, and apnea protocol and abstract conclusions with safety caveat.
+- R3-7 (M1). Compare every body with source-specific evidence. Reject a boa-rules body of twenty fluent unrelated hockey sentences with original facts intact.
+- R3-8 (M2). Label practice fields Purpose, Format, Players, Equipment, Watch for and Adjust. Link each collection from its subject introduction or sidebar.
+- R3-9 (M2/M3). Remove internal catalogue and research-record wording from every reading surface including library cards. Sweep expanded reading views.
+- R3-walk (M3/M4). Read all nineteen specified route types with disclosures expanded at 1440px and 390px. Fix reader defects and retain observations.
+- R3-progress (M1–M3). Capture 2–6 real-build progress images per part across both widths and send absolute paths, counts, state and unfinished work to owner before next part.
+- R3-handoff (M4). After affected gate-6 passes and six passing commands on a committed candidate, send findings and major counts to the designated rater; reserve gates 7–8 for subsequent work.

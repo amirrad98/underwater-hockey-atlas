@@ -29,6 +29,7 @@ import { ClubHome, ClubJoin, ClubTeam, ClubGalleryPage, ClubAbout } from "./Club
 import { localClubAsset } from "./ClubMedia";
 import { wikiCatalog, resolveArticleId } from "./wiki/catalog";
 import type { CategoryId } from "./wiki/taxonomy";
+import { entryHref, sourceForUrl, updateQuery } from "./wiki/navigation";
 const Browse = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.Browse})));
 const CategoryTiles = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.CategoryTiles})));
 const WikiSearch = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.WikiSearch})));
@@ -98,7 +99,7 @@ function App() {
   const atlasPath = inAtlas ? path.slice(8) : "";
   const [section, ...rest] = atlasPath.split("/");
   const sub = rest.length ? decodeURIComponent(rest.join("/")) : undefined;
-  const hasSidebar = inAtlas && ["wiki", "glossary", "resources", "search"].includes(section);
+  const hasSidebar = inAtlas;
   const focusMain = () => { setMenu(false); document.querySelector<HTMLElement>("main")?.focus(); };
   return (
     <>
@@ -550,6 +551,7 @@ function ArticlePage({ id }: { id: string }) {
   );
 }
 function Source({ r }: { r: (typeof resources)[number] }) {
+  const entry = sourceForUrl(r.url);
   return (
     <div className="source">
       <div className="source-head">
@@ -558,9 +560,8 @@ function Source({ r }: { r: (typeof resources)[number] }) {
           {r.language} · {r.access}
         </span>
       </div>
-      <a href={r.url} target="_blank" rel="noreferrer">
-        {r.title} <ExternalLink size={15} />
-      </a>
+      {entry ? <a href={entryHref(entry.id)}>{r.title} <ArrowUpRight size={15}/></a> : <a href={r.url} target="_blank" rel="noreferrer">{r.title} <ExternalLink size={15}/></a>}
+      {entry && <small><a href={r.url} target="_blank" rel="noreferrer">Publisher website ↗</a></small>}
       <p>{r.note}</p>
       <small>
         {r.publisher} · {r.status} · {r.date}
@@ -584,8 +585,9 @@ function Source({ r }: { r: (typeof resources)[number] }) {
   );
 }
 function Resources() {
-  const [filters, setFilters] = useState<Record<string, string>>({});
-  const [q, setQ] = useState("");
+  const params = new URLSearchParams(location.hash.split("?")[1]);
+  const q = params.get("originalQuery") ?? "";
+  const filters = Object.fromEntries(["topic","language","audience","authority","access"].map(key => [key, params.get("original-"+key) ?? ""]));
   const keys = [
     "topic",
     "language",
@@ -610,7 +612,7 @@ function Resources() {
             aria-label="Search resources"
             placeholder="Search resources"
             value={q}
-            onChange={(e) => setQ(e.target.value)}
+            onChange={(e) => updateQuery("originalQuery", e.target.value, true)}
           />
         </label>
         {keys.map((k) => (
@@ -619,7 +621,7 @@ function Resources() {
             <select
               aria-label={k[0].toUpperCase() + k.slice(1)}
               value={filters[k] || ""}
-              onChange={(e) => setFilters({ ...filters, [k]: e.target.value })}
+              onChange={(e) => updateQuery("original-"+k, e.target.value)}
             >
               <option value="">All</option>
               {[...new Set(resources.map((r) => r[k]))].map((v) => (
@@ -630,11 +632,12 @@ function Resources() {
         ))}
       </div>
       <div className="results-line">
-        <span>{result.length} resources</span>
+        <span>{result.length} earlier catalogue summaries</span>
         <button
           onClick={() => {
-            setFilters({});
-            setQ("");
+            for (const key of keys) params.delete("original-"+key);
+            params.delete("originalQuery");
+            location.hash = "#/atlas/resources" + (params.size ? "?" + params : "");
           }}
         >
           Reset filters <SlidersHorizontal size={15} />

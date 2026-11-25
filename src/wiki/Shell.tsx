@@ -3,7 +3,8 @@ import { BookOpen, ChevronRight, Compass, Layers, List, X } from 'lucide-react';
 import { taxonomy } from './taxonomy';
 import { articleCategory, categoryHref, sourceById } from './navigation';
 import { articles } from '../data';
-import { resolveArticleId } from './catalog';
+import { resolveArticleId, wikiCatalog } from './catalog';
+import { drills, scenarios } from '../playbook/data';
 
 export function WikiBreadcrumbs({
   section,
@@ -25,13 +26,15 @@ export function WikiBreadcrumbs({
       : kind === 'category'
         ? (id as keyof typeof taxonomy)
         : undefined;
+  const toolTitles = section === 'glossary' ? wikiCatalog.conceptGlossary : section === 'drills' ? drills : section === 'board' ? scenarios : [];
+  const toolTitle = toolTitles.find(item=>item.id===kind)?.title;
   const title = entry
     ? entry.title
     : article
       ? article.title
       : subgroup
         ? subgroup.replaceAll('-', ' ')
-        : undefined;
+        : toolTitle;
   const names: Record<string, string> = {
     wiki: 'Articles',
     resources: 'Source library',

@@ -8,15 +8,23 @@ import { wikiCatalog } from '../src/wiki/catalog';
 import type { Entry } from '../src/wiki/entries';
 import {
   collections,
-  collectionItems,
   recordTitle,
-  rawEvidence,
 } from '../src/wiki/research';
 import { items } from '../src/wiki/items';
 const entry = (id: string): Entry =>
   JSON.parse(
     readFileSync(join(process.cwd(), 'content/entries', id + '.json'), 'utf8'),
   );
+const inventory = JSON.parse(readFileSync('research/resource-inventory.json','utf8')).records as {inventoryId:string;catalog:string;file:string;originalId:string;collection:string}[];
+function originalRecords(catalog:string,collection:string) {
+  const path = inventory.find(r=>r.catalog===catalog)!.file;
+  return JSON.parse(readFileSync(path,'utf8'))[collection];
+}
+function originalEvidence(id:string) {
+  const row = inventory.find(r=>r.inventoryId===id)!;
+  const records=originalRecords(row.catalog,row.collection);
+  return ['mediaLinks','notIncluded'].includes(row.collection) ? records[Number(row.originalId.split('-')[1])] : records.find((r:{id:string})=>r.id===row.originalId);
+}
 const path = '/underwater-hockey-atlas/';
 async function go(page: Page, route: string) {
   if (page.url() === 'about:blank') await page.goto(path + '#/' + route);
@@ -100,7 +108,7 @@ test('evidence payload matches every raw record on a duplicate and view choice s
     await card.locator('> summary').click();
     await card.getByText('Original catalogue record', { exact: true }).click();
     expect(JSON.parse((await card.locator('pre').textContent())!)).toEqual(
-      rawEvidence(id).record,
+      originalEvidence(id),
     );
   }
   await page.reload();
@@ -214,7 +222,7 @@ test('category contents reconcile with the catalogues, guides and local director
         '[data-collection="' + group.catalog + ':' + group.key + '"]',
       );
       await collection.locator('> summary').click();
-      const expected = collectionItems(group).map(recordTitle);
+      const expected = originalRecords(group.catalog,group.key).map(recordTitle);
       expect(
         await collection
           .locator('> [data-record]')
@@ -315,4 +323,18 @@ test('official players wait for activation and the site switch works from the ke
   await mode.getByText('UWH Wiki').focus();
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/#\/atlas$/);
+});
+
+test('original catalogue filters and search keep their own shareable state', async ({page}) => {
+  await go(page,'atlas/resources?status=partial');
+  await page.getByLabel('Topic',{exact:true}).selectOption({index:1});
+  await page.getByRole('textbox',{name:'Search resources',exact:true}).fill('mask');
+  await expect(page).toHaveURL(/originalQuery=mask/);
+  await page.reload();
+  await expect(page.getByRole('textbox',{name:'Search resources',exact:true})).toHaveValue('mask');
+  await expect(page.getByLabel('Topic',{exact:true})).not.toHaveValue('');
+  await expect(page.getByLabel('Reading status',{exact:true})).toHaveValue('partial');
+  await page.getByRole('button',{name:'Reset filters'}).click();
+  await expect(page).toHaveURL(/resources\?status=partial$/);
+  await expect(page.locator('.resource-grid .source a[href^="#/atlas/wiki/source/"]').first()).toBeVisible();
 });

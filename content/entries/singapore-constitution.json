@@ -23,6 +23,26 @@
       "paragraphs": [
         "The general meeting sets entry fees and subscriptions following a committee recommendation. Section 6 specifies advance payment in the first month of the year. When dues fall behind, it assigns notification to the Treasurer, distinguishes the two-week stage from arrears lasting beyond three months, and provides for loss of membership in the latter case. Extra funds for special purposes need the general meeting’s consent. Section 7 gives members a way to request an extraordinary general meeting. The threshold compares a quarter of the voting membership with five voting members and takes the smaller number. The meeting is to be called within two months under the specified procedure. That safeguard matters particularly in a small association where five signatures might otherwise represent a large proportion of the voting roll."
       ]
+    },
+    {
+      "heading": "From subscription to general meeting (§§6–7)",
+      "paragraphs": [
+        "Annual subscriptions fall due in the first month of the year. The treasurer is to tell a member promptly if money is outstanding. After two weeks the president can suspend privileges under the notice procedure. Arrears continuing for more than three months end membership, with further action subject to the committee satisfying itself that the member received notice. Raising additional money from members for a special purpose requires the consent of their general meeting. Income and property serve the objects of the association and cannot be distributed to its members as profits.",
+        "Members can put an item on the agenda by notifying the secretary a week before the meeting. The AGM receives the previous financial year's accounts and the committee's annual report and elects officers and honorary auditors when elections are due. For a quorum the constitution uses the smaller of ten voting members or a quarter of voting membership. A proxy does not count toward that quorum."
+      ]
+    },
+    {
+      "heading": "Who carries out a decision (§§8–12)",
+      "paragraphs": [
+        "The committee supervises daily activity under the authority of the general meeting. An officer wishing to step down gives at least seven days' written notice. The committee may appoint a successor for the period ending at the next AGM. The president chairs meetings and represents the association externally, with the vice-president deputising. The secretary keeps minutes and the membership register. The treasurer receives and pays money, records the transactions and signs withdrawals with one of the specified fellow officers.",
+        "The financial year runs from January through December. Members elect two honorary auditors outside the committee for one year, without consecutive terms. If gross income or expenditure exceeds the stated threshold of $500,000 in the year, a firm of certified public accountants audits the accounts. Guests can enter the premises subject to the rules, while membership privileges remain with members."
+      ]
+    },
+    {
+      "heading": "Changing rules, settling disputes and winding up (§§13–18)",
+      "paragraphs": [
+        "A committee regulation must be consistent with the constitution. Members can set it aside by resolution at a general meeting. Changing the constitution itself takes a two-thirds vote of those voting members present and prior written approval from the Registrar of Societies. A dispute between members first goes to an extraordinary general meeting. Dissolution has a different threshold, at least three-fifths of the entire voting membership then resident in Singapore, expressed in person or by proxy. Debts must be settled before the remaining funds are disposed of, and the Registrar receives the dissolution certificate within seven days."
+      ]
     }
   ],
   "keyFacts": [
@@ -54,5 +74,6 @@
   "related": [
     "article:world-guide",
     "article:history"
-  ]
+  ],
+  "scale": "major"
 }

@@ -324,6 +324,11 @@
     "decision": "retained",
     "detail": "Expanded as a major source, covering named documents, national organisation, studies and media links."
   },
+  "czech-safety-2026": {
+    "url": "https://www.uwh.cz/wp-content/uploads/2026/01/Pravidla-bezpecneho-chovani-UWH-2026.pdf",
+    "decision": "expanded",
+    "detail": "Travelling and reporting problems"
+  },
   "dan-freediving-risk": {
     "url": "https://world.dan.org/alert-diver/article/freediving-risk-assessments/",
     "decision": "expanded",
@@ -544,6 +549,11 @@
     "decision": "expanded",
     "detail": "Examples from Australian cities"
   },
+  "quebec-instructors": {
+    "url": "https://quebecsubaquatique.ca/en/diving-resources-and-regulations/underwater-activities/underwater-hockey/",
+    "decision": "expanded",
+    "detail": "From online learning to pool instruction"
+  },
   "sa-gear": {
     "url": "https://sauwh.com.au/article-what-gear",
     "decision": "expanded",
@@ -594,6 +604,11 @@
     "decision": "expanded",
     "detail": "Equipment alongside competition coverage"
   },
+  "stalbans-geocode": {
+    "url": "https://mapcarta.com/W165421069",
+    "decision": "retained",
+    "detail": "There is one mapped leisure centre on Holywell Hill. Its operator, coordinates, station and theatre are already identified; nearby tourist articles are about other places."
+  },
   "stirling-diy": {
     "url": "https://suhc.wordpress.com/stirling-underwater-hockey-club-faq/",
     "decision": "expanded",
@@ -638,6 +653,11 @@
     "url": "https://recreation.ubc.ca/aquatics/contact/",
     "decision": "expanded",
     "detail": "Dropping off or parking on campus"
+  },
+  "ubc-geocode": {
+    "url": "https://mapcarta.com/W341691670",
+    "decision": "retained",
+    "detail": "One mapped pool building at 6080 Student Union Boulevard is relevant; nearby museum, hospital and gym descriptions are independent places."
   },
   "uha-documents": {
     "url": "https://underwaterhockeyaustralia.org.au/documents.html",

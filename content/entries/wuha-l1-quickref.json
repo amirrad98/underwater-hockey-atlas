@@ -26,6 +26,25 @@
         "The illustrated material supplies positioning and signal reminders so a learner can connect what happened in the game with what the other officials need to see. Part C groups hand signals. Part D then presents a penalty guide and explicitly qualifies it as guidance based on a rule in the edition used. A reader should carry that qualification with any extracted example.",
         "The date on the cover is particularly relevant to the final table. This guide predates the 2025 combined CMAS playing rules. It can help a trainee recognize the kinds of information a call conveys, but a competition ruling should be traced back to the governing text and edition for that event."
       ]
+    },
+    {
+      "heading": "Marking the spot before the teams arrive (Part B, pp. 4–5)",
+      "paragraphs": [
+        "For the opening swim the puck belongs in the centre. On an infringement, start from the position of the offence, then check the limits on placement. The diagram bounds that position at least two metres from a side and five metres from an end. That check is a separate operation from setting the defenders' line. At an advantage puck two referees establish a line three metres from the infringement and the third is behind the puck. The offending side must be behind the line. At an equal puck there are players on both sides of the line, on the surface, before the restart.",
+        "The penalty-shot drawing changes both the number of players and the reference point. The spot is three metres from the middle of the goal. The defender starts at the end with a hand on the wall, two attackers are behind the puck and all three start at the surface. Two water referees are stationed on the end line, one either side of the goal, with the third behind the puck and attackers. The picture gives the referees a view of the start and of the goal from different directions."
+      ]
+    },
+    {
+      "heading": "Reading a sequence of signals (Part C, pp. 6–9)",
+      "paragraphs": [
+        "A ready signal tells colleagues that the referee and puck are in place. A stoppage signal has a different purpose from the subsequent indication of a goal, infringement or penalty. The guide puts goal and no-goal side by side. A puck in the goal after a preceding infringement may require the latter. Other pairs separate holding the barrier from illegal substitution and stop a team interpreting every whistle or buzzer as the same decision. An official needs to see the initial action and then communicate a decision that remains recognisable from the deck."
+      ]
+    },
+    {
+      "heading": "Using the examples in the penalty table (Part D, p. 10)",
+      "paragraphs": [
+        "Read across the row for the particular offence. First and second infringements each have separate accidental and deliberate columns. For example, the first instance of handling the puck has an individual caution in the accidental column and a time penalty in the deliberate column. Lifting or carrying has its own row. Incorrect starts begin with a team caution in the first accidental column, while having too many players in the playing area carries a time penalty there. The table calls itself guidance based on rule 17.2 of the edition used for the course."
+      ]
     }
   ],
   "keyFacts": [
@@ -57,5 +76,7 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 10
 }

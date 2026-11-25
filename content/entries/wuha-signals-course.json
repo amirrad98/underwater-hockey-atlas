@@ -26,6 +26,26 @@
         "The opening hand-signals guidance separates the type of infringement, the team against which it is called and the action the referee intends to take. A trainee who recognizes the gesture for a foul still has to communicate the direction and outcome. The presentation asks for clear, prompt movements so that players and the other officials can follow the decision.",
         "As an exercise in reading the material, a trainee can describe a stoppage in those three parts before looking at the corresponding example. That approach uses the slides to understand officiating communication without treating a historical training deck as a substitute for the current rulebook."
       ]
+    },
+    {
+      "heading": "From a wall start to a free puck (opening slides and advantage-puck diagrams)",
+      "paragraphs": [
+        "Before a start the deck referee checks that the starting players have a visible hand on the end wall. The substitutes are in their designated area and the water referees take up their positions before signalling that they are ready. The presentation gives different warnings for the start of a half and the end of a timeout. For a restart after a goal the players again line up at the wall. At an advantage puck they instead prepare around the point chosen for the restart. Two officials establish the line for the offending team while a third official covers the puck.",
+        "The later diagrams trace repeated infringements on the same court. Black crosses the line early in the worked example. The next diagram shows the changed position and where Black must now line up. The sequence then shows a further early start and another infringement. Follow the letter marking each foul before looking at the new line. The team, the spot and the distance the defending players must give up are all part of the decision, even though the observer sees a similar-looking restart several times."
+      ]
+    },
+    {
+      "heading": "Recognising the act before signalling (obstruction and goal examples)",
+      "paragraphs": [
+        "The slides distinguish pushing away from an opponent with a free arm from using the body to deny an opponent a path. The latter family includes barging, charging, blocking and shepherding. The illustrated examples ask officials to look at where the puck is in relation to both swimmers. Seeing two players close together is insufficient to identify what happened; the water referee needs a view of their routes and who is playing the puck.",
+        "The goal-volume diagram asks where the puck went, how it entered and whether an infringement came first. Compare the stop and goal decisions with the no-goal indication. The referee who saw the puck go in and the referee who saw an earlier foul can have different information about the same passage of play. The decision communicated to players must account for both observations."
+      ]
+    },
+    {
+      "heading": "Penalty shot or penalty goal (slides headed Penalty Goal Process)",
+      "paragraphs": [
+        "The course distinguishes a likely goal prevented by an infringement from an almost certain one. In the latter case it illustrates a penalty goal, which may arise from an offence anywhere in the playing area. The slides break the communication into a series of separate signals so officials and players can see the stoppage, the offence and the award. For an actual penalty shot the next task is physical setup, including the spot, the two attackers, the single defender and the officials' positions around the goal."
+      ]
     }
   ],
   "keyFacts": [
@@ -57,5 +77,7 @@
   "related": [
     "article:rules",
     "cmas-rules-v13"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 50
 }

@@ -23,6 +23,25 @@
       "paragraphs": [
         "The high-performance section calls for clear protocols, medical screening and education for athletes, coaches and support staff about blackout and the possibility of permanent injury or death. It expressly requires appropriate supervision and rules out swimming alone for this activity. The document also cautions against ignoring the urge to breathe. These responsibilities extend beyond having others in the building or assuming that experience makes an athlete immune to risk. Never hyperventilate before going underwater, never practise solo breath holds and avoid targets for maximum duration. Observed averages from match research are descriptive and supply no safety limit. This copy is hosted by the Australian Underwater Federation; the underlying position statement is the same AIS work identified elsewhere in the wiki."
       ]
+    },
+    {
+      "heading": "Deciding what a hockey session is for (AIS introduction and recreational guidance)",
+      "paragraphs": [
+        "The document circulated by the Australian Underwater Federation is an AIS position statement with named contributors from the Australian and Victorian Institutes of Sport. It starts with a question for sporting programmes. Exposure to reduced oxygen carries established dangers, while the proposed benefit of deliberately increasing tolerance depends on the sport, the outcome measured and the evidence available. It identifies underwater hockey and rugby as sports in which play involves time underwater. The authors specifically say that developing or testing how long somebody can remain there should not be the aim of practice. A player working on a turn, a pass or a supporting position can leave the play to breathe.",
+        "The paper describes several different training settings, including activity on land and in the water and exercise involving movement or rest. Moving a challenge into shallow water does not remove the underlying possibility of losing consciousness. For most recreational and junior settings the authors consider deliberate breath-hold training inappropriate. Ageing is another consideration. The reduction in lung capacity that can accompany age is not an indication for this practice."
+      ]
+    },
+    {
+      "heading": "Understanding the warning that may never come (blackout section)",
+      "paragraphs": [
+        "The authors explain why a participant's confidence or comfort provides poor protection. The body normally responds in part to rising carbon dioxide. If a swimmer hyperventilates, the urge to breathe can arrive too late to alert them to a dangerous fall in oxygen supply to the brain. Repetition introduces another problem because breathing and oxygen levels after the previous effort may not have returned to their usual state. Underwater loss of consciousness can lead to drowning even in a pool familiar to the athlete and coach."
+      ]
+    },
+    {
+      "heading": "Organising supervision and communicating limits (high-performance section)",
+      "paragraphs": [
+        "The statement asks for clear protocols and medical oversight in high-performance sport. It includes coaches and support staff in education on blackout, death and possible permanent brain injury. The screening and supervision requirements apply before someone takes part. A swimmer should never ignore the need for air, hyperventilate or practise a breath hold alone. The section rejects contests based on holding one's breath. It advises shallow water for sport-specific underwater skills where feasible so the athlete can surface readily. No figure from a match observation or another player's performance should be treated as a safe time underwater."
+      ]
     }
   ],
   "keyFacts": [
@@ -54,5 +73,7 @@
   "related": [
     "article:safety",
     "article:first-session"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 6
 }

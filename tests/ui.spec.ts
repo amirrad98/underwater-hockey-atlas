@@ -37,7 +37,7 @@ test('resources expose functional filters and source links', async ({ page }) =>
   await expect(page.locator('main a[href^="https://"]')).toHaveCount(0)
   await page.getByRole('textbox', {name:'Find a source'}).fill('definitely-no-resource-zzzz')
   await expect(page.getByText('No source pages match these filters.')).toBeVisible()
-  await page.getByRole('link',{name:'Clear source filters'}).click()
+  await page.getByRole('button',{name:'Clear source filters'}).click()
   await expect(cards).toHaveCount(sourceIndex.length)
 })
 

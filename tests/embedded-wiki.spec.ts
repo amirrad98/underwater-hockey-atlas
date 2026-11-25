@@ -338,7 +338,7 @@ test('library filters and text query survive reload and retain local reading lin
   await expect(page.getByRole('textbox',{name:'Find a source',exact:true})).toHaveValue('mask');
   await expect(page.getByLabel('Source language',{exact:true})).not.toHaveValue('');
   await expect(page.getByLabel('Reading status',{exact:true})).toHaveValue('partial');
-  await page.getByRole('link',{name:'Clear source filters'}).click();
+  await page.getByRole('button',{name:'Clear source filters'}).click();
   await expect(page.locator('a.wk-card[href^="#/atlas/wiki/source/"]')).toHaveCount(index.length);
 });
 

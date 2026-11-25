@@ -72,7 +72,7 @@ export function ClubHome() {
         ['join', '01', 'Join', 'Practice times, what a first session looks like, membership and the gear the club lends.'],
         ['team', '02', 'Team', 'The players and roles published on the club roster.'],
         ['gallery', '03', 'Gallery', `${clubProfile.gallery.length} photographs from the 2023–2024 season.`],
-      ].map(([id, n, title, body]) => <a key={id} aria-label={title} href={`#/${id}`}><span>{n}</span><h3>{title}</h3><p>{body}</p></a>)}
+      ].map(([id, n, title, body]) => <div key={id}><span>{n}</span><h3><a href={`#/${id}`}>{title}</a></h3><p>{body}</p></div>)}
     </section>
     <section className="home-photos" aria-label="Photographs from the club gallery">
       {photos.map(photo => <a key={photo.id} href="#/gallery" aria-label="Gallery"><img src={localClubAsset(photo.src)} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" decoding="async" /></a>)}
@@ -90,7 +90,7 @@ export function ClubHome() {
           ['#/atlas/wiki/equipment', articleTitle('equipment'), 'From mask to fins.'],
           ['#/atlas/wiki/rules', articleTitle('rules'), 'Rules and how they vary.'],
           ['#/atlas/board', 'Tactical board', 'Walk through a play, step by step.'],
-        ].map(([href, title, body]) => <a key={href} aria-label={title} href={href}><h3>{title}</h3><p>{body}</p></a>)}
+        ].map(([href, title, body]) => <div key={href}><h3><a href={href}>{title}</a></h3><p>{body}</p></div>)}
       </div>
     </section>
     <ContactBand />

@@ -260,7 +260,7 @@ function PageHeading({
 }
 function ArticleCard({ a }: { a: Article }) {
   return (
-    <a className="article-card" aria-label={a.title} href={link(a.id)}>
+    <a className="article-card" href={link(a.id)}>
       <small>{taxonomy[articleCategory(a.category)]}</small>
       <h3>
         {a.title}
@@ -284,7 +284,7 @@ function Wiki() {
       <React.Suspense fallback={null}><CategoryTiles/></React.Suspense>
       <div className="wiki-practice-banner"><a href="#/atlas/board">Tactical board <ArrowUpRight size={17} /></a><a href="#/atlas/drills">Practice drills <ArrowUpRight size={17} /></a></div>
       <div className="chips" aria-label="Article categories">
-        {["All", ...new Set(articles.map((a) => a.category))].map((c) => (
+        {["All", ...new Set(articles.map((a) => taxonomy[articleCategory(a.category)]))].map((c) => (
           <button key={c} aria-pressed={cat === c} onClick={() => setCat(c)}>
             {c}
           </button>
@@ -293,7 +293,7 @@ function Wiki() {
       <div className="chips" aria-label="Reading level">{["All", "Newbie", "Intermediate"].map(item => <button key={item} aria-pressed={level === item} onClick={() => setLevel(item)}>{item === "All" ? "All reading levels" : item}</button>)}</div>
       <div className="article-grid">
         {articles
-          .filter((a) => (cat === "All" || a.category === cat) && (level === "All" || a.readerLevel === level))
+          .filter((a) => (cat === "All" || taxonomy[articleCategory(a.category)] === cat) && (level === "All" || a.readerLevel === level))
           .map((a) => (
             <ArticleCard key={a.id} a={a} />
           ))}

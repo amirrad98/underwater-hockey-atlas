@@ -233,3 +233,4 @@ Rater changes for round 4:
 - Major-entry length is reported again, checked for clustering at 600/900, and at least five of the largest documents are sampled for main content.
 - The handoff now runs final guardian gates 7–8 in the same round when the provisional score is ≥ 90, so the guardian cap is decided on evidence.
 - Disk: the builder clears its own build/test artefacts and keeps progress screenshots to at most four per checkpoint.
+Supervising amendment gate 1/2 PASS, R4-5 focused PASS (report 22). Two screenshots delivered to owner, message 6419e5da-9a2d-45e4-bea0-1d809f58c691.

@@ -157,8 +157,11 @@ test('local basemap loads with external requests blocked and remains usable offl
 test('world directory explains venue locations in plain language', async ({ page }) => {
   await page.goto(worldRoute)
   await page.locator('.place-evidence').evaluateAll(cards => cards.forEach(card => card.setAttribute('open', '')))
-  await expect(page.locator('main')).not.toContainText(/unpinned|geocod(?:e|ed)|crowd-map|page fetch|crosswalk/i)
+  await expect(page.locator('main')).not.toContainText(/unpinned|geocod(?:e|ed)|crowd-map|OSM-derived|page fetch|crosswalk/i)
   const nova = page.locator('.place-card').filter({ has: page.getByRole('heading', { name: 'NOVA Underwater Hockey' }) })
   await expect(nova).toContainText('NOVA practices at UBC Aquatic Centre in Vancouver')
+  for (const venue of ['UBC Aquatic Centre', 'Westminster Lodge']) {
+    await expect(page.locator('.place-evidence').getByRole('link', { name: venue + ' location from OpenStreetMap' }).first()).toBeVisible()
+  }
   await expect(nova).toContainText('club and facility confirm the venue address')
 })

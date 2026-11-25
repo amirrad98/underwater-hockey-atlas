@@ -1,6 +1,6 @@
 {
   "id": "ubc-geocode",
-  "title": "UBC Aquatic Centre OSM-derived location",
+  "title": "UBC Aquatic Centre location from OpenStreetMap",
   "inventoryIds": [
     "world:sources:ubc-geocode"
   ],

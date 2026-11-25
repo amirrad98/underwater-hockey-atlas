@@ -220,3 +220,13 @@ These regression criteria implement findings PG-R2-03 through PG-R2-08. All revi
 - Re-run all six validation commands and inspect all route types with disclosures open at both 1440 and 390 pixels. Record independent affected-milestone gate-6 verdicts, including source comparison of at least ten major entries, before the committed-candidate rating handoff. Follow existing per-finding screenshot and local commit requirements. Final gates 7 and 8 remain subsequent work.
 - R4-walk/progress. Produce fresh expanded round-four walk observations at both widths for all twenty route types and 2–6 screenshots per finding in new numbered directories. Deliver the screenshot paths, counts, verdict state and visibly unfinished work to the owner thread before moving on.
 - R4-handoff. After fresh walk, progress deliveries, gate-6 passes and all six commands passing on the committed candidate, send the exact candidate revision, disposition of each R4 finding, new access counts, a table naming every major entry with pageCount and section-body word count, and read-entry minimum, median, counts below 260 and below 300 to the designated rater.
+
+### Round four supervising audit
+
+- C1. Search, library and category filters match all normalized words across title, summary and body, regardless of order or accent. Rank title matches first, give helpful empty states and exercise multi-word search and filters in browser tests.
+- C2. Rewrite every non-read gap for readers, retaining its checked date. Keep technical details in Evidence. Test gap text for DNS, certificate, Chromium, retrieval, HTTP, 403/404, fetch and requests.
+- C3. Review every title, publisher and subcategory for researcher vocabulary. Rename the former-supplier labels and the ASAP, Spearmaster and Core titles.
+- C4. Re-read every index, directory, shopfront, results archive and broadcast source. Present verified products, prices, venues, placings, dates or programmes wherever available. Audit key facts for page-layout commentary, including the three named pages.
+- C5. Limit the safety notice to relevant training, skills and safety content. Test inclusion and exclusion including FAAS podiums and correct its forward reference.
+- C6. Test singular/plural source-note labels, remove the external icon from the internal library link, verify all coaching diagram text renders at least 12px on phones, and distinguish the primary WA edition from the later revision.
+- R4-progress and handoff amendment. Maximum four images per checkpoint. Include C1–C6 in candidate disposition. Wait for independent rating. Below 90, report findings. At provisional 90 or higher run final guardian gates 7 and 8, commit final completion solely on PASS and return verdict to rater.

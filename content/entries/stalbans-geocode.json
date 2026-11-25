@@ -1,6 +1,6 @@
 {
   "id": "stalbans-geocode",
-  "title": "Westminster Lodge OSM-derived location",
+  "title": "Westminster Lodge location from OpenStreetMap",
   "inventoryIds": [
     "world:sources:stalbans-geocode"
   ],

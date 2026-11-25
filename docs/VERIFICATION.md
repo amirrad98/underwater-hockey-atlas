@@ -72,3 +72,7 @@ Chromium loaded 18 route types at 1440 × 900 and 390 × 844. Each opened with i
 | World, suppliers, glossary, stick search | Map precision, supplier entry destinations, definitions and grouped search results |
 
 The walk identified authority codes in filter labels, a research instruction in a place description, and unnecessary editorial copy around lesson citations. These were corrected in the renderer or source importer. The browser suite additionally flagged beginner-link contrast and two internal instructions in expanded article bodies. The offline suite’s home-page assertion still expected the retired slogan; it now checks the wiki heading and all nine category links after offline reload.
+
+## Round 2 rating candidate
+
+The clean git archive of d55882348bfeebf73b68243a2315c04d93073a9f passed npm ci followed by npm run typecheck, npm run lint, npm test (35 passed), npm run build (241 entries precached; 277,061 initial gzip bytes), npm run test:ui (75 passed and the existing desktop skip for the mobile menu) and npm run test:offline (10 passed). The production walk was repeated on this implementation across all 36 views without page errors or horizontal overflow. The independent guardian compared 90 expanded world citations with underlying records on each viewport and inspected the diagrams' rendered paths and line styles. [Gate 6 report](evidence/guardian/13-round2-gate6-pass.md).

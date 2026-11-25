@@ -1,0 +1,297 @@
+{
+  "act-club": {
+    "url": "https://www.actunderwaterhockey.com/",
+    "decision": "expanded",
+    "detail": "Who plays in Greenway"
+  },
+  "act-facility": {
+    "url": "https://www.lakesideleisure.com.au/contact/getting-here/",
+    "decision": "retained",
+    "detail": "The facility's directions cover one intersection, parking outside the building and the R4 bus stop, all already described."
+  },
+  "asap-about": {
+    "url": "https://asapmotorsport.com/uwh-about-us",
+    "decision": "retained",
+    "detail": "The short supplier biography covers Ellen's Canadian and GTA playing background, Andrew's design work and the acquisition of Bentfish designs in 2025."
+  },
+  "asia-2026": {
+    "url": "https://www.cmas.org/underwater-hockey-events/2026-cmas-asian-championship-underwater-hockey.html",
+    "decision": "expanded",
+    "detail": "What the August invitation charged"
+  },
+  "atlantis-132": {
+    "url": "https://wiki.atlantissports.org/en/teams/formations/1-3-2",
+    "decision": "expanded",
+    "detail": "Choosing high or deep wings"
+  },
+  "atlantis-admin": {
+    "url": "https://www.atlantissports.org/projects/administration",
+    "decision": "retained",
+    "detail": "The project outline already covers its three groups of proposals, including youth club start-up, facility design and tournament services."
+  },
+  "atlantis-beginners": {
+    "url": "https://wiki.atlantissports.org/en/club-organization/recruitment/beginner-classes",
+    "decision": "retained",
+    "detail": "This short lesson outlines one introductory session, its equipment demonstration, opening rules and time for play."
+  },
+  "atlantis-overloads": {
+    "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Drill-Library-2/Level-2-Block-4",
+    "decision": "retained",
+    "detail": "Four short practice descriptions progress from a one-on-one lane to a numerical advantage game; the two existing sections cover the changes and restart conditions."
+  },
+  "atlantis-star": {
+    "url": "https://wiki.atlantissports.org/players/individual_drills/star-drill",
+    "decision": "retained",
+    "detail": "The source teaches one drill, from tracing a single line under the body to joining the lines and reversing direction."
+  },
+  "atlantis-strike": {
+    "url": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck",
+    "decision": "expanded",
+    "detail": "Supporting the second forward"
+  },
+  "belgium-clubs": {
+    "url": "https://www.belgiumuwh.be/clubs-in-belgium/",
+    "decision": "expanded",
+    "detail": "Finding a session in Brussels, Genk or Antwerp"
+  },
+  "blake-evolution": {
+    "url": "https://www.gbuwh.co.uk/page/evolution-of-underwater-hockey",
+    "decision": "expanded",
+    "detail": "Taking the game to another pool"
+  },
+  "boa-about": {
+    "url": "https://shop.gbuwh.co.uk/about/",
+    "decision": "expanded",
+    "detail": "From a holdall to order fulfilment"
+  },
+  "boa-clubs": {
+    "url": "https://www.gbuwh.co.uk/clubs",
+    "decision": "expanded",
+    "detail": "Clubs sharing a region"
+  },
+  "boa-coaching": {
+    "url": "https://www.gbuwh.co.uk/page/coaching",
+    "decision": "retained",
+    "detail": "The course outline names six modules, a written and pool assessment, a DBS check and four junior awards; it does not contain the module lessons."
+  },
+  "boa-faq": {
+    "url": "https://shop.gbuwh.co.uk/faq/",
+    "decision": "expanded",
+    "detail": "Delayed, damaged and incorrect orders"
+  },
+  "boa-history": {
+    "url": "https://www.gbuwh.co.uk/page/history-uwh-boa",
+    "decision": "retained",
+    "detail": "The short BOA history introduction ends with the growth of inter-club competition; Alan Blake's longer first-person account has a separate article."
+  },
+  "boa-posters": {
+    "url": "https://www.gbuwh.co.uk/page/leaflets-posters-graphics",
+    "decision": "retained",
+    "detail": "The BOA list names downloadable member logos, poster designs, locally labelled leaflets and two loan banners, all represented in the article."
+  },
+  "boa-results": {
+    "url": "https://www.gbuwh.co.uk/page/competition-results",
+    "decision": "retained",
+    "detail": "The dated results menu contains links by competition and year rather than individual finishing tables; the article describes the series and date ranges."
+  },
+  "boa-sessions": {
+    "url": "https://www.gbuwh.co.uk/sessions-and-events?clubid=33",
+    "decision": "retained",
+    "detail": "The public locator explains its location, travel radius, event, age and weekday controls; results depend on the visitor's search."
+  },
+  "boa-shipping": {
+    "url": "https://shop.gbuwh.co.uk/delivery-shipping/",
+    "decision": "expanded",
+    "detail": "Planning dispatch around an event"
+  },
+  "boa-shop": {
+    "url": "https://shop.gbuwh.co.uk/",
+    "decision": "expanded",
+    "detail": "Membership and equipment"
+  },
+  "boa-welfare": {
+    "url": "https://www.gbuwh.co.uk/page/safeguarding-welfare",
+    "decision": "expanded",
+    "detail": "Where the paperwork goes"
+  },
+  "brazil-cbpds": {
+    "url": "https://cbpds.org.br/hockey-subaquatico/",
+    "decision": "expanded",
+    "detail": "Where the equipment goes"
+  },
+  "brazil-fesarj": {
+    "url": "https://www.fesarj.org.br/",
+    "decision": "expanded",
+    "detail": "What to select on the Rio federation site"
+  },
+  "breier": {
+    "url": "https://www.breier-sports.com/en/12-underwater-hockey-uwh-fins",
+    "decision": "expanded",
+    "detail": "Complete fins and spare blades"
+  },
+  "breier-contact": {
+    "url": "https://www.breier-sports.com/en/contact-us",
+    "decision": "retained",
+    "detail": "One office address and a customer-service/webmaster contact form are the entire supplier contact page."
+  },
+  "breier-home": {
+    "url": "https://www.breier-sports.com/en/",
+    "decision": "expanded",
+    "detail": "The French workshop's range"
+  },
+  "breier-terms": {
+    "url": "https://www.breier-sports.com/en/p/3-general-terms-conditions-",
+    "decision": "expanded",
+    "detail": "Production, tracking and returns (§§4–8)"
+  },
+  "camo": {
+    "url": "https://camosub.ca/",
+    "decision": "expanded",
+    "detail": "The 2026–27 invitation"
+  },
+  "canada-nationals-2026": {
+    "url": "https://uwhportal.com/events/ca-2026-canadian-underwater-hockey-nationals",
+    "decision": "expanded",
+    "detail": "Registration and rosters"
+  },
+  "canam": {
+    "url": "https://www.canamuwhgear.com/",
+    "decision": "retained",
+    "detail": "The small home display features a puck, large-bore snorkel, Straily masks, replacement skirt and sticker pack plus links to the kit departments."
+  },
+  "canam-club": {
+    "url": "https://www.canamuwhgear.com/category-s/1826.htm",
+    "decision": "retained",
+    "detail": "The single starter-kit category contains seven heterogeneous listings; the article already identifies the stick set, cap set, basic kit and unrelated items."
+  },
+  "canam-contact": {
+    "url": "https://www.canamuwhgear.com/Articles.php?ID=250",
+    "decision": "retained",
+    "detail": "The contact block supplies one US business address, one phone number and a form link."
+  },
+  "canam-shipping": {
+    "url": "https://www.canamuwhgear.com/articles.php?ID=57",
+    "decision": "expanded",
+    "detail": "The international handling fee"
+  },
+  "chicago": {
+    "url": "https://www.chicagounderwaterhockey.us/",
+    "decision": "retained",
+    "detail": "The landing page gives a short newcomer invitation and links to the schedule, equipment, drills and rules, each already identified."
+  },
+  "city-aquatics": {
+    "url": "https://www.princegeorge.ca/parks-recreation/aquatics",
+    "decision": "expanded",
+    "detail": "Planning access to Canfor"
+  },
+  "ckpg-2023": {
+    "url": "https://ckpgtoday.ca/2023/11/21/hockey-takes-a-dive-with-the-unbc-timberwhales/",
+    "decision": "retained",
+    "detail": "Corea's short 2023 report names the founding students, their biochemistry teacher and the original Monday practice at the aquatic centre."
+  },
+  "ckpg-2026": {
+    "url": "https://ckpgtoday.ca/2026/05/08/unbc-timberwhales-ready-to-capsize-their-competition/",
+    "decision": "retained",
+    "detail": "Tiani's brief preview identifies two players interviewed, their expectations and the May dates in Vancouver; it predates the matches."
+  },
+  "club-contact": {
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/contact",
+    "decision": "retained",
+    "detail": "The contact page consists of one message form and the TimberWhales mailbox, with no practice or registration details."
+  },
+  "club-gear": {
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/underwater-hockey",
+    "decision": "retained",
+    "detail": "The club introduction explains six-a-side play, movement above and below the puck, player equipment and one illustrated goal."
+  },
+  "club-home": {
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales",
+    "decision": "retained",
+    "detail": "The home page introduces the club's founding, links its team, shows a calendar and highlights, and offers a newsletter and email contact."
+  },
+  "club-prices": {
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/plans-pricing",
+    "decision": "retained",
+    "detail": "The complete fee page is three membership cards, the two-practice trial and cash or e-transfer instructions."
+  },
+  "club-schedule": {
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/schedule",
+    "decision": "expanded",
+    "detail": "Before arriving at the pool"
+  },
+  "club-team": {
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
+    "decision": "expanded",
+    "detail": "Paths into the team"
+  },
+  "cmas-africa": {
+    "url": "https://www.cmas.org/national-federations/africa.html",
+    "decision": "expanded",
+    "detail": "A South African hockey enquiry"
+  },
+  "cmas-america": {
+    "url": "https://www.cmas.org/national-federations/america.html",
+    "decision": "expanded",
+    "detail": "Canada and the United States"
+  },
+  "cmas-america-2024": {
+    "url": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
+    "decision": "retained",
+    "detail": "The original Medellín post identifies organisers, teams' two countries and all six podium positions across two divisions."
+  },
+  "cmas-asia": {
+    "url": "https://www.cmas.org/national-federations/asia.html",
+    "decision": "expanded",
+    "detail": "Two Hong Kong organisations"
+  },
+  "cmas-calendar": {
+    "url": "https://www.cmas.org/hockey/calendar.html",
+    "decision": "expanded",
+    "detail": "Championships and online meetings"
+  },
+  "cmas-clean-sport": {
+    "url": "https://www.cmas.org/clean-sport/antidoping-fight.html",
+    "decision": "expanded",
+    "detail": "Using the publication year"
+  },
+  "cmas-development-2022": {
+    "url": "https://www.cmas.org/media/pdf/CMAS%20UWH%20Development%20Committee%202022%20-%202024.pdf",
+    "decision": "expanded",
+    "detail": "Hockey associations alongside their umbrella bodies"
+  },
+  "cmas-equipment-download": {
+    "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html",
+    "decision": "retained",
+    "detail": "The source is a single illustrated inspection sheet, including its printed June version, kit colours, stick guidance and puck list."
+  },
+  "cmas-equipment-record": {
+    "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide.html",
+    "decision": "retained",
+    "detail": "The publisher lists date, PDF name and file size for one equipment sheet; the separate download article explains the printed inspection guide."
+  },
+  "cmas-europe": {
+    "url": "https://www.cmas.org/national-federations/europe.html",
+    "decision": "expanded",
+    "detail": "Two Belgian entries"
+  },
+  "cmas-hockey": {
+    "url": "https://www.cmas.org/hockey/",
+    "decision": "expanded",
+    "detail": "Finding coverage from a particular court"
+  },
+  "cmas-oceania": {
+    "url": "https://www.cmas.org/national-federations/oceania.html",
+    "decision": "retained",
+    "detail": "The regional source consists of exactly two organisations, with committee and discipline fields for Australia and New Zealand."
+  },
+  "cmas-regulations": {
+    "url": "https://www.cmas.org/hockey/how-to-regulations.html",
+    "decision": "expanded",
+    "detail": "Competition questions that have separate decisions"
+  },
+  "sa-gear": {
+    "url": "https://sauwh.com.au/article-what-gear",
+    "decision": "expanded",
+    "detail": "Borrowing before buying"
+  }
+}

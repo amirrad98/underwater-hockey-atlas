@@ -59,3 +59,26 @@ All six validation commands pass in the rater's clean run. 68 entries sampled (2
 F2 research collections rendered as raw field dumps; F3 incoherent subcategories; F4 thin coverage of major
 rulebooks/manuals; F5 title-only video summaries; F6 "does not say" padding; F7 avoidable gaps (Amazon ES/FR,
 FFESSM v14 successor, faas-podiums); F8 minor accuracy notes.
+
+## Supervising audit of the round 1 rating (received 2026-11-25)
+
+The agent that started the rater audited the round 1 rating at 80/100 (below 90). The FAIL verdict, the validation run, the coverage-test attack and F1–F8 were confirmed. Findings the round 1 scorecard missed, all confirmed on the 283f448 build and sent to the round 2 builder:
+
+- A1 The library (`#/atlas/resources`) still renders an "Original research catalogue" section of 208 outbound-link cards below "Sources 241".
+- A2 Internal editor instructions are shown to readers (12 in that section, 4 more on lesson pages such as `#/atlas/wiki/passing`).
+- A3 Glued link text in src/wiki/ArticleContent.tsx ("Inspect original source ↗Read the local source page →").
+- A4 "DOM timestamp 2026-09-13T02:17:53.000Z"-style text on `#/join` and `#/about` (3 each).
+- A5 Four navigation regions with duplicate names ("Library"/"Resources"/"Source library"; "UWH Wiki"/"UWH Atlas"); a "UWH Atlas" link beside the switch.
+- A6 `#/atlas` is still the old Atlas landing page, not a wiki front page.
+- A7 Two entries titled "Breath Hold Training: Position Statement" and two titled "Treatise of Underwater Hockey Fouls".
+- A8 "Learn the game" holds 6 of 241 sources and unrelated subtopics.
+
+Scoring corrections the rater applies from round 2 on:
+
+- S1 Every recorded defect costs points in its dimension and appears in the findings list.
+- S2 Title-only video summaries and thin pages for major documents trigger the "thin filler" cap (≤ 89). Round 1 should have stated that cap as triggered. Round 2 must name the entries checked to lift it.
+- S3 Confirming a source is inaccessible is a D6 check, not a D2 depth score. In D2, non-read pages count only if read in full and graded on what they give the reader.
+- S4 Before scoring D3/D4, a reader walk through one page of every route type at desktop and phone width.
+- S5 Reader-visible defects of the A1–A4 kind are incompatible with a score of 90.
+
+Corrected view of round 1 under S1–S3: D3 loses the navigation point (A5); the thin-filler cap applied (≤ 89), and the round should have been scored lower than 89. Acceptance criteria AC-R2-A1, -A2, -A5 and -A6 were added to docs/PLANS.md (revision 4).

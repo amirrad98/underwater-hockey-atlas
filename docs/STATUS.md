@@ -140,3 +140,4 @@ Rater changes for round 3:
 - The reader walk reads every visible line of each route type with all disclosures open, not only a fixed word list.
 - Lifting the caps alone is not a pass: B1–B4 and R3-1..R3-9 are each scored and listed fixed / not fixed.
 Gate 1 re-audit and reopened M1–M3 pre-start PASS (report 15, 55073d0). No implementation approved at this stage.
+R3-6 progress delivered: 38-source-accuracy, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:c7374329-971b-45ba-ab48-44972f3d3c9e.

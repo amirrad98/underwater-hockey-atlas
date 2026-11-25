@@ -301,3 +301,16 @@ test('every entry has a controlled topic and beginning players have a dedicated 
     assert.ok(topics[e.category][e.subcategory ?? '']?.length > 40, e.id);
   }
 });
+
+test('edition dates and the apnea experiment retain their primary-source context', () => {
+  const reading = (id: string) => {
+    const e = entries.find(entry => entry.id === id)!;
+    return [e.summary, ...e.sections.flatMap(s => s.paragraphs)].join(' ');
+  };
+  assert.match(reading('cmas-equipment-download'), /v1\.1 June 2024/);
+  assert.match(reading('ffessm-vol0'), /2025 amendment table.*2\.4\.2\.5.*2026 table explains.*version 13/);
+  const study = reading('science-apnea');
+  assert.match(study, /five times while pedalling.*faces immersed in thermoneutral water/);
+  assert.match(study, /slowing of the heart could help explain the smaller oxygen loss/);
+  assert.match(study, /Never practise breath holding alone or hyperventilate/);
+});

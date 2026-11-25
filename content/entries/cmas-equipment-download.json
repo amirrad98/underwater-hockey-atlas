@@ -11,7 +11,7 @@
     "gloves",
     "sticks"
   ],
-  "summary": "This July 2024 one-page visual guide compares restricted and approved examples. It shows where a glove colour depends on the player’s stick colour, what markings can be hidden on a handle and which puck models the chart labels approved for 2024.",
+  "summary": "This one-page visual guide, printed v1.1 June 2024, compares restricted and approved examples. It shows where a glove colour depends on the player’s stick colour, what markings can be hidden on a handle and which puck models the chart labels approved for 2024.",
   "sections": [
     {
       "heading": "Read the colours in context",
@@ -43,7 +43,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Rendered and visually read the single-page July 2024 CMAS PDF from the Czech national hockey document library.",
+    "method": "Rendered and visually read the single-page June 2024 CMAS PDF from the Czech national hockey document library.",
     "note": "CMAS download required login. Public same-title copy, 750854 bytes, published on https://www.uwh.cz/wp-content/uploads/2026/07/CMAS-UWH-Equipment-Guide.pdf Retrieved 403 https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html via 2 HTTP requests."
   },
   "attribution": {

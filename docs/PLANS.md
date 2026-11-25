@@ -194,3 +194,11 @@ These regression criteria implement findings PG-R2-03 through PG-R2-08. All revi
 - R3-walk (M3/M4). Read all twenty route types (club home, join, about, team, gallery, wiki home, category, subcategory, library, source Reading, source Evidence, source with videos, lesson, article, drill, board, world, suppliers, glossary and search) with disclosures expanded at 1440px and 390px. Fix reader defects and retain 40 observations with concrete routes and expanded disclosures.
 - R3-progress (M1–M3). Capture 2–6 real-build progress images per part across both widths and send absolute paths, counts, state and unfinished work to owner before next part.
 - R3-handoff (M4). After affected gate-6 passes and six passing commands on a committed candidate, send findings and major counts to the designated rater; reserve gates 7–8 for subsequent work.
+
+### Round 3 supervising audit additions (revision 9)
+
+- B1 (M2/M3). Render expanded World cards and the NOVA description in plain language at both viewport widths; omit mapping workflow and research codes.
+- B2 (M1/M2). Give atlantis-support a subject title on the page, lists and diagrams, explain the edition mismatch in its limits paragraph, and inspect all titles for research notes.
+- B3 (M1/M2/M3). Check titles, summaries and bodies of every entry and all expanded reader routes for catalog, catalogue, research-status indexed, research record, geocoded, unpinned, crowd-map, version conflict, the record and this entry. Permit research vocabulary in Evidence only.
+- B4 (M1). Inspect each read entry below 200 section-body words (paragraphs and bullets, excluding facts) against its primary source. Expand with concrete source material or list each genuinely short source and reason in STATUS. Report read-entry min, median and counts under 200, 250 and 300 before and after.
+- R3-progress also requires a separate local commit after each closed finding with its ID in the message. R3-handoff includes fixed/open status for B1–B4 and the B4 distribution.

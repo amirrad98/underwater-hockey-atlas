@@ -289,9 +289,484 @@
     "decision": "expanded",
     "detail": "Competition questions that have separate decisions"
   },
+  "cmas-results": {
+    "url": "https://www.cmas.org/hockey/results.html",
+    "decision": "expanded",
+    "detail": "Following one championship"
+  },
+  "core-goals": {
+    "url": "https://coreuwhgear.com/en/product/uwh-goals-stainless-two-parts/",
+    "decision": "retained",
+    "detail": "One product description gives the two-part 316L steel goal construction, locking pins and precautions when lowering it; the remainder repeats the listing."
+  },
+  "core-home": {
+    "url": "https://coreuwhgear.com/en/",
+    "decision": "expanded",
+    "detail": "Soft and standard versions"
+  },
+  "core-shipping": {
+    "url": "https://coreuwhgear.com/en/shipping/",
+    "decision": "expanded",
+    "detail": "Comparing two packages"
+  },
+  "cuga-clubs": {
+    "url": "https://cuga.org/where-to-play-hockey/",
+    "decision": "expanded",
+    "detail": "Searching beyond the first province"
+  },
+  "cuga-home": {
+    "url": "https://cuga.ca/",
+    "decision": "retained",
+    "detail": "The short bilingual home menu pairs How to play with Where/When for hockey, rugby and football."
+  },
+  "czech-library": {
+    "url": "https://www.uwh.cz/dokumenty-a-odkazy/",
+    "decision": "retained",
+    "detail": "Expanded as a major source, covering named documents, national organisation, studies and media links."
+  },
+  "dan-freediving-risk": {
+    "url": "https://world.dan.org/alert-diver/article/freediving-risk-assessments/",
+    "decision": "expanded",
+    "detail": "Calling for help at the site"
+  },
+  "dorsal": {
+    "url": "https://www.dorsalgear.co.nz/",
+    "decision": "retained",
+    "detail": "The brief home page gives the maker's design goals, intended players and a reference to Turkish players using its sticks."
+  },
+  "dorsal-contact": {
+    "url": "https://www.dorsalgear.co.nz/contact.html",
+    "decision": "expanded",
+    "detail": "From the Original to the Elite"
+  },
+  "dorsal-dealers": {
+    "url": "https://www.dorsalgear.co.nz/where-to-buy.html",
+    "decision": "retained",
+    "detail": "The complete reseller list has only six geographic labels, including two New Zealand routes and an ambiguous France/Europe listing addressed in the article."
+  },
+  "dorsal-sticks": {
+    "url": "https://www.dorsalgear.co.nz/sticks.html",
+    "decision": "expanded",
+    "detail": "Blade, hook and handle"
+  },
+  "excluded-4": {
+    "url": "https://www.enlacetienda.com/en/collections/uwh/hockey-subacuatico",
+    "decision": "expanded",
+    "detail": "Choosing a size and product type"
+  },
+  "excluded-6": {
+    "url": "https://www.anchoragetrading.co.uk/",
+    "decision": "expanded",
+    "detail": "Junior swimming and snorkelling equipment"
+  },
+  "faas-history": {
+    "url": "https://www.faas.org.ar/historia",
+    "decision": "expanded",
+    "detail": "Membership and training in Argentina"
+  },
+  "fedas-hockey": {
+    "url": "https://fedas.es/hockey/",
+    "decision": "expanded",
+    "detail": "Comparing Spanish championship editions"
+  },
+  "fedecas": {
+    "url": "https://www.fedecas.org/",
+    "decision": "expanded",
+    "detail": "Colombia at the 2026 world age-group championships"
+  },
+  "ffessm-guide": {
+    "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf",
+    "decision": "retained",
+    "detail": "Expanded after reading the four parts and evaluation annexes of the French coaches' guide."
+  },
+  "ffessm-ie": {
+    "url": "https://hockeysub.ffessm.fr/initiateur-entraineur",
+    "decision": "expanded",
+    "detail": "Learning to lead a session"
+  },
+  "ffessm-medical": {
+    "url": "https://hockeysub.ffessm.fr/medical-cnm",
+    "decision": "expanded",
+    "detail": "Annual licensing in the 2023–24 notice"
+  },
+  "ffessm-ref-training": {
+    "url": "https://hockeysub.ffessm.fr/formations-des-arbitres",
+    "decision": "expanded",
+    "detail": "What changes after regional qualification"
+  },
+  "ffessm-rifahs": {
+    "url": "https://hockeysub.ffessm.fr/rifahs",
+    "decision": "retained",
+    "detail": "The federation overview and short first-aid training module are covered in the access requirements, practice and assessment sections."
+  },
+  "ffessm-theses": {
+    "url": "https://hockeysub.ffessm.fr/memoires-ef2",
+    "decision": "expanded",
+    "detail": "Two November 2015 projects"
+  },
+  "ffessm-training": {
+    "url": "https://hockeysub.ffessm.fr/encadrement",
+    "decision": "expanded",
+    "detail": "The administrator's four steps"
+  },
+  "ffessm-video": {
+    "url": "https://hockeysub.ffessm.fr/direct-video",
+    "decision": "retained",
+    "detail": "The publisher announces one Sarcelles Division 1 weekend and six broadcast choices, split by Saturday/Sunday and commentary/courts."
+  },
+  "ffessm-vol1": {
+    "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/e74b8c7b6d5c0a2bb308584969a5227b6f6dd344.pdf",
+    "decision": "retained",
+    "detail": "Expanded as a major source after reviewing the playing area, goals, personal equipment, player selection and officials."
+  },
+  "fpas": {
+    "url": "https://fpas.pt/",
+    "decision": "retained",
+    "detail": "The live federation calendar shows two Porto de Mós hockey events, a referee course and the national open, alongside navigation for many other disciplines."
+  },
+  "fpas-coaches": {
+    "url": "https://fpas.pt/federacao/treinadores/",
+    "decision": "expanded",
+    "detail": "Renewing the coaching qualification"
+  },
+  "france-directory-2023": {
+    "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/9a458d31c19a64c2fff8d6735eeaa529ce5de92c.pdf",
+    "decision": "expanded",
+    "detail": "Two Auvergne Rhône-Alpes clubs"
+  },
+  "france-hockey": {
+    "url": "https://hockeysub.ffessm.fr/",
+    "decision": "expanded",
+    "detail": "Which update to open"
+  },
+  "fvas-course": {
+    "url": "https://www.fvas.com.ve/curso-intro-hockeysub-2026-2027/",
+    "decision": "expanded",
+    "detail": "From first equipment to starting a club"
+  },
+  "greenway-geocode": {
+    "url": "https://www.latlong.net/place/greenway-australia-1380.html",
+    "decision": "retained",
+    "detail": "The page identifies a suburb point, its coordinate pair, neighbours and local landmarks; Lakeside is mentioned without a separate point."
+  },
+  "hydro-about": {
+    "url": "https://hydrouwh.com/pages/about-us",
+    "decision": "retained",
+    "detail": "The supplier biography focuses on Watson's playing and coaching career and the workshop's 3D design process, both covered."
+  },
+  "hydro-analysis": {
+    "url": "https://hydrouwh.com/collections/resources/products/video-analysis-service",
+    "decision": "expanded",
+    "detail": "Choosing the amount of footage"
+  },
+  "hydro-gear": {
+    "url": "https://hydrouwh.com/",
+    "decision": "retained",
+    "detail": "The focused listing combines the same Straily mask with three skirt widths and two colour options, already described individually."
+  },
+  "hydro-resources": {
+    "url": "https://hydrouwh.com/collections/resources",
+    "decision": "retained",
+    "detail": "This five-item collection is three downloadable coaching booklets, a school guide and a video analysis service, each identified in the article."
+  },
+  "hydro-school": {
+    "url": "https://hydrouwh.com/collections/schools-starter-packs",
+    "decision": "expanded",
+    "detail": "Pack options for a group"
+  },
+  "hydro-shipping": {
+    "url": "https://hydrouwh.com/pages/shipping",
+    "decision": "expanded",
+    "detail": "Street delivery, weighted pucks and long fins"
+  },
+  "legacy-suppliers": {
+    "url": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+    "decision": "expanded",
+    "detail": "Names in the 2019 directory"
+  },
+  "more-clubs": {
+    "url": "https://uwhstore.more-sport.com/en/20-clubs",
+    "decision": "expanded",
+    "detail": "How puck packs differ"
+  },
+  "more-goals": {
+    "url": "https://uwhstore.more-sport.com/en/home/196-pair-of-goals-for-underwater-hockey.html",
+    "decision": "expanded",
+    "detail": "Buying, leasing and storing"
+  },
+  "more-home": {
+    "url": "https://uwhstore.more-sport.com/en/",
+    "decision": "expanded",
+    "detail": "Renting fins and fitting the pockets"
+  },
+  "more-shipping": {
+    "url": "https://uwhstore.more-sport.com/en/content/1-delivery",
+    "decision": "retained",
+    "detail": "The complete delivery page covers home or partial shipment, free tournament pickup and collection at the confirmed office address."
+  },
+  "moresport": {
+    "url": "https://uwhstore.more-sport.com/en/articles/11-glove-for-underwater-hockey.html",
+    "decision": "expanded",
+    "detail": "How the youth sponsorship option works"
+  },
+  "netherlands-clubs": {
+    "url": "https://onderwaterhockey.nl/owh/verenigingen/",
+    "decision": "retained",
+    "detail": "The Dutch landing page explains clickable club pucks, its radius selector and missing-club form; each club's own site carries local details."
+  },
+  "nob-ref-course": {
+    "url": "https://onderwaterhockey.nl/verder-met-owh/opleidingen/scheidsrechterscursus/",
+    "decision": "expanded",
+    "detail": "Preparation and assessment"
+  },
+  "nova-club": {
+    "url": "https://www.novauwh.com/vancouver.html",
+    "decision": "expanded",
+    "detail": "Vancouver and Auckland"
+  },
+  "nugss-status": {
+    "url": "https://www.nugss.ca/slo-list",
+    "decision": "retained",
+    "detail": "Only one row concerns the TimberWhales; the rest of this university-wide list concerns other student groups. The eligibility rule and dated row are covered."
+  },
+  "nz-policies": {
+    "url": "https://www.underwaterhockeynz.com/ABOUT-1/POLICIESREPORTS",
+    "decision": "expanded",
+    "detail": "Tournament paperwork and club administration"
+  },
+  "nz-ref-resources": {
+    "url": "https://www.underwaterhockeynz.com/REFEREE-1/REFEREE-RESOURCES",
+    "decision": "retained",
+    "detail": "The adoption notice explains combining two parts into version 13, changes to advantage and timeouts, approval dates and New Zealand tournament use."
+  },
+  "pucku-tourist": {
+    "url": "https://pucku.org/tourist/list",
+    "decision": "expanded",
+    "detail": "Examples from Australian cities"
+  },
   "sa-gear": {
     "url": "https://sauwh.com.au/article-what-gear",
     "decision": "expanded",
     "detail": "Borrowing before buying"
+  },
+  "sauwh-clubs": {
+    "url": "https://sauwhf.co.za/local-clubs/",
+    "decision": "expanded",
+    "detail": "Three Boland listings"
+  },
+  "sauwhf-documentation": {
+    "url": "https://sauwhf.co.za/documentation/",
+    "decision": "retained",
+    "detail": "The federation's short library lists the constitution, safeguarding, behaviour, junior classification and tournament documents; the junior policy is already discussed separately."
+  },
+  "sauwhf-refereeing": {
+    "url": "https://sauwhf.co.za/refereeing/",
+    "decision": "expanded",
+    "detail": "Progressing from Level 1 to Level 2"
+  },
+  "sf-new": {
+    "url": "https://sfuwh.org/practices/new-joiners/",
+    "decision": "expanded",
+    "detail": "Finding the entrance and paying for practice"
+  },
+  "singapore": {
+    "url": "https://www.underwaterhockey.sg/",
+    "decision": "retained",
+    "detail": "The home page gives three historical or promotional claims, a partnership contact and one trial link, each covered in the article."
+  },
+  "singapore-suf": {
+    "url": "https://suf.org.sg/about/",
+    "decision": "retained",
+    "detail": "The association profile is one short mission statement, its list of sports and affiliations and a dated executive list."
+  },
+  "spearmaster-home": {
+    "url": "https://spearmaster.co.za/",
+    "decision": "retained",
+    "detail": "The supplier's home page provides a single hockey department link and a general custom manufacturing contact; product details have a dedicated entry."
+  },
+  "spearmaster-uwh": {
+    "url": "https://www.spearmaster.co.za/pg/108149/underwater-hockey",
+    "decision": "expanded",
+    "detail": "Selecting a puck and fin blade"
+  },
+  "sportalsub": {
+    "url": "https://www.sportalsub.net/blog/category/modalidades/hockey-subacuatico/",
+    "decision": "expanded",
+    "detail": "Equipment alongside competition coverage"
+  },
+  "stirling-diy": {
+    "url": "https://suhc.wordpress.com/stirling-underwater-hockey-club-faq/",
+    "decision": "expanded",
+    "detail": "Playing formats and a first trial"
+  },
+  "tasmania": {
+    "url": "https://www.underwaterhockey.com.au/",
+    "decision": "retained",
+    "detail": "The TUHA noticeboard announces one Pennant 2 finals evening, its celebration and short links for courses, results and buzzer sounds."
+  },
+  "tasmania-history": {
+    "url": "https://www.underwaterhockey.com.au/history---honour-board.html",
+    "decision": "retained",
+    "detail": "The unfinished history notice traces the 1975 nationals team, early scratch games in Hobart and the association's formation."
+  },
+  "trueblue": {
+    "url": "https://true-blue.com.au/",
+    "decision": "expanded",
+    "detail": "Selected items from different departments"
+  },
+  "trueblue-fin": {
+    "url": "https://true-blue.com.au/home/13-f01-fins.html",
+    "decision": "retained",
+    "detail": "The F01 product page gives one model with size selection and seller policies; the other gear below it is a recommendation carousel."
+  },
+  "tssf-coaching": {
+    "url": "https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/",
+    "decision": "retained",
+    "detail": "Expanded as a major course account with the dated technical, tactical and rules timetable and attendance instructions."
+  },
+  "tssf-hockey": {
+    "url": "https://www.tssf.gov.tr/sualti-hokeyi/",
+    "decision": "expanded",
+    "detail": "From an early national team to wider competition"
+  },
+  "tuha-equipment": {
+    "url": "https://www.underwaterhockey.com.au/shop.html",
+    "decision": "retained",
+    "detail": "The short pool-desk notice covers Pennant nights, payment, the contact and four supplier links; it has no item specifications."
+  },
+  "ubc-facility": {
+    "url": "https://recreation.ubc.ca/aquatics/contact/",
+    "decision": "expanded",
+    "detail": "Dropping off or parking on campus"
+  },
+  "uha-documents": {
+    "url": "https://underwaterhockeyaustralia.org.au/documents.html",
+    "decision": "expanded",
+    "detail": "Applying a policy in practice"
+  },
+  "uha-faq-safety": {
+    "url": "https://underwaterhockeyaustralia.org.au/faq.html",
+    "decision": "expanded",
+    "detail": "Joining locally and moving into competition"
+  },
+  "uha-results": {
+    "url": "https://underwaterhockeyaustralia.org.au/records/nationals-results/",
+    "decision": "expanded",
+    "detail": "Four podiums in Turkey in July 2026"
+  },
+  "uha-states": {
+    "url": "https://underwaterhockeyaustralia.org.au/about-uha/state-branches/",
+    "decision": "expanded",
+    "detail": "Three examples from the national club list"
+  },
+  "unbc-history": {
+    "url": "https://www.unbc.ca/sites/default/files/sections/governance/2024-10-04-board-public-session-meeting-package-minus-minutes-corrected.pdf",
+    "decision": "retained",
+    "detail": "The hockey evidence in the entire university board packet is a single biographical sentence about Dr Budac's student involvement before his 2009 graduation."
+  },
+  "usoa-club-box": {
+    "url": "https://www.underwater-society.org/layout_container/show_layout_tab?layout_container_id=110521051&page_node_id=4633795&tab_element_id=318754",
+    "decision": "retained",
+    "detail": "The two-column overview names club-start materials, the submersion paper and Florida/Illinois letters; it contains no further application instructions."
+  },
+  "usoa-development": {
+    "url": "https://www.underwater-society.org/page/show/4567140-usoa-uwh-committee",
+    "decision": "expanded",
+    "detail": "Who can request development funding"
+  },
+  "usoa-documents": {
+    "url": "https://www.underwater-society.org/page/show/4633795-documents",
+    "decision": "retained",
+    "detail": "The short USOA directory gives the dated US rules, composition policy, protest form and separate international volumes, all already identified."
+  },
+  "usoa-faq": {
+    "url": "https://www.underwater-society.org/page/show/4633834-frequently-asked-questions",
+    "decision": "expanded",
+    "detail": "Tournament equipment from USOA"
+  },
+  "usoa-home": {
+    "url": "https://www.underwater-society.org/home",
+    "decision": "retained",
+    "detail": "The site's substantive topics, championship disciplines, member services, screening and the invited research programme, are covered after the R3-5 revision."
+  },
+  "usoa-insurance": {
+    "url": "https://www.underwater-society.org/page/show/8358677-insurance",
+    "decision": "expanded",
+    "detail": "Preparing a facility certificate"
+  },
+  "usoa-referees": {
+    "url": "https://www.underwater-society.org/uwhreferees",
+    "decision": "expanded",
+    "detail": "Logging a game and finding an assessment"
+  },
+  "uwh-map": {
+    "url": "https://www.uwhmap.com/",
+    "decision": "expanded",
+    "detail": "Recently contributed club listings"
+  },
+  "uwh-map-all": {
+    "url": "https://www.uwhmap.com/clubs/all",
+    "decision": "expanded",
+    "detail": "Belgian clubs in the world list"
+  },
+  "uwhnews": {
+    "url": "https://www.youtube.com/@UWHNEWS/streams",
+    "decision": "expanded",
+    "detail": "Choosing a French championship recording"
+  },
+  "uwhnz-clubs": {
+    "url": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-CLUBS",
+    "decision": "retained",
+    "detail": "The short overview covers the six regional links, social and competitive clubs, interclub events and the route to club nationals."
+  },
+  "uwhnz-schools": {
+    "url": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-IN-SCHOOLS-1",
+    "decision": "expanded",
+    "detail": "Finding a first school team"
+  },
+  "uwhportal": {
+    "url": "https://uwhportal.com/",
+    "decision": "expanded",
+    "detail": "What the tournament and club tools do"
+  },
+  "uwhreferees-hub": {
+    "url": "https://uwhreferees.org/",
+    "decision": "expanded",
+    "detail": "Selection and federation representation"
+  },
+  "uwhshop": {
+    "url": "https://www.uwhshop.com/",
+    "decision": "expanded",
+    "detail": "Brand history and equipment examples"
+  },
+  "uwhshop-contact": {
+    "url": "https://www.uwhshop.com/contact-2/",
+    "decision": "retained",
+    "detail": "The short shop contact page lists one office, two email destinations, a telephone and a form with order, repair and servicing subjects."
+  },
+  "uwrco-about": {
+    "url": "https://uwrcolombia.com/acerca-de.html",
+    "decision": "expanded",
+    "detail": "Why the Colombian workshop began"
+  },
+  "uwrco-caps": {
+    "url": "https://uwrcolombia.com/gorros-personalizados",
+    "decision": "expanded",
+    "detail": "Checking the flat panels"
+  },
+  "uwrco-home": {
+    "url": "https://uwrcolombia.com/",
+    "decision": "expanded",
+    "detail": "Buying in Medellín or elsewhere in Colombia"
+  },
+  "vdst-league": {
+    "url": "https://www.vdst.de/2024/12/15/hinrunde-unterwasser-hockey-liga-2024-2025/",
+    "decision": "expanded",
+    "detail": "How the first weekend affected the table"
+  },
+  "wuha-l1-standard": {
+    "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_standard_uwh-referee-level-1.pdf",
+    "decision": "retained",
+    "detail": "Expanded after re-reading both the referee standard and the organiser's course, practice and assessment requirements."
   }
 }

@@ -605,6 +605,13 @@
           "checkedAt": "2026-11-25T01:50:59-07:00",
           "httpStatus": null,
           "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
+        },
+        {
+          "url": "https://www.bentfishdesign.com/",
+          "effectiveUrl": "https://www.bentfishdesign.com/",
+          "checkedAt": "2026-11-25T03:40:51-07:00",
+          "httpStatus": null,
+          "note": "Read-only TLS diagnostic with certificate verification disabled. Connection timed out."
         }
       ]
     },
@@ -652,6 +659,13 @@
           "checkedAt": "2026-11-25T01:51:00-07:00",
           "httpStatus": null,
           "error": "curl: (60) SSL certificate problem: self-signed certificate"
+        },
+        {
+          "url": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+          "effectiveUrl": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+          "checkedAt": "2026-11-25T03:40:51-07:00",
+          "httpStatus": 200,
+          "note": "Read-only TLS diagnostic with certificate verification disabled. Historical supplier directory returned."
         }
       ]
     },
@@ -3118,6 +3132,13 @@
           "checkedAt": "2026-11-25T01:51:31-07:00",
           "httpStatus": null,
           "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
+        },
+        {
+          "url": "https://www.hockeysub.com/",
+          "effectiveUrl": "https://www.hockeysub.com/",
+          "checkedAt": "2026-11-25T03:40:51-07:00",
+          "httpStatus": 200,
+          "note": "Read-only TLS diagnostic with certificate verification disabled. Default hosting page."
         }
       ]
     },

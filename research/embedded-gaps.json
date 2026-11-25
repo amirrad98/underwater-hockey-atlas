@@ -1,10 +1,10 @@
 {
   "canonicalSources": 241,
   "accessCounts": {
-    "read": 200,
+    "read": 201,
     "partial": 22,
     "restricted": 9,
-    "unavailable": 10
+    "unavailable": 9
   },
   "representedRecords": 301,
   "missingCanonicalKeys": [],
@@ -159,7 +159,7 @@
       "url": "https://www.hockeysub.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "Certificate-chain validation failed twice for www.hockeysub.com on 25 November 2026. A second web retrieval returned a gateway error. The exclusion note therefore remains the source for the identification; these connection outcomes cannot resolve whether the company currently accepts orders."
+      "reason": "Certificate validation failed twice on 25 November 2026. A further read-only connection without certificate checking reached a generic hosting notice identifying Groupe RAS. It did not return the Hockeysub shop. The host’s business address and maintenance contact describe an IT provider and cannot be used as a hockey retailer’s purchasing contact. The supplier identification remains a lead from the original catalogue."
     },
     {
       "entry": "excluded-5",
@@ -248,14 +248,6 @@
       "status": "partial",
       "checkedOn": "2026-11-25",
       "reason": "During the 25 November 2026 check only the social-preview title and caption were available for inspection. They give no term length and no later election result. The photographed ceremony itself was not reviewed. The club profile can cite this post when discussing April 2025, but a visitor seeking a current officer needs evidence dated to that later period."
-    },
-    {
-      "entry": "legacy-suppliers",
-      "title": "Octopush Central supplier directory",
-      "url": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
-      "status": "unavailable",
-      "checkedOn": "2026-11-25",
-      "reason": "Two HTTPS attempts on 25 November 2026 returned a self-signed certificate error, and a separate retrieval service timed out. The historical date, international scope and absence of an affiliation claim are reported from the inventory. They could not be checked against the directory body in this build."
     },
     {
       "entry": "nationals-2026-report",

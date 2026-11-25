@@ -21,7 +21,7 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "Certificate-chain validation failed twice for www.hockeysub.com on 25 November 2026. A second web retrieval returned a gateway error. The exclusion note therefore remains the source for the identification; these connection outcomes cannot resolve whether the company currently accepts orders."
+        "Certificate validation failed twice on 25 November 2026. A further read-only connection without certificate checking reached a generic hosting notice identifying Groupe RAS. It did not return the Hockeysub shop. The host’s business address and maintenance contact describe an IT provider and cannot be used as a hockey retailer’s purchasing contact. The supplier identification remains a lead from the original catalogue."
       ]
     }
   ],
@@ -42,8 +42,8 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
-    "note": "Certificate-chain validation failed twice for www.hockeysub.com on 25 November 2026. A second web retrieval returned a gateway error. The exclusion note therefore remains the source for the identification; these connection outcomes cannot resolve whether the company currently accepts orders. No HTTP response from https://www.hockeysub.com/ via 2 HTTP requests."
+    "method": "Retried the original URL and separately inspected its generic host landing page without certificate verification.",
+    "note": "The response with certificate checks disabled was an unrelated hosting notice. No Hockeysub products could be read."
   },
   "attribution": {
     "publisher": "Hockeysub (supplier catalog label)",

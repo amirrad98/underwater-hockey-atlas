@@ -76,6 +76,34 @@ export function CategoryTiles() {
 }
 const unique = (values: string[]) =>
   [...new Set(values)].sort((a, b) => a.localeCompare(b));
+function normalizeSearch(value: string) {
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+}
+function searchWords(query: string) {
+  return normalizeSearch(query).trim().split(/\s+/).filter(Boolean);
+}
+function matchesWords(text: string, terms: string[]) {
+  return terms.every(term => text.includes(term));
+}
+function titleHits(title: string, terms: string[]) {
+  const normalized = normalizeSearch(title);
+  return terms.filter(term => normalized.includes(term)).length;
+}
+function useSourceCorpus(query: string) {
+  const [full, setFull] = useState<Map<string, string>>();
+  useEffect(() => {
+    let active = true;
+    if (query.trim()) getCorpus().then(data => { if (active) setFull(data); });
+    return () => { active = false; };
+  }, [query]);
+  return full;
+}
+function matchingSources(pool: SourceCard[], terms: string[], full?: Map<string, string>) {
+  if (!terms.length) return pool;
+  return pool.filter(s => matchesWords(full?.get(s.id) ??
+    normalizeSearch([s.title,s.summary,s.publisher,...s.catalogs].join(' ')), terms))
+    .sort((a,b) => titleHits(b.title,terms) - titleHits(a.title,terms));
+}
 export function Browse({
   category,
   sub,
@@ -85,6 +113,9 @@ export function Browse({
   sub?: string;
   search: string;
 }) {
+  const params = new URLSearchParams(search);
+  const query = params.get('q') || '';
+  const full = useSourceCorpus(query);
   if (category && !Object.hasOwn(taxonomy, category))
     return (
       <div className="wk-page">
@@ -92,26 +123,21 @@ export function Browse({
         <a href="#/atlas/resources">Source library</a>
       </div>
     );
-  const params = new URLSearchParams(search);
   const chosen = params.get('category') || category;
   const pool = sourceIndex.filter((s) => !chosen || s.category === chosen);
   const localItems = items.filter((i) => i.category === category);
   const topicDescriptions: Record<string,string> = category ? topics[category] : {};
   const groups = Object.keys(topicDescriptions);
   const selectedTopic = groups.find(group => subSlug(group) === sub);
-  const visible = pool.filter(
+  const visible = matchingSources(pool.filter(
     (s) =>
       (!sub || subSlug(s.subcategory) === sub) &&
       (!params.get('status') || s.status === params.get('status')) &&
       (!params.get('language') || s.language === params.get('language')) &&
       (!params.get('catalog') || s.catalogs.includes(params.get('catalog')!)) &&
       (!params.get('authority') ||
-        s.authorities.includes(params.get('authority')!)) &&
-      [s.title, s.summary, s.publisher, ...s.catalogs]
-        .join(' ')
-        .toLowerCase()
-        .includes((params.get('q') || '').toLowerCase()),
-  );
+        s.authorities.includes(params.get('authority')!)),
+  ), searchWords(query), full);
   const controls: [string, string, string[], Record<string, string>?][] = [
     ['category', 'Wiki category', Object.keys(taxonomy), taxonomy],
     ['status', 'Reading status', Object.keys(accessLabels), accessLabels],
@@ -256,7 +282,7 @@ export function Browse({
           ))}
         </div>
       ) : (
-        <p>No source pages match these filters.</p>
+        <p>No source pages match these filters. Try fewer words or clear a filter.</p>
       )}
       {category && (
         <>
@@ -287,6 +313,7 @@ function getCorpus() {
       const text = e
         ? [
             e.title,
+            s.publisher, ...s.catalogs,
             e.summary,
             ...e.tags,
             ...e.sections.flatMap((x) => [
@@ -297,35 +324,17 @@ function getCorpus() {
             ...e.keyFacts.map((f) => f.fact),
           ].join(' ')
         : '';
-      return [s.id, text.toLowerCase()] as const;
+      return [s.id, normalizeSearch(text)] as const;
     }),
   ).then((pairs) => new Map(pairs)));
 }
 export function WikiSearch({ query }: { query: string }) {
-  const [full, setFull] = useState<Map<string, string>>();
-  useEffect(() => {
-    let live = true;
-    if (query.trim())
-      getCorpus().then((data) => {
-        if (live) setFull(data);
-      });
-    return () => {
-      live = false;
-    };
-  }, [query]);
-  const needle = query.trim().toLowerCase();
-  const matches = needle
-    ? items.filter((i) =>
-        (i.title + ' ' + i.text).toLowerCase().includes(needle),
-      )
-    : [];
-  const sources = needle
-    ? sourceIndex.filter((s) =>
-        (full?.get(s.id) ?? (s.title + ' ' + s.summary).toLowerCase()).includes(
-          needle,
-        ),
-      )
-    : [];
+  const full = useSourceCorpus(query);
+  const terms = searchWords(query);
+  const needle = terms.length > 0;
+  const matches = needle ? items.filter(i => matchesWords(normalizeSearch(i.title+' '+i.text), terms))
+    .sort((a,b) => titleHits(b.title,terms) - titleHits(a.title,terms)) : [];
+  const sources = needle ? matchingSources(sourceIndex, terms, full) : [];
   return (
     <div className="wk-page">
       <div className="wk-kicker">Wiki search</div>
@@ -341,9 +350,8 @@ export function WikiSearch({ query }: { query: string }) {
       </label>
       {needle && !full && <p role="status">Searching the full source text…</p>}
       {needle && full && !sources.length && !matches.length && (
-        <p>No local pages match this search.</p>
+        <p>No local pages match this search. Try fewer words or browse the <a href="#/atlas/resources">Source library</a>.</p>
       )}
-      <ItemGroups matches={matches} />
       {sources.length > 0 && (
         <section data-type="Sources">
           <h2>
@@ -356,6 +364,7 @@ export function WikiSearch({ query }: { query: string }) {
           </div>
         </section>
       )}
+      <ItemGroups matches={matches} />
     </div>
   );
 }

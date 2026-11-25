@@ -548,3 +548,15 @@ test('source commentary stays off the affected Reading pages and library cards',
     await expect(page.locator('main')).not.toContainText(editorial);
   }
 });
+
+test('source search and filtered collections find out-of-order accented terms', async ({ page }) => {
+  for (const route of ['atlas/search', 'atlas/resources', 'atlas/wiki/category/competition']) {
+    await go(page, route + '?q=r%C3%A9sults%20CMAS');
+    const results = page.locator('[data-source="cmas-results"]');
+    await expect(results).toBeVisible();
+    const cards = page.locator('[data-source]');
+    const firstTitle = await cards.first().locator('strong').innerText();
+    expect(firstTitle.toLowerCase()).toContain('results');
+    await expect(page.locator('main')).not.toContainText('No local pages match');
+  }
+});

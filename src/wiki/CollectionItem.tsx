@@ -1,6 +1,6 @@
 import { CoachingDiagram } from './CoachingDiagram';
 import { citedSource, type Raw, type Value } from './research';
-import {entryHref} from './navigation';
+import {entryHref, sourceByRecord} from './navigation';
 import { articleTitle } from '../data';
 import {resolveArticleId} from './catalog';
 import {collectionNotes, directoryConsequences} from './collection-copy';
@@ -27,7 +27,7 @@ export function CollectionItem({record:r,kind,catalog,index,href}:{record:Raw;ki
       body=<table><tbody>{rows.filter(([,v])=>str(v)).map(([k,v])=><tr key={str(k)}><th scope="row">{str(k)}</th><td>{str(v)}</td></tr>)}</tbody></table>;break;
     }
     case 'readingPaths':body=<ol>{list(r.chapterIds).map(id=><li key={id}><a href={'#/atlas/wiki/'+resolveArticleId(id)}>{articleTitle(resolveArticleId(id))}</a></li>)}</ol>;break;
-    case 'notIncluded':body=<p>{str(r.reason).split(/ (?=Preserve |Retain |Do not |Keep )/)[0]}</p>;break;
+    case 'notIncluded':body=<p>{sourceByRecord.get('suppliers:notIncluded:excluded-' + index)?.summary}</p>;break;
     case 'importantCorrections':body=<p>{str(r.detail)}</p>;break;
     default:body=<p>{str(r.definition ?? r.explanation ?? r.body ?? r.summary ?? r.purpose ?? r.note)}</p>;
   }

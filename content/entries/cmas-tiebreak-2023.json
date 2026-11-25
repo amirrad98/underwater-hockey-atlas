@@ -10,7 +10,7 @@
     "rankings",
     "tiebreaks"
   ],
-  "summary": "CMAS lists a January 2023 determination concerning teams tied on points. It belongs to the interpretation of competition standings. The catalog identifies the subject and edition, but the original download required member access during this review.",
+  "summary": "CMAS lists a January 2023 determination concerning teams tied on points. It belongs to the interpretation of competition standings. The earlier guide identifies the subject and edition. Access to the original download required membership.",
   "sections": [
     {
       "heading": "A tied table is a competition issue",
@@ -21,7 +21,7 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The date and subject above rely on the public index and the catalog. The order of tiebreakers and any special cases in this January determination could not be checked against its own text."
+        "On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The public list and an earlier guide supply the publication date and subject. The order of tiebreakers and any special cases in this January determination could not be checked against its own text."
       ]
     }
   ],
@@ -35,8 +35,8 @@
       "fact": "Its heading refers specifically to teams tied on a points table."
     },
     {
-      "locator": "Rules catalog, caveat",
-      "fact": "The catalog calls for event-specific confirmation of applicability."
+      "locator": "Earlier rules guide, event applicability",
+      "fact": "Confirm which edition applies with the event organisers."
     }
   ],
   "access": {

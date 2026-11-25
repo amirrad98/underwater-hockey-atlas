@@ -26,7 +26,7 @@ test('resources expose functional filters and source links', async ({ page }) =>
   await page.goto('/underwater-hockey-atlas/#/atlas/resources')
   const cards = page.locator('.wk-card[data-source]')
   await expect(cards).toHaveCount(241)
-  for (const [label, key] of [['Wiki category','category'], ['Reading status','status'], ['Source language','language'], ['Source catalogue','catalogs'], ['Source authority','authorities']] as const) {
+  for (const [label, key] of [['Wiki category','category'], ['Reading status','status'], ['Source language','language'], ['Source collection','catalogs'], ['Source authority','authorities']] as const) {
     const filter = page.getByRole('combobox', {name:label})
     const selected = await filter.selectOption({index:1})
     const expected = sourceIndex.filter(s => Array.isArray(s[key]) ? (s[key] as string[]).includes(selected[0]) : s[key] === selected[0])

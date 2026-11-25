@@ -10,7 +10,7 @@
     "competencies",
     "officials"
   ],
-  "summary": "The federation’s detailed referee standards have an individual download address in the hockey regulations collection. The rules catalog identifies referee competency as the subject and records the existence of a June 2024 metadata date, while leaving the PDF revision unsettled.",
+  "summary": "The federation’s detailed referee standards have an individual download address in the hockey regulations collection. An earlier referee guide identifies competency as the subject. It gives a June 2024 file date but leaves the revision of the PDF unresolved.",
   "sections": [
     {
       "heading": "Tracking a competency reference",
@@ -21,7 +21,7 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "During the 25 November 2026 check, direct access failed twice and the secondary retrieval reached an account login. The catalog supplies the description of the document’s subject. A practical test, a fitness threshold, a scoring scale or an international promotion requirement cannot be attributed to these detailed standards on that basis."
+        "During the 25 November 2026 check, direct access failed twice and the secondary retrieval reached an account login. The earlier referee guide supplies the subject description. A practical test, a fitness threshold, a scoring scale or an international promotion requirement cannot be attributed to these detailed standards on that basis."
       ]
     }
   ],
@@ -31,11 +31,11 @@
       "fact": "CMAS lists the detailed standard as a standalone document."
     },
     {
-      "locator": "Catalog, date field",
+      "locator": "Earlier guide, file date",
       "fact": "The June metadata date is distinguished from a verified PDF revision."
     },
     {
-      "locator": "Catalog, document description",
+      "locator": "Earlier guide, document description",
       "fact": "The source is identified as a competency standards document."
     }
   ],

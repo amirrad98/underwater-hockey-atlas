@@ -148,3 +148,4 @@ R3-7 progress delivered: 42-source-relevance, 4 images; receipt message:mcp:ab9f
 R3-8 progress delivered: 43-collection-navigation, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:e7bcce7f-4163-4233-947e-7dcd7f9d2e01.
 R3-2 progress delivered: 44-video-instruction, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:7109edbe-3b35-4d7a-a82f-e08d591c0109.
 R3-3 progress delivered: 45-destination-names, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:0122b864-cf33-4c64-b66b-22b9f996a947.
+R3-9 progress delivered: 46-reader-language, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:dcc56e4f-57b5-41bb-b7f4-42548c4138a8.

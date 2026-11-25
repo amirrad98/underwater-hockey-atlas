@@ -31,7 +31,7 @@
       "url": "https://www.gbuwh.co.uk/page/introductory-training-course",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the address led to a login prompt on both checks. No course text was visible in the public response. The identification as introductory training comes from the coaching catalog. Its syllabus, assessment arrangements and next available date remain unverified here. For the separately published Level 1 scheme, the BOA coaching overview supplies its own module and assessment information."
+      "reason": "On 25 November 2026 the address led to a login prompt on both checks. No course text was visible in the public response. The earlier coaching guide describes the training as introductory. Its syllabus, assessment arrangements and next available date remain unverified here. For the separately published Level 1 scheme, the BOA coaching overview supplies its own module and assessment information."
     },
     {
       "entry": "city-map",
@@ -47,7 +47,7 @@
       "url": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 both direct requests to this download were denied and a second retrieval service could not return the file. The rules catalog attributes the earlier failure to a login gate. No eligibility definition, appeal route or exception from this particular document was available to check."
+      "reason": "On 25 November 2026 both direct requests to this download were denied and a second retrieval service could not return the file. An earlier access check encountered a member sign-in. No eligibility definition, appeal route or exception from this particular document was available to check."
     },
     {
       "entry": "cmas-corner",
@@ -55,7 +55,7 @@
       "url": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. The earlier catalog identifies a login gate. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception."
+      "reason": "The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. An earlier attempt reached a member sign-in screen. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception."
     },
     {
       "entry": "cmas-eligibility",
@@ -79,7 +79,7 @@
       "url": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "Two local requests were denied on 25 November 2026 and a separate retrieval of the download failed. The catalog documents an earlier login requirement. The public listing and research record support the document’s identity but do not support stating a voting procedure, a committee appointment rule or a later amendment."
+      "reason": "Two local requests were denied on 25 November 2026 and a separate retrieval of the download failed. An earlier attempt required a member login. The public listing identifies the governance document. Its voting procedures, appointment rules and subsequent amendments remain unavailable."
     },
     {
       "entry": "cmas-ref-code-2025",
@@ -95,7 +95,7 @@
       "url": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 local download requests were blocked and the web retrieval led to the federation sign-in screen. The description of its course-planning role comes from the catalog, checked against the index title. The file was unavailable for confirming contact hours, assessment format or instructor qualifications."
+      "reason": "On 25 November 2026 local download requests were blocked and the web retrieval led to the federation sign-in screen. The earlier rules guide describes the document as a course-planning resource. The public list supplies its title. The file was unavailable for confirming contact hours, assessment format or instructor qualifications."
     },
     {
       "entry": "cmas-ref-overview",
@@ -103,7 +103,7 @@
       "url": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. This entry uses the catalog’s description and the public index to distinguish the files. Requirements for renewal, progression or retaining an appointment could not be verified."
+      "reason": "The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. The public list and the earlier referee guide give different titles to the overview and the detailed requirements. Requirements for renewal, progression or retaining an appointment could not be verified."
     },
     {
       "entry": "cmas-ref-standards",
@@ -111,7 +111,7 @@
       "url": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "During the 25 November 2026 check, direct access failed twice and the secondary retrieval reached an account login. The catalog supplies the description of the document’s subject. A practical test, a fitness threshold, a scoring scale or an international promotion requirement cannot be attributed to these detailed standards on that basis."
+      "reason": "During the 25 November 2026 check, direct access failed twice and the secondary retrieval reached an account login. The earlier referee guide supplies the subject description. A practical test, a fitness threshold, a scoring scale or an international promotion requirement cannot be attributed to these detailed standards on that basis."
     },
     {
       "entry": "cmas-tiebreak-2023",
@@ -119,7 +119,7 @@
       "url": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The date and subject above rely on the public index and the catalog. The order of tiebreakers and any special cases in this January determination could not be checked against its own text."
+      "reason": "On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The public list and an earlier guide supply the publication date and subject. The order of tiebreakers and any special cases in this January determination could not be checked against its own text."
     },
     {
       "entry": "cmas-tv",
@@ -151,7 +151,7 @@
       "url": "https://www.bentfishusa.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 neither DNS lookup through the two storefront requests located the named host. The account here relies on the supplier catalog’s USA exclusion. A successor, current product availability and any relationship to the Canadian operation remain unverified."
+      "reason": "On 25 November 2026 neither DNS lookup through the two storefront requests located the named host. The historical US supplier listing gives the name Bentfish USA. A successor, current product availability and any relationship to the Canadian operation remain unverified."
     },
     {
       "entry": "excluded-3",
@@ -159,7 +159,7 @@
       "url": "https://www.hockeysub.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "Certificate validation failed twice on 25 November 2026. A further read-only connection without certificate checking reached a generic hosting notice identifying Groupe RAS. It did not return the Hockeysub shop. The host’s business address and maintenance contact describe an IT provider and cannot be used as a hockey retailer’s purchasing contact. The supplier identification remains a lead from the original catalogue."
+      "reason": "Certificate validation failed twice on 25 November 2026. A further read-only connection without certificate checking reached a generic hosting notice identifying Groupe RAS. It did not return the Hockeysub shop. The host’s business address and maintenance contact describe an IT provider and cannot be used as a hockey retailer’s purchasing contact. The earlier equipment list supplies the trading name."
     },
     {
       "entry": "excluded-5",
@@ -167,7 +167,7 @@
       "url": "https://sausgear.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "The sausgear.com host could not be resolved on either attempt on 25 November 2026. This review could therefore check neither the indexed products nor a current means of ordering them. Its account of what the search catalog showed is drawn from the earlier exclusion record."
+      "reason": "The sausgear.com host could not be resolved on either attempt on 25 November 2026. This review could therefore check neither the indexed products nor a current means of ordering them. The earlier supplier list preserves the description from that search result."
     },
     {
       "entry": "faas-podiums",
@@ -175,7 +175,7 @@
       "url": "https://www.faas.org.ar/podios",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The initial HTML and a rendered visit on 25 November 2026 showed the hockey heading and associated graphic but no named hockey medallists or dated hockey results table. The general purpose of the entry comes from the federation’s headings and the catalogued podiums URL. No inference is made about whether the federation maintains additional records offline or elsewhere. For a separately verified result involving Argentine clubs, the regional federation’s Medellín cup post identifies actual teams and divisions."
+      "reason": "The initial HTML and a rendered visit on 25 November 2026 showed the hockey heading and associated graphic but no named hockey medallists or dated hockey results table. The general purpose of the entry comes from the federation’s headings and the podiums page address. No inference is made about whether the federation maintains additional records offline or elsewhere. For a separately verified result involving Argentine clubs, the regional federation’s Medellín cup post identifies actual teams and divisions."
     },
     {
       "entry": "fall-2026-schedule",

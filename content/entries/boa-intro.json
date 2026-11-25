@@ -11,7 +11,7 @@
     "member access",
     "course listings"
   ],
-  "summary": "The catalog identifies this British Octopush Association address as an introductory training course. Following it during this review reached the association’s account sign-in page. The publicly visible controls establish how members reach the service while leaving the course details unconfirmed.",
+  "summary": "An earlier coaching guide identifies the British Octopush Association page as an introductory training course. Following it during this review reached the association’s account sign-in page. The publicly visible controls establish how members reach the service while leaving the course details unconfirmed.",
   "sections": [
     {
       "heading": "The association’s public membership route",
@@ -22,13 +22,13 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026 the address led to a login prompt on both checks. No course text was visible in the public response. The identification as introductory training comes from the coaching catalog. Its syllabus, assessment arrangements and next available date remain unverified here. For the separately published Level 1 scheme, the BOA coaching overview supplies its own module and assessment information."
+        "On 25 November 2026 the address led to a login prompt on both checks. No course text was visible in the public response. The earlier coaching guide describes the training as introductory. Its syllabus, assessment arrangements and next available date remain unverified here. For the separately published Level 1 scheme, the BOA coaching overview supplies its own module and assessment information."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Catalog coaching source",
+      "locator": "Historical coaching guide, course listing",
       "fact": "The inventory assigns this address to British introductory training."
     },
     {

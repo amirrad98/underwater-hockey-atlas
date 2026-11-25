@@ -497,7 +497,7 @@ const starterArticles: Article[] = [
       },
       {
         heading: "Read the map honestly",
-        body: "Map points preserve each catalog’s precision: some are city or suburb points, others are sourced venue points. National organizations and locations without verified coordinates remain unpinned. The list is a small editorial selection, not a census of the sport or a statement that unlisted countries have no underwater hockey.",
+        body: "Some map markers show a city or suburb. Others show a specific venue. The directory also lists national organisations and clubs without known coordinates. The list is a small editorial selection, not a census of the sport or a statement that unlisted countries have no underwater hockey.",
       },
       {
         heading: "Before travelling",

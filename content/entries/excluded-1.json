@@ -10,7 +10,7 @@
     "dealer directories",
     "excluded suppliers"
   ],
-  "summary": "My Octopush entered the supplier research as a lead from a manufacturer’s dealer listing. The catalog records the lead separately from verified suppliers because researchers could not confirm a working shop at the named address.",
+  "summary": "A manufacturer’s dealer list gave myoctopush.com as the address for My Octopush. The domain could not be reached in November 2026, so the equipment range, service area and current ordering arrangements remain unknown.",
   "sections": [
     {
       "heading": "How the shop entered the directory",
@@ -27,8 +27,8 @@
   ],
   "keyFacts": [
     {
-      "locator": "Supplier catalog, notIncluded.name",
-      "fact": "The catalog label is My Octopush."
+      "locator": "Historical supplier list, exclusions.name",
+      "fact": "The earlier equipment list calls the business My Octopush."
     },
     {
       "locator": "Exclusion reason",
@@ -46,7 +46,7 @@
     "note": "The domain myoctopush.com failed DNS resolution twice on 25 November 2026. No shop body was available from which to check its relationship to the manufacturer, equipment range or service area. The earlier exclusion note is the basis for identifying this retailer lead. No HTTP response from https://myoctopush.com/ via 2 HTTP requests."
   },
   "attribution": {
-    "publisher": "My Octopush (supplier catalog label)",
+    "publisher": "My Octopush (historical supplier name)",
     "url": "https://myoctopush.com/",
     "language": "English",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

@@ -258,7 +258,7 @@ test('all library and category filters update the URL, results, reload and histo
     for (const [label, key] of [
       ['Reading status', 'status'],
       ['Source language', 'language'],
-      ['Source catalogue', 'catalog'],
+      ['Source collection', 'catalog'],
       ['Source authority', 'authority'],
       ['Wiki category', 'category'],
     ]) {

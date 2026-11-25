@@ -10,7 +10,7 @@
     "excluded suppliers",
     "store verification"
   ],
-  "summary": "Hockeysub is a supplier lead whose website could not be verified in either review. The earlier catalog describes a failure while resolving robots information. The present requests reached a different technical obstacle before any store content could be inspected.",
+  "summary": "Hockeysub is a supplier lead whose website could not be verified in either review. The earlier attempt failed while checking the website’s instructions for automated requests. The present requests reached a different technical obstacle before any store content could be inspected.",
   "sections": [
     {
       "heading": "Identifying the retail lead",
@@ -21,14 +21,14 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "Certificate validation failed twice on 25 November 2026. A further read-only connection without certificate checking reached a generic hosting notice identifying Groupe RAS. It did not return the Hockeysub shop. The host’s business address and maintenance contact describe an IT provider and cannot be used as a hockey retailer’s purchasing contact. The supplier identification remains a lead from the original catalogue."
+        "Certificate validation failed twice on 25 November 2026. A further read-only connection without certificate checking reached a generic hosting notice identifying Groupe RAS. It did not return the Hockeysub shop. The host’s business address and maintenance contact describe an IT provider and cannot be used as a hockey retailer’s purchasing contact. The earlier equipment list supplies the trading name."
       ]
     }
   ],
   "keyFacts": [
     {
       "locator": "Excluded supplier record",
-      "fact": "The catalog uses the trading label Hockeysub."
+      "fact": "The earlier equipment list uses the name Hockeysub."
     },
     {
       "locator": "Exclusion URL",
@@ -46,7 +46,7 @@
     "note": "The response with certificate checks disabled was an unrelated hosting notice. No Hockeysub products could be read."
   },
   "attribution": {
-    "publisher": "Hockeysub (supplier catalog label)",
+    "publisher": "Hockeysub (historical supplier name)",
     "url": "https://www.hockeysub.com/",
     "language": "English",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

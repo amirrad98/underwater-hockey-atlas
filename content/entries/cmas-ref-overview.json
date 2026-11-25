@@ -10,7 +10,7 @@
     "referee levels",
     "status"
   ],
-  "summary": "CMAS lists an overview alongside its detailed referee standards. The rules catalog describes the overview as a guide to levels, expectations and keeping referee status. The public material identifies its role in the set without exposing the conditions attached to a particular level.",
+  "summary": "CMAS lists an overview alongside its detailed referee standards. An earlier referee guide describes the overview as an introduction to levels, expectations and the requirements for retaining referee status. The public material identifies its role in the set without exposing the conditions attached to a particular level.",
   "sections": [
     {
       "heading": "Where the overview fits",
@@ -21,7 +21,7 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. This entry uses the catalog’s description and the public index to distinguish the files. Requirements for renewal, progression or retaining an appointment could not be verified."
+        "The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. The public list and the earlier referee guide give different titles to the overview and the detailed requirements. Requirements for renewal, progression or retaining an appointment could not be verified."
       ]
     }
   ],
@@ -31,11 +31,11 @@
       "fact": "The overview is indexed independently of detailed standards."
     },
     {
-      "locator": "Catalog, version field",
-      "fact": "The catalog associates the launch with 26 April 2024."
+      "locator": "Earlier guide, version",
+      "fact": "The earlier guide dates the launch to 26 April 2024."
     },
     {
-      "locator": "Catalog, description",
+      "locator": "Earlier guide, description",
       "fact": "Maintaining referee status is among the topics assigned to the overview."
     }
   ],

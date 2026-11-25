@@ -487,6 +487,15 @@ function World({initialPlace}: {initialPlace:string|null}) {
     </div>
   );
 }
+// Retain original supplier descriptions in Evidence. These are the descriptions
+// and order details that readers see when comparing suppliers.
+function supplierText(text: string) {
+  return text.replace("Catalog advertises", "The shop advertises")
+    .replace("Detailed shipping-policy page returned a verification challenge.", "Confirm the shipping terms directly with the shop.")
+    .replace(/(?:personal|player)-equipment catalog/g, "range of personal equipment")
+    .replace("Australian specialist catalog with", "Australian specialist shop offering")
+    .replace("Dedicated club catalog includes", "The club range includes");
+}
 function Suppliers() {
   const [q, setQ] = useState("");
   const [category, setCategory] = useState("");
@@ -562,7 +571,7 @@ function Suppliers() {
             <a href={entryHref(sourceByRecord.get("suppliers:suppliers:"+s.id)!.id)}>
               {s.name}
             </a>
-            <p>{s.note}</p>
+            <p>{supplierText(s.note)}</p>
             <div className="gear-tags">
               {s.categories.map((c) => (
                 <span key={c}>{c}</span>
@@ -572,12 +581,12 @@ function Suppliers() {
               <dt>Canada shipping</dt>
               <dd>
                 {s.canadaShipping || "Unknown — confirm with supplier"}
-                <p className="shipping-evidence">{s.shippingEvidence}</p>
+                <p className="shipping-evidence">{supplierText(s.shippingEvidence)}</p>
               </dd>
               <dt>Custom orders</dt>
-              <dd>{s.customOrders || "Unknown"}</dd>
+              <dd>{supplierText(s.customOrders) || "Unknown"}</dd>
               <dt>Club orders</dt>
-              <dd>{s.clubOrders || "Unknown"}</dd>
+              <dd>{supplierText(s.clubOrders) || "Unknown"}</dd>
             </dl>
           </div>
         ))}

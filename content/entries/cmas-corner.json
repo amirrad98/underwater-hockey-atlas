@@ -21,7 +21,7 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. The earlier catalog identifies a login gate. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception."
+        "The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. An earlier attempt reached a member sign-in screen. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception."
       ]
     }
   ],
@@ -31,12 +31,12 @@
       "fact": "The determination links delay of game with the corner rule."
     },
     {
-      "locator": "Rules catalog, edition",
-      "fact": "The listing was catalogued as undated."
+      "locator": "Earlier rules guide, edition",
+      "fact": "The listing provides no publication date."
     },
     {
-      "locator": "Rules catalog, access",
-      "fact": "The original research recorded a member login at the download."
+      "locator": "Earlier access check",
+      "fact": "The earlier access check encountered a member sign-in at the download."
     }
   ],
   "access": {

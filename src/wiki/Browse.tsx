@@ -118,7 +118,7 @@ export function Browse({
     ['language', 'Source language', unique(pool.map((s) => s.language))],
     [
       'catalog',
-      'Source catalogue',
+      'Source collection',
       unique(pool.flatMap((s) => s.catalogs)),
       catalogNames,
     ],

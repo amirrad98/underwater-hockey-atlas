@@ -16,7 +16,7 @@
     {
       "heading": "Separating the camera from the place",
       "paragraphs": [
-        "The pair immediately following the at-sign in the URL is 53.9144313, −122.7498719. A zoom value follows it. The place-specific values farther along are 53.9144691 and −122.7478262. The club catalog directs the importer to use the latter pair, introduced by the 3d and 4d markers. This is a point derived from a municipality-linked map address. Its number of decimal places does not imply an independent survey of the building."
+        "The pair immediately following the at-sign in the URL is 53.9144313, −122.7498719. A zoom value follows it. The place-specific values farther along are 53.9144691 and −122.7478262. In the map link, the 3d and 4d markers introduce the pair of numbers for the selected location. This is a point derived from a municipality-linked map address. Its number of decimal places does not imply an independent survey of the building."
       ]
     },
     {

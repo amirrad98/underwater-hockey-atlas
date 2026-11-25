@@ -10,7 +10,7 @@
     "organisations",
     "participation"
   ],
-  "summary": "The catalogued Philippine address returned a page mixing a hockey news teaser with unfinished shipping and warehousing content. It gives a lead for researching the confederation while leaving essential participation details unconfirmed.",
+  "summary": "The Philippine hockey website returned a page mixing a hockey news teaser with unfinished shipping and warehousing content. It gives a lead for researching the confederation while leaving essential participation details unconfirmed.",
   "sections": [
     {
       "heading": "What the address actually displayed",
@@ -46,7 +46,7 @@
     "note": "The returned template and its brief news teaser do not verify current hockey activity. Retrieved 200 https://pilipinasuwh.com/ via 1 HTTP request."
   },
   "attribution": {
-    "publisher": "Philippine Underwater Hockey Confederation website as catalogued",
+    "publisher": "Philippine Underwater Hockey Confederation (historical attribution)",
     "url": "https://pilipinasuwh.com/",
     "language": "English",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

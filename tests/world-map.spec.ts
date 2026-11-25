@@ -153,3 +153,12 @@ test('local basemap loads with external requests blocked and remains usable offl
   await expect(page.locator('.map-pin')).toHaveCount(1)
   await expect(basemap).toHaveJSProperty('naturalWidth', 360)
 })
+
+test('world directory explains venue locations in plain language', async ({ page }) => {
+  await page.goto(worldRoute)
+  await page.locator('.place-evidence').evaluateAll(cards => cards.forEach(card => card.setAttribute('open', '')))
+  await expect(page.locator('main')).not.toContainText(/unpinned|geocod(?:e|ed)|crowd-map|page fetch|crosswalk/i)
+  const nova = page.locator('.place-card').filter({ has: page.getByRole('heading', { name: 'NOVA Underwater Hockey' }) })
+  await expect(nova).toContainText('NOVA practices at UBC Aquatic Centre in Vancouver')
+  await expect(nova).toContainText('club and facility confirm the venue address')
+})

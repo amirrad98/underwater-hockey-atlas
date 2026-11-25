@@ -606,7 +606,37 @@ const baseArticles: Article[] = [
     })),
   ...importedArticles,
 ];
-export const places: Place[] = importedPlaces;
+const mapPrecision: Record<string, string> = {
+  'venue named; not geocoded · unpinned': 'Named venue. No map marker.',
+  'venue point from OSM-derived source; club and facility address independently corroborated': 'The club and facility confirm the venue address.',
+  'city-level crowd geocode': 'Approximate city location.',
+  'club region only; session finder must be checked · unpinned': 'Club region. No map marker.',
+  'OSM-derived venue point; club use only crowd-sourced': 'Venue location from OpenStreetMap. Ask the club about pool use.',
+  'venue-level crowd geocode': 'Venue location supplied by community contributors.',
+  'suburb-level geographic point; NOT a pool pin': 'Approximate suburb location.',
+  'venue named by federation; crowd geocode': 'Federation-listed venue. Community contributors supplied the map location.',
+  'island-level crowd geocode; not a pool': 'Approximate island location.',
+  'city/state only; use association trial route · unpinned': 'City or state only. No map marker.',
+  'city only; no pool verified · unpinned': 'City only. No confirmed pool address.',
+  'National organization · unpinned': 'National organisation. No individual venue.',
+  'Municipality-linked venue point; not separately surveyed': 'Venue location from the city’s pool map.',
+};
+export const places: Place[] = importedPlaces.map((place: Place) => {
+  const details = place.metadata ?? {};
+  let description = place.description;
+  if (place.id === 'ca-nova') description = 'NOVA practices at UBC Aquatic Centre in Vancouver. Contact the club for current times.';
+  else if (place.region === 'National organizations') {
+    description = [details.umbrella_organization, details.hockey_organization].filter((v, i, a) => v && a.indexOf(v) === i).join(' · ');
+  } else if (details.city) {
+    const venue = String(details.venue_or_area ?? '').split(' (crowd-directory')[0];
+    const activity = place.id === 'ca-camo' ? 'Club advertises a 2026–2027 season.'
+      : place.id === 'fr-clermont' ? 'Pool listed for 2022–2023. Check with the club before visiting.'
+      : place.id === 'au-act' ? 'Club advertises a weekly practice. Confirm the current time.'
+      : 'Contact the organisation for current practice times.';
+    description = [details.city, venue, activity].filter((v, i, a) => v && a.indexOf(v) === i).join(' · ');
+  }
+  return { ...place, description, precision: mapPrecision[place.precision] ?? place.precision };
+});
 const expandedWiki = integrateWiki(baseArticles, baseResources, canonicalSourceUrl);
 const expandedPlaybook = integratePlaybookSources(expandedWiki.resources, canonicalSourceUrl);
 export const resources: Resource[] = expandedPlaybook.resources;

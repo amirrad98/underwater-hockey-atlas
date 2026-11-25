@@ -421,7 +421,7 @@ function World({initialPlace}: {initialPlace:string|null}) {
       <PageHeading
         tag="PEOPLE & PLACES"
         title="Find your patch of blue."
-        body="Explore national organizations, representative clubs and known venues. Each record keeps its coordinate precision and evidence; a marker is not a guarantee of a current session."
+        body="Find national organisations, clubs and pools. Some markers show a city or suburb. Open a listing for venue details and contact the club before visiting."
       />
       <div className="world-controls">
         <label className="resource-search">

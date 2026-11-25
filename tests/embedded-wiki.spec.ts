@@ -516,7 +516,7 @@ test('in-page links use the destination name on every reading surface', async ({
     }
     await page.locator('main details').evaluateAll(nodes => nodes.forEach(d => d.setAttribute('open', '')));
     const reading = await page.locator('main').innerText();
-    const internal = reading.match(/\bcatalog(?:ue)?(?:s|d|ued)?\b|research record|\bindexed\b|geocod\w*|unpinned|crowd.map|version conflict|\bthe record\b|\bthis entry\b/i);
+    const internal = reading.match(/\bcatalog(?:ue)?(?:s|d|ued)?\b|research record|\bindexed\b|geocod\w*|unpinned|crowd.map|version conflict|\bthe record\b|\bthis entry\b|parts of the research|led researchers|(?:supplier|source) reviewers?|should be attributed|reproducible citation|is evidence of|as evidence of|direct evidence of|a (?:history )?researcher can cite|when citing (?:this page|the document)/i);
     if (internal) errors.add(href + ' contains ' + reading.slice(Math.max(0, internal.index! - 30), internal.index! + 60));
     for (const link of await page.locator('a[href^="#/"]').evaluateAll(nodes => nodes.map(a => ({
       href: a.getAttribute('href')!, label: (a.querySelector('h3,strong')?.textContent || a.getAttribute('aria-label') || a.textContent || '').trim(),
@@ -530,4 +530,21 @@ test('in-page links use the destination name on every reading surface', async ({
     }
   }
   expect([...errors].slice(0,60)).toEqual([]);
+});
+
+test('source commentary stays off the affected Reading pages and library cards', async ({page}) => {
+  const editorial = /parts of the research|led researchers|(?:supplier|source) reviewers?|should be attributed|reproducible citation|(?:is|as|direct) evidence of|a (?:history )?researcher can cite/i;
+  const ids = ['bentfish','blake-evolution','cmas-results','nz-ref-resources','tuha-equipment','unbc-history'];
+  await go(page, 'atlas/resources');
+  for (const id of ids) {
+    const card = page.locator('[data-source="' + id + '"]');
+    await expect(card).toContainText(entry(id).summary);
+    await expect(card).not.toContainText(editorial);
+  }
+  for (const id of ids) {
+    await go(page, 'atlas/wiki/source/' + id + '?view=reading');
+    await expect(page.locator('main h1')).toHaveText(entry(id).title);
+    await expect(page.locator('main')).toContainText(entry(id).sections[0].paragraphs[0]);
+    await expect(page.locator('main')).not.toContainText(editorial);
+  }
 });

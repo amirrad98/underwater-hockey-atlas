@@ -181,3 +181,4 @@ R3-2 progress delivered: 59-broadcast-programmes, 4 images; receipt message:mcp:
 R3-1 progress delivered: 60-western-australia-coaching, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:10d1413e-0e28-49a3-8f41-ba8fc9776b68.
 R3-9 progress delivered: 61-source-card-language, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:6433bb0d-5e8b-4e13-a129-681033e45a87.
 R3-5 progress delivered: 62-reader-evidence-commentary, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:2edb6e60-ac6d-4191-8857-c7d3f001a137.
+B3 progress delivered: 63-publication-language-regression, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:755f7ae7-4b19-45f0-81d9-1f5ca297d4b6.

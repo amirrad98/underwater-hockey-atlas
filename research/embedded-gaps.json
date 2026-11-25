@@ -15,7 +15,7 @@
       "url": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
+      "reason": "On 25 November 2026, the public text of the meeting announcement was available, but the accompanying photographs, video and older posts could not be checked."
     },
     {
       "entry": "bentfish",
@@ -23,7 +23,7 @@
       "url": "https://www.bentfishdesign.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the initial certificate checks failed. Chromium later showed a sparse page with contacts and news navigation. It supplied no identifiable Bentfish hockey products or UK ordering information."
+      "reason": "On 25 November 2026, the former UK shop showed no hockey equipment for sale. Its current range and ordering arrangements could not be confirmed."
     },
     {
       "entry": "boa-intro",
@@ -31,7 +31,7 @@
       "url": "https://www.gbuwh.co.uk/page/introductory-training-course",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the address led to a login prompt on both checks. No course text was visible in the public response. The earlier coaching guide describes the training as introductory. Its syllabus, assessment arrangements and next available date remain unverified here. For the separately published Level 1 scheme, the BOA coaching overview supplies its own module and assessment information."
+      "reason": "On 25 November 2026, the introductory course requires a member login. Its lessons, assessment and next course date are visible only to members."
     },
     {
       "entry": "city-map",
@@ -39,7 +39,7 @@
       "url": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 Google Maps identified this as a limited public view. It showed the facility and its address; arrangements for hockey practice need confirmation from the club."
+      "reason": "On 25 November 2026, the public map gives the facility address. Contact the club to confirm when hockey takes place."
     },
     {
       "entry": "cmas-footage-2026",
@@ -47,7 +47,7 @@
       "url": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the public listing included a link to the CMAS player. Direct access to the event page and the separate raw player did not expose a verified YouTube or Vimeo video identifier. The federation’s title and calendar support the description above. Without a playable recording or transcript it would be misleading to describe a goal, identify individual players or supply a timestamp. The official watch page remains the source for anyone seeking the actual broadcast."
+      "reason": "Checked on 25 November 2026. CMAS lists the championship broadcast on its own player. Only the event listing was available for this article. The match footage and commentary could not be viewed, so the teams on screen, goals and individual plays could not be confirmed."
     },
     {
       "entry": "cmas-tv",
@@ -55,7 +55,7 @@
       "url": "https://tv.cmas.org/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the public listings showed the hockey tutorial title. A hockey match schedule, a playable match recording and its access conditions could not be established from that view."
+      "reason": "Checked on 25 November 2026. CMAS listed its hockey tutorial. No schedule of matches or playable match recording was available to confirm the broadcast times or viewing conditions."
     },
     {
       "entry": "core-pucks",
@@ -63,7 +63,7 @@
       "url": "https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the English product address redirected to a shorter product path that returned HTTP 404. The retry reached the same missing page. Without a current product description, the quantity condition and colour options here rely exclusively on the earlier supplier observation. No present stock, substitute product or shipping charge was verified."
+      "reason": "On 25 November 2026, the English product page is no longer available. The earlier offer described colours and a minimum order, but the shop’s present stock and shipping charges could not be confirmed."
     },
     {
       "entry": "excluded-1",
@@ -71,7 +71,7 @@
       "url": "https://myoctopush.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "The domain myoctopush.com failed DNS resolution twice on 25 November 2026. No shop body was available from which to check its relationship to the manufacturer, equipment range or service area. The earlier exclusion note is the basis for identifying this retailer lead."
+      "reason": "On 25 November 2026, the My Octopush shop could not be reached. Its product range, delivery area and present relationship with the manufacturer are unknown."
     },
     {
       "entry": "excluded-2",
@@ -79,7 +79,7 @@
       "url": "https://www.bentfishusa.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 neither DNS lookup through the two storefront requests located the named host. The historical US supplier listing gives the name Bentfish USA. A successor, current product availability and any relationship to the Canadian operation remain unverified."
+      "reason": "On 25 November 2026, the US storefront is unavailable. It is unclear whether anyone still sells equipment under this name in the US or whether the business has a successor."
     },
     {
       "entry": "excluded-3",
@@ -87,7 +87,7 @@
       "url": "https://www.hockeysub.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "Certificate validation failed twice on 25 November 2026. A further read-only connection without certificate checking reached a generic hosting notice identifying Groupe RAS. It did not return the Hockeysub shop. The host’s business address and maintenance contact describe an IT provider and cannot be used as a hockey retailer’s purchasing contact. The earlier equipment list supplies the trading name."
+      "reason": "On 25 November 2026, the former shop address shows a hosting company’s notice. It gives no contact for ordering Hockeysub equipment."
     },
     {
       "entry": "excluded-5",
@@ -95,7 +95,7 @@
       "url": "https://sausgear.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "The sausgear.com host could not be resolved on either attempt on 25 November 2026. The current product range and ordering arrangements could not be confirmed. The earlier supplier list preserves the description from that search result."
+      "reason": "On 25 November 2026, the Saus Gear website could not be reached. Neither its current products nor a way to order from the supplier could be confirmed."
     },
     {
       "entry": "faas-podiums",
@@ -111,7 +111,7 @@
       "url": "https://www.instagram.com/p/DdNdRpuRzGU/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
+      "reason": "On 25 November 2026, the public text of the autumn schedule was available, but the accompanying photographs, video and older posts could not be checked."
     },
     {
       "entry": "ffessm-vol0",
@@ -119,7 +119,7 @@
       "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The September 2025 PDF was missing on 25 November 2026. The comparison uses the successor’s revision history on pages 2 and 46–47; a line-by-line comparison with the older file was unavailable."
+      "reason": "On 25 November 2026, the September 2025 edition was unavailable. The later edition identifies earlier changes on pages 2 and 46–47, but the complete wording of the September text could not be compared."
     },
     {
       "entry": "flick-research",
@@ -127,7 +127,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The public journal record retrieved on 25 November 2026 contained the abstract and citation. The complete protocol, individual results and full discussion were not available in the material inspected. In particular, the abstract provides no evidence that the observed improvement protects against injury. A coach may use this record to identify a study of the movement, but an individual exercise prescription cannot be derived from its before-and-after summary."
+      "reason": "On 25 November 2026, only the journal abstract was available. It describes a change in the group’s performance. The full protocol, each player’s results and any evidence of protection against injury could not be confirmed."
     },
     {
       "entry": "fpas-course",
@@ -135,7 +135,7 @@
       "url": "https://formacao.fpas.pt/courses/grau-i-atividades-subaquaticas/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the federation’s learning site displayed its syllabus, including quiz counts and topic names, but requested a login for participation and stated that registration takes place through the federation. The account-free preview gives no basis for reporting the wording of a quiz, a passing score or the technique demonstrated inside a lesson. The six listed final tests map to M1, M2, M3, M4, M5 and M7. The practical block separately names planning and delivery, assessment of the placement, and the placement dossier and report. Those observations come from the public outline itself."
+      "reason": "On 25 November 2026, the federation publishes its course outline. Taking a lesson or opening a quiz requires registration with the federation and a learner account. The individual questions, passing marks and demonstrations are available inside the course."
     },
     {
       "entry": "hydro-school-guide",
@@ -143,7 +143,7 @@
       "url": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the public shop page showed a price of NZ$25 and an add-to-cart control. It described the publication as a PDF for download. The paid text was not available for review. The page count and topic descriptions here come from the product listing. No individual drill, safety standard or teaching outcome in the book has been independently established from its contents."
+      "reason": "On 25 November 2026, the school coaching guide is sold as a download. Only the shop description was public. The price, intended audience, length and advertised topics come from the seller. The individual drills and advice inside the book could not be checked."
     },
     {
       "entry": "instagram-profile",
@@ -151,7 +151,7 @@
       "url": "https://www.instagram.com/unbctimberwhales/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The public profile was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
+      "reason": "On 25 November 2026, the public text of the club profile was available, but the accompanying photographs, video and older posts could not be checked."
     },
     {
       "entry": "latest-social",
@@ -159,7 +159,7 @@
       "url": "https://www.instagram.com/p/Dd0TIBNAOkB/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
+      "reason": "On 25 November 2026, the public text of the club update was available, but the accompanying photographs, video and older posts could not be checked."
     },
     {
       "entry": "leadership-2025",
@@ -167,7 +167,7 @@
       "url": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
+      "reason": "On 25 November 2026, the public text of the leadership announcement was available, but the accompanying photographs, video and older posts could not be checked."
     },
     {
       "entry": "nationals-2026-report",
@@ -175,7 +175,7 @@
       "url": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
+      "reason": "On 25 November 2026, the public text of the nationals report was available, but the accompanying photographs, video and older posts could not be checked."
     },
     {
       "entry": "philippines",
@@ -183,7 +183,7 @@
       "url": "https://pilipinasuwh.com/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the page could be opened, yet its logistics template gave no dependable basis for confirming the hockey organisation’s present operations. The reference to the Philippine confederation appears under Latest News. The shipping hotline, testimonial names and placeholder service descriptions should not be republished as confederation contacts or officials. No practice venue, hours or membership fee can be verified from this material."
+      "reason": "On 25 November 2026, the name of the Philippine confederation appears among news items on a site about shipping. The telephone numbers and staff testimonials there belong to a logistics business. The material available for the confederation gives no confirmed hockey contact, practice venue, weekly schedule or membership fee. Someone seeking a session still needs confirmation from a local club."
     },
     {
       "entry": "science-apnea",
@@ -191,7 +191,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the authors’ abstract was available through the National Library of Medicine. The full article was unavailable. Group averages cannot set a safe duration or a training target. Never practise breath holding alone or hyperventilate before going underwater."
+      "reason": "On 25 November 2026, only the authors’ abstract was available through the National Library of Medicine. The full paper and the individual measurements could not be checked. Group results provide no safe duration for an individual. Never practise breath holding alone or hyperventilate before going underwater."
     },
     {
       "entry": "science-co2",
@@ -199,7 +199,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The original web address challenged the reader during the 25 November 2026 check. The matching PubMed XML record supplied the abstract, but the full paper was unavailable in that material. The small international subgroup and the all-male comparison limit what the abstract establishes about players generally. The results provide no individual safety limit, no duration target and no reason to practice breath holding without supervision or to hyperventilate before a dive."
+      "reason": "On 25 November 2026, the authors’ abstract was available from PubMed. The full paper was unavailable. Its comparison involved men and included a small international subgroup. The study gives no individual safety limit or duration target. Never practise breath holding alone or hyperventilate before going underwater."
     },
     {
       "entry": "tournament-3v3-2026",
@@ -207,7 +207,7 @@
       "url": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
+      "reason": "On 25 November 2026, the public text of the three-a-side tournament announcement was available, but the accompanying photographs, video and older posts could not be checked."
     },
     {
       "entry": "treatise-fouls-en",
@@ -215,7 +215,7 @@
       "url": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The page was read on 25 November 2026. The public listing gives a description of what is sold, but it did not supply a reviewed copy of the book. No individual foul example or proposed ruling is reproduced here. A publication date in 2021 is also relevant to a reader comparing its commentary with the CMAS rules published in February 2025. Clause numbers and interpretations need to be traced to the edition actually used for a match."
+      "reason": "On 25 November 2026, only the bookseller’s description of the 2021 English edition was public. Checking a particular example, the ruling the author proposes or the edition of the rule cited would require the book itself. The dates matter when comparing a decision with a match played under the February 2025 rules."
     },
     {
       "entry": "treatise-fouls-es",
@@ -223,7 +223,7 @@
       "url": "https://www.amazon.com/dp/B09NR5R2MP",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the retailer provided the description and bibliographic details of the Spanish edition. The complete examples and their cited rule editions remain behind the book purchase."
+      "reason": "On 25 November 2026, the Spanish edition is sold as a book. Its retail description was public, but the worked examples and the rules cited for individual decisions could not be checked."
     },
     {
       "entry": "treatise-fouls-fr",
@@ -231,7 +231,7 @@
       "url": "https://www.amazon.com/dp/B096TTTYPH",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the retailer provided the description and bibliographic details of the French edition. Checking the French treatment of an individual foul would require consulting the relevant page in the complete book."
+      "reason": "On 25 November 2026, the French edition is available to purchase. Only the bookseller’s description was public. The explanation of a particular foul and the rule used to decide it could not be confirmed."
     },
     {
       "entry": "uha-videos",
@@ -239,7 +239,7 @@
       "url": "https://underwaterhockeyaustralia.org.au/playing/videos-of-underwater-hockey/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the original path redirected to /about. The page linked to the federation’s YouTube channel without identifying a recording for the old video address. The rendered content also gives steps for getting gear, finding a club and competing, and lists administrative roles including chief referee and sports integrity officer. Those features document the replacement. They do not establish what appeared in the historical video collection. Treat a match’s observed submersions as descriptions, never training targets or safety limits. All in-water practice needs appropriate supervision, without solo breath holds or hyperventilation."
+      "reason": "On 25 November 2026, the former video address now opens the association’s introduction to the sport. It links the hockey channel, but the programme titles and footage in the original video collection could not be confirmed."
     }
   ]
 }

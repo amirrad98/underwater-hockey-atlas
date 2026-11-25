@@ -374,7 +374,7 @@ test('entry reading fields and attributions avoid internal source terminology', 
 
 test('major documents contain located, sustained coverage in section prose', () => {
   const required = ['ffessm-vol1','ffessm-vol2','ffessm-guide','atlantis','wuha-l1-standard','tssf-coaching','wuha-manual','italian-manual','atlantis-level2','usoa-training','fipsas-hockey','nob-regulations','fpas-rules','ffessm-rules','boa-rules','czech-library'];
-  const additional = ["wa-junior-coaches", "ais-breathhold", "atlantis-132", "auf-breath-hold-statement", "aufq-concussion-2024", "berlin-technique", "brazil-acre-study", "chicago-drills", "cmas-antidoping-2026", "cmas-clean-education", "cmas-ref-course", "cmas-citizenship-2025", "cmas-eligibility", "cmas-internal-2024", "cmas-rules-v13", "cmas-tournament-v1", "fedas-spanish-historical", "ffessm-ie", "ffessm-ref-training", "ffessm-rifahs", "ffessm-vol0", "fipsas-circular-2025-26", "fpas-course", "nz-concussion-2019", "quebec-instructors", "sauwhf-concussion-2024", "science-hemoptysis", "science-submersion", "sfuwh-formations", "singapore-constitution", "tuha-beginners", "tuha-training", "uwh-injury-study-2024", "uwh-spums-2022", "uwh-submersion-study-2023", "uwhref-l3-assessment", "wada-list", "wuha-l1-course", "wuha-l1-quickref", "wuha-signals-course"];
+  const additional = ["wa-junior-coaches", "ais-breathhold", "atlantis-132", "auf-breath-hold-statement", "aufq-concussion-2024", "berlin-technique", "brazil-acre-study", "chicago-drills", "cmas-antidoping-2026", "cmas-clean-education", "cmas-ref-course", "cmas-citizenship-2025", "cmas-eligibility", "cmas-internal-2024", "cmas-rules-v13", "cmas-tournament-v1", "fedas-spanish-historical", "ffessm-ie", "ffessm-ref-training", "ffessm-rifahs", "ffessm-vol0", "fipsas-circular-2025-26", "nz-concussion-2019", "quebec-instructors", "sauwhf-concussion-2024", "science-hemoptysis", "science-submersion", "sfuwh-formations", "singapore-constitution", "tuha-beginners", "tuha-training", "uwh-injury-study-2024", "uwh-spums-2022", "uwh-submersion-study-2023", "uwhref-l3-assessment", "wada-list", "wuha-l1-course", "wuha-l1-quickref", "wuha-signals-course"];
   for (const id of [...required, ...additional]) assert.equal(entries.find(e => e.id === id)?.scale, 'major', id);
   for (const entry of entries.filter(e => e.scale === 'major')) {
     const size = words(entry.sections.flatMap(s => [...s.paragraphs,...s.bullets ?? []]).join(' ')).length;
@@ -478,4 +478,17 @@ test('round-four CMAS downloads document the inspected artifact and its extent',
     assert.deepEqual(evidence.inspectedPages,[1,pages]);
     assert.match(evidence.sha256,/^[0-9a-f]{64}$/);
   }
+});
+
+test('reader gap statements use ordinary publication and availability language', () => {
+  for (const entry of entries.filter(e => e.access.status !== 'read')) {
+    const gap = entry.sections.find(s => s.heading === 'What we could not verify')!;
+    assert.doesNotMatch(gap.paragraphs.join(' '), /\b(?:DNS|certificates?|Chromium|retrieval|HTTPS?|403|404|fetch(?:ed)?|requests?)\b/i, entry.id);
+  }
+});
+
+test('FPAS online course identifies the assessed modules and placement work', () => {
+  const e = entries.find(item => item.id === 'fpas-course')!;
+  assert.match(e.sections.flatMap(s => s.paragraphs).join(' '), /placement dossier and report/);
+  assert.equal(e.scale, undefined);
 });

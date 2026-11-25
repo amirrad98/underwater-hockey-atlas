@@ -1,0 +1,62 @@
+{
+  "id": "ais-breathhold",
+  "title": "Breath Hold Training: Position Statement",
+  "inventoryIds": [
+    "rules:resources:ais-breathhold",
+    "playbook:sources:ais-breathhold"
+  ],
+  "category": "safety-health",
+  "subcategory": "breath-hold-safety",
+  "tags": [
+    "blackout prevention",
+    "supervision",
+    "medical oversight"
+  ],
+  "summary": "The Australian Institute of Sport position statement examines deliberate breath-hold training in aquatic sport. It explains why loss of consciousness underwater is a serious hazard, questions the evidence for performance gains, and asks sporting organizations to take responsibility for supervision, screening and education.",
+  "sections": [
+    {
+      "heading": "Why a swimmer’s experience is insufficient protection",
+      "paragraphs": [
+        "The statement describes hypoxic blackout as a loss of consciousness when the brain receives too little oxygen. A swimmer can then drown. It explains that hyperventilation reduces carbon dioxide and can undermine the urge to breathe that would otherwise prompt a return to the surface. The danger is particularly acute underwater, where taking the next breath requires reaching air. The authors explicitly discourage hyperventilation before any underwater effort.",
+        "The paper also draws attention to the circumstances between efforts. A person who has just surfaced may begin another effort under different physiological conditions from the first. An uneventful earlier dive does not establish that the next one will be safe. The statement warns that even an experienced swimmer can lose consciousness with little warning."
+      ]
+    },
+    {
+      "heading": "What responsibility looks like at club level",
+      "paragraphs": [
+        "The recommendations address organizations as well as individuals. They call for clear protocols, education of athletes and support staff, and medical oversight in relevant sporting environments. The statement says swimmers should never carry out breath-hold training alone. It specifically rejects breath-holding games and challenges and tells athletes to respond to the need to breathe.",
+        "For underwater hockey, the distinction between rehearsing a sport skill and extending a breath hold is important. Practising a pass under qualified supervision has a tactical purpose. Adding a contest to see who stays down longest changes the task and introduces the very incentive the authors warn against. The document gives a risk-management position for high-performance settings. A club should not derive maximum-duration targets from time averages in match research."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Printed p. 1",
+      "fact": "The statement describes a range of breath-hold activities and says none is risk-free."
+    },
+    {
+      "locator": "Printed p. 2",
+      "fact": "Loss of consciousness underwater creates a drowning hazard."
+    },
+    {
+      "locator": "Recommendations and conclusion",
+      "fact": "The authors prioritize athlete welfare over possible performance gains."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the Australian-hosted PDF, printed pp. 1–3 including the blackout discussion and recommendations.",
+    "note": "Retrieved 200 https://underwaterhockeyaustralia.org.au/assets/documents/policies/Breath-Hold-Training-Position-Statement.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Australian Institute of Sport",
+    "url": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Breath-Hold-Training-Position-Statement.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "uwh-submersion-study-2023"
+  ]
+}

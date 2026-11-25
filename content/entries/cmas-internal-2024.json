@@ -1,0 +1,58 @@
+{
+  "id": "cmas-internal-2024",
+  "title": "CMAS Internal Regulations of UWH",
+  "inventoryIds": [
+    "rules:resources:cmas-internal-2024"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "governance",
+  "tags": [
+    "commission",
+    "internal regulations"
+  ],
+  "summary": "The CMAS hockey index includes a document identified as its internal regulations for 2024/01. The research catalog places it with the commission’s governance and procedures. It is a separate item in the index from the sporting rules that players use during a match.",
+  "sections": [
+    {
+      "heading": "What the identifier establishes",
+      "paragraphs": [
+        "The federation groups the internal document with its other hockey regulations, and the 2024/01 designation appears in the link title. The rules inventory records it as international in scope. For a reader tracing a governance question, the title supplies a precise document to request even though the underlying clauses remain inaccessible."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "Two local requests were denied on 25 November 2026 and a separate retrieval of the download failed. The catalog documents an earlier login requirement. The public listing and research record support the document’s identity but do not support stating a voting procedure, a committee appointment rule or a later amendment."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Regulations index",
+      "fact": "The entry is headed as internal regulations of UWH."
+    },
+    {
+      "locator": "Catalog edition",
+      "fact": "The recorded designation is 2024/01."
+    },
+    {
+      "locator": "Catalog description",
+      "fact": "The research places its subject within commission procedures."
+    }
+  ],
+  "access": {
+    "status": "restricted",
+    "checkedOn": "2026-11-25",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "note": "Two local requests were denied on 25 November 2026 and a separate retrieval of the download failed. The catalog documents an earlier login requirement. The public listing and research record support the document’s identity but do not support stating a voting procedure, a committee appointment rule or a later amendment. Retrieved 403 https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

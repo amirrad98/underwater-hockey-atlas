@@ -1,0 +1,60 @@
+{
+  "id": "hydro-resources",
+  "title": "Hydro coaching resources",
+  "inventoryIds": [
+    "coaching:sources:hydro-resources"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "coaching-manuals",
+  "tags": [
+    "booklets",
+    "video review",
+    "New Zealand"
+  ],
+  "summary": "Hydro’s resource collection distinguishes three short UwhTrainer booklets, a longer guide for school coaches and a paid analysis service. The public catalog gives enough detail to compare their intended uses and to tell which items deliver a publication and which require a customer’s own footage.",
+  "sections": [
+    {
+      "heading": "Three booklets and a school guide",
+      "paragraphs": [
+        "The first UwhTrainer item is a fundamentals booklet, advertised as twenty pages. The second, a skills booklet, is listed at twenty-one pages. The third covers drills and exercises in nineteen pages. Each was priced at five New Zealand dollars when inspected. Because they are separate downloads, a reader interested only in exercises can identify the third listing without treating the three titles as chapters of the school guide. The page describes the booklets as useful both for coaching and for players learning something new.",
+        "The school coaching publication is a separate item aimed specifically at New Zealand school coaches. Its listing identifies forty-six pages and gives team assessment as one focus. It was listed at twenty-five New Zealand dollars. The visible item names, prices and page counts describe the products offered on the review date. They do not license redistribution of any purchased booklet."
+      ]
+    },
+    {
+      "heading": "A different type of coaching resource",
+      "paragraphs": [
+        "The fifth item in the collection involves analysis of footage supplied by the customer. The collection displays a price range from sixty to one hundred and twenty New Zealand dollars and directs the reader to choose an option. A coach comparing this with the booklets should account for that difference in inputs. The analysis listing starts with a recording of a particular game or player; the other four listings offer already-written material. The availability filter showed five in-stock items and none out of stock when this public collection was read."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "UwhTrainer 2 listing",
+      "fact": "The second booklet is devoted to skills."
+    },
+    {
+      "locator": "UwhTrainer 3 listing",
+      "fact": "Drills and exercises occupy the third title in the series."
+    },
+    {
+      "locator": "Availability filter",
+      "fact": "Five separate items were indexed as in stock."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "This entry concerns the public collection page. No protected PDF text was used. Retrieved 200 https://hydrouwh.com/collections/resources via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Hydro Underwater Hockey",
+    "url": "https://hydrouwh.com/collections/resources",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "hydro-school-guide",
+    "article:puck-control"
+  ]
+}

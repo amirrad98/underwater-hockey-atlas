@@ -1,0 +1,59 @@
+{
+  "id": "tournament-3v3-2026",
+  "title": "Third annual 3v3 tournament report",
+  "inventoryIds": [
+    "club:sources:tournament_3v3_2026"
+  ],
+  "category": "clubs",
+  "subcategory": "social-events",
+  "tags": [
+    "3v3",
+    "semester tournaments",
+    "2026"
+  ],
+  "summary": "The TimberWhales marked the end of the semester with an account of their third annual three-on-three tournament. The short caption congratulates the participating teams and signals an intention to publish highlights separately.",
+  "sections": [
+    {
+      "heading": "How the team identifies the event",
+      "paragraphs": [
+        "The club uses three pieces of information to identify the competition: its three-against-three format, its place at the end of the academic semester and its description as a third annual event. Together they distinguish it from a university team travelling to Canadian nationals. The caption addresses the teams collectively. Someone assembling a history of local club activities can use the post to document this edition without having to infer a winner or reconstruct the matches from images."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "At the 25 November 2026 review, the post caption was available through the public preview fields, while the media itself was unexamined. The team invites readers to look out for a highlight reel, which establishes an intention to share more footage. This particular caption contains no fixture list, individual results, venue or release date for a reel."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Post date",
+      "fact": "The tournament post appeared on 30 March 2026."
+    },
+    {
+      "locator": "Caption, format",
+      "fact": "The club calls the competition three-on-three."
+    },
+    {
+      "locator": "Caption, recurrence",
+      "fact": "The team describes this edition as the third annual event."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
+    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "breier",
+  "title": "Breier underwater-hockey fins",
+  "inventoryIds": [
+    "coaching:sources:breier",
+    "wiki:sources:breier",
+    "suppliers:sources:breier-uwh",
+    "suppliers:suppliers:breier"
+  ],
+  "category": "equipment",
+  "subcategory": "fins",
+  "tags": [
+    "France",
+    "composites",
+    "fin selection"
+  ],
+  "summary": "Breier’s underwater hockey category combines product listings with advice on blade length, stiffness and foot-pocket fit. The retailer distinguishes complete bifins from blade pairs and offers multiple composites within the same length series, which matters when comparing seemingly similar listings.",
+  "sections": [
+    {
+      "heading": "What the category controls distinguish",
+      "paragraphs": [
+        "The family filter separates the 500 series, the 450 series and accessories. Other filters distinguish composite types and lengths. Within the 500 series the list includes both a complete pair of bifins and a pair of blades in C8 carbon. The C5 carbon listings repeat that distinction. Thus two products with the same nominal length and composite label can be different purchases. A reader comparing prices should first check whether the listing includes the foot pockets or names only the blades.",
+        "The list also contains an anti-fog mask alongside the fin products. This explains why counting every visible item in the category would overstate the number of different fin designs. The family filter provides a way to narrow the comparison before looking at a particular material."
+      ]
+    },
+    {
+      "heading": "How Breier explains fit",
+      "paragraphs": [
+        "The introductory guidance associates a shorter blade with rapid starts and tight changes of direction and describes a longer one in relation to longer sprints. It also suggests considering body size and strength when choosing stiffness. These are the supplier’s selection principles, based on the products it sells. The page gives no individual fitting assessment for a particular player.",
+        "Foot-pocket fit is the third part of the explanation. Breier links it both to comfort and to transferring force from leg to blade. For someone comparing the 450 and 500 listings, the page therefore offers three separate questions: which length matches the intended movement, which stiffness feels manageable and whether the purchase is a complete fin or just its composite blade."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Family filter",
+      "fact": "The 450 and 500 series have distinct filter options."
+    },
+    {
+      "locator": "Composite filter",
+      "fact": "The list offers EG, SG, C5 and C8 labels."
+    },
+    {
+      "locator": "500 series listings",
+      "fact": "C8 carbon appears in separate complete-fin and blade-pair listings."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.breier-sports.com/en/12-underwater-hockey-uwh-fins via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Breier",
+    "url": "https://www.breier-sports.com/en/12-underwater-hockey-uwh-fins",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "cmas-rules-v13"
+  ]
+}

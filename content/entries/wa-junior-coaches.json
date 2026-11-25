@@ -43,7 +43,7 @@
     "status": "unavailable",
     "checkedOn": "2026-11-25",
     "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
-    "note": "On 25 November 2026 the named host failed to resolve on two requests. Without the PDF it was impossible to check the wording of a responsibility, who appoints the coach or how a selection decision is reviewed. This account therefore attributes those subject areas to the catalog. Retrieved 000 https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf via 2 HTTP requests."
+    "note": "On 25 November 2026 the named host failed to resolve on two requests. Without the PDF it was impossible to check the wording of a responsibility, who appoints the coach or how a selection decision is reviewed. This account therefore attributes those subject areas to the catalog. No HTTP response from https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "Western Australia junior coaching guidelines (catalog attribution)",

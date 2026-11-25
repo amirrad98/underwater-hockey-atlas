@@ -1,0 +1,60 @@
+{
+  "id": "club-schedule",
+  "title": "Official schedule and waiver page",
+  "inventoryIds": [
+    "club:sources:club_schedule"
+  ],
+  "category": "clubs",
+  "subcategory": "joining-a-club",
+  "tags": [
+    "waiver",
+    "first practice",
+    "club registration"
+  ],
+  "summary": "The TimberWhales schedule address contains the team’s first-practice waiver alongside an event calendar. For a new participant it is chiefly a registration source: it describes what the executive asks for before play and which permissions are requested on the public form.",
+  "sections": [
+    {
+      "heading": "What a newcomer encounters",
+      "paragraphs": [
+        "The team asks the participant to complete the waiver before coming to a first practice. Its introduction says a signature is required in order to play. The form asks for a name, email, birthday, an emergency contact and a description of swimming ability. These fields show what information a participant should be prepared to give directly to the club. The public research record contains the field descriptions; an individual’s answers belong with the official form.",
+        "Several declarations appear separately. One concerns photographs and videos on the team’s social media and website. Another asks the signer to confirm that the supplied information is accurate and complete. A further declaration concerns injury or illness while playing. The final signature field asks the participant to type their name. The team says the information will be kept within the executive group. These are the club’s published statements about its process."
+      ]
+    },
+    {
+      "heading": "What the calendar adds",
+      "paragraphs": [
+        "Below the waiver the same page invites readers to practices and events. In the November 2026 view, the upcoming-events area reported no events and the calendar displayed the month. An empty calendar is an observation about the website listing. It gives insufficient evidence to cancel a weekly practice advertised elsewhere by the team. A reader trying to attend should pair the first-practice form with a dated club schedule. The fall announcement separately names the venue, the two practice nights and a way to contact the group with questions."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Opening waiver text",
+      "fact": "The club asks for completion before the first practice."
+    },
+    {
+      "locator": "Waiver fields",
+      "fact": "Emergency contact information and swimming ability have separate fields."
+    },
+    {
+      "locator": "Upcoming Events",
+      "fact": "At review the calendar offered no individual upcoming event."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://timberwhales.wixsite.com/unbc-timberwhales/schedule via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/schedule",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "fall-2026-schedule",
+    "article:first-session"
+  ]
+}

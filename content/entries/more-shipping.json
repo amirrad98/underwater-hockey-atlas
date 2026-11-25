@@ -1,0 +1,61 @@
+{
+  "id": "more-shipping",
+  "title": "More-Sport: delivery and shipment",
+  "inventoryIds": [
+    "suppliers:sources:more-shipping"
+  ],
+  "category": "equipment",
+  "subcategory": "ordering-and-delivery",
+  "tags": [
+    "delivery",
+    "competition pickup",
+    "France"
+  ],
+  "summary": "The store describes three ways to receive an order: home shipment, collection at a competition and pickup from its office in France. Each has a different condition that matters before a club relies on it for equipment needed by a particular date.",
+  "sections": [
+    {
+      "heading": "Home delivery and split orders",
+      "paragraphs": [
+        "In its home-delivery section the store says it serves France, Europe and destinations elsewhere in the world, with charges dependent on the destination. The interval it gives is usually four to seven days from placing an order to shipment. A reader arranging equipment for a tournament should distinguish that dispatch interval from the time a parcel then spends travelling. The page does not give a final delivery date for a particular order.",
+        "The store also says it may send part of an order first and the balance a few days later. For a club waiting for several items to make up complete kits, that means the arrival of one parcel need not indicate that every ordered item was included in that shipment. No country-specific Canadian price or verified checkout total is stated on this page."
+      ]
+    },
+    {
+      "heading": "Two ways to collect in person",
+      "paragraphs": [
+        "The tournament option allows free collection when the seller will attend a competition after the order is placed. The particular competition needs to appear as a choice during selection of the shipping method. An event being on a hockey calendar is therefore insufficient by itself to promise a collection there.",
+        "Office collection also carries no collection fee in the description, but it depends on that option being available for the order and on the store confirming that the parcel is ready. The address supplied for this choice is 13 avenue Roland Moreno in Chauconin-Neufmontiers, postcode 77124. These details belong to the published collection procedure, separate from the conditions for sending a parcel to a home address."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "To your home",
+      "fact": "A single order can be fulfilled in more than one shipment."
+    },
+    {
+      "locator": "Take away during a tournament",
+      "fact": "Competition pickup depends on the seller’s attendance and the listed shipping option."
+    },
+    {
+      "locator": "Take away at our office",
+      "fact": "The customer is asked to wait for readiness confirmation."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwhstore.more-sport.com/en/content/1-delivery via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWH Store / More-Sport",
+    "url": "https://uwhstore.more-sport.com/en/content/1-delivery",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "core-shipping"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "nob-regulations",
+  "title": "Reglementen",
+  "inventoryIds": [
+    "rules:resources:nob-regulations"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "national-documents",
+  "tags": [
+    "Netherlands",
+    "translations",
+    "editions"
+  ],
+  "summary": "The Dutch competition regulations page explains the relationship between international playing rules and their Dutch translations. Its labels preserve several different editions. A reader comparing the documents needs to match the language, volume and published version before citing a clause.",
+  "sections": [
+    {
+      "heading": "A dated bilingual index",
+      "paragraphs": [
+        "The introduction says Dutch competition uses international rules and that these have been translated into Dutch. It describes a two-volume arrangement. In the explanation on this page, tournament regulations and requirements for the playing area belong in the first volume, with playing rules in the second. That organization helps explain references from officials using those documents. It differs from the single combined Rules of Play in the CMAS thirteenth edition, so an old volume number alone is insufficient to identify a present rule.",
+        "In the Dutch group the page labels both volumes version 10.05 and dates them to August 2012. The English group also has two volumes, but their labels identify version 11.0 from July 2018. A side-by-side comparison would consequently involve a change of edition as well as a change of language. A different number on each side is a reason to check the source edition before deciding that a translator changed a requirement."
+      ]
+    },
+    {
+      "heading": "Competition paperwork has its own place",
+      "paragraphs": [
+        "Alongside the Dutch volumes are a match form and a separate competition regulation labelled version 6.0 for the 2017–2018 season. The form, seasonal regulation and international volumes have different jobs. A referee seeking a sheet to record a match needs a different item from a reader investigating the origin of a rule. The index supports identifying those items by their visible labels. It does not by itself show that the association reissued the linked texts for the current season."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Nederlands",
+      "fact": "The match form has its own listing alongside the translated volumes."
+    },
+    {
+      "locator": "Nederlands, Wedstrijdreglement",
+      "fact": "The national competition document is identified by season and version."
+    },
+    {
+      "locator": "English (original)",
+      "fact": "Both English links are labelled July 2018."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://onderwaterhockey.nl/competitie/reglement/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Onderwaterhockey.nl",
+    "url": "https://onderwaterhockey.nl/competitie/reglement/",
+    "language": "Dutch",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

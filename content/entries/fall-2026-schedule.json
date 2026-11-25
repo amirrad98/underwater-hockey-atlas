@@ -1,0 +1,59 @@
+{
+  "id": "fall-2026-schedule",
+  "title": "Fall-semester practice announcement",
+  "inventoryIds": [
+    "club:sources:fall_2026_schedule"
+  ],
+  "category": "clubs",
+  "subcategory": "practice-announcements",
+  "tags": [
+    "Prince George",
+    "fall 2026",
+    "Canfor Leisure Pool"
+  ],
+  "summary": "In a post dated 12 September 2026, the TimberWhales invited returning players and newcomers to fall practices at Canfor Leisure Pool. The club gave two weekly time slots, identified the first Sunday session, and directed questions to its Instagram account.",
+  "sections": [
+    {
+      "heading": "The fall invitation",
+      "paragraphs": [
+        "Both weekly slots in the caption belong to the same venue in Prince George. Sunday practice was announced for 5:45 to 6:45 in the evening, with Wednesday practice running from 9 to 10 in the evening. In a 24-hour listing those start times are 17:45 and 21:00 local time. The first practice named by the team was Sunday 13 September, the day after the announcement. The invitation covers both new and returning TimberWhales, so the caption is useful for identifying the audience as well as the schedule."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The caption was visible in social-preview metadata on 25 November 2026. The page body did not expose the media or a discussion of any changes. The team describes the fall semester without giving its last practice date. Holiday closures, cancellations and whether a particular session went ahead need separate confirmation. The club directs people with questions to message the account."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Caption, schedule",
+      "fact": "Both fall sessions were advertised at Canfor Leisure Pool."
+    },
+    {
+      "locator": "Caption, opening practice",
+      "fact": "The first Sunday named in the announcement was 13 September."
+    },
+    {
+      "locator": "Caption, invitation",
+      "fact": "The post explicitly welcomes both new and returning players."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
+    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/p/DdNdRpuRzGU/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://www.instagram.com/p/DdNdRpuRzGU/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

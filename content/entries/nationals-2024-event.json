@@ -1,0 +1,61 @@
+{
+  "id": "nationals-2024-event",
+  "title": "2024 Canadian Nationals event record",
+  "inventoryIds": [
+    "club:sources:nationals_2024_event"
+  ],
+  "category": "competition",
+  "subcategory": "national-championships",
+  "tags": [
+    "Canada",
+    "2024",
+    "historical competition"
+  ],
+  "summary": "The UBC Aquatic Centre hosted the 2024 Canadian nationals on 18–19 May. The event landing page records closed registration, while the captains’ instructions preserve the shorter round-robin matches, the different medal-game clock and the club-team eligibility used that weekend.",
+  "sections": [
+    {
+      "heading": "The schedule behind the date range",
+      "paragraphs": [
+        "The portal shows two administrative cutoffs before the event: registration closed on 4 May and rosters were finalized on 11 May. The attached captains’ notes identify the address on Student Union Boulevard and describe a daily sequence of 7 a.m. facility entry, water access at 7:15 and a first game at 7:30. Reading the attachment matters here because the public date range alone does not say when players could enter the water.",
+        "The organizers used automatic timing between games. Teams and referees had to be ready before their scheduled start. The notes provide an example of a penalty affecting a later game: if the previous team delayed the next start by failing to leave, its captain would receive a two-minute penalty in its next match."
+      ]
+    },
+    {
+      "heading": "A short format with distinct medal games",
+      "paragraphs": [
+        "The preliminary format used eight-minute halves, a two-minute halftime and three minutes between matches. Teams had no timeout in that stage. Gold and bronze games moved to nine-minute halves and allowed one timeout per team per game. They used stopped time in the final two minutes and sudden death in the event of a tie. Those edition-specific conditions explain why a score sheet from this event cannot simply be interpreted using an assumed international match length.",
+        "Round-robin ranking determined which club teams advanced. The top two eligible club teams played for gold and the next two for bronze. Exhibition entries were outside that medal selection. The notes name head-to-head results first among the tiebreakers, followed by preliminary wins. This is a record of the announced procedure; it does not name the winners."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Event header",
+      "fact": "The 2024 event occupied two days in May."
+    },
+    {
+      "locator": "Captains’ notes, Round Robin Games",
+      "fact": "The preliminary playing time was sixteen minutes split into two halves."
+    },
+    {
+      "locator": "Captains’ notes, RR Point System",
+      "fact": "A forfeit counted as minus three points in the round robin."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read event page and the linked Captains Notes PDF, including the facility, timing, points and court sections on pp. 1–3.",
+    "note": "Retrieved 200 https://uwhportal.com/events/ca-2024-canada-underwater-hockey-nationals via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWH Portal and Canadian UWH Nationals organizers",
+    "url": "https://uwhportal.com/events/ca-2024-canada-underwater-hockey-nationals",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:rules"
+  ]
+}

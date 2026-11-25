@@ -1,0 +1,61 @@
+{
+  "id": "dorsal-sticks",
+  "title": "Dorsal Gear: stick range",
+  "inventoryIds": [
+    "suppliers:sources:dorsal-sticks"
+  ],
+  "category": "equipment",
+  "subcategory": "sticks",
+  "tags": [
+    "New Zealand",
+    "stick dimensions",
+    "product comparisons"
+  ],
+  "summary": "Dorsal compares two injection-moulded underwater hockey sticks in a specification table. The Original is the longer and wider model, while the Elite has the longer front playing edge. Handedness, handle shape and the presence of a lanyard hole also distinguish them.",
+  "sections": [
+    {
+      "heading": "Read the dimensions together",
+      "paragraphs": [
+        "The Original measures 290 millimetres long by 70 millimetres wide. Its listed front edge is 140 millimetres long and the playing edge is 20 millimetres thick. The Elite measures 275 by 60 millimetres with a front edge of 150 millimetres and a playing edge thickness of 18 millimetres. Comparing only overall length would miss that the shorter model gives a longer front edge. Dorsal’s table also describes the Original as right-hand only, whereas the Elite offers right- and left-hand versions.",
+        "The Original has an offset handle and a recess where its owner can write a name. The maker explains that the crank helps a player hold the stick flatter without the fingers lifting it from underneath. The Elite reduces that crank, changes the grip and has a larger hook behind the playing area. It also includes holes in the body and a separate small one for a lanyard."
+      ]
+    },
+    {
+      "heading": "Material and seller claims",
+      "paragraphs": [
+        "The product page describes both designs as moulded from a plastic and rubber composite. The heavy texture exposes rubber fibres on the surface, which the maker associates with grip. Both models are described as floating. The details let a club compare how to identify, handle and retrieve the sticks without treating marketing about improved performance as a measured finding.",
+        "Dorsal also advertises replacement of a broken stick and asks the owner to contact the company by email. It asserts compliance with CMAS rules. That last statement is a manufacturer’s description; the actual equipment inspection at a competition follows the edition and procedures in force there."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Original specifications",
+      "fact": "The Original’s listed front edge is ten millimetres shorter than the Elite’s."
+    },
+    {
+      "locator": "Elite specifications",
+      "fact": "The Elite has a dedicated attachment hole for a lanyard."
+    },
+    {
+      "locator": "Guarantee",
+      "fact": "The maker asks customers to email to arrange a replacement after breakage."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.dorsalgear.co.nz/sticks.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Dorsal Gear",
+    "url": "https://www.dorsalgear.co.nz/sticks.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "cmas-rules-v13"
+  ]
+}

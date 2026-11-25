@@ -1,0 +1,61 @@
+{
+  "id": "uwhnz-clubs",
+  "title": "Underwater Hockey New Zealand clubs",
+  "inventoryIds": [
+    "world:sources:uwhnz-clubs"
+  ],
+  "category": "world",
+  "subcategory": "oceania",
+  "tags": [
+    "New Zealand",
+    "club finder",
+    "regional competition"
+  ],
+  "summary": "Underwater Hockey New Zealand introduces club play through six regional links. Its overview describes a range from social clubs to competitive squads and explains how weekly club sessions relate to island competitions, the national club tournament and smaller interclub events.",
+  "sections": [
+    {
+      "heading": "Use the regional labels to narrow the search",
+      "paragraphs": [
+        "The page offers Northern, Mid North, Central, Top of South, Mid South and Southern as the six directions into the directory. That organization is useful before looking for a specific pool. A visitor can start with the part of the country they can actually reach and then find the club responsible for giving local arrangements. The page describes clubs of different sizes and purposes. It specifically includes social groups, high-performance squads and organizations that cater to a broader mix of players.",
+        "A regional category is therefore distinct from a playing level. Knowing the nearest region does not establish whether a particular group offers a beginner session, a competitive training group or a social game on the night someone is visiting."
+      ]
+    },
+    {
+      "heading": "Read the competition pathway at club level",
+      "paragraphs": [
+        "The national body identifies North and South Island club regionals and Club Nationals as opportunities for competition. It also names Auckland and Wellington as places with smaller interclub competitions. The overview describes most clubs as playing on one or two nights and says that some offer skill or training sessions for their wider membership. That is a general account across clubs. It is insufficient to book a particular night at any one pool.",
+        "For a school player progressing into club play, this page answers a different question from the secondary schools overview. The regional routes lead toward club organizations, while the school pathway identifies school teams and school championships. A player may use both sources without treating a school listing as proof of a particular club membership."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Overview, club range",
+      "fact": "The federation describes both social and high-performance options."
+    },
+    {
+      "locator": "Overview, tournaments",
+      "fact": "The smaller interclub examples are Auckland and Wellington."
+    },
+    {
+      "locator": "Region links",
+      "fact": "The South Island is represented by more than one directory region."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockeynz.com/PLAY-UWH/UWH-CLUBS via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey New Zealand",
+    "url": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-CLUBS",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

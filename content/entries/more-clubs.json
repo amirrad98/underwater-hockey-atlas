@@ -1,0 +1,61 @@
+{
+  "id": "more-clubs",
+  "title": "More-Sport: club equipment",
+  "inventoryIds": [
+    "suppliers:sources:more-clubs"
+  ],
+  "category": "equipment",
+  "subcategory": "club-equipment",
+  "tags": [
+    "club orders",
+    "pucks",
+    "officials’ caps"
+  ],
+  "summary": "More-Sport’s club collection places individual pool equipment alongside coordinated purchases for a group. Its eight listings include pucks, goals, caps for two different roles and several bundles. Some products require configuration beyond choosing how many units to order.",
+  "sections": [
+    {
+      "heading": "Distinguish the pool kit from the wearable kit",
+      "paragraphs": [
+        "The category includes a practice puck whose seller description gives a weight of 1.2 kilograms and describes a lead core within a plastic outer layer. Goals have a separate listing. Caps are divided by purpose: the red cap is offered for a referee and the green one for a coach. In addition to the individual options the page lists a five-cap green pack. Consequently a count of eight products is a count of catalog lines, not a count of eight different pieces that every team needs to buy.",
+        "The single goals line also illustrates the limits of a category card. Its product page distinguishes leasing, buying, one unit and a pair. The amount displayed in the collection should be read in conjunction with those options before drawing conclusions about what a club could acquire."
+      ]
+    },
+    {
+      "heading": "Compare bundles by their contents",
+      "paragraphs": [
+        "Two bundles combine pucks with three green and three red caps. The puck quantities differ, with five in one offer and ten in the other. A third bundle adds gloves, and the page directs the reader to fill out glove details in the customization area under the product image. This is a practical difference between ordering spare pucks and configuring a pack that includes wearable equipment.",
+        "One offer carried a Christmas preorder label on the inspected page. The label did not identify a confirmed dispatch date or prove that stock would reach a particular club before a holiday session. The information available here is the seller’s organization of group orders and the contents named for each option."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Club category count",
+      "fact": "Eight product listings appeared in the collection."
+    },
+    {
+      "locator": "Pack of green caps",
+      "fact": "The green-only pack contains five caps."
+    },
+    {
+      "locator": "Bundle customization instruction",
+      "fact": "The pack with gloves requests configuration information beneath the product image."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwhstore.more-sport.com/en/20-clubs via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWH Store / More-Sport",
+    "url": "https://uwhstore.more-sport.com/en/20-clubs",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

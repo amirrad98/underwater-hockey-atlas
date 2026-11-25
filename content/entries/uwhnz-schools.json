@@ -1,0 +1,61 @@
+{
+  "id": "uwhnz-schools",
+  "title": "UWHNZ schools",
+  "inventoryIds": [
+    "world:sources:uwhnz-schools"
+  ],
+  "category": "world",
+  "subcategory": "oceania",
+  "tags": [
+    "New Zealand",
+    "school teams",
+    "secondary championships"
+  ],
+  "summary": "New Zealand’s national body describes how school teams can reach regional and national secondary championships. Its list of schools sits alongside advice for students whose own school has no team. The available local competition can differ between areas.",
+  "sections": [
+    {
+      "heading": "From local games to a regional competition",
+      "paragraphs": [
+        "In some areas school teams meet in weekly local tournaments. Where those events are impractical, the national body says local clubs can supply opposition so students still get match experience. The school pathway then leads to Northern, Central or Southern secondary schools championships. Teams that succeed there can progress to the national secondary schools championship. That sequence identifies levels of competition; it does not by itself establish an individual school’s qualification or result in a given year.",
+        "The overview describes more than thirty-five years of school hockey in New Zealand and credits school coaching with an important role in the sport’s development. The page does not give an exact founding year. It is more accurate to preserve the duration as the federation describes it than to calculate a first season from an undated introductory paragraph."
+      ]
+    },
+    {
+      "heading": "Starting even when a school has no team",
+      "paragraphs": [
+        "The list on the page includes, among others, Aotea College, Hutt Valley High School, both Nelson College and Nelson College for Girls, and several Wellington schools. These are entries in the federation’s school-team list. It gives no session times or roster details for individual students.",
+        "For a student who cannot find their school, the page offers two practical routes. One link leads to a club finder, reflecting the federation’s invitation to people of different ages to play through clubs. Another points toward information for starting a school team. The distinction matters for a teacher as well: sending an interested pupil to an existing club and developing a new school program are different projects."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Overview, competitions",
+      "fact": "Club opposition is one option where weekly school tournaments are unavailable."
+    },
+    {
+      "locator": "Find A Club / Start A Team",
+      "fact": "The page provides separate routes for joining and organizing."
+    },
+    {
+      "locator": "Schools with teams",
+      "fact": "Tawa College and Wellington High School both appear in the list."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockeynz.com/PLAY-UWH/UWH-IN-SCHOOLS-1 via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey New Zealand",
+    "url": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-IN-SCHOOLS-1",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "hydro-school-guide"
+  ]
+}

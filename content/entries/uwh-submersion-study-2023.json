@@ -1,0 +1,60 @@
+{
+  "id": "uwh-submersion-study-2023",
+  "title": "Measured Submersion Times in Underwater Hockey Are Inconsistent With Its Classification as an Extreme Apneic Sport",
+  "inventoryIds": [
+    "rules:resources:uwh-submersion-study-2023"
+  ],
+  "category": "history-science",
+  "subcategory": "observational-studies",
+  "tags": [
+    "submersion",
+    "medical research",
+    "pool safety"
+  ],
+  "summary": "How closely do estimates of time underwater match what happens in a game? This 2023 paper compares underwater video measurements with estimates from players and aquatics directors. Its findings describe the recorded games and the limitations of timing a swimmer through a moving camera.",
+  "sections": [
+    {
+      "heading": "What counted as one observation",
+      "paragraphs": [
+        "The researchers timed two thousand drops across footage ranging from club scrimmages to championship play. A drop began when the head or snorkel disappeared below the surface and ended when it emerged again. Both endpoints had to be visible. A momentary submersion without entering the field of play was excluded. Times were rounded to the nearest second, and the reviewer recorded whether the swimmer touched the puck. The denominator is therefore a count of measurable drops. It tells the reader nothing directly about the number of different people making them."
+      ]
+    },
+    {
+      "heading": "Comparing the clock with the estimates",
+      "paragraphs": [
+        "Across the measured drops the mean was 11.0 seconds. The group with puck contact averaged 12.1 seconds and the group without contact averaged 9.3. Aquatics directors estimated 22.7 seconds overall. The absolute difference between the directors’ estimate and the overall measured mean is 11.7 seconds. That difference concerns perception; it does not set a target for any swimmer.",
+        "The camera also determines which observations are possible. If a player moved out of view, another player obscured the return to the surface or visibility was poor, the reviewer could not reliably count that drop. In the discussion the authors acknowledge that a longer submersion could have gone undocumented. A facility can use the study to distinguish impressions of typical play from measured examples, while keeping supervision and emergency planning grounded in its own operating conditions. No observed mean or extreme supplies an individual safety limit. Never practise breath holds alone or hyperventilate before going underwater."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Materials and Methods, p. 2",
+      "fact": "Observers needed to see both submersion and resurfacing."
+    },
+    {
+      "locator": "Results, pp. 2–3",
+      "fact": "The overall standard deviation was 3.7 seconds."
+    },
+    {
+      "locator": "Discussion, p. 4",
+      "fact": "The authors identify interrupted camera coverage as a limit on the observed range."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the six-page PDF, with detailed review of the abstract, measurement methods, results and limitations on pp. 1–4.",
+    "note": "Retrieved 200 https://underwaterhockeyaustralia.org.au/assets/documents/policies/Measured-Submersion-Times-in-Underwater.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Meisenheimer, Meisenheimer and Meisenheimer, Cureus",
+    "url": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Measured-Submersion-Times-in-Underwater.pdf",
+    "language": "English",
+    "rights": "Meisenheimer et al., 2023. The paper identifies CC BY 4.0 on page 1. This entry is an original summary."
+  },
+  "related": [
+    "article:safety",
+    "cmas-rules-v13"
+  ]
+}

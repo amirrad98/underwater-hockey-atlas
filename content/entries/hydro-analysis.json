@@ -1,0 +1,61 @@
+{
+  "id": "hydro-analysis",
+  "title": "Hydro coaching and video-analysis service",
+  "inventoryIds": [
+    "coaching:sources:hydro-analysis"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "video-analysis",
+  "tags": [
+    "video review",
+    "coaching",
+    "feedback"
+  ],
+  "summary": "Hydro’s analysis listing asks a customer to provide footage and explain the question they want answered. The seller describes a return recording with commentary and diagrams, identifies different review lengths and offers a separate conversation option.",
+  "sections": [
+    {
+      "heading": "Identify the player and the question",
+      "paragraphs": [
+        "Hydro asks for a link to the footage after purchase. A timestamp in a longer clip tells the reviewer where to concentrate. The cap number or stick colour helps distinguish one swimmer from the others. Information about the team’s intended formation and what the player hoped to achieve supplies context that the pictures alone might fail to communicate. The final piece is a question about what the player would like to learn or improve. Together these fields turn a general request to watch a match into a more specific coaching assignment.",
+        "The seller names Liam as the analyst and describes him as coaching since 1996. According to the service description, the recording can come back with spoken comments, diagrams and technical suggestions. None of those examples establishes what feedback a particular buyer will receive for their own game."
+      ]
+    },
+    {
+      "heading": "Compare the available lengths",
+      "paragraphs": [
+        "The variants visible at review distinguished ten minutes of footage at NZ$60, twenty minutes at NZ$90 and a full game at NZ$120. A forty-minute Zoom conversation was listed at NZ$60. Those durations refer to different products: in three cases the label concerns the material being analyzed and in the other it describes a conversation.",
+        "The seller also explains why clip length does not measure the analyst’s working time. Stopping and annotating good footage can produce a much longer return recording. Providing the clearest available images and identifying a specific time and player give the reviewer a better starting point for that work."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Choose a variant",
+      "fact": "The listing separates a full-game review from the forty-minute conversation."
+    },
+    {
+      "locator": "After-purchase instructions",
+      "fact": "Hydro asks the buyer to identify the relevant swimmer."
+    },
+    {
+      "locator": "Service description",
+      "fact": "Commentary and diagrams are named as possible forms of feedback."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hydrouwh.com/collections/resources/products/video-analysis-service via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Hydro Underwater Hockey",
+    "url": "https://hydrouwh.com/collections/resources/products/video-analysis-service",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "hydro-resources",
+    "article:formations"
+  ]
+}

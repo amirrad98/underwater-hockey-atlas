@@ -1,0 +1,59 @@
+{
+  "id": "leadership-2025",
+  "title": "Public leadership handover",
+  "inventoryIds": [
+    "club:sources:leadership_2025"
+  ],
+  "category": "clubs",
+  "subcategory": "club-history",
+  "tags": [
+    "leadership",
+    "2025",
+    "executive"
+  ],
+  "summary": "The team’s 3 April 2025 caption records a handover at the last practice of that season. It identifies Ella as passing leadership to Keegan and Phoenix and describes the incoming pair as co-presidents working with a new executive group.",
+  "sections": [
+    {
+      "heading": "A dated handover",
+      "paragraphs": [
+        "The event the writers chose for the transition was the closing practice. That gives the report a season boundary as well as a publication date. The caption specifically names two incoming co-presidents. It speaks more generally about several new executives who would help run the club. For a history of the revived team, those details establish how the participants described the transition and when they announced it. They do not assign portfolios to the other executives or identify a person in a photograph."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "During the 25 November 2026 check only the social-preview title and caption were available for inspection. They give no term length and no later election result. The photographed ceremony itself was not reviewed. The club profile can cite this post when discussing April 2025, but a visitor seeking a current officer needs evidence dated to that later period."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Published caption",
+      "fact": "The handover coincided with the season’s final practice."
+    },
+    {
+      "locator": "Caption, outgoing leadership",
+      "fact": "Ella is named in the transition announcement."
+    },
+    {
+      "locator": "Caption, incoming leadership",
+      "fact": "Keegan and Phoenix are described as the new co-presidents."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
+    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/p/DIANciESja3/?img_index=1 via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

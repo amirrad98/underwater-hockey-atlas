@@ -1,0 +1,61 @@
+{
+  "id": "club-prices",
+  "title": "Published membership plans",
+  "inventoryIds": [
+    "club:sources:club_prices"
+  ],
+  "category": "clubs",
+  "subcategory": "joining-a-club",
+  "tags": [
+    "membership",
+    "fees",
+    "trial practices"
+  ],
+  "summary": "The club’s pricing page advertises two free introductory practices and distinguishes semester membership from a longer membership. Its price cards contain conflicting display text, so the amounts and periods below are reported as published examples that need confirmation from the club.",
+  "sections": [
+    {
+      "heading": "Reading the membership cards",
+      "paragraphs": [
+        "The longer membership card carries a forty-dollar label and says it covers pool space and sticks. Its descriptive line specifies eight months, from September to April. Another part of the same card says it is valid for ten months. A reader can identify the two school terms being described but cannot reconcile the expiry period from this page alone. The card also contains zero-value price fields, making it particularly important to check the intended fee with the executive before paying.",
+        "The semester card carries a twenty-five-dollar label and gives four months as its validity. It identifies September to December or January to April as the available term. Again the included costs are pool space and sticks. That wording does not settle the availability of a particular size of fin, glove or other loan equipment."
+      ]
+    },
+    {
+      "heading": "First visits and payment instructions",
+      "paragraphs": [
+        "The most prominent invitation says the first two practices are free. The page directs people paying team fees to use e-transfer to the team email or give cash to an executive member. The pricing page does not supply a dated invoice, a current registration period or an individualized payment amount. For a visitor planning a first trip, the trial invitation and the requirement to complete a waiver answer different questions. A free initial practice can still require registration.",
+        "A third card refers to sponsorship membership and twelve months of validity. It supplies too little context here to characterize a sponsor’s benefits or derive an ordinary player fee from that card."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Opening offer",
+      "fact": "The introductory offer covers two practices."
+    },
+    {
+      "locator": "Semester membership",
+      "fact": "The card divides the year into a fall and a winter term."
+    },
+    {
+      "locator": "Year-long membership",
+      "fact": "The text contains both eight-month coverage and ten-month validity labels."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://timberwhales.wixsite.com/unbc-timberwhales/plans-pricing via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/plans-pricing",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "fall-2026-schedule"
+  ]
+}

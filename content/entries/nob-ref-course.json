@@ -1,0 +1,61 @@
+{
+  "id": "nob-ref-course",
+  "title": "Scheidsrechterscursus",
+  "inventoryIds": [
+    "rules:resources:nob-ref-course"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "referee-education",
+  "tags": [
+    "Netherlands",
+    "level one",
+    "officials"
+  ],
+  "summary": "The Dutch Level 1 course prepares officials for roles in NOB competitions and matches run by Dutch member clubs. Its public description sets out the independent reading, classroom examples, examination format and time required to complete the course.",
+  "sections": [
+    {
+      "heading": "Three roles after the examination",
+      "paragraphs": [
+        "The introduction places officiating responsibilities on both sides of the waterline. Referees oversee the match, apply the rules and help keep play orderly. The officials also record scores, the outcome and relevant incidents. Passing the assessment qualifies participants for the water referee, chief referee and timekeeping roles described for NOB matches and those organized by its Dutch clubs. This jurisdiction is important when comparing qualifications in the international refereeing collection.",
+        "Candidates are expected to study both the playing rules and competition regulations in advance. Questions arising during preparation can be sent ahead. This makes the session more than a first reading of the rules: the instructor can use actual questions as well as examples to explore how three officials work together."
+      ]
+    },
+    {
+      "heading": "Budget for preparation as well as attendance",
+      "paragraphs": [
+        "The first three hours of the meeting cover questions, the three-referee system and situations illustrated with photographs and video. The fourth hour is the examination. It is multiple choice and includes general regulations such as playing-area size, substitutions and time penalties. Candidates also have to decide how to act in game situations.",
+        "The site estimates one to four hours of preparation in addition to those four scheduled hours, for a total of five to eight hours. The page lists a fee of twenty euros per person and invites individual or team registration. It also describes periodically offered courses and the possibility of a weekend session at a club with its own clubhouse. Those details describe delivery options, without committing an individual club to a particular date."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Wie kan er deelnemen",
+      "fact": "The page describes Level 1 authority within NOB competitions and club matches."
+    },
+    {
+      "locator": "Hoe de cursus eruitziet",
+      "fact": "The exam occupies the last of four contact hours."
+    },
+    {
+      "locator": "Studiebelasting en kosten",
+      "fact": "The stated overall study commitment includes reading at home."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://onderwaterhockey.nl/verder-met-owh/opleidingen/scheidsrechterscursus/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Onderwaterhockey.nl",
+    "url": "https://onderwaterhockey.nl/verder-met-owh/opleidingen/scheidsrechterscursus/",
+    "language": "Dutch",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "canam-shipping",
+  "title": "CanAm: shipping policies",
+  "inventoryIds": [
+    "suppliers:sources:canam-shipping"
+  ],
+  "category": "equipment",
+  "subcategory": "ordering-and-delivery",
+  "tags": [
+    "North America",
+    "shipping exceptions",
+    "Canada"
+  ],
+  "summary": "CanAm’s delivery policy combines a general free-shipping statement with a destination threshold and a separate size-and-weight exception. Canadian buyers fall inside North America but outside the United States, a distinction that changes how the policy applies to several bulky product groups.",
+  "sections": [
+    {
+      "heading": "Which boundary matters for an order",
+      "paragraphs": [
+        "The policy describes shipping and handling within North America as free, then gives separate terms for orders to destinations outside North America. For those destinations it lists a five-dollar handling fee on orders of one hundred dollars or less, waiving that fee above the threshold. The seller says the handling amount appears in the checkout shipping column. Reading the column title without the policy could make a handling fee look like the underlying freight charge.",
+        "The free-shipping exclusions use a different geographic boundary. Fins, bags and player kits can attract shipping charges when sent outside the United States because of size and weight. A Canadian address can therefore meet the North American condition while also meeting the exception for one of those product groups. The general headline does not by itself establish a zero-dollar total for a Canadian fin order."
+      ]
+    },
+    {
+      "heading": "Timing and special arrangements",
+      "paragraphs": [
+        "CanAm gives an ordinary domestic and international shipping range of two to six weeks. It warns that customs or courier delays can extend it and declines to guarantee shipping times. Expedited service is described as available for additional cost through a separate request for a quote. A buyer working back from a competition should therefore distinguish the stated normal interval from a specific expedited promise.",
+        "The last part of the policy directs lost or damaged parcel claims to the courier. This entry records the seller’s published instructions. A transaction-specific charge, transit time or remedy was not tested by placing an order."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Shipping Policies, international handling",
+      "fact": "The small-order handling threshold uses the address outside North America."
+    },
+    {
+      "locator": "Free Shipping Exclusions",
+      "fact": "The named bulky groups include player kits as well as fins and bags."
+    },
+    {
+      "locator": "Expedited Shipping",
+      "fact": "The seller asks the customer to request an expedited quote."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.canamuwhgear.com/articles.php?ID=57 via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CanAm Underwater Hockey Gear",
+    "url": "https://www.canamuwhgear.com/articles.php?ID=57",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "core-shipping"
+  ]
+}

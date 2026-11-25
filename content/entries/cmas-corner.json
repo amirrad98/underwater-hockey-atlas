@@ -1,0 +1,58 @@
+{
+  "id": "cmas-corner",
+  "title": "Rules Determination: Delay of Game (The Corner Rule)",
+  "inventoryIds": [
+    "rules:resources:cmas-corner"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "determinations",
+  "tags": [
+    "corner play",
+    "delay of game"
+  ],
+  "summary": "The federation’s list of hockey rulings names a determination concerning delay of game in a corner. The record gives referees a specific interpretation to look for when consulting CMAS material, but its decision text was unavailable during this review.",
+  "sections": [
+    {
+      "heading": "Identifying the corner determination",
+      "paragraphs": [
+        "In the regulations list this interpretation appears as a document of its own. The catalog describes it as international and records no edition date for the listing. A referee comparing an incident with the ruling needs to identify the interpretation itself; a coaching description of how to defend a corner addresses a different question."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. The earlier catalog identifies a login gate. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "CMAS Regulations",
+      "fact": "The determination links delay of game with the corner rule."
+    },
+    {
+      "locator": "Rules catalog, edition",
+      "fact": "The listing was catalogued as undated."
+    },
+    {
+      "locator": "Rules catalog, access",
+      "fact": "The original research recorded a member login at the download."
+    }
+  ],
+  "access": {
+    "status": "restricted",
+    "checkedOn": "2026-11-25",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "note": "The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. The earlier catalog identifies a login gate. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception. Retrieved 403 https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

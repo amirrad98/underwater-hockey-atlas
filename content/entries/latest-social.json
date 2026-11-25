@@ -1,0 +1,58 @@
+{
+  "id": "latest-social",
+  "title": "After-practice team social",
+  "inventoryIds": [
+    "club:sources:latest_social"
+  ],
+  "category": "clubs",
+  "subcategory": "social-events",
+  "tags": [
+    "team bonding",
+    "fall 2026"
+  ],
+  "summary": "On 27 September 2026 the team posted a brief account of a social gathering after practice. It identifies the Dudley as the destination and describes the outing as time together for some members of the team.",
+  "sections": [
+    {
+      "heading": "One gathering after practice",
+      "paragraphs": [
+        "The caption places the outing immediately after a practice and speaks about only some of the team going along. That wording supports a small piece of club history: in the fall semester, at least one team activity continued beyond the pool. A person reading the club profile can distinguish the place mentioned in the social post from the swimming venue announced earlier in September. The gathering was described retrospectively as a chance to spend time together."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 Instagram returned the published caption in the page metadata. The underlying images and any fuller event description were unavailable in the text inspected. The post gives no roster of attendees, price, booking arrangements or invitation for the following week. It documents this particular outing and supplies no standing social schedule for newcomers."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Caption date",
+      "fact": "Instagram dates the post to 27 September 2026."
+    },
+    {
+      "locator": "Caption, destination",
+      "fact": "The club identifies the meeting place as the Dudley."
+    },
+    {
+      "locator": "Caption, participants",
+      "fact": "The outing involved a subset of the team after practice."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
+    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/p/Dd0TIBNAOkB/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://www.instagram.com/p/Dd0TIBNAOkB/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

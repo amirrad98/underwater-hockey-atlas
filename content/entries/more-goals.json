@@ -1,0 +1,60 @@
+{
+  "id": "more-goals",
+  "title": "More-Sport: underwater-hockey goals",
+  "inventoryIds": [
+    "suppliers:sources:more-goals"
+  ],
+  "category": "equipment",
+  "subcategory": "pool-equipment",
+  "tags": [
+    "goals",
+    "modular equipment",
+    "France"
+  ],
+  "summary": "More-Sport’s JH Chenot goal listing distinguishes individual pieces, a pair of goals, leasing and outright purchase. Its specification gives both scoring-trough and overall dimensions and describes how the same sections can be assembled in different lengths for training.",
+  "sections": [
+    {
+      "heading": "Understand what the dimensions measure",
+      "paragraphs": [
+        "Each goal consists of three main parts that are guided into position by connecting pieces. The manufacturer describes a regulation arrangement with two three-metre troughs. It also describes making two shorter training goals of two metres each or one four-metre goal. A buyer comparing a pool drawing with these figures needs to distinguish the usable length of the trough from the overall footprint. The listing gives 3.36 metres for the overall length of each goal in the three-metre configuration. The same difference appears in the training arrangements.",
+        "The technical section names 304L stainless steel and two-millimetre plates. It lists a trough depth of 120 millimetres, a rear height of 180 millimetres and an overall width of 302 millimetres. The seller describes a rounded fold along the top back edge. Those are specifications attributed to the product page. Independent acceptance for a particular tournament remains a question for the applicable equipment checks."
+      ]
+    },
+    {
+      "heading": "Read the configuration before interpreting the price",
+      "paragraphs": [
+        "The purchase controls separate one unit from a pair and offer both leasing and purchase. A further control distinguishes a weekend lease from a month. The visible price alongside the default option therefore cannot establish a purchase price for a complete pair delivered to a pool. A club comparing suppliers needs to retain the selected options as well as the figure. The care instructions at the end also specify a dry, ventilated storage space and avoiding deformation between sessions."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "More info",
+      "fact": "The goal assembly is designed to allow several training lengths."
+    },
+    {
+      "locator": "Dimensions, material",
+      "fact": "The technical table identifies the steel grade as 304L."
+    },
+    {
+      "locator": "Purchase option",
+      "fact": "The page distinguishes a rental from a purchase."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwhstore.more-sport.com/en/home/196-pair-of-goals-for-underwater-hockey.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWH Store / More-Sport",
+    "url": "https://uwhstore.more-sport.com/en/home/196-pair-of-goals-for-underwater-hockey.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "cmas-rules-v13"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "cmas-tournament-v1",
+  "title": "CMAS Underwater Hockey Tournament Regulations",
+  "inventoryIds": [
+    "rules:resources:cmas-tournament-v1"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "tournament-regulations",
+  "tags": [
+    "CMAS",
+    "hosting",
+    "rankings",
+    "protests"
+  ],
+  "summary": "Version 1 of the CMAS tournament regulations, dated February 2025, organizes competitions from eligibility and hosting to group rankings and protests. A public copy from Underwater Hockey New Zealand allowed the text to be checked despite the login on the federation download.",
+  "sections": [
+    {
+      "heading": "Which competitions the document addresses",
+      "paragraphs": [
+        "The application statement on page two identifies the regulations as binding for CMAS-sanctioned underwater hockey tournaments. It encourages national federations to use the relevant sections when running their own events. Those different terms matter: a local tournament can adopt a particular structure while publishing its own match lengths or medal arrangements. The document replaces an earlier publication on procedures and obligations, so readers following an older reference should check the title as well as the version.",
+        "The early sections distinguish kinds of competitions and set out hosting requirements. The schedule material separates continental competitions, elite and masters championships, and age-group events. A captain seeking an age-group format should therefore identify the championship class before applying a schedule table. Match equipment and playing infringements have a different primary source, the CMAS Rules of Play."
+      ]
+    },
+    {
+      "heading": "How equal points are separated",
+      "paragraphs": [
+        "In section seven, a win earns three points, a draw one and a loss zero. A forfeit costs three points. The group ranking uses the games against the teams in that group. For a two-team tie, the first comparison is head to head. If further separation is needed, the sequence moves through wins, losses, goals allowed and goals scored within the section, ending in a coin toss. Fewest goals against and most goals scored are distinct stages. Replacing both with a single goal-difference calculation could change a ranking."
+      ]
+    },
+    {
+      "heading": "After-match protest requirements",
+      "paragraphs": [
+        "Section eight gives separate deadlines for notification and delivery of the written protest. The initial notice is due within fifteen minutes of match end. The written submission goes to the technical delegate within an hour and can be in English, French or Spanish. A cash deposit of one hundred euros or its equivalent accompanies it. Clause 8.3 also restricts the protesting team from submitting additional evidence such as video. These are requirements for the process described by this edition. A coach comparing another event needs its governing documents as well as the play that prompted the protest."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Application, p. 2",
+      "fact": "National federations are encouraged to draw on the document for their own tournaments."
+    },
+    {
+      "locator": "Rule 7.4.4",
+      "fact": "The side conceding fewer goals ranks higher at this comparison stage."
+    },
+    {
+      "locator": "Rules 8.3–8.5",
+      "fact": "The deposit is returned if the protest is judged valid."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read version 1 PDF from the UWHNZ referee resources page, pp. 1–4, 20–21.",
+    "note": "CMAS download returned an access block and web sign-in. Public federation mirror https://www.sporty.co.nz/asset/downloadasset?id=f2d50e2d-4edf-4473-9f12-3bcd0eb160e2 supplied the 24-page February 2025 document. Retrieved 403 https://www.cmas.org/document/cmas-underwater-hockey-tournament-regulations-feb-2025-02/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS Underwater Hockey Commission",
+    "url": "https://www.cmas.org/document/cmas-underwater-hockey-tournament-regulations-feb-2025-02/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

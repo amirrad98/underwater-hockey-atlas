@@ -1,0 +1,58 @@
+{
+  "id": "instagram-profile",
+  "title": "Official Instagram profile",
+  "inventoryIds": [
+    "club:sources:instagram_profile"
+  ],
+  "category": "clubs",
+  "subcategory": "club-communication",
+  "tags": [
+    "Prince George",
+    "social media"
+  ],
+  "summary": "Instagram identifies this account as the UNBC Underwater Hockey Team. Its public profile metadata supplies the team name and a dated snapshot of the account’s activity. Separate dated posts provide much better evidence for particular practices and events.",
+  "sections": [
+    {
+      "heading": "Finding the right team account",
+      "paragraphs": [
+        "The handle shown by Instagram is unbctimberwhales. On the review date its description counted 81 posts, 365 followers and 87 accounts followed. These are three different measures. The first counts publishing activity, the second an audience for the account and the third accounts the club chose to follow. None supplies a count of active players. Searching for the handle alongside the university team name is a way of distinguishing this source from similarly named university sports pages."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The profile delivered metadata on 25 November 2026 without a readable feed body in the fetched HTML. The counts above come from its social-preview description. It was impossible to establish from that response which post a visitor would see first or whether the profile featured a newer practice announcement. Dated posts in the club collection retain their own identifiers and evidence."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Open Graph title",
+      "fact": "Instagram associates the account handle with the UNBC Underwater Hockey Team."
+    },
+    {
+      "locator": "Open Graph description",
+      "fact": "The public post count at review was 81."
+    },
+    {
+      "locator": "Open Graph description",
+      "fact": "Audience and following counts are listed separately."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
+    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/unbctimberwhales/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://www.instagram.com/unbctimberwhales/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

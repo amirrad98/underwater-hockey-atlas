@@ -1,0 +1,58 @@
+{
+  "id": "cmas-eligibility",
+  "title": "Rule Determination: Player Eligibility",
+  "inventoryIds": [
+    "rules:resources:cmas-eligibility"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "determinations",
+  "tags": [
+    "eligibility",
+    "international participation"
+  ],
+  "summary": "The international hockey commission lists a general player eligibility determination alongside another document specifically named for citizenship and residency. The two addresses remain separate so readers can identify which determination a particular competition cites.",
+  "sections": [
+    {
+      "heading": "Distinguishing the general reference",
+      "paragraphs": [
+        "The general item in the CMAS index carries a short title about player eligibility. Its catalog entry supplies no date, nationality test or age category. The neighboring determination has a more specific subject and a March 2025 label. The index gives a reader both references without explaining the legal relationship between them."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "When checked on 25 November 2026, the public web retrieval of the general download reached a username and password form after local requests were refused. This account uses the index and the earlier rules inventory. Eligibility of a particular player, which documents must be submitted and who approves an application all remain unverified here."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Regulations, general determination",
+      "fact": "A separate link names player eligibility as its subject."
+    },
+    {
+      "locator": "Regulations, March 2025 entry",
+      "fact": "A second title expressly mentions citizenship and residency."
+    },
+    {
+      "locator": "Catalog, date or version",
+      "fact": "No date is asserted for the general listing."
+    }
+  ],
+  "access": {
+    "status": "restricted",
+    "checkedOn": "2026-11-25",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "note": "When checked on 25 November 2026, the public web retrieval of the general download reached a username and password form after local requests were refused. This account uses the index and the earlier rules inventory. Eligibility of a particular player, which documents must be submitted and who approves an application all remain unverified here. Retrieved 403 https://www.cmas.org/document/rule-determination-player-eligibility/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

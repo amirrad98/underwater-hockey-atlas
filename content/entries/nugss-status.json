@@ -1,0 +1,60 @@
+{
+  "id": "nugss-status",
+  "title": "NUGSS recognized student-led organizations",
+  "inventoryIds": [
+    "club:sources:nugss_status"
+  ],
+  "category": "clubs",
+  "subcategory": "club-administration",
+  "tags": [
+    "NUGSS",
+    "university recognition",
+    "Prince George"
+  ],
+  "summary": "The student society’s list of recognized organizations identifies the UNBC TimberWhales Underwater Hockey Team by name, status and approval date. Its eligibility note explains why both the status label and its date are relevant when documenting university club recognition.",
+  "sections": [
+    {
+      "heading": "Locate the organization in the register",
+      "paragraphs": [
+        "The team’s line carries the status Established. Its listing includes email and Instagram contact routes, followed by an approval date of 15 October 2026. This is institutional evidence for recognition of a student organization under the TimberWhales name. It identifies the body in the student society’s register independently of the team’s own description on its website. A club historian can cite the register for that administrative fact without having to infer recognition from a social post or a photograph."
+      ]
+    },
+    {
+      "heading": "Read the condition attached to recognition",
+      "paragraphs": [
+        "The note at the top of the list says that the full benefits of a recognized student organization are available to those with Established or Probationary status and an approval date. Consequently the recorded date is part of the evidence, alongside the word Established. The team meets the conditions as displayed on the inspected listing. The note does not itemize the value of a particular benefit in the team row or specify a payment made to the team.",
+        "The neighboring entries also make exact identification important. An organization with Timberwolves in its name is listed separately and carries a different status. Matching only the university prefix or an approximate animal name could therefore produce a visibly wrong result. Use the full team name and the approval date when referring to this register. Its scope is administrative recognition, so practice times, current officers and participation in a specific tournament should be traced to records that address those topics."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Eligibility note",
+      "fact": "The society recognizes both Established and Probationary statuses for full benefits if accompanied by an approval date."
+    },
+    {
+      "locator": "Team listing",
+      "fact": "The TimberWhales are recorded as Established."
+    },
+    {
+      "locator": "Approval date under team name",
+      "fact": "The team entry records 15 October 2026."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.nugss.ca/slo-list via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Northern Undergraduate Student Society",
+    "url": "https://www.nugss.ca/slo-list",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "fall-2026-schedule"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "uwh-injury-study-2024",
+  "title": "Injury Incidence and Injury Period Prevalence in Underwater Hockey: A Retrospective Study",
+  "inventoryIds": [
+    "rules:resources:uwh-injury-study-2024"
+  ],
+  "category": "history-science",
+  "subcategory": "injury-research",
+  "tags": [
+    "injury surveillance",
+    "medical research",
+    "time loss"
+  ],
+  "summary": "A retrospective survey estimates how often players lost time to injury and which body regions they reported injuring. The study’s two main percentages use different denominators. Its recruitment and exposure measures explain how the published rates should be interpreted.",
+  "sections": [
+    {
+      "heading": "Reconstructing a year from a questionnaire",
+      "paragraphs": [
+        "The researchers recruited through British Octopush Association social channels and by asking clubs to share their questionnaire. The survey ran from 23 March to 23 May 2020 and asked about the preceding twelve months. Of the 470 people who began it, 441 gave complete responses. That makes this a volunteer sample of people recalling their experience. It was not continuous observation by clinicians at every training session.",
+        "The researchers also estimated exposure from reported weekly hockey hours multiplied by fifty-two. Changes in attendance over a year would affect how accurately that calculation represents time at risk. Its purpose is to give a denominator for comparing injury frequency, distinct from counting how many people said they had been injured."
+      ]
+    },
+    {
+      "heading": "People, injuries and exposed hours",
+      "paragraphs": [
+        "Among the 441 complete respondents, 223 reported at least one injury that cost them time. That is the twelve-month proportion of people affected, 50.6 per cent. Those respondents reported 393 time-loss injuries altogether, since an individual could report more than one. The paper estimates an incidence of 2.33 injuries per thousand hours of hockey exposure. Treating that as a percentage of all players would mix up two different questions.",
+        "The wrist, hand and fingers together accounted for 31.8 per cent of reported injuries, and the shoulder for 16.8 per cent. Contact with another player was the most frequently recorded mechanism. The authors draw attention to the upper limb as a subject for future prevention work. Their survey describes a pattern for researchers to investigate; it does not measure the effectiveness of a particular preventive exercise."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Methods, questionnaire",
+      "fact": "The study collected retrospective information online over two months."
+    },
+    {
+      "locator": "Results, participants",
+      "fact": "Twenty-nine incomplete responses were excluded."
+    },
+    {
+      "locator": "Results, injury mechanism",
+      "fact": "Respondents attributed 43.5 per cent of injuries to player contact."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://link.springer.com/article/10.1007/s42978-024-00280-1?error=cookies_not_supported&code=ce37f8b9-dab1-4217-b03e-04c302924b9f via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Adams, Jones, H. Partner and R. Partner, Journal of Science in Sport and Exercise",
+    "url": "https://link.springer.com/article/10.1007/s42978-024-00280-1",
+    "language": "English",
+    "rights": "The authors publish the article under CC BY 4.0. This local text is an original summary."
+  },
+  "related": [
+    "article:safety",
+    "uwh-submersion-study-2023"
+  ]
+}

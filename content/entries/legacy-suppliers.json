@@ -43,7 +43,7 @@
     "status": "unavailable",
     "checkedOn": "2026-11-25",
     "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
-    "note": "Two HTTPS attempts on 25 November 2026 returned a self-signed certificate error, and a separate retrieval service timed out. The historical date, international scope and absence of an affiliation claim are reported from the inventory. They could not be checked against the directory body in this build. Retrieved 000 https://www.reedconsulting.com/octopush/central/index-zsuppliers.html via 2 HTTP requests."
+    "note": "Two HTTPS attempts on 25 November 2026 returned a self-signed certificate error, and a separate retrieval service timed out. The historical date, international scope and absence of an affiliation claim are reported from the inventory. They could not be checked against the directory body in this build. No HTTP response from https://www.reedconsulting.com/octopush/central/index-zsuppliers.html via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "Octopush Central (catalog attribution)",

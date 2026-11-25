@@ -1,0 +1,58 @@
+{
+  "id": "cmas-tiebreak-2023",
+  "title": "Rules Determination: Teams Tied on Points Table",
+  "inventoryIds": [
+    "rules:resources:cmas-tiebreak-2023"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "determinations",
+  "tags": [
+    "rankings",
+    "tiebreaks"
+  ],
+  "summary": "CMAS lists a January 2023 determination concerning teams tied on points. It belongs to the interpretation of competition standings. The catalog identifies the subject and edition, but the original download required member access during this review.",
+  "sections": [
+    {
+      "heading": "A tied table is a competition issue",
+      "paragraphs": [
+        "The title refers to teams tied in a points table, rather than two teams with the same score at the end of a match. That distinction is the reason to file the determination with tournament administration. The CMAS regulations index lists it independently from both the playing rules and tournament regulations."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The date and subject above rely on the public index and the catalog. The order of tiebreakers and any special cases in this January determination could not be checked against its own text."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Index, Regulations",
+      "fact": "The listed determination is dated January 2023."
+    },
+    {
+      "locator": "Index listing",
+      "fact": "Its heading refers specifically to teams tied on a points table."
+    },
+    {
+      "locator": "Rules catalog, caveat",
+      "fact": "The catalog calls for event-specific confirmation of applicability."
+    }
+  ],
+  "access": {
+    "status": "restricted",
+    "checkedOn": "2026-11-25",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "note": "On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The date and subject above rely on the public index and the catalog. The order of tiebreakers and any special cases in this January determination could not be checked against its own text. Retrieved 403 https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

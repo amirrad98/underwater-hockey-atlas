@@ -1,0 +1,61 @@
+{
+  "id": "act-club",
+  "title": "ACT Underwater Hockey",
+  "inventoryIds": [
+    "world:sources:act-club"
+  ],
+  "category": "world",
+  "subcategory": "oceania",
+  "tags": [
+    "Australian Capital Territory",
+    "Greenway",
+    "first visit"
+  ],
+  "summary": "The ACT club gives a concrete entry point for someone in the Canberra area: a Thursday evening social game in Greenway, a free first session and equipment to lend. It separates that weekly invitation from coaching, competition and other club activities.",
+  "sections": [
+    {
+      "heading": "Where a new player would go",
+      "paragraphs": [
+        "The Games in the ACT section names Lakeside Leisure Centre at the corner of Athllon Drive and Anketell Street in Greenway, Tuggeranong. It advertises social play on Thursday from eight until nine in the evening. The club asks prospective visitors to message it and says it can provide gear for a first session. This is venue and schedule evidence from the group that advertises the game. It is more specific than placing a marker in the general Canberra area, while still leaving room for an individual session to change.",
+        "The invitation is framed around basic water competency and learning in a social group. The club describes regulars ranging from their middle teens to over seventy. Those are examples of the people it says already attend, rather than an age rule or a swimming assessment for an individual player."
+      ]
+    },
+    {
+      "heading": "What the loan kit covers",
+      "paragraphs": [
+        "The equipment section lists a mask, snorkel, fins, stick, glove and cap. The club tells newcomers to bring a swimsuit and towel and welcomes people bringing their own mask, snorkel or fins if they already have them. This distinction is helpful for someone deciding whether they need to buy a full kit before trying a practice.",
+        "Other activities named by the club include coaching nights, competitions, social events and introductory sessions. The one-hour Thursday slot is the one explicitly attached to weekly social matches. The page gives no reason to assign that same time or venue to every other activity on its list."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Games in the ACT",
+      "fact": "The first session is advertised as free."
+    },
+    {
+      "locator": "Club Activities",
+      "fact": "Coaching nights and social matches are listed separately."
+    },
+    {
+      "locator": "Gear & What to Bring",
+      "fact": "The club says it has loan kits for beginners."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.actunderwaterhockey.com/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "ACT Underwater Hockey",
+    "url": "https://www.actunderwaterhockey.com/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

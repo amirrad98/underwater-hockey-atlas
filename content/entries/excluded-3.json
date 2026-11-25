@@ -43,7 +43,7 @@
     "status": "unavailable",
     "checkedOn": "2026-11-25",
     "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
-    "note": "Certificate-chain validation failed twice for www.hockeysub.com on 25 November 2026. A second web retrieval returned a gateway error. The exclusion note therefore remains the source for the identification; these connection outcomes cannot resolve whether the company currently accepts orders. Retrieved 000 https://www.hockeysub.com/ via 2 HTTP requests."
+    "note": "Certificate-chain validation failed twice for www.hockeysub.com on 25 November 2026. A second web retrieval returned a gateway error. The exclusion note therefore remains the source for the identification; these connection outcomes cannot resolve whether the company currently accepts orders. No HTTP response from https://www.hockeysub.com/ via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "Hockeysub (supplier catalog label)",

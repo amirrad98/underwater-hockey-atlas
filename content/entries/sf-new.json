@@ -1,0 +1,61 @@
+{
+  "id": "sf-new",
+  "title": "San Francisco UWH new joiners",
+  "inventoryIds": [
+    "world:sources:sf-new"
+  ],
+  "category": "world",
+  "subcategory": "north-america",
+  "tags": [
+    "San Francisco",
+    "newcomers",
+    "club registration"
+  ],
+  "summary": "San Francisco’s newcomer page separates the steps everyone must take before entering the pool from its adult payment arrangements and youth entry requirements. It also explains how to arrange a welcome, find the correct entrance and obtain equipment for an introductory practice.",
+  "sections": [
+    {
+      "heading": "Before entering the building",
+      "paragraphs": [
+        "The club asks visitors who are coming independently of an organized event to make contact first so someone can meet them. Registration is required before entering the pool for insurance purposes. There are separate adult and youth registration routes. A visitor can read the linked introduction to the sport beforehand, then use the practices page to find the entrance identified by the green door on Carroll Avenue. Days and times belong to the adult and youth pages.",
+        "For adults the page also identifies a pay-before-play arrangement and a route to the payment instructions. New players can borrow club equipment and are asked to bring a swimsuit and towel. Bringing those two items does not replace registration or, for the adult practice, the payment step."
+      ]
+    },
+    {
+      "heading": "Why youth participation has a separate check",
+      "paragraphs": [
+        "The youth program is described as volunteer-run and focused on teaching hockey. Its published criteria include previous competitive swim-team experience, the ability to swim four lengths of a twenty-five-yard pool without fins and the ability to tread water without fins. The page also mentions comfort reaching the bottom of the practice pool. These are local entry requirements for a specific program. Assessment of a young participant belongs with the club and its supervisors. Do not turn the underwater part of the description into an unsupervised breath-hold test.",
+        "The listed youth age range is eleven through eighteen. Players approaching nineteen are directed toward Wednesday adult practice under the age-transition rule on the page. The youth link describes Friday-night sessions and identifies that program as free."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Register",
+      "fact": "Both adult and youth visitors must register before entering the pool."
+    },
+    {
+      "locator": "Show up to play",
+      "fact": "The site directs newcomers to a green entrance on Carroll Avenue."
+    },
+    {
+      "locator": "Youth athletes",
+      "fact": "The swimming prerequisite includes one hundred yards without fins."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://sfuwh.org/practices/new-joiners/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "San Francisco Underwater Hockey",
+    "url": "https://sfuwh.org/practices/new-joiners/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "article:safety"
+  ]
+}

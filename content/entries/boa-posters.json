@@ -1,0 +1,61 @@
+{
+  "id": "boa-posters",
+  "title": "BOA leaflets, posters and graphics",
+  "inventoryIds": [
+    "world:sources:boa-posters"
+  ],
+  "category": "clubs",
+  "subcategory": "recruitment",
+  "tags": [
+    "United Kingdom",
+    "member resources",
+    "publicity"
+  ],
+  "summary": "The British Octopush Association offers several different forms of recruitment material to members. Its page distinguishes downloadable artwork, printed leaflets, loan banners and bespoke orders, with different arrangements for adding a local club’s details.",
+  "sections": [
+    {
+      "heading": "Choose the material by how it will be used",
+      "paragraphs": [
+        "For artwork that identifies the association, the page offers its logo in PNG form, including a version with the website address. It also lists Team GB underwater hockey artwork. The poster section names designs and has separate headings for JPEG and PDF versions. The BOA explicitly describes the posters and logos as available to members. A link to a downloadable file on this index therefore establishes how a member can obtain it, while a site wishing to republish the artwork would need to establish its own permission.",
+        "A club placing leaflets in a display cabinet has a different problem from a club choosing an image for a screen. The printed leaflet is described as a folded A4 handout available through the BOA Shop, free of charge for members. The BOA advises producing contact labels locally, giving the reader of a national leaflet a way to reach the nearby club."
+      ]
+    },
+    {
+      "heading": "Loan materials and local adaptations",
+      "paragraphs": [
+        "The banner section says that the association has two pull-up roller banners available to borrow. For an individually designed banner it directs members to contact sport development about a bespoke order. Those arrangements distinguish borrowing an existing item for an event from commissioning material that promotes a particular club.",
+        "The page also points readers toward the development contact if they want to suggest a poster design or request an alternative format. The update credit on the page records 30 August 2024. Availability of a particular physical banner on a given event date would still need to be arranged with the association."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Logos",
+      "fact": "A version of the BOA logo includes its web address."
+    },
+    {
+      "locator": "Leaflets & Handouts",
+      "fact": "Members can order the printed leaflets through the BOA Shop."
+    },
+    {
+      "locator": "BOA Banner",
+      "fact": "The stated loan stock is two roller banners."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.gbuwh.co.uk/page/leaflets-posters-graphics via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association",
+    "url": "https://www.gbuwh.co.uk/page/leaflets-posters-graphics",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-beginners",
+    "article:first-session"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "cmas-clean-education",
+  "title": "Clean Sport Education Requirements for National Federations",
+  "inventoryIds": [
+    "rules:resources:cmas-clean-education"
+  ],
+  "category": "safety-health",
+  "subcategory": "clean-sport",
+  "tags": [
+    "anti-doping",
+    "national federations",
+    "education"
+  ],
+  "summary": "Addressed to affiliated national federations, this CMAS clean-sport letter describes educational responsibilities and the assistance available through the International Testing Agency. Its 2025 program distinguishes general learning, event-specific outreach, administrative help and confidential reporting.",
+  "sections": [
+    {
+      "heading": "Who is expected to reach the athletes",
+      "paragraphs": [
+        "CMAS asks national federations to provide education in coordination with their national anti-doping organizations. It connects that responsibility with WADA’s International Standard for Education, adopted in 2021. The underlying idea is that an athlete should have access to education before encountering a doping control. A federation therefore needs a way to reach coaches, athletes and support personnel before an event takes place. Simply keeping a rulebook on file would address only one part of what the letter describes.",
+        "The first opportunity is a series of public, hour-long webinars through the International Testing Agency. The letter identifies English delivery with simultaneous translation into Arabic, French, Russian and Spanish. It encourages federations to circulate information by email or share the prepared notices with their community. The separate international federation webinar series addresses compulsory education topics."
+      ]
+    },
+    {
+      "heading": "Different tools for different questions",
+      "paragraphs": [
+        "The letter also anticipates a sport-specific webinar and an educational session at an event during 2025. It asks member federations to promote these opportunities once details are provided. These passages show what CMAS planned and asked recipients to do; they do not confirm that a particular athlete attended.",
+        "For continuing questions, the ITA Athlete Hub offers guidance on whereabouts administration and the therapeutic use exemption process. A final section concerns REVEAL, a separate service for confidential reports about possible doping. The letter gives online, messaging and email routes and says reporting can be anonymous. An athlete looking for help with routine paperwork and someone wishing to report a concern therefore have different destinations within the same educational document."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Section 1",
+      "fact": "Public webinars are addressed to athletes and athlete support personnel."
+    },
+    {
+      "locator": "Section 4",
+      "fact": "Event-based education is described as a planned activity for 2025."
+    },
+    {
+      "locator": "Sections 5 and 6",
+      "fact": "The Athlete Hub and REVEAL have distinct educational and reporting functions."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the CMAS letter PDF, introduction and sections 1–6.",
+    "note": "Retrieved 200 https://www.cmas.org/media/pdf/Clean%20Sport%20Education%20requirements%20for%20National%20Federations.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/media/pdf/Clean%20Sport%20Education%20requirements%20for%20National%20Federations.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

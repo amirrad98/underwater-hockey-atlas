@@ -1,0 +1,58 @@
+{
+  "id": "cmas-concussion",
+  "title": "CMAS UWH Concussion Policy",
+  "inventoryIds": [
+    "rules:resources:cmas-concussion"
+  ],
+  "category": "safety-health",
+  "subcategory": "concussion",
+  "tags": [
+    "concussion",
+    "international policy"
+  ],
+  "summary": "The international hockey regulations index lists a CMAS concussion policy. The rules research identifies it as sport-specific and records that the policy file could not be inspected. The listing establishes the reference to consult without establishing a clinical management schedule.",
+  "sections": [
+    {
+      "heading": "What the reference identifies",
+      "paragraphs": [
+        "In the CMAS regulations collection the concussion policy has a distinct title and download. It is separate from rulebooks and from the independently catalogued protocols issued in individual countries. Retaining that jurisdiction matters because a procedure from a national organization cannot automatically be presented as the wording of the international commission."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The CMAS download returned access errors on two requests on 25 November 2026. A second web retrieval also failed to obtain the file. The public index and the catalog establish the title and subject only. No date, return-to-play interval, assessment procedure or medical clearance provision was verified in this policy."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "CMAS hockey regulations",
+      "fact": "A distinct concussion policy appears in the federation list."
+    },
+    {
+      "locator": "Rules inventory, region",
+      "fact": "The catalog gives the jurisdiction as global."
+    },
+    {
+      "locator": "Rules inventory, date field",
+      "fact": "The internal policy date and version were not verified."
+    }
+  ],
+  "access": {
+    "status": "restricted",
+    "checkedOn": "2026-11-25",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "note": "The CMAS download returned access errors on two requests on 25 November 2026. A second web retrieval also failed to obtain the file. The public index and the catalog establish the title and subject only. No date, return-to-play interval, assessment procedure or medical clearance provision was verified in this policy. Retrieved 403 https://www.cmas.org/document/cmas-uwh-concussion-policy/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/cmas-uwh-concussion-policy/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "cmas-rules-v13"
+  ]
+}

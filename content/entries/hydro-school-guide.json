@@ -1,0 +1,59 @@
+{
+  "id": "hydro-school-guide",
+  "title": "Hydro Foundation Coaching for Schools",
+  "inventoryIds": [
+    "coaching:sources:hydro-school-guide"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "coaching-manuals",
+  "tags": [
+    "schools",
+    "paid manuals",
+    "New Zealand"
+  ],
+  "summary": "Hydro advertises a downloadable, 46-page coaching guide for New Zealand school teams. The public description explains who it was written for and names the main subjects, from assessing a team at the start of a season to planning practices and introducing tactics.",
+  "sections": [
+    {
+      "heading": "What is described in the listing",
+      "paragraphs": [
+        "The product brings two levels of planning together. At the season level the description includes assessment, goals and coaching philosophy. At the practice level it mentions running sessions, developing puck skills and selecting drills. Basic snorkelling, fitness, mental skills and formations appear among the listed subjects. The seller says it includes examples for individuals and groups as well as sample training sessions. That combination would make the advertised scope relevant to a teacher planning a term of activity as well as to someone looking up a single session idea."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 the public shop page showed a price of NZ$25 and an add-to-cart control. It described the publication as a PDF for download. The paid text was not available for review. The page count and topic descriptions here come from the product listing. No individual drill, safety standard or teaching outcome in the book has been independently established from its contents."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Product description",
+      "fact": "The intended readership is coaches of New Zealand school teams."
+    },
+    {
+      "locator": "Product description, scope",
+      "fact": "The advertised material spans 46 pages."
+    },
+    {
+      "locator": "Listing price",
+      "fact": "The public price at inspection was 25 New Zealand dollars."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Public sales description inspected; the paid manual was not opened. Retrieved 200 https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Hydro Underwater Hockey",
+    "url": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "boa-coaching",
+    "article:first-session"
+  ]
+}

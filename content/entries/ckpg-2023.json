@@ -1,0 +1,61 @@
+{
+  "id": "ckpg-2023",
+  "title": "Contemporary report on 2023 team start",
+  "inventoryIds": [
+    "club:sources:ckpg_2023"
+  ],
+  "category": "history-science",
+  "subcategory": "club-history",
+  "tags": [
+    "2023 revival",
+    "Prince George",
+    "student clubs"
+  ],
+  "summary": "Anthony Corea’s November 2023 report identifies the people behind the student-led return of underwater hockey at UNBC. It also records a practice venue and night for that period, making it a dated source for both the team’s revival and the geography of its early sessions.",
+  "sections": [
+    {
+      "heading": "From a suggestion to student practices",
+      "paragraphs": [
+        "The account starts with Dr. Stephen Rader, a biochemistry teacher who had played underwater hockey. He suggested to his students that they start a team. Corea identifies Naomi Cole and Ella Stratton as the students who took on the organizing work. By the date of the story, students were regularly coming to train. The distinction between suggesting the idea and organizing the team is worth preserving when attributing the revival. The article identifies contributions from the teacher and the students without assigning all three the same role.",
+        "The report calls the group a new university club. Read alongside the university’s memorial-award account, that description fits a new period of student organizing at a university where an earlier group had already used the Timberwhales name. The report itself does not attempt a history of the earlier team."
+      ]
+    },
+    {
+      "heading": "What a practice listing meant in November 2023",
+      "paragraphs": [
+        "Corea places the students at the Prince George Aquatic Centre on Monday nights for drills and training. The time reference belongs to a news story published on 21 November 2023. The article supplies neither a clock time nor a general booking calendar. A historical map can use the venue as evidence of where the revival trained; a newcomer should look to a dated announcement for their own semester.",
+        "The distinction is especially visible in the fall 2026 club post, which names Canfor Leisure Pool and different nights. The two records give a dated sequence of club activity without requiring either publication to describe the entire intervening history."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Byline",
+      "fact": "Anthony Corea’s story was published on 21 November 2023."
+    },
+    {
+      "locator": "Main report",
+      "fact": "The proposal came from a teacher with prior playing experience."
+    },
+    {
+      "locator": "Final paragraph",
+      "fact": "The students’ Monday practices involved both drills and training."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://ckpgtoday.ca/2023/11/21/hockey-takes-a-dive-with-the-unbc-timberwhales/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CKPG Today",
+    "url": "https://ckpgtoday.ca/2023/11/21/hockey-takes-a-dive-with-the-unbc-timberwhales/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "fall-2026-schedule"
+  ]
+}

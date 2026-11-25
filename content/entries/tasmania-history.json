@@ -1,0 +1,61 @@
+{
+  "id": "tasmania-history",
+  "title": "History of UWH in Tasmania",
+  "inventoryIds": [
+    "world:sources:tasmania-history"
+  ],
+  "category": "history-science",
+  "subcategory": "club-history",
+  "tags": [
+    "Tasmania",
+    "Hobart",
+    "association records"
+  ],
+  "summary": "The Tasmanian association’s history page distinguishes early national participation by Tasmanian players from the later creation of a formal association. Its account moves from a group of spearfishers in 1975 to scratch games in Hobart and an inaugural meeting in June 1980.",
+  "sections": [
+    {
+      "heading": "A team before an association",
+      "paragraphs": [
+        "The author credits Peter Last, with an explicit qualification, for bringing together spearfishers and going to nationals in 1975. The language on the page presents this as a historical attribution. It is useful evidence of a remembered early competition team, but it does not identify a full roster or provide a result sheet from that tournament. The account says activity gathered momentum around 1980. It recalls games at the former Education Department pool on Molle Street in Hobart, known as the Tepid Baths.",
+        "Those games are described as mostly scratch matches without fixed teams. This explains how players could be active in the area before there was a permanent association or a regular set of named local teams. A history of organized competition can therefore record more than one starting point depending on what is being dated."
+      ]
+    },
+    {
+      "heading": "A meeting with a place and date",
+      "paragraphs": [
+        "The association attributes the suggestion to form a governing group to Ron Mawbey. It places the inaugural meeting at the Cornish Mount Tavern on 10 June 1980. Both details provide a more precise citation for formal organization than the earlier account of informal play. The page introduces an honour board for winning teams and best-and-fairest players from 1980 onward.",
+        "The caption to a historic-sticks photograph identifies Pieter van der Woude and Tony White and gives an approximate date around 1980. That approximate image date should remain distinct from the exact meeting date. The association marks the webpage as a work in progress posted in October 2024, useful context when comparing it with later additions to the honour board."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "History of underwater hockey in Tasmania",
+      "fact": "The early pool is identified by its Molle Street location."
+    },
+    {
+      "locator": "Inaugural meeting paragraph",
+      "fact": "The association dates its first meeting to June 1980."
+    },
+    {
+      "locator": "Page development note",
+      "fact": "The page records 30 October 2024 as its posting date."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockey.com.au/history---honour-board.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Tasmanian Underwater Hockey Association",
+    "url": "https://www.underwaterhockey.com.au/history---honour-board.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:history",
+    "article:world-guide"
+  ]
+}

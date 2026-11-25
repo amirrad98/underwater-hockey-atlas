@@ -1,0 +1,61 @@
+{
+  "id": "canada-nationals-2026",
+  "title": "2026 Canadian UWH Nationals",
+  "inventoryIds": [
+    "world:sources:canada-nationals-2026"
+  ],
+  "category": "competition",
+  "subcategory": "national-championships",
+  "tags": [
+    "Canada",
+    "2026",
+    "tournament format"
+  ],
+  "summary": "The 2026 Canadian nationals event page and its captains’ notes identify the UBC Aquatic Centre in Vancouver, the registration milestones and the format used on 16–17 May. The notes explain how the round robin fed later rounds and how teams had to manage a single timed court.",
+  "sections": [
+    {
+      "heading": "Before the first game",
+      "paragraphs": [
+        "Registration closed on 13 April and rosters were finalized on 6 May according to the portal. The captains’ document gives the venue address as 6080 Student Union Boulevard. Facility entry was scheduled for seven in the morning and water access fifteen minutes later on both days. Games started at eight on Saturday and half past seven on Sunday. The distinction between entering the building, entering the water and starting a game is important for interpreting the event schedule.",
+        "Wristbands were used to enter through the lobby and changing rooms. The organizers explicitly excluded the hot tub from their rental and prohibited taking a shortcut across the glass barrier. Both violations were grounds for ejection. These instructions applied to this tournament at this facility."
+      ]
+    },
+    {
+      "heading": "How a team reached the final rounds",
+      "paragraphs": [
+        "Round-robin and crossover matches used twelve-minute halves with two minutes between halves and four minutes between matches. There were no team timeouts in those stages. Finals retained the length of the halves but allowed each team one timeout, stopped time in the last two minutes and provided for sudden death. The timing system controlled the changeovers, so an earlier team lingering on the court could affect the next match.",
+        "The points table gave three for a win and one for a draw, with a forfeit costing three points. Round-robin seeding led to crossovers and quarterfinals. The subsequent reseeding put four club teams into medal contention and placed other club and exhibition teams in a separate round. The instructions describe how places would be decided; a result should be cited to the completed event records."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Portal registration panel",
+      "fact": "The event lists different dates for the close of registration and finalization of rosters."
+    },
+    {
+      "locator": "Captains’ notes, p. 2",
+      "fact": "Tournament referees were supplied by the organizers."
+    },
+    {
+      "locator": "Captains’ notes, p. 3",
+      "fact": "The black side began below the bleachers on the single court."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read event HTML and linked Captains Notes PDF pp. 1–3.",
+    "note": "Retrieved 200 https://uwhportal.com/events/ca-2026-canadian-underwater-hockey-nationals via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWH Portal and Canadian UWH Nationals organizers",
+    "url": "https://uwhportal.com/events/ca-2026-canadian-underwater-hockey-nationals",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "nationals-2026-report",
+    "article:rules"
+  ]
+}

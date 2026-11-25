@@ -1,0 +1,61 @@
+{
+  "id": "core-goals",
+  "title": "Core UWH Gear: two-part stainless goals",
+  "inventoryIds": [
+    "suppliers:sources:core-goals"
+  ],
+  "category": "equipment",
+  "subcategory": "pool-equipment",
+  "tags": [
+    "goals",
+    "transport",
+    "Slovenia"
+  ],
+  "summary": "Core’s goal listing describes a pair of sectional stainless-steel goals and explains why the buyer should request freight information. The assembled length, shipping length and size of the scoring trough refer to different parts of planning a purchase or storing the equipment.",
+  "sections": [
+    {
+      "heading": "Two pieces for transport",
+      "paragraphs": [
+        "Core describes a goal made from two sections of two-millimetre AISI 316L stainless steel. Pins retain the sections once assembled. The product description gives the trough dimensions as 3000 by 120 millimetres and places the ramp and back at 180 millimetres. It links to CMAS playing rules in support of the seller’s statement about compliance. A purchaser can use those figures to compare the design with a facility specification, while keeping the manufacturer’s claim distinct from a separate inspection of the installed equipment.",
+        "The description reports a 340-centimetre overall length and a 170-centimetre shipping length. The additional-information panel lists 170 by 30 by 20 centimetres and 50,000 grams, consistent with the fifty-kilogram figure in the main description. Treating the shipping length as the length of a finished goal would halve the space that needs to be considered on deck."
+      ]
+    },
+    {
+      "heading": "Handling the set at the pool",
+      "paragraphs": [
+        "The seller cautions that lowering the goals carelessly can bend them or damage the pool bottom. Horizontal storage in a dry place is recommended. Both points matter to a club that must take equipment out after each session and share storage space with the facility.",
+        "At the time of inspection the product page displayed a price of 1,400 euros for the pair and an indication of one left in stock. It gave a three-week lead time for a new set. Because of the dimensions and weight, the page directs customers to inquire about shipping before ordering, so the website’s smaller-parcel rate table does not settle the freight cost for this item."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Description, construction",
+      "fact": "The two sections lock together with pins."
+    },
+    {
+      "locator": "Additional information",
+      "fact": "The freight dimensions use the shortened transport length."
+    },
+    {
+      "locator": "Description, storage",
+      "fact": "The seller advises keeping goals horizontal in a dry place."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://coreuwhgear.com/product/uwh-goals-stainless-two-parts/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Core UWH Gear",
+    "url": "https://coreuwhgear.com/en/product/uwh-goals-stainless-two-parts/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "core-shipping"
+  ]
+}

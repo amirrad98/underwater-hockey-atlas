@@ -1,0 +1,59 @@
+{
+  "id": "cmas-citizenship-2025",
+  "title": "Rules Determination: Player Eligibility, Citizenship, Residency",
+  "inventoryIds": [
+    "rules:resources:cmas-citizenship-2025"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "determinations",
+  "tags": [
+    "citizenship",
+    "residency",
+    "eligibility"
+  ],
+  "summary": "The March 2025 CMAS determination is indexed specifically under player eligibility, citizenship and residency. It gives the Atlas a dated reference for that subject. The published heading alone does not establish a residence period or the evidence needed from a player.",
+  "sections": [
+    {
+      "heading": "What can be attributed to March 2025",
+      "paragraphs": [
+        "The federation’s public list puts the month and year in the determination’s title. That makes it possible to identify the narrow reference even when another document in the same list is called simply a player eligibility determination. The catalog preserves these as two independent source records. A person compiling an event bibliography can cite the more specific one without implying that every eligibility question is covered by it."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 both direct requests to this download were denied and a second retrieval service could not return the file. The rules catalog attributes the earlier failure to a login gate. No eligibility definition, appeal route or exception from this particular document was available to check."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "CMAS index, determination title",
+      "fact": "Citizenship and residency are both named in the heading."
+    },
+    {
+      "locator": "Date in title",
+      "fact": "The specific determination is identified as March 2025."
+    },
+    {
+      "locator": "Catalog, region",
+      "fact": "The catalog describes an international CMAS source."
+    }
+  ],
+  "access": {
+    "status": "restricted",
+    "checkedOn": "2026-11-25",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "note": "On 25 November 2026 both direct requests to this download were denied and a second retrieval service could not return the file. The rules catalog attributes the earlier failure to a login gate. No eligibility definition, appeal route or exception from this particular document was available to check. Retrieved 403 https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

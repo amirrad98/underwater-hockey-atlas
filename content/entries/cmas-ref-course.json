@@ -1,0 +1,58 @@
+{
+  "id": "cmas-ref-course",
+  "title": "CMAS UWH Referee Course Standards",
+  "inventoryIds": [
+    "rules:resources:cmas-ref-course"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "referee-education",
+  "tags": [
+    "course standards",
+    "national programmes"
+  ],
+  "summary": "The CMAS course standards are one of three separately catalogued publications on referee development. This item concerns the organization of referee education by national programs. Its publicly listed name should be distinguished from the standards overview and the detailed referee standards.",
+  "sections": [
+    {
+      "heading": "Which publication a course organizer needs",
+      "paragraphs": [
+        "The official regulations index has individual lines for course standards, the overview and referee standards. The earlier catalog associates the course document with a publication announcement in April 2024 and records June metadata. These dates describe the publication trail the researchers found; neither establishes a later revision to a course syllabus."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 local download requests were blocked and the web retrieval led to the federation sign-in screen. The description of its course-planning role comes from the catalog, checked against the index title. The file was unavailable for confirming contact hours, assessment format or instructor qualifications."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Public index, Referee Course Standards",
+      "fact": "The federation lists a document specifically about referee courses."
+    },
+    {
+      "locator": "Rules catalog, verification",
+      "fact": "The earlier download check timed out."
+    },
+    {
+      "locator": "Rules catalog, scope",
+      "fact": "The catalog associates the course framework with national training programs."
+    }
+  ],
+  "access": {
+    "status": "restricted",
+    "checkedOn": "2026-11-25",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "note": "On 25 November 2026 local download requests were blocked and the web retrieval led to the federation sign-in screen. The description of its course-planning role comes from the catalog, checked against the index title. The file was unavailable for confirming contact hours, assessment format or instructor qualifications. Retrieved 403 https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

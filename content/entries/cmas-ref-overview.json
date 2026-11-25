@@ -1,0 +1,58 @@
+{
+  "id": "cmas-ref-overview",
+  "title": "CMAS UWH Referee Standards Overview",
+  "inventoryIds": [
+    "rules:resources:cmas-ref-overview"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "referee-education",
+  "tags": [
+    "referee levels",
+    "status"
+  ],
+  "summary": "CMAS lists an overview alongside its detailed referee standards. The rules catalog describes the overview as a guide to levels, expectations and keeping referee status. The public material identifies its role in the set without exposing the conditions attached to a particular level.",
+  "sections": [
+    {
+      "heading": "Locating the overview in the set",
+      "paragraphs": [
+        "For a reader following a reference to referee standards, one extra word in the title matters. The overview has its own URL, while a different file carries the standards title without that qualifier. The catalog connects the overview with the April 2024 launch of the referee material but explicitly leaves its internal PDF version unconfirmed."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. This entry uses the catalog’s description and the public index to distinguish the files. Requirements for renewal, progression or retaining an appointment could not be verified."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Regulations, referee publications",
+      "fact": "The overview is indexed independently of detailed standards."
+    },
+    {
+      "locator": "Catalog, version field",
+      "fact": "The catalog associates the launch with 26 April 2024."
+    },
+    {
+      "locator": "Catalog, description",
+      "fact": "Maintaining referee status is among the topics assigned to the overview."
+    }
+  ],
+  "access": {
+    "status": "restricted",
+    "checkedOn": "2026-11-25",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "note": "The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. This entry uses the catalog’s description and the public index to distinguish the files. Requirements for renewal, progression or retaining an appointment could not be verified. Retrieved 403 https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

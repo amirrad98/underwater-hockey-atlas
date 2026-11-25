@@ -1,0 +1,59 @@
+{
+  "id": "nationals-2026-report",
+  "title": "Club report from 2026 Canadian Nationals",
+  "inventoryIds": [
+    "club:sources:nationals_2026_report"
+  ],
+  "category": "clubs",
+  "subcategory": "competition-reports",
+  "tags": [
+    "nationals",
+    "2026",
+    "Vancouver"
+  ],
+  "summary": "The TimberWhales’ own recap of the 2026 Canadian nationals emphasizes the experience of a returning team. Their caption describes improving across the weekend, scoring against each opponent and receiving feedback, and thanks NOVA for organizing the tournament.",
+  "sections": [
+    {
+      "heading": "What the players reported",
+      "paragraphs": [
+        "The club calls this its second appearance at nationals. Returning and newer players had worked on their skills since the earlier visit, and the writers felt that the group grew stronger as the weekend progressed. They mention taking penalties and briefly holding the lead in one game. The statement that the team scored in every game comes from the team’s own account. It is a different claim from winning a game or reaching a particular place in the standings. The writers also describe conversations with other teams as part of what they took away from the event."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The reel page’s social caption was readable on 25 November 2026, but no match sequence in the video was reviewed. The account does not identify the game in which the team led, give its final score or name the opponents. It expresses hope of returning to nationals, which leaves future attendance open."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Caption date",
+      "fact": "The recap is dated 18 May 2026."
+    },
+    {
+      "locator": "Caption, match experience",
+      "fact": "The club recalls leading one game for nearly two minutes."
+    },
+    {
+      "locator": "Closing thanks",
+      "fact": "The team credits NOVA with putting on the event."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
+    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

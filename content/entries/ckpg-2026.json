@@ -1,0 +1,61 @@
+{
+  "id": "ckpg-2026",
+  "title": "Timberwhales prepare for 2026 nationals",
+  "inventoryIds": [
+    "club:sources:ckpg_2026"
+  ],
+  "category": "competition",
+  "subcategory": "event-reports",
+  "tags": [
+    "Canada",
+    "nationals",
+    "TimberWhales"
+  ],
+  "summary": "Bella Tiani’s local news report captures the TimberWhales before their trip to the 2026 Canadian nationals. Two players spoke to CKPG in Prince George. The article fixes their comments in time, before the tournament in Vancouver on 16 and 17 May.",
+  "sections": [
+    {
+      "heading": "The week before the tournament",
+      "paragraphs": [
+        "CKPG published the story on 8 May 2026 and described the team preparing to travel the following week. Taryn Atkinson and Shayden Hiebert are the two team members identified as speaking with the outlet. The writer summarizes excitement, nervousness and pride in the group rather than presenting a technical account of how the team intended to play. There is no lineup or assignment of playing positions in the report. Their inclusion identifies voices in a particular interview, without establishing a complete team roster or who held office in the club.",
+        "The closing paragraph names Vancouver and both tournament days. Combined with the publication date, those details make clear that the writer was looking forward to the competition. The image credit is to the UNBC Timberwhales, while the text is a news report under Tiani’s byline."
+      ]
+    },
+    {
+      "heading": "Following the event in the club record",
+      "paragraphs": [
+        "For a reader following the club from Prince George to competition, the report supplies a point between local practices and match play. An organizer’s event page can establish the venue, registration deadlines and dates. A post-event report can establish what the players said about their experience afterward. This news story instead tells us how two members described the prospect of competing at national level.",
+        "The distinction matters when citing results. An expectation of playing hard and taking pride in teamwork is evidence about the group’s outlook in early May. Scores, penalties and any changes during the weekend require an account written during or after the games."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Byline and dateline",
+      "fact": "The preview appeared eight days before the scheduled opening day."
+    },
+    {
+      "locator": "Interview paragraph",
+      "fact": "Atkinson and Hiebert are identified as team members."
+    },
+    {
+      "locator": "Closing paragraph",
+      "fact": "May 16 and 17 are the advertised competition dates in Vancouver."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://ckpgtoday.ca/2026/05/08/unbc-timberwhales-ready-to-capsize-their-competition/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CKPG Today",
+    "url": "https://ckpgtoday.ca/2026/05/08/unbc-timberwhales-ready-to-capsize-their-competition/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "nationals-2026-report",
+    "article:timber-whales"
+  ]
+}

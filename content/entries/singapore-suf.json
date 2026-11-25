@@ -1,0 +1,61 @@
+{
+  "id": "singapore-suf",
+  "title": "Singapore Underwater Federation",
+  "inventoryIds": [
+    "world:sources:singapore-suf"
+  ],
+  "category": "world",
+  "subcategory": "asia",
+  "tags": [
+    "Singapore",
+    "national association",
+    "governance"
+  ],
+  "summary": "The Singapore Underwater Federation identifies itself as a national sports association covering several underwater disciplines, including hockey. Its About page describes a connection to international and Asian federations, its competitive aims and an executive committee explicitly labelled for 2024.",
+  "sections": [
+    {
+      "heading": "Where hockey fits in Singapore’s organization",
+      "paragraphs": [
+        "The federation places hockey alongside finswimming, underwater rugby, freediving, scuba diving and other sport diving. It describes work in association with Sport Singapore. For a reader trying to find the right type of organization in the world directory, that wording identifies an umbrella sports body. A visit to this page answers which disciplines sit within its remit. It gives no pool booking, hockey practice time or list of players from which to infer a local session.",
+        "The federation also identifies membership in CMAS and the Asian Underwater Federation. These are two separate relationships, one international and one regional. Someone comparing the Singapore entry with country organizations elsewhere should preserve both relationships and keep the federation’s own description as their source."
+      ]
+    },
+    {
+      "heading": "Events and dated executive roles",
+      "paragraphs": [
+        "The page links the development of underwater championships at home with a route toward high-performance sport for Singapore. It specifically names hockey among the disciplines for which it aims to establish events. This statement of intent explains why the organization belongs in a directory used to research competition as well as governance. It does not identify an individual championship or confirm a date.",
+        "The executive section is marked 2024 and names roles including president, secretary, deputy secretary and vice presidents with scientific and technical responsibilities. Its year label belongs with any citation of that list. A name recorded there documents how the federation presented its leadership in that period, while a present-day officer or hockey-specific organizer requires more recent evidence."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "About SUF, opening paragraph",
+      "fact": "Underwater hockey is expressly included among the federation’s sports."
+    },
+    {
+      "locator": "About SUF, membership",
+      "fact": "The federation names both CMAS and the Asian Underwater Federation."
+    },
+    {
+      "locator": "EXCO Members 2024",
+      "fact": "The committee list separately identifies technical and scientific vice presidents."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://suf.org.sg/about/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Singapore Underwater Federation",
+    "url": "https://suf.org.sg/about/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

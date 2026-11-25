@@ -192,3 +192,21 @@ B4 progress delivered: 64-distinct-source-details, 6 images; receipt message:mcp
 B3 progress delivered: 65-early-game-history, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:0154a66f-b778-4ff6-81cd-f3ad4eedf299.
 
 Gate 6 re-audit **PASS for M1, M2 and M3**, report 19 at e8ffc61. All four corrective findings closed. Six additional criteria authorized VERIFIED; nine prior approvals retained. Candidate authorized for independent provisional rating. The direct WA origin returned 502 for the guardian, who compared the 665-word article with the numbered full text of the original version 2.3. Follow-up reader walk across 40 routes at each width had zero horizontal viewport overflow. Source scope, all 53 word counts, the access-gap IDs and the implementation commit log are in docs/evidence/round3-implementation.md. R3-handoff remains in progress pending delivery. Gates 7 and 8 remain reserved.
+
+## Rater scorecard: round 3 (Opus, 2026-11-25, candidate 3cff9fe)
+
+Full scorecard: [opus-round-3](evidence/opus-round-3.md). **Total 89/100: FAIL.** The dimensions sum to 92, but the thin-filler cap (≤ 89, self-restatement padding in major entries) and the guardian final-audit cap (≤ 89) apply.
+
+| D1 Coverage | D2 Accuracy | D3 Nav/search | D4 Design | D5 Technical | D6 Provenance | D7 Regressions | Sum | Total |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 19/20 | 21/25 | 15/15 | 11/12 | 9/10 | 9/10 | 8/8 | 92 | 89 |
+
+All six commands pass in the rater's clean default run (46 unit; 83 UI + 1 skip that predates this round; 10 offline).
+Fixed: R3-2, R3-3, R3-4, R3-6, R3-7, R3-8, R3-9, B1, B2, B3, B4.
+Partly fixed:
+- R3-1: 6 of 7 major-length entries read in full pad by restating themselves.
+- R3-5: meta-commentary remains.
+
+New since round 2: all nine CMAS documents marked restricted/partial now download publicly.
+Read-entry length: median 280 → 331; under 300: 183 → 64.
+Round 4 findings R4-1..R4-5 are in the scorecard.

@@ -153,10 +153,10 @@ export function Collections({ category, selected }: { category: CategoryId; sele
                       ? '#/atlas/glossary/' + rawId
                       : undefined;
             return (
-              <details className="wk-record" data-record={i} key={i}>
-                <summary>{title}</summary>
+              <article className="wk-record" data-record={i} key={i}>
+                <h3>{title}</h3>
                 <CollectionItem record={record} kind={group.key} catalog={group.catalog} index={i} href={href} />
-              </details>
+              </article>
             );
           })}
         </details>

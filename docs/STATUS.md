@@ -286,3 +286,5 @@ All six commands pass in the rater's clean run on a separate export (56 unit; 93
 Final polish began on 820c1a8. Readiness gates 1–2 passed in reports 34 and 35. P1 scope review failed in report 36 on cmas-tv (court selection and timestamps) and more-clubs (category card and price directions). Both entries require source comparison and recheck.
 
 P1 gates 3–6 PASS in [41-p1-source-recheck-pass](evidence/guardian/41-p1-source-recheck-pass.md). Corrected eight entries. All six default commands passed in the isolated export, including 56 unit, 93 UI and 10 offline cases. Report 37 approved the remediation. Progress pair 86 delivered.
+
+P2 gates 3–6 PASS in [38-p2-collection-pass](evidence/guardian/38-p2-collection-pass.md). Collection items now appear on opening the collection. Progress pair 87 delivered.

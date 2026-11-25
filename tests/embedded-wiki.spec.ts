@@ -225,13 +225,14 @@ test('category contents reconcile with the catalogues, guides and local director
       const collection = page.locator(
         '[data-collection="' + group.catalog + ':' + group.key + '"]',
       );
-      await collection.locator('> summary').click();
+      await collection.locator('> summary').press('Enter');
+      await expect(collection.locator('[data-record] details, details[data-record]')).toHaveCount(0);
       const expected = originalRecords(group.catalog,group.key).map((record: Parameters<typeof recordTitle>[0], i:number) => typeof record === 'string' ? collectionNotes[group.key]?.[i] ?? record : recordTitle(record));
       expect(
         await collection
           .locator('> [data-record]')
           .evaluateAll((els) =>
-            els.map((el) => (el.querySelector('summary') ?? el).textContent),
+            els.map((el) => (el.querySelector('h3') ?? el).textContent),
           ),
       ).toEqual(expected);
       await expect(
@@ -463,7 +464,6 @@ test('coaching diagrams and practice cards expose their teaching content',async(
   await expect(pass).toHaveCSS('stroke-dasharray','none');
   await expect(carry).toHaveCSS('stroke-dasharray',/4px, 3px/);
   for(const card of await group.locator('[data-record]').all()){
-    await card.locator('summary').click();
     await expect(card.locator('svg')).toBeVisible();
     expect(await card.locator('svg').getAttribute('aria-label')).toBeTruthy();
     await expect(card.locator('figcaption')).not.toBeEmpty();
@@ -487,7 +487,7 @@ test('every collection has a subject landing link and practice cards label their
       await expect(target).toHaveJSProperty('open', true);
       if (group.key === 'practiceCards') {
         for (const card of await target.locator('[data-record]').all()) {
-          await card.locator('summary').first().click();
+          await expect(card.getByRole('heading', {level: 3})).toBeVisible();
           for (const name of ['Purpose','Format','Players','Equipment','Watch for','Adjust'])
             await expect(card.getByRole('heading', { name, exact: true })).toBeVisible();
         }
@@ -587,8 +587,7 @@ test('expanded directory notes identify the Vancouver pools and equipment orderi
     await go(page, 'atlas/wiki/category/' + category);
     const collection = page.locator('[data-collection="' + group + '"]');
     await collection.locator(':scope > summary').click();
-    const item = collection.locator('details').filter({ has: page.locator('summary').filter({ hasText: label }) });
-    await item.locator('summary').click();
+    const item = collection.locator('article').filter({ has: page.getByRole('heading', {name: label, exact: typeof label === 'string'}) });
     await expect(item.locator('p').first()).toBeVisible();
     await expect(item).toContainText(expected);
     await expect(item).not.toContainText(/automated requests|recent crawl|focused pass|technical obstacle/i);

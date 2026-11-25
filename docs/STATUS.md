@@ -102,3 +102,22 @@ Checkpoint 36, expanded citation dates on desktop and phone, delivered with rece
 
 Checkpoint 36 (world citation dates) was delivered with receipt 70b56b7a-9f15-40b9-a88b-e7bb8a4c10d5. Checkpoint 37 (coaching diagram routes) was delivered with receipt e1783db3-b4af-47eb-90b2-78d6c9ae8b65. Each includes desktop and phone screenshots.
 Gate 6 PASS for M2/M3 and the M4 rating-entry prerequisite on d558823, with the report 11 M1 PASS retained. See [report 13](evidence/guardian/13-round2-gate6-pass.md). The guardian verified PG-R2-09 and PG-R2-10 against the production build. All 16 findings and progress are verified. The independent provisional rating is pending.
+
+## Rater scorecard: round 2 (Opus, 2026-11-25, candidate d558823 / HEAD d9d7ba7)
+
+Full scorecard: [opus-round-2](evidence/opus-round-2.md). **Total 89/100: FAIL.** The dimensions sum to 90, but the thin-filler cap (≤ 89) and the guardian final-audit cap (≤ 89) apply.
+
+| D1 Coverage | D2 Accuracy | D3 Nav/search | D4 Design | D5 Technical | D6 Provenance | D7 Regressions | Sum | Total |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 19/20 | 20/25 | 13/15 | 11/12 | 9/10 | 10/10 | 8/8 | 90 | 89 |
+
+All six commands pass in the rater's clean run (35 unit, 75 UI + 1 skip that predates this work, 10 offline). Fixed: F2, F3, F7, F8, A1, A2, A3, A4, A6, A7.
+Partly fixed:
+- F1: fluent unrelated filler passes the coverage test.
+- F4: five major documents are untouched; others +~80 words.
+- F5: avoidable title-only video notes.
+- F6: meta-commentary persists.
+- A5: in-page naming and a double breadcrumb.
+- A8: learn placement.
+
+Round 3 findings R3-1..R3-9 are in the scorecard.

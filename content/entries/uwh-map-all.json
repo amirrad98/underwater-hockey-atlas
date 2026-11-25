@@ -15,19 +15,19 @@
     {
       "heading": "How the regional totals are presented",
       "paragraphs": [
-        "The public header displays 417 clubs, 46 countries and six continents. The jump list separately gives Europe 187, North America 76, Oceania 55, Asia 51, Africa 25, South America 22 and Central America one. The seven displayed regional subtotals add to 417. Reporting those values faithfully means retaining the difference between the site’s headline continent count and its additional Central America browsing group. The table keeps this group separate when it totals the clubs by region. These are counts of records present in a particular version of a community directory, not an official count of affiliated teams or a survey of active players in each country."
+        "The public header displays 417 clubs, 46 countries and six continents. The jump list separately gives Europe 187, North America 76, Oceania 55, Asia 51, Africa 25, South America 22 and Central America one. The seven displayed regional subtotals add to 417. Central America has its own regional total within the six-continent directory. These are counts of records present in a particular version of a community directory, not an official count of affiliated teams or a survey of active players in each country."
       ]
     },
     {
-      "heading": "What a table row can support",
+      "heading": "Belgian swimming pools",
       "paragraphs": [
-        "Within Europe the Belgian section is headed with ten clubs and uses columns for name, status, address, country and a link to club details. Examples include the Brussels listing at Neptunium in Schaerbeek, CVD Antwerpen at Wezenberg, EPO at Piscines de Blocry and Koraalduikers at Sportcentrum Genk. The rows identify a venue more precisely than country alone, and label their activity status. Elsewhere in the full table unknown statuses appear alongside active ones. An atlas editor can therefore preserve the venue wording and status, then seek a club source and a current training time. A pool appearing in several rows would not create several different buildings. A club appearing once here can still use more than one pool. The underlying records and the physical locations answer different counting questions."
+        "The community directory marks ten Belgian clubs active. It places BUWH at Neptunium on Rue de Jérusalem in Schaerbeek and CVD Antwerpen at De Wezenberg on Desguinlei. EPO plays at Piscines de Blocry on Rue du Castinia in Ottignies-Louvain-la-Neuve. Koraalduikers gives Sportcentrum Genk on Emiel Van Dorenlaan, while Mantis lists the LAGO facility on Bekaertstraat in Zwevegem. An active label describes the listing at the time of the visit; the pool address alone gives no practice time."
       ]
     },
     {
-      "heading": "Belgian clubs in the world list",
+      "heading": "Similar names in different towns",
       "paragraphs": [
-        "The Belgian table places BUWH at Neptunium in Schaerbeek, CVD at De Wezenberg in Antwerp and EPO at Piscines de Blocry in Ottignies-Louvain-la-Neuve. Each has an individual club page. The table also lists Koraalduikers in Genk and Mantis in Zwevegem. Look up the club before travelling to a listed address for a particular session."
+        "Orca gives Eikenlaan 29 in Bilzen, while Orca Bree gives Zwembad De Sprink on Sportlaan in Bree. Waterloo names Piscine Nausicaa on Rue Théophile Delbar. Zuunse Karpers lists a Sint-Pieters-Leeuw address and Zwarte Swaens gives LAGO Brugge Olympia on Doornstraat in Bruges. The neighbouring Czech listings distinguish Narwhals at the Podolí swimming stadium in Prague from the Pilsen Squids in Plzeň and Serrasalmus in České Budějovice. For Copenhagen the directory names the Frankrigsgade pool."
       ]
     }
   ],

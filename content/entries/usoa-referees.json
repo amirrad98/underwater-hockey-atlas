@@ -13,42 +13,43 @@
   "summary": "USOA’s referee home page pairs the 2025 international manuals with American reporting forms and evaluation material. It distinguishes a publicly available single-game log from the referee portal, which requires membership in the relevant group.",
   "sections": [
     {
-      "heading": "Which record belongs to the game?",
+      "heading": "Logging games by the pool",
       "paragraphs": [
-        "The first navigation group points to training, a logbook entry and a referee portal. Anyone may make a quick entry for one game using the named log. Access to the separate portal is limited to members of the UWH referees group. The single-game form accepts entries from visiting officials. Under the documents heading there is also a printable game form for a paper record by the pool. The USOA protest and appeals form has a different purpose again. These records concern an individual game, formal recourse and the official’s experience respectively, even though an official might have to handle all three at one tournament."
+        "The American single-game log accepts entries from any official. The private portal is for members of the UWH referees group. On deck, an official can record several matches on one printed sheet. The tournament name, location and start and end dates go at the top. For each game there is room for the official’s position and level, both team names and the score in black–white order. A notes box preserves observations for transfer to the electronic logbook."
       ]
     },
     {
-      "heading": "Rule editions, safety and further study",
+      "heading": "Assessment and protests",
       "paragraphs": [
-        "It also lists referee safety guidelines revised in September 2019 and a form for assessing first- and second-level referees. Farther down, a notice about changes in version eleven remains visible. The older version number belongs to that historical notice and should not replace the edition on the main document list. The page describes the Treatise of Underwater Hockey Fouls as a book with examples and explanations for players, coaches and officials. Its release date is given as 7 February 2021 and the languages listed are English, French and Spanish. The article identifies the proceeds as benefiting USOA. These are details about a separate publication, distinct from the federation manuals and forms."
+        "The water-referee assessment form separates first-half observations from second-half observations. An evaluator can tally different infringements, including obstruction, illegal substitution and stick fouls. The level circled on the form is the assessment level, which may differ from the official’s present grade.",
+        "Under the USOA protest form, the captain identifies the game, the officials concerned, the alleged error and the decision sought from the jury. The captain signs the form and submits it with a $100 cash deposit to the tournament referee within an hour after the match. The competitions director forms the protest committee. A decision for the claimant returns the deposit; a decision for the officials sends it to USOA."
       ]
     },
     {
-      "heading": "Who handles referee questions and rules questions",
+      "heading": "Rules and interpretations",
       "paragraphs": [
-        "The US page separately names John Kulsa as referee director and Don Mathews as rules director. Its officials’ downloads distinguish the 2025 version one tournament regulations from version thirteen of the international playing rules. The US referee safety guidelines carry a September 2019 revision date. The news section also describes the print foul treatise in English, French and Spanish and says its proceeds benefit USOA."
+        "The 2025 CMAS documents distinguish version 1 of the tournament regulations from version 13 of the playing rules. USOA also lists its September 2019 referee safety guidance. The print Treatise of Underwater Hockey Fouls was released on 7 February 2021 in English, French and Spanish. The federation describes worked examples, interpretations and advice for avoiding fouls, aimed at players, managers, coaches and officials. Its listed price was $13.95 and proceeds went to USOA."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Referee Pages",
-      "fact": "The group requirement applies to the referee portal."
+      "locator": "UWH Referee Leaders",
+      "fact": "USOA names John Kulsa as referee director."
     },
     {
-      "locator": "Documents for Referees",
-      "fact": "The game form can be printed for poolside use."
+      "locator": "UWH Referee Leaders",
+      "fact": "Don Mathews is listed as rules director."
     },
     {
-      "locator": "News for UWH Referees",
-      "fact": "The handbook notice names three language editions."
+      "locator": "Documents for Referees, evaluation",
+      "fact": "The assessment sheet identifies the court number and scheduled start time."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the original linked USOA referee game log, water referee evaluation and protest form, including the protest decision and deposit terms.",
     "note": "Retrieved 200 https://www.underwater-society.org/uwhreferees via 1 HTTP request."
   },
   "attribution": {

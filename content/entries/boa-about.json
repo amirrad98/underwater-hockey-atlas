@@ -14,42 +14,42 @@
   "summary": "The British association explains how its equipment shop grew out of a holdall carried to competitions. Its account describes a division of labour between volunteers and a shop manager and explains how sales support development of the game.",
   "sections": [
     {
-      "heading": "From a competition bag to an online shop",
+      "heading": "How the shop began",
       "paragraphs": [
-        "The account starts with BOA members taking small items of underwater hockey equipment to competitions in a holdall. An online shop expanded the range and gave players a route to equipment outside the moment when a volunteer happened to be attending an event. The stated aims combine competitive pricing, a place to get several kinds of equipment, and a way to develop and promote new equipment. The association also names training materials as part of the undertaking. The equipment and teaching functions therefore belong to the same project. The product menu includes individual components such as mouth pieces and fin retainers alongside complete masks, sticks, pucks and bags. For a hockey club replacing one lost part, that distinction can be more useful than a generic search for a complete starter kit."
+        "Members of the British Octopush Association first brought a holdall of small pieces of equipment to competitions and sold them at the pool. Selling online made it possible to supply players overseas and to carry a wider range. The association wanted a player to be able to buy a complete kit in one place at competitive prices. It also wanted a way to develop equipment and put new designs into players’ hands. Shop income goes back into the development of underwater hockey, and the shop distributes training materials."
       ]
     },
     {
-      "heading": "How purchases support the association",
+      "heading": "Gear for a player or a club",
       "paragraphs": [
-        "The shop says profits are used to develop underwater hockey and offers BOA members special discounts. It describes volunteers as responsible for developing and purchasing products. Those roles explain why an idea for improving equipment and a question about the whereabouts of a parcel are different requests even when they are made through the same shop. The page invites suggestions and offers of help with volunteer work. The published aims explain the relationship between the association and the shop. They do not specify the terms for granting a member’s discount, dispatch time for a particular parcel or an audited annual amount raised. The FAQ and delivery information address the first two questions in greater detail."
+        "The November 2026 selection included the Simms puck at £50. The shop recalls an older name for the puck, the squid. Teams could buy paired caps for identification and ear protection, with prices ranging from £5 to £15. A single Hydro mouthguard cost £10, while ten cost £9 per guard. The shop also sold smaller replacement parts, including mask straps, mouthpieces and fin retainers, as well as fins, gloves, sticks and kit bags."
       ]
     },
     {
-      "heading": "From a holdall to order fulfilment",
+      "heading": "Member prices and order enquiries",
       "paragraphs": [
-        "The association traces the shop to members taking equipment to competitions in a bag. Product development and buying are still volunteer jobs. A shop manager looks after storage, packing and postage. The association describes two uses for the proceeds and distribution network beyond selling equipment to individuals, developing the sport and getting training materials to players."
+        "Volunteers develop products and decide what the shop buys. The shop manager stores the goods, packs orders and handles postage. Customers can send product ideas or offers of volunteer help to the shop. The association’s shop FAQ gives paid members a standard ten per cent discount. The shop and membership accounts are separate, and using the same email address allows the shop to recognise a member. Buyers overseas whose country has no delivery estimate can ask the manager for a shipping quote."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Origin of the shop",
-      "fact": "Members sold equipment they carried to tournaments."
+      "locator": "Shop contacts",
+      "fact": "Product enquiries can go to shop@gbuwh.co.uk."
     },
     {
-      "locator": "Shop operations",
-      "fact": "A manager handles storage and dispatch while volunteers develop and buy products."
+      "locator": "Returns and postal queries",
+      "fact": "The postal address is Unit 24, The Vinery, Arundel Road, Poling, West Sussex BN18 9PY."
     },
     {
-      "locator": "Primary aims",
-      "fact": "Training materials and revenue for sport development both feature."
+      "locator": "FAQ, dispatch",
+      "fact": "The shop aims to dispatch within one to two days."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Re-read the shop history, featured products and the BOA Shop FAQ on membership and delivery at https://shop.gbuwh.co.uk/faq/.",
     "note": "Retrieved 200 https://shop.gbuwh.co.uk/about/ via 1 HTTP request."
   },
   "attribution": {

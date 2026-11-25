@@ -13,36 +13,42 @@
   "summary": "Tasmania’s home page documents a particular pennant season through final-round notices, a presentation night and referee training information. It also publishes the association’s timing-system sounds, an example of operational material a club may need before attending a competition.",
   "sections": [
     {
-      "heading": "Finals and presentation at the end of Pennant 2",
+      "heading": "Pennant 2 finals, November 2026",
       "paragraphs": [
-        "The front page announces a presentation night at The Waggon on Wednesday 25 November and places it beside a roster for Pennant 2 grand finals on the same day. It separately identifies results from the preliminary finals. The roster helps identify arrangements for the deciding round, preliminary results refer to an earlier stage and the social invitation is for the association’s end-of-pennant celebration. The invitation mentions finger food, the availability of bar meals and a draw using two vouchers donated by Tom and Klaa. The notice invites players to the finals evening and the celebration afterwards. The date and competition name should accompany any recollection drawn from this page."
+        "Tasmania’s Pennant 2 preliminary finals took place on Wednesday 18 November. In A grade the Berserkers beat the Depth Chargers 9–3. The Crabs defeated Cilia 9–2 in B grade, while the Plying Pucksters beat the Hell Raysers 7–2 in C grade. The previous Wednesday, the Wanderers had beaten the Berserkers 4–2, SOS had edged the Crabs 5–4 and The GFH had defeated the Plying Pucksters 9–0. The association scheduled the grand finals for 25 November and invited players to The Waggon for its presentation that evening. Platters were provided and bar meals were available."
       ]
     },
     {
-      "heading": "Operational information beyond the noticeboard",
+      "heading": "Registration and training",
       "paragraphs": [
-        "The association links a Google form for a level zero-to-one referee course and provides a downloadable recording of new timing-system buzzer sounds for each grade. Its filename identifies April 2026 and the display identifies the file as an MP4. That is a locally distributed aid to recognising the competition signals. It should not be confused with a rules revision or with the separately credited promotional video by Angus Ashton. The site navigation also separates junior hockey, membership, training, equipment, the accident claim form and concussion policy. A player searching for loan or sale equipment needs a different page from an official learning the timing tones. Together the notices describe how a local competition operates, while specific bookings and results still require the corresponding event record."
+        "The season began on 29 July. Registration paid for the Wednesday senior pennant and Monday training. For a junior who played both Wednesday senior games and Thursday juniors at Clarence, the one senior fee covered both sessions. The association distinguished its per-pennant registration from the Australian Underwater Federation’s annual membership fee, which primarily covers insurance. Captains could help players check when that annual payment was due."
+      ]
+    },
+    {
+      "heading": "Earlier champions and officials",
+      "paragraphs": [
+        "In the first pennant of 2026 the Red Dogs won the A-grade final 5–1, SOS won the B-grade final 4–2 against the Crabs and the Plying Pucksters won the C-grade final 5–3 against The GFH. The top goal scorers for the three grades were Edward Hepher with 34, Chase Enright-Norris with 35 and Nicolas Horniblow with 44. The association also offered a Level 0–1 referee course and published a recording of its timing-system buzzer sounds for players and officials."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Presentation notice",
-      "fact": "The announced venue is The Waggon and the invitation names two donated vouchers."
+      "locator": "Pennant 2 presentation",
+      "fact": "Tom and Klaa donated two $30 vouchers for the door draw."
     },
     {
-      "locator": "Pennant 2",
-      "fact": "Preliminary results and the grand-final roster have separate labels."
+      "locator": "Pennant 1, Best and Fairest",
+      "fact": "Richard Cleary won the A-grade award with 25 votes."
     },
     {
-      "locator": "Timing system",
-      "fact": "The locally published recording is described as a guide to signals for different grades."
+      "locator": "Home, promotional film",
+      "fact": "Angus Ashton produced the association’s promotional video."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the linked 2026 pennant results and registration details at https://www.underwaterhockey.com.au/pennant-2-2026.html.",
     "note": "Retrieved 200 https://www.underwaterhockey.com.au/ via 1 HTTP request."
   },
   "attribution": {

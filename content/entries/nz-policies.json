@@ -15,21 +15,21 @@
   "summary": "New Zealand’s policy register separates routine membership administration, tournament requirements, financial governance and annual reporting. The index gives organisers a way to find both a policy and the separate document that puts it into use.",
   "sections": [
     {
-      "heading": "Membership, competitions and the club secretary",
+      "heading": "Club administration and member requests",
       "paragraphs": [
-        "UWHNZ describes the executive as responsible for reviewing and adding administrative material and invites suggestions through the secretary. The membership group contains the membership rules, code of conduct and club transfer request. A player changing clubs can therefore locate the actual request separately from the general rules of membership. The tournament group brings together concussion protocols, a dispensation request, puck policy and competitions manual. These concern different decisions, even when they arise at the same event. An organiser checking which puck to use should start with the puck policy, whereas someone seeking an exception needs to locate the request form. A club seeking dispensation starts with the request form in the tournament group, alongside the puck policy and competition manual."
+        "A player changing clubs uses the transfer request. The membership rules and code of conduct govern the wider relationship between players, clubs and the national body. The executive reviews these documents, and clubs can suggest additions by writing to secretary@underwaterhockeynz.com. For tournaments, the association provides concussion protocols, a dispensation request and a competitions manual. Its club policies also cover young players’ protection, sport development and financial reserves."
       ]
     },
     {
-      "heading": "Claims, service recognition and reporting",
+      "heading": "Selecting the tournament puck (May 2020 policy, §3 and Appendix 1)",
       "paragraphs": [
-        "The other-documents group includes protection of children and young people, sport development and a financial policy identified specifically with reserves. For expenses it lists both a policy and a claim form. For life membership and service awards it likewise lists the policy and a nomination form. This pairing is useful when a club has already decided what it wants to submit but still needs to check the criteria for doing so. The reports section is a separate historical run. It lists annual reports from 2014 through 2026, and also lists draft minutes for the 2026 annual meeting. The word draft applies to the minutes entry. Annual reports run back to 2014. The 2026 meeting minutes carry a draft label, so the register offers two distinct records for that year."
+        "The executive’s version 2 policy lists the Parore and SIMMS pucks for tournaments run by UWHNZ. Adding a model requires executive approval. The competitions coordinator and tournament director choose from the approved list. They consider pool restrictions, the type of event, needs such as visibility, stock on hand and whether teams are preparing for a world championship. For international tournaments hosted by New Zealand they also take visiting federations’ views into account. The organisers should announce their choice early enough for teams to practise with the selected puck."
       ]
     },
     {
-      "heading": "Financial papers and the annual meeting series",
+      "heading": "Reimbursement, awards and annual reporting",
       "paragraphs": [
-        "The association makes a reserves policy available under its financial documents. The reports section contains the draft minutes from the 2026 annual general meeting alongside its annual report. A sequence of earlier annual reports goes back to 2014. These sit outside the competition documents, so someone preparing for an AGM can go straight to reports without working through the tournament forms."
+        "An expense claim uses both the policy setting the terms and a claim form for the individual expense. The life membership and service award arrangements similarly pair the award criteria with a nomination form. The association’s annual reports cover 2014 through 2026. For the 2026 annual general meeting the association also published draft minutes. The annual report and the draft account of what happened at the meeting are separate documents."
       ]
     }
   ],
@@ -50,7 +50,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the UWHNZ May 2020 Puck Policy v2.0 from the tournament documents list, §3 and Appendix 1.",
     "note": "Retrieved 200 https://www.underwaterhockeynz.com/ABOUT-1/POLICIESREPORTS via 1 HTTP request."
   },
   "attribution": {

@@ -13,21 +13,21 @@
   "summary": "The French federation groups the administration of its two federal coach qualifications on one page. Candidates and course organisers share a registration form, then use different documentation for attendance, evaluation, course booklets and payment.",
   "sections": [
     {
-      "heading": "Choose the document by its job",
+      "heading": "Two references for coach education",
       "paragraphs": [
-        "The French national college of instructors oversees the system described here. The opening distinguishes two books that might otherwise be easy to confuse. The qualifications manual defines what the training is supposed to achieve. The coaching guide is the instructional reference for people working with players. A candidate preparing a lesson might want the latter, whereas someone establishing the objectives of an award should start with the former. The page identifies both within the same introduction before turning to the procedure for becoming a federal coach. Its download panel includes the 2021 coach guide alongside a procedure sheet for the first grade."
+        "The French national college of instructors oversees education for club instructors and federal coaches. The qualifications manual defines the aims of each award. The coaching guide, published in a 2021 edition, helps a coach organise work with players. For example, a coach planning a season can use its development matrix to choose what to practise and what to observe at successive stages. Entry to a federal grade also involves documenting the candidate’s training and supervised experience."
       ]
     },
     {
-      "heading": "Follow the numbered sequence",
+      "heading": "Application and supervised placement",
       "paragraphs": [
-        "Item one points MEF1 applicants to their registration procedure. Item two provides the application sheet bearing both grade names. The third item changes audience and purpose. Its two sheets concern validation at a French national camp for MEF1, one for recording attendance and another for evaluating the candidate’s conduct of the camp. A name on an attendance sheet and an assessment of a candidate leading an activity document different things. Item four provides two numbered booklets for the second grade. Item five then branches into separate payment links for the two qualifications. This ordering is useful when assembling a candidate file because having paid the fee does not, by itself, document attendance or the evaluation. There is no fee amount in the visible payment list, so it is a route to the relevant transaction rather than a published tariff."
+        "The same application form covers MEF1 and MEF2. A candidate selects the grade and gives their federation licence number, club number and regional committee. The form asks for the dates of earlier teaching, referee and RIFAHS first-aid qualifications. For an applicant who has represented France it also asks for the playing category. Supporting documents are submitted digitally. They include identification, evidence of the current licence, the current medical certificate and evidence of any qualifications claimed for equivalence."
       ]
     },
     {
-      "heading": "The administrator's four steps",
+      "heading": "Validation at each grade",
       "paragraphs": [
-        "The course page leads with the MEF1 registration procedure and then the registration form shared with MEF2 candidates. For the France placement it lists an attendance sheet and a separate evaluation of the candidate's conduct of the placement. MEF2 applicants find two numbered booklets under the fourth heading."
+        "During the France placement for MEF1 the attendance sheet records participation. A second sheet is for an assessor to evaluate how the candidate conducts the placement. MEF2 uses two numbered training booklets. Fees are paid separately according to the grade sought. The national college of instructors places these federal coaching grades in the same training system as the introductory club instructor qualification."
       ]
     }
   ],
@@ -37,18 +37,18 @@
       "fact": "CNI is the national instructor college named as overseeing instructor and coach training."
     },
     {
-      "locator": "Item 3",
-      "fact": "Both validation documents in this item are explicitly labelled MEF1."
+      "locator": "Application, supporting evidence",
+      "fact": "The application requests a receipt for a €50 HelloAsso payment."
     },
     {
-      "locator": "MEF2 training",
-      "fact": "Second-grade trainees have two MEF2 training booklets."
+      "locator": "Application, signatures",
+      "fact": "The club president, regional training lead and candidate all sign the application."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the MEF1/MEF2 application under dossier d’inscription, including the digital supporting documents.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/encadrement via 1 HTTP request."
   },
   "attribution": {

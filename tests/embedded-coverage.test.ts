@@ -579,3 +579,18 @@ test('the BOA suffix attack fails specifically on cross-section restatement', ()
   e.sections.push({heading:fixture.heading, paragraphs});
   assert.throws(() => validate(e,new Map()), /cross-section restatement/);
 });
+
+test('Québec club venues appear once when the game and instructor sections are combined', () => {
+  const entry = entries.find(e => e.id === 'quebec-instructors')!;
+  const check = (sections: Entry['sections']) => {
+    for (const venue of [/Joseph.Charbonneau/i, /Complexe Desjardins/i, /Pierre.Harvey/i]) {
+      const matches = sections.filter(s => s.paragraphs.some(p => venue.test(p)));
+      assert.equal(matches.length, 1, 'repeated or missing venue: ' + venue.source);
+    }
+  };
+  check(entry.sections);
+  const repeated = { heading: 'Additional clubs', paragraphs: [
+    'In Montréal players practice at Joseph-Charbonneau. The two Rimouski pools are Pierre-Harvey and Complexe Desjardins.',
+  ] };
+  assert.throws(() => check([...entry.sections, repeated]), /repeated or missing venue/);
+});

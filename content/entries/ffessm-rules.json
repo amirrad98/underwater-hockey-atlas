@@ -10,7 +10,7 @@
     "France",
     "federation"
   ],
-  "summary": "The French federation describes where to find domestic competition procedures, rules used in the water and explanations of difficult calls. Its index is particularly useful when a question involves age categories or tournament structure rather than a passage of play.",
+  "summary": "In France, the depth of a hockey court and the moment a referee ends an advantage can differ from international play. The October 2026 French rules print the domestic decisions alongside the February 2025 international clauses.",
   "sections": [
     {
       "heading": "Reading a French variation beside the international clause",
@@ -25,10 +25,11 @@
       ]
     },
     {
-      "heading": "Allowing advantage and reversing a delayed call (v13, §16.1, p. 47)",
+      "heading": "International and French advantage decisions (Wi and Fr §§16.1.1–3, p. 47)",
       "paragraphs": [
-        "The referee can let an attack continue after a foul when an immediate whistle would penalise the side that suffered it. The official considers the position that team would have held without the infringement. If letting play continue fails to restore that position, the referee can stop play and bring it back to the original foul. The players need to know where the puck will be put down, not just where they last touched it.",
-        "For a major offence an official can allow the advantage to run and impose a time penalty at the next stoppage. In that case play restarts on the basis of what caused the later stoppage. This can give an attacking team time to finish a move while still allowing the referee to deal with the offending player's conduct."
+        "Under the international rule, the referee can let an attack continue after a foul when an immediate whistle would penalise the side that suffered it. The official considers the position that team would have held without the infringement. If letting play continue fails to restore that position, the referee can stop play and bring it back to the original foul. The players need to know where the puck will be put down, not just where they last touched it.",
+        "For a major offence an official can allow the advantage to run and impose a time penalty at the next stoppage. In that case play restarts on the basis of what caused the later stoppage. This can give an attacking team time to finish a move while still allowing the referee to deal with the offending player's conduct.",
+        "For a French competition the referee looks for ground gained or a tactical opening for the team fouled while in possession. Neither a fixed time limit nor continued possession determines when advantage ends. If that team gains nothing, the referee awards a free puck or a penalty shot for the original offence. If the beneficiaries themselves foul, the decision also goes back to the first foul. A serious offence need not interrupt a possible goal: the French official can sanction it after the action."
       ]
     },
     {
@@ -65,12 +66,12 @@
       "fact": "The federation specifically places age categories under domestic competition organisation."
     },
     {
-      "locator": "Game rules",
-      "fact": "Equipment and officiating signals both belong to the game documentation."
+      "locator": "§16.2.2",
+      "fact": "Each of the four corners includes a one-metre-radius arc, measured from the intersection of the touchline and goal line."
     },
     {
-      "locator": "Explanatory sheets",
-      "fact": "Advantage is identified by name as a point of interpretation."
+      "locator": "§16.2.1.1",
+      "fact": "Touching the arc with the puck is sufficient for the corner rule to apply."
     }
   ],
   "access": {

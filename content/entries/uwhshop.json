@@ -12,45 +12,45 @@
     "equipment",
     "buying guide"
   ],
-  "summary": "The current UWHSHOP homepage places hockey within a broader water-sports business. It distinguishes shopping by sport from brand information and service or maintenance, and includes a dated Cressi feature that helps identify the version of the site reviewed.",
+  "summary": "VM Coaching sells and repairs underwater hockey equipment in Belgium. Its UWHSHOP range includes configurable Breier fins, footbooties, sticks and gloves. The shop also supplies diving equipment and runs a workshop for regulators and buoyancy compensators.",
   "sections": [
     {
-      "heading": "Finding the hockey part of a multisport shop",
+      "heading": "Fin prices and fitting",
       "paragraphs": [
-        "Underwater hockey has its own navigation entry as well as the general shop. The sports menu includes swimming, diving, underwater rugby and other water disciplines. A mask encountered through one of those broader categories may belong to several activities, while a hockey-specific item has a more direct route through the hockey heading. The publisher lists events, brands and maintenance separately from the equipment range. This matters to a club using a supplier directory. A retailer may stock equipment, explain the history of a brand or arrange servicing, and those are three different relationships. The front page describes international distribution and specialist advice. It does not give parcel dimensions, destination-specific charges or a delivery commitment for a particular hockey order."
+        "In November 2026 UWHSHOP listed Breier V3 hockey fins at €235. A separate S-fibre V3 model with a Breier foot pocket was €206.61, and large FINIS footbooties cost €17. Buyers could specify blade material, foot pocket, size and stiffness. The V3 scale runs from B1 to B6. The shop advises owners changing from V2 to compare the two stiffness scales. For made-to-measure foot pockets it asks for a measurement of each foot and whether the player wears socks or booties."
       ]
     },
     {
-      "heading": "Dating the equipment range",
+      "heading": "First kits and workshop repairs",
       "paragraphs": [
-        "The November 2026 brand feature focuses on Cressi-Sub. The historical note starts with the Cressi brothers making masks and spearguns in Genoa in 1938 and distinguishes that beginning from formal establishment of the business in 1946. The feature identifies the Sirena mask from 1943, the Pinocchio mask from 1952 and Rondine fins from 1953. These are historical examples used in a brand story, not a statement that a club should buy those particular models for hockey. The date on the featured item helps identify the storefront alongside earlier descriptions of the range. The separate contact page identifies VM Coaching in Belgium and accepts enquiries concerning orders and equipment. A reader with a question about one item has a more specific route there."
+        "For a first hockey kit the shop pairs a mask, snorkel and fins with a cap, mouthguard, sticks and a protective glove. The player’s stick hand affects the choice of glove, and the snorkel, mouthguard and mask must fit together. Its care guidance calls for rinsing used gear, drying it away from direct heat and protecting fin blades in transit. For a damaged Breier fin the workshop asks for a photo, the model and a description of the problem. Technician Valérian Mathonet also services Cressi regulators, replaces batteries, maintains buoyancy jackets and arranges cylinder testing."
       ]
     },
     {
-      "heading": "Brand history and equipment examples",
+      "heading": "Cressi equipment and history",
       "paragraphs": [
-        "It shows how wide the manufacturer's range is by including a regulator first stage, a buoyancy compensator and a full-face snorkelling mask. Each product page supplies the available sizes and lead times for that item."
+        "The shop’s November feature marked eighty years since the Cressi company was founded in 1946. The brothers Egidio and Nanni had begun making masks in Genoa eight years earlier. The Sirena mask appeared in 1943, followed by the Pinocchio mask in 1952 and Rondine fins in 1953. The modern selection included a Donatello dive computer, black Gara Modular Impulse fins in EU size 42/43, the MC9 DIN regulator first stage, a medium Scorpion buoyancy jacket and the Duke Action full-face snorkelling mask."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Main navigation",
-      "fact": "Hockey and underwater rugby appear under different labels."
+      "locator": "Meet UWHShop, DiveXpo",
+      "fact": "The shop announced an Antwerp Expo appearance on 5–6 December 2026."
     },
     {
-      "locator": "Brand of the Month",
-      "fact": "The featured brand for November 2026 is Cressi-Sub."
+      "locator": "Meet UWHShop, Eindhoven",
+      "fact": "Its Dutch championship appearances were listed for 22 November and 13 December in Eindhoven."
     },
     {
-      "locator": "Service navigation",
-      "fact": "Service and maintenance has its own destination separate from the basket."
+      "locator": "Before you order",
+      "fact": "Made-to-order equipment has a production lead time in addition to delivery."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the indexed publisher homepage after direct requests returned HTTP 403.",
+    "method": "Read the indexed publisher homepage after direct requests returned HTTP 403. Re-read the full home page, November feature, fin selector guidance and the service and maintenance page.",
     "note": "Retrieved 403 https://www.uwhshop.com/ via 2 HTTP requests."
   },
   "attribution": {

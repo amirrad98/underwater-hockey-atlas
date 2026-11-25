@@ -13,36 +13,36 @@
   "summary": "The African directory records several types of underwater federation. It distinguishes the South African organisation associated with hockey from an instructor body in the same country, and shows why membership of a CMAS committee cannot by itself locate a hockey team.",
   "sections": [
     {
-      "heading": "Two South African records answer different questions",
+      "heading": "South Africa’s two CMAS members",
       "paragraphs": [
-        "The entry headed CMAS-ISA identifies CMAS Instructors South Africa. Its affiliations are scientific and technical. A separate federation entry names the South African Underwater Sport Federation and includes underwater hockey and spearfishing among its sports commissions. A search by country alone can therefore return a genuine CMAS member that is the wrong contact for a question about hockey. The useful unit here is the organisation with its own field for sport, not a country counted once whenever its name appears. Neither South African entry supplies a weekly club timetable, and neither establishes how many teams are playing. To get from national representation to a place to play, a visitor still needs a source for the hockey organisation and a local session."
+        "Two organisations represent South African underwater activities in the CMAS Africa directory. The South African Underwater Sport Federation belongs to the sport committee and names underwater hockey and spearfishing as its disciplines. CMAS Instructors South Africa belongs to the technical and scientific committees. These are different responsibilities: a club seeking the international hockey affiliation needs the sports federation, while a diving instructor looking for the technical body will encounter CMAS-ISA."
       ]
     },
     {
-      "heading": "Compare the committee and discipline fields",
+      "heading": "North African federations",
       "paragraphs": [
-        "Egypt’s diving and lifesaving federation is affiliated to the scientific, technical and sport committees. Its listed disciplines include finswimming, freediving, sport diving and visual activity. Cape Verde’s listing likewise shows the three committee categories but identifies finswimming in the sport field. The Seychelles record is affiliated to the technical committee. Mauritius has freediving and visual activity in its sport list, while the Djibouti record combines technical and sport affiliation with finswimming and freediving. These differences show why even a shared committee affiliation does not identify a shared programme. A map editor can preserve these records as national underwater organisations while requiring direct discipline evidence before describing any of them as the governing body for hockey in that location."
+        "The Egyptian Diving and Lifesaving Federation belongs to the scientific, technical and sport committees. Its sport commissions cover finswimming, freediving, spearfishing, sport diving and visual competition. In Algeria, FASSAS combines finswimming, freediving and spearfishing with target shooting. Morocco’s royal diving federation has three disciplines in its sports list, finswimming, freediving and sport diving. The Libyan Diving Association combines finswimming and visual competition. Tunisia’s federation of underwater activities and lifesaving identifies finswimming as its sport. All five organisations hold affiliations in the same three committees. Libya’s member is identified by the initials LBA and Tunisia’s by FTASSA."
       ]
     },
     {
-      "heading": "Other African underwater federations",
+      "heading": "Atlantic and Indian Ocean members",
       "paragraphs": [
-        "Finswimming is the listed sport for both the Cape Verde federation and the Tunisian federation. Djibouti combines finswimming and freediving in its sport programme, while the Mauritian association combines freediving and visual competition. The Egyptian Diving and Lifesaving Federation also represents sport diving. These are the federations’ international affiliations at the time of the list."
+        "Cape Verde’s FCVDS lists finswimming. The Mauritian Scuba Diving Association lists freediving and visual activity. Both participate in the scientific, technical and sport committees. The Scuba Divers Federation of Seychelles belongs to the technical committee alone. On the Horn of Africa, the Fédération Djiboutienne de Sports Subaquatiques belongs to the technical and sport committees and names finswimming and freediving."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "South Africa, SAUSF",
-      "fact": "Hockey is specifically identified for the South African Underwater Sport Federation."
+      "locator": "Africa register, member names",
+      "fact": "CMAS abbreviates the Moroccan member’s name to FRMPS and the Egyptian member’s to EDLF."
     },
     {
-      "locator": "South Africa, CMAS-ISA",
-      "fact": "The instructor organisation has a separate record under the same country."
+      "locator": "Africa register, South Africa",
+      "fact": "The South African federation uses the initials SAUSF in its international listing."
     },
     {
-      "locator": "Seychelles, SDFS",
-      "fact": "The displayed committee affiliation is technical."
+      "locator": "Africa register, national entries",
+      "fact": "The eleven organisational listings represent ten countries."
     }
   ],
   "access": {

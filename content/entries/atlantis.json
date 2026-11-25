@@ -30,6 +30,19 @@
       "paragraphs": [
         "The homepage links a four-level coaching pathway and a badge system. Beginning coaches are directed to the first level and the quick-start guide, while active coaches can observe badge skills in ordinary practice. Club organizers get separate material on scheduling and recruitment. A pool manager considering whether to host hockey is directed to a facility-specific page. These different entry points explain why a single community wiki contains both puck-handling drills and advice about getting a group into a pool."
       ]
+    },
+    {
+      "heading": "Protecting the puck when the defender closes",
+      "paragraphs": [
+        "The standard curl page describes a change of direction with a particular purpose. When a defender approaches the front or the playing-hand side, the carrier can move the puck toward the free side and turn the body between the puck and the defender. A change from the front to the hook of the stick gives the player a way to start that turn with the arm extended. A player keeping the puck on the front uses a more bent arm. The carrier must choose the space before the opponent occupies it. Driving the body into an opponent who already holds the space risks a barging call. Keeping the head up also helps the carrier find a teammate to pass to on leaving the turn.",
+        "Atlantis illustrates a different exit with the figure six. The player starts with the puck in front, takes it onto the hook, then draws it towards the free shoulder. The route continues across the chest and out beyond the playing shoulder until the arm straightens. The player returns the puck to the front of the stick and turns to swim along the new line. The change of direction depends on where the puck finishes relative to the shoulder. Simply tracing a loop beside the body would leave the carrier facing the original direction."
+      ]
+    },
+    {
+      "heading": "Practising the pieces of a turn",
+      "paragraphs": [
+        "The star drill brings these handling skills into a stationary exercise. Imagine a star under the torso and choose just one edge. Move the puck back and forth along that edge until the stick can find the path without the player watching it all the way. Then practise a different edge. Atlantis asks for two consecutive edges together before adding a third and a fourth. Finally the player traces the whole figure in both directions. Keeping the head up is part of the progression because it frees the eyes to look for another player. The publisher allows several sessions for learning the complete pattern. This gives the coach a smaller activity to return to when a player loses the puck during a curl: work on the troublesome change of direction beneath the body before adding the approach of a defender."
+      ]
     }
   ],
   "keyFacts": [
@@ -49,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the home page and the linked technique library: https://wiki.atlantissports.org/players/evasive_maneuvers/standard_curl, https://wiki.atlantissports.org/players/evasive_maneuvers/figure_6 and https://wiki.atlantissports.org/players/individual_drills/star-drill (Description, use and progression).",
     "note": "Retrieved 200 https://wiki.atlantissports.org/ via 2 HTTP requests."
   },
   "attribution": {
@@ -70,5 +83,6 @@
       "watchUrl": "https://www.youtube.com/watch?v=SAukrpTEvZA",
       "embedUrl": "https://www.youtube-nocookie.com/embed/SAukrpTEvZA"
     }
-  ]
+  ],
+  "scale": "major"
 }

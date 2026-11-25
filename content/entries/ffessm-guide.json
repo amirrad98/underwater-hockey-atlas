@@ -24,6 +24,25 @@
       "paragraphs": [
         "The reasoning model on pages 15–16 puts the demands of the task alongside the resources the player already has. A tactical instruction can be understood perfectly and still be impossible for the learner to carry out. Part two follows that idea from the balance between opponents and the directions and distances of play down to individual actions such as carrying, protecting, passing, receiving and feinting. Part three gives the coach a way to turn that analysis into a session. Decide what change you want to see, identify something observable, specify how to tell when it succeeds, and consider an adjustment if the activity produces a different result. Evaluating the session includes looking at the coach’s own conduct. The sequence makes individual technique part of the collective problem it is intended to solve."
       ]
+    },
+    {
+      "heading": "Reading possession from both sides (Part 2)",
+      "paragraphs": [
+        "The guide analyses the situation facing the whole team before it isolates a stick movement. Locate the puck, the target and the direction in which the teams are moving. Then identify the available space and the opponents who can close it. A carrier moving forward changes the distances for the players supporting from behind. A teammate who could receive a pass a moment ago may now be screened. Mayen treats carrying the puck, protecting it, passing or shooting, controlling a received puck and feinting as different responses to those changing conditions. A player who has learned the movement in isolation still needs to recognise which response the position calls for. The part ends by distinguishing abilities shared across the team from those developed for a particular position."
+      ]
+    },
+    {
+      "heading": "Building the game into the exercise (Part 3 and Part 4, §3)",
+      "paragraphs": [
+        "Mayen asks the coach to keep the essential information of a match in the learning situation. Players need teammates, opponents, a puck, space and a target. The available depth, the group size and the form of the game should fit the people in the water. There must be a reason to try to win the contest. Possession must also be reversible. After a turnover, the people who were defending need a chance to attack. An exercise that ends each time a defender wins the puck removes the decision that defender would face in a game.",
+        "In the development matrix on pages 84–86 the coach looks for observable changes. An advancing carrier begins to receive support in the direction of play. Defenders begin occupying the line between the puck and the goal. Later, players can vary the tempo and how many teammates commit to an action. The guide recommends experience in several roles as a player starts to grasp those principles. That prepares a teammate to cover when someone leaves their usual position."
+      ]
+    },
+    {
+      "heading": "Comparing player and coach observations (Part 3, §5 and annexes)",
+      "paragraphs": [
+        "The player’s own assessment is a separate source of information. The coach can compare the player’s impression of a passage of play with the behaviour observed during it. A disagreement can prompt a question about which opponent the player saw or what they expected a teammate to do. The annexes give the coach a session evaluation sheet and examples of player self-assessment sheets. The distinction changes what gets revised for the next practice. A poorly chosen exercise or an unclear instruction can hide a skill that a player already has. Repeating the same task would give little information about that player’s next learning need."
+      ]
     }
   ],
   "keyFacts": [
@@ -43,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read extracted French PDF text, including the preamble, contents and reasoning model.",
+    "method": "Read extracted French PDF text, including the preamble, contents and reasoning model. Read the July 2021 PDF, Parts 1–4 and the evaluation sheets in the annexes.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf via 1 HTTP request."
   },
   "attribution": {
@@ -55,5 +74,7 @@
   "related": [
     "article:first-session",
     "article:formations"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 111
 }

@@ -29,6 +29,20 @@
       "paragraphs": [
         "USOA’s training documents group includes a survey of hockey players dated 2017 and a referee training plan marked as revised on 27 May 2022. Other headings identify the training programme, programme updates, new terminology and a course overview. Those names let a reader separate the origin of a piece of evidence from its use. The survey records player input, a plan can describe a proposed or intended structure, and a course overview outlines what is presented to a learner. None of the labels supplies an unpublished answer key or a date for a future assessment. A club organiser preparing a first rules discussion can start with the basic course’s named materials, while an official comparing grade pathways can read the three overviews before arranging the relevant assessment."
       ]
+    },
+    {
+      "heading": "Working on deck or in the water (2022 training plan, Levels of Certification)",
+      "paragraphs": [
+        "The plan begins with a role for someone who wants to help at a tournament without officiating play in the water. A deck volunteer can keep time or score. There is no prerequisite for that course and the plan describes a certificate of completion. The volunteer is asked to review the training video before working a tournament. The deck certificate gives no authority to act as chief referee or water referee. The next route, Basic Referee, is for a club player who can serve as a volunteer water referee. The plan requires both USOA and club membership. Taking the basic rules course is optional at that stage, but passing its test is required.",
+        "The game assignment matters for the basic referee. The plan pairs the newcomer with at least one experienced water official and a chief referee at Level 1 or above. It allows round-robin and playoff games and excludes championship water assignments. The basic referee cannot take the chief role. In the water the learner gains experience judging where to position themselves and when an incident deserves a foul call. The plan ties the basic commission to continuing membership and periodic review of the rules."
+      ]
+    },
+    {
+      "heading": "Progressing from experience to evaluation",
+      "paragraphs": [
+        "For Level 1 the May plan asks for at least five games of water referee experience, the basic rules test and a recommendation from an evaluator applying the Basic Referee quality standards. There is then an instructor-led course and a Level 1 written test. The distinction between a service record and an evaluation is important in practice. Logging a game states which role the candidate worked. An evaluator watching that game can address whether the official took an appropriate position and recognised the action. The quality-standard sections separate expectations at successive levels so the evaluator knows which set to apply.",
+        "Level 2 adds responsibility for games and for evaluating the performance of others. The plan describes further roles for experienced officials at Level 3 and discusses how a Level 2 referee can demonstrate readiness for that next assignment. The downloadable plan includes proposed improvements as well as certification descriptions. On the public training page the levels are listed as overviews, while the basic rules route separately offers course materials and a test. A candidate looking for the written assessment should use that basic rules course link."
+      ]
     }
   ],
   "keyFacts": [
@@ -48,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Reviewed 2022 referee training programme, Definitions p. 7 and Basic Referee Quality Standards in https://cdn4.sportngin.com/attachments/document/474e-2712378/USOA_Referee_Training_Program_for_Underwater_Hockey.pdf.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed 2022 referee training programme, Definitions p. 7 and Basic Referee Quality Standards in https://cdn4.sportngin.com/attachments/document/474e-2712378/USOA_Referee_Training_Program_for_Underwater_Hockey.pdf. Read the training page and the linked 16-page May 2022 USOA training plan, certification levels and course descriptions: https://cdn4.sportngin.com/attachments/document/474e-2712378/USOA_Referee_Training_Program_for_Underwater_Hockey.pdf.",
     "note": "Retrieved 200 https://www.underwater-society.org/uwhreftraining via 1 HTTP request."
   },
   "attribution": {
@@ -60,5 +74,6 @@
   "related": [
     "article:rules",
     "cmas-rules-v13"
-  ]
+  ],
+  "scale": "major"
 }

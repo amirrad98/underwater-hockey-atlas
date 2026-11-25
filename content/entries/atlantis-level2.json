@@ -39,6 +39,20 @@
       "paragraphs": [
         "The coaching philosophy asks the instructor to get players thinking about why a skill helps. Repeating a pass can build confidence, while a game gives the passer a reason to choose when to use it. In this sequence, a successful repetition is the starting point for that decision."
       ]
+    },
+    {
+      "heading": "Recovering possession and reading support (linked Blocks 2 and 3)",
+      "paragraphs": [
+        "In the second block a straight carry establishes how far ahead the puck can go while remaining recoverable. Weaving through markers then changes one demand at a time: the carrier needs to adjust speed before changing direction. A curl around one marker adds protection during the turn. The player next passes forward and swims to collect the puck. A flick into space adds acceleration and a recovery touch before the next action. The coach can see whether a technically successful flick has actually left the player able to continue. Light trailing pressure adds an opponent after those movements are familiar.",
+        "The linked third block starts with a scan. The support player takes positions behind, level with and ahead of the carrier. At first the positions are set; later the support changes lanes during the repetition. The player with the puck has to update the choice to pass or carry while still moving. A passive defender in a guided two-on-one gives that decision a consequence without demanding a complex tactical system. The final game tests for looking up and recognising support before acting. The suggested question after an automatic pass asks what the player saw."
+      ]
+    },
+    {
+      "heading": "Drawing a defender and becoming available again (linked Blocks 4 and 5)",
+      "paragraphs": [
+        "The fourth session begins with one attacker changing speed or direction to beat a defender. A successful attempt includes control after passing the opponent. Adding the second attacker changes what the carrier can do. Drawing the defender toward the puck can leave a pass to the supporting teammate, while releasing too early can waste the advantage. In the marked goal-area exercise, the puck entering the area ends an attacking repetition and its exit ends a defended one. Both outcomes give the group a clear point at which to restart.",
+        "In the linked fifth session the passer’s job continues after release. The next movement should offer the receiver a return option. In the braid, the carrier curls outward and the supporting swimmer approaches from behind. Later the players vary both width and depth to keep a passing lane open. The exit standard looks for support at an appropriate distance. Closing right up on the carrier can remove the passing angle the drill is meant to create. The session title on this linked page is Support & Connection, while the index calls its fifth block Game Understanding."
+      ]
     }
   ],
   "keyFacts": [
@@ -58,7 +72,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Reviewed linked Block 1, Surface Reset, Game Integration and Exit Standard in https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-1.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed linked Block 1, Surface Reset, Game Integration and Exit Standard in https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-1. Re-read level index and Session Flow and Exit Standard in Blocks 1–5: https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-1, https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-2, https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-3, https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-4, https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5.",
     "note": "Retrieved 200 https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2 via 2 HTTP requests."
   },
   "attribution": {
@@ -70,5 +84,6 @@
   "related": [
     "atlantis-support",
     "article:puck-control"
-  ]
+  ],
+  "scale": "major"
 }

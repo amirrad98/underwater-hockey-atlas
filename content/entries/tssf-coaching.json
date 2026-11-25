@@ -24,6 +24,19 @@
       "paragraphs": [
         "The morning of 26 July opens with rules from 08:30 to 10:30 under Muhammed Ali Eyüpoğlu, then switches to specialised training. The following day puts more specialised training in the morning and lifesaving in the water in the afternoon. The 28 July row returns to lifesaving in the morning and lists the examination for 13:30 to 17:30. This sequencing shows that practical preparation included more than teaching stick skills. The federation devoted named blocks to rules and water rescue before assessment. The table is an example of delivery on specific dates. It supplies neither the examination questions nor an account of which candidates passed. Its value for a club comparing training systems is the explicit allocation of subjects and people to a particular programme."
       ]
+    },
+    {
+      "heading": "Following the hockey instructor across the week (hockey timetable, 22–28 July)",
+      "paragraphs": [
+        "The federation prints a fresh date for each morning. Within a date, quotation marks in the instructor column continue the name already given above. On the first four days that name is Hüseyin Cavlı. The Monday starts with sport-specific technical and tactical instruction and resumes after the lunch interval, from 13:30 to 17:30. The table prints no starting time in Monday’s first technical row. It gives a separate arrival instruction below the three programmes. On Tuesday, Wednesday and Thursday the first technical period runs from 08:30 to 12:30. Each of these dates has a midday break and a second four-hour technical period ending at 17:30. The same subject occupies both periods throughout those three days.",
+        "On Friday the instructor column changes to Muhammed Ali Eyüpoğlu for rules and continues with specialised training. Those are two distinct subjects on the same morning. The programme prints the rules period from 08:30 until 10:30, then training from 10:30 until 12:30. The lunch row begins at 12:00 in the published table, overlapping that last half hour. The afternoon training period has its own start time of 13:30. On Saturday training runs through the morning before an afternoon devoted to lifesaving in water. Lifesaving continues on Sunday morning. The examination is printed on the Sunday afternoon row."
+      ]
+    },
+    {
+      "heading": "Who the notice was for (attendance instructions below the programmes)",
+      "paragraphs": [
+        "The last part of the announcement identifies the pool as Tozkoparan in Güngören, Istanbul. It asks the listed candidates to be there at 10:00 on Monday, 22 July. This reporting time belongs to the attendance notice. It should not be inferred from the Tuesday morning timetable and applied retrospectively to Monday. The three sports use the same venue and course week, but the names appear under separate sport headings. The underwater hockey list contains ten candidates. A separate list follows for freediving and another for finswimming. The name in the instructor column of the finswimming technical timetable is Kamil Esen, while the corresponding freediving row names Sertan Aydın. Reading the heading before the instructor column keeps those parallel programmes distinct from the hockey course. The published list identifies invited candidates. The final examination appears as a scheduled activity without a list of results."
+      ]
     }
   ],
   "keyFacts": [
@@ -43,7 +56,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the published timetable and distinguished the hockey rows from adjacent discipline schedules.",
+    "method": "Read the published timetable and distinguished the hockey rows from adjacent discipline schedules. Read all three timetables and separate attendance instructions and lists in the federation’s 19 July 2024 announcement.",
     "note": "Retrieved 200 https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/ via 1 HTTP request."
   },
   "attribution": {
@@ -55,5 +68,6 @@
   "related": [
     "article:rules",
     "article:first-session"
-  ]
+  ],
+  "scale": "major"
 }

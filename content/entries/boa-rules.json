@@ -29,6 +29,20 @@
       "paragraphs": [
         "The update line credits Matt Nunn and gives 27 February 2025. That is a date for this BOA listing. It should be kept distinct from the publication or approval date printed inside an international manual. Likewise the title calls the sport both underwater hockey and Octopush, a useful search clue when trying to find the British distribution point from an older club reference. A coach can ask one learner to identify the official’s hand signal and another to look up the sanction, using two clearly named tables. The distinction also helps when sharing a rule change at a briefing. State which of the four resources contains the change and give its edition or date where shown. This landing page alone supplies no infraction-specific penalty length, tolerance or exception."
       ]
+    },
+    {
+      "heading": "Reading the time-penalty table",
+      "paragraphs": [
+        "The British association’s spreadsheet groups offences by seriousness. Read across the row group as well as down the list. The first sanction column applies to an accident. The second applies to a deliberate, repeated or severe infringement. The opening note allows a caution to be given to an individual or to the team. It also says repeated accidental offences are to be considered deliberate. The table therefore gives a referee more information than the name of the offence alone. Its ranges leave a decision to the officials about what happened in the particular game.",
+        "The minor group includes an incorrect start, holding a barrier or goal for advantage, covering the puck and lifting or carrying it. It also includes the corner rule and delay of game. An accident in this group can draw a caution. The next column allows a caution or one or two minutes. For example, the table groups an incorrectly taken start with these minor infringements. The same table places having an extra player in the playing area in the major group. Both decisions concern entering play, but they point to different rows.",
+        "For a major infringement the accidental column gives a caution or one minute. The deliberate, repeated or severe column gives one, two or five minutes. Examples include a stick infringement, obstruction, illegal use of the free arm, handling the puck and removing or trying to remove equipment. The serious group includes dangerous play, refusing an official’s decision, insulting gestures or words and unsportsmanlike conduct. Here the accident column gives two or five minutes. The other column gives five minutes or dismissal."
+      ]
+    },
+    {
+      "heading": "Communicating the offence and the sanction",
+      "paragraphs": [
+        "The separate signals sheet gives grabbing or pulling on the barrier its own illustration, 3-23. The corner rule appears at 3-26 and unsportsmanlike conduct at 3-21. Those pictures identify the offence. Signal 3-6 communicates the time penalty as a separate decision. In the version thirteen playing rules, clause 13.1.6 describes the official indicating the player, directing them to the penalty box and showing the length of the penalty with the other hand. A deck official following the exchange needs the identity of the player as well as the number of minutes. Looking only at the initial foul signal leaves that information unresolved."
+      ]
     }
   ],
   "keyFacts": [
@@ -48,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Reviewed linked Referees Signals Table, opening rows and goal signals in https://docs.google.com/document/d/1jhamAmAap_p0W3NVBoV1Pn3TyAqL3HXzHPp8FUla-kM/export?format=txt.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed linked Referees Signals Table, opening rows and goal signals in https://docs.google.com/document/d/1jhamAmAap_p0W3NVBoV1Pn3TyAqL3HXzHPp8FUla-kM/export?format=txt. Read the BOA page, linked referee signal sheet, time-penalty spreadsheet and CMAS Rules of Play v13. Signal table https://docs.google.com/document/d/1jhamAmAap_p0W3NVBoV1Pn3TyAqL3HXzHPp8FUla-kM/edit and penalty table https://docs.google.com/spreadsheets/d/17a2lUVDRd6OUPrIXwu_lzXz8ohH9QK81K_z9fhJvT6w/edit.",
     "note": "Retrieved 200 https://www.gbuwh.co.uk/page/uwh-rules via 1 HTTP request."
   },
   "attribution": {
@@ -60,5 +74,6 @@
   "related": [
     "article:rules",
     "cmas-rules-v13"
-  ]
+  ],
+  "scale": "major"
 }

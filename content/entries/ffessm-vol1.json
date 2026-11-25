@@ -23,6 +23,25 @@
       "paragraphs": [
         "Article 1.1.6 allows the side to be a pool wall, a robust barrier or a continuously marked line along the floor. The international 1.1.6.1 gives a minimum barrier height of 300 millimetres. Its French counterpart instead identifies an added element as a barrier and excludes it from the playing area. The revision table specifically identifies clarification of how to regard a barrier in February 2025. Article 1.1.6.2 puts a floating boundary marker outside the playing area and describes an optimum offset of one metre from the vertical through the floor line. A facility diagram therefore needs to show the bottom boundary and the surface marker as distinct features. An assumption that one lies directly above the other would misrepresent the described arrangement."
       ]
+    },
+    {
+      "heading": "Installing the two goals (§2, pp. 10–11)",
+      "paragraphs": [
+        "The centre of each end line is the reference point for installing a goal. The frame must stay fixed there. The two ends are open. Across the full frame the distance is 3.36 metres, while the trough itself measures three metres. On the back plate, two upright marks identify the ends of the scoring volume. These lines let the officials locate the volume even where the metalwork continues beyond it. Figure 2A shows the trough behind the slope and gives an 11 per cent ramp gradient. The specification calls for galvanised steel, stainless steel sheet at least two millimetres thick, or a comparable material. Any sharp edge needs smoothing or protection before the frame goes into the pool."
+      ]
+    },
+    {
+      "heading": "Selecting the team and checking personal kit (§3, pp. 12–15)",
+      "paragraphs": [
+        "A tournament squad can include twelve players. For one match the team selects up to ten, with at most six playing and four available to substitute. Someone left out of that match selection is a reserve. Section 3.1.2 deals with an injury that stops play and requires help getting the player out. The captain needs the chief referee’s verbal permission to use a substitute. A reserve cannot enter that match as the replacement. Section 3.2 also identifies a French qualification to the matching swimwear provisions. Articles 3.2.1 and 3.2.3 have the status of recommendations in France.",
+        "The official checks the construction of a glove as well as its colour. Section 3.3 excludes rigid or sharp reinforcement and webbing that would help the swimmer propel themselves. The glove needs to stand out against both the stick and the match puck. The colours used by the water referees must remain distinguishable. A snorkel has to bend and must be made of non-metallic material. The player also needs protection against injury to the teeth and lips."
+      ]
+    },
+    {
+      "heading": "How the officials cover the pool (§4, pp. 16–18)",
+      "paragraphs": [
+        "The chief referee chooses a position on deck with a clear view of the playing area. That official gives the start and stop signals, checks substitutions and watches for offences visible from above. The water officials have a different view of play. They identify goals and infringements, place the puck for a restart and indicate when the teams can resume. The scorer and timekeeper keep the score and penalty times available to the officials. The warning must reach players below the surface as well as those on deck. Section 4.5.6 measures the puck with its protective covering in place. Its nominal diameter is 80 millimetres with a tolerance of four in either direction. At 30 millimetres nominal thickness the allowances are four above and two below. The specified mass is 1.3 kilograms with a tolerance of 0.2."
+      ]
     }
   ],
   "keyFacts": [
@@ -42,7 +61,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the French PDF, including front matter, revision table and section 1 on the playing area.",
+    "method": "Read the French PDF, including front matter, revision table and section 1 on the playing area. Read sections 1–4, figures 1A–2A, team provisions and puck specifications in the 27-page federation PDF.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/e74b8c7b6d5c0a2bb308584969a5227b6f6dd344.pdf via 1 HTTP request."
   },
   "attribution": {
@@ -54,5 +73,7 @@
   "related": [
     "article:rules",
     "ffessm-ie"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 27
 }

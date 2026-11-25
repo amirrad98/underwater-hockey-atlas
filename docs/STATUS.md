@@ -139,3 +139,4 @@ Rater changes for round 3:
 - The scorecard reports the read-entry length distribution (min, median, count under 200) and adds the 10 shortest read entries to the D2 sample, each compared with its source.
 - The reader walk reads every visible line of each route type with all disclosures open, not only a fixed word list.
 - Lifting the caps alone is not a pass: B1–B4 and R3-1..R3-9 are each scored and listed fixed / not fixed.
+Gate 1 re-audit and reopened M1–M3 pre-start PASS (report 15, 55073d0). No implementation approved at this stage.

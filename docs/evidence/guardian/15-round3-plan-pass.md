@@ -1,0 +1,1 @@
+Gate 1 re-audit and gate 2 readiness for reopened M1–M3 at 55073d0. PASS, SPEC revision 1, PLANS revision 9. Independent guardian traced all 66 mandatory rows at plan level. PG-R3-01/02 closed at plan level. No blocking findings. The independent rater owns the additional comparison of the ten shortest read entries. Implementation authorized, no requirement newly verified.

@@ -121,3 +121,6 @@ Partly fixed:
 - A8: learn placement.
 
 Round 3 findings R3-1..R3-9 are in the scorecard.
+
+## Round 3
+Gate 1 FAIL at 334fbda (report 14). PG-R3-01 corrected the route count to 20 and specifies 40 expanded observations. PG-R3-02 requires relevance-specific rejection and a control with that predicate disabled. Round 3 trace rows now have a separate heading.

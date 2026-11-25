@@ -188,9 +188,9 @@ These regression criteria implement findings PG-R2-03 through PG-R2-08. All revi
 - R3-4 (M1). Apply the documented beginner policy to brazil-cbpds, stirling-diy and uha-faq-safety and verify all three placements.
 - R3-5 (M1). Review 241 entries, replace editorial padding with sourced details, retaining at most one short limits paragraph. Enforce a per-entry phrase cap.
 - R3-6 (M1). Verify printed equipment version and month, amendment year for 2.4.2.5, and apnea protocol and abstract conclusions with safety caveat.
-- R3-7 (M1). Compare every body with source-specific evidence. Reject a boa-rules body of twenty fluent unrelated hockey sentences with original facts intact.
+- R3-7 (M1). Compare every body with source-specific evidence. Reject a boa-rules body of twenty fluent unrelated hockey sentences with original facts intact, specifically on source relevance. Test the same predicate on all real entries and demonstrate that disabling it breaks the negative fixture.
 - R3-8 (M2). Label practice fields Purpose, Format, Players, Equipment, Watch for and Adjust. Link each collection from its subject introduction or sidebar.
 - R3-9 (M2/M3). Remove internal catalogue and research-record wording from every reading surface including library cards. Sweep expanded reading views.
-- R3-walk (M3/M4). Read all nineteen specified route types with disclosures expanded at 1440px and 390px. Fix reader defects and retain observations.
+- R3-walk (M3/M4). Read all twenty route types (club home, join, about, team, gallery, wiki home, category, subcategory, library, source Reading, source Evidence, source with videos, lesson, article, drill, board, world, suppliers, glossary and search) with disclosures expanded at 1440px and 390px. Fix reader defects and retain 40 observations with concrete routes and expanded disclosures.
 - R3-progress (M1–M3). Capture 2–6 real-build progress images per part across both widths and send absolute paths, counts, state and unfinished work to owner before next part.
 - R3-handoff (M4). After affected gate-6 passes and six passing commands on a committed candidate, send findings and major counts to the designated rater; reserve gates 7–8 for subsequent work.

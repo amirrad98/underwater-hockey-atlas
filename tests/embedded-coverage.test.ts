@@ -113,6 +113,24 @@ function checkEntryProse(blocks: string[]) {
     }
   }
 }
+const comparisonStopwords = new Set('a an and are as at be been both but by can could did do does for from had has have in into is it its may of on or other should so than that the their them then there these they this those to was were when where which who will with would'.split(' '));
+function checkSectionRestatement(e: Entry) {
+  const previous: Set<string>[] = [];
+  for (const section of e.sections) {
+    const current = [...section.paragraphs, ...(section.bullets ?? [])]
+      .flatMap(p => p.split(/(?<=[.!?])\s+/u))
+      .map(sentence => new Set(words(sentence).filter(w => !comparisonStopwords.has(w))))
+      .filter(tokens => tokens.size >= 6);
+    for (const terms of current) {
+      for (const earlier of previous) {
+        const shared = [...terms].filter(t => earlier.has(t)).length;
+        const similarity = shared / (terms.size + earlier.size - shared);
+        assert.ok(similarity < 0.60, e.id + ': cross-section restatement in ' + section.heading);
+      }
+    }
+    previous.push(...current);
+  }
+}
 function validate(e: Entry, seen: Map<string, string>) {
   assert.match(e.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
   nonblank(e.title);
@@ -170,6 +188,7 @@ function validate(e: Entry, seen: Map<string, string>) {
   const proseWords = words(e.sections.flatMap(section => section.paragraphs).join(' '));
   assert.ok(new Set(proseWords).size >= proseWords.length * 0.24, 'insufficient vocabulary diversity');
   assertRelevant(e);
+  checkSectionRestatement(e);
   let quoted = 0;
   for (const q of e.quotes ?? []) {
     nonblank(q.text); nonblank(q.locator);
@@ -513,4 +532,14 @@ test('results, manufacturers and broadcasts identify their subject in concrete t
     for (const pattern of details) assert.match(e.sections.flatMap(s => s.paragraphs).join(' '), pattern,id);
     assert.doesNotMatch(e.keyFacts.map(k => k.fact).join(' '), /icon|microphone line|product link/i,id);
   }
+});
+
+test('the BOA suffix attack fails specifically on cross-section restatement', () => {
+  const fixture = read('tests/fixtures/restated-source.json');
+  const e = structuredClone(entries.find(item => item.id === fixture.source)!);
+  validate(e,new Map());
+  const paragraphs = e.sections.slice(0, fixture.firstSections).flatMap(s => s.paragraphs)
+    .map(p => p.split(/(?<=[.!?])\s+/u).map(sentence => sentence.replace(/[.!?]$/, '') + fixture.suffix).join(' '));
+  e.sections.push({heading:fixture.heading, paragraphs});
+  assert.throws(() => validate(e,new Map()), /cross-section restatement/);
 });

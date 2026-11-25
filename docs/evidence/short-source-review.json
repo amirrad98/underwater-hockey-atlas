@@ -2,796 +2,1093 @@
   "act-club": {
     "url": "https://www.actunderwaterhockey.com/",
     "decision": "expanded",
-    "detail": "Who plays in Greenway"
+    "detail": "Who plays in Greenway",
+    "baselineBodyWords": 241
   },
   "act-facility": {
     "url": "https://www.lakesideleisure.com.au/contact/getting-here/",
     "decision": "retained",
-    "detail": "The facility's directions cover one intersection, parking outside the building and the R4 bus stop, all already described."
+    "detail": "The facility's directions cover one intersection, parking outside the building and the R4 bus stop, all already described.",
+    "baselineBodyWords": 234
+  },
+  "ais-breathhold": {
+    "url": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Breath-Hold-Training-Position-Statement.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Why the urge to breathe is an unreliable warning (p. 2), Who needs a different approach (pp. 2–3).",
+    "baselineBodyWords": 247
   },
   "asap-about": {
     "url": "https://asapmotorsport.com/uwh-about-us",
     "decision": "retained",
-    "detail": "The short supplier biography covers Ellen's Canadian and GTA playing background, Andrew's design work and the acquisition of Bentfish designs in 2025."
+    "detail": "The short supplier biography covers Ellen's Canadian and GTA playing background, Andrew's design work and the acquisition of Bentfish designs in 2025.",
+    "baselineBodyWords": 249
   },
   "asia-2026": {
     "url": "https://www.cmas.org/underwater-hockey-events/2026-cmas-asian-championship-underwater-hockey.html",
     "decision": "expanded",
-    "detail": "What the August invitation charged"
+    "detail": "What the August invitation charged",
+    "baselineBodyWords": 234
   },
   "atlantis-132": {
     "url": "https://wiki.atlantissports.org/en/teams/formations/1-3-2",
     "decision": "expanded",
-    "detail": "Choosing high or deep wings"
+    "detail": "Re-read and expanded A switch changes the midfield jobs (Strong Mid, Mid-Mid and Weak Mid), Rotating the back pair without opening the centre (Back Pair and Common Structural Failures).",
+    "baselineBodyWords": 258
   },
   "atlantis-admin": {
     "url": "https://www.atlantissports.org/projects/administration",
     "decision": "retained",
-    "detail": "The project outline already covers its three groups of proposals, including youth club start-up, facility design and tournament services."
+    "detail": "The project outline already covers its three groups of proposals, including youth club start-up, facility design and tournament services.",
+    "baselineBodyWords": 256
   },
   "atlantis-beginners": {
     "url": "https://wiki.atlantissports.org/en/club-organization/recruitment/beginner-classes",
     "decision": "retained",
-    "detail": "This short lesson outlines one introductory session, its equipment demonstration, opening rules and time for play."
+    "detail": "This short lesson outlines one introductory session, its equipment demonstration, opening rules and time for play.",
+    "baselineBodyWords": 238
   },
   "atlantis-overloads": {
     "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Drill-Library-2/Level-2-Block-4",
     "decision": "retained",
-    "detail": "Four short practice descriptions progress from a one-on-one lane to a numerical advantage game; the two existing sections cover the changes and restart conditions."
+    "detail": "Four short practice descriptions progress from a one-on-one lane to a numerical advantage game; the two existing sections cover the changes and restart conditions.",
+    "baselineBodyWords": 255
   },
   "atlantis-star": {
     "url": "https://wiki.atlantissports.org/players/individual_drills/star-drill",
     "decision": "retained",
-    "detail": "The source teaches one drill, from tracing a single line under the body to joining the lines and reversing direction."
+    "detail": "The source teaches one drill, from tracing a single line under the body to joining the lines and reversing direction.",
+    "baselineBodyWords": 251
   },
   "atlantis-strike": {
     "url": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck",
     "decision": "expanded",
-    "detail": "Supporting the second forward"
+    "detail": "Supporting the second forward",
+    "baselineBodyWords": 254
   },
   "atlantis-support": {
     "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5",
     "decision": "expanded",
     "detail": "Finding a teammate behind the curl (Block 5, steps 1–4)"
   },
+  "auf-breath-hold-statement": {
+    "url": "https://auf.com.au/wp-content/uploads/2024/12/AIS-Breath-Hold-Training-Position-Statement-October-2020.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Understanding the warning that may never come (blackout section), Organising supervision and communicating limits (high-performance section).",
+    "baselineBodyWords": 251,
+    "additionalSource": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Breath-Hold-Training-Position-Statement.pdf"
+  },
+  "aufq-concussion-2024": {
+    "url": "https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Recognising an incident from two viewpoints (Background and Recognition), From the pool to the incident report (First Aid Training and Reporting).",
+    "baselineBodyWords": 251
+  },
   "belgium-clubs": {
     "url": "https://www.belgiumuwh.be/clubs-in-belgium/",
     "decision": "expanded",
-    "detail": "Finding a session in Brussels, Genk or Antwerp"
+    "detail": "Finding a session in Brussels, Genk or Antwerp",
+    "baselineBodyWords": 230
   },
   "blake-evolution": {
     "url": "https://www.gbuwh.co.uk/page/evolution-of-underwater-hockey",
     "decision": "expanded",
-    "detail": "Taking the game to another pool"
+    "detail": "Taking the game to another pool",
+    "baselineBodyWords": 246
   },
   "boa-about": {
     "url": "https://shop.gbuwh.co.uk/about/",
     "decision": "expanded",
-    "detail": "From a holdall to order fulfilment"
+    "detail": "From a holdall to order fulfilment",
+    "baselineBodyWords": 254
   },
   "boa-clubs": {
     "url": "https://www.gbuwh.co.uk/clubs",
     "decision": "expanded",
-    "detail": "Clubs sharing a region"
+    "detail": "Clubs sharing a region",
+    "baselineBodyWords": 226
   },
   "boa-coaching": {
     "url": "https://www.gbuwh.co.uk/page/coaching",
     "decision": "retained",
-    "detail": "The course outline names six modules, a written and pool assessment, a DBS check and four junior awards; it does not contain the module lessons."
+    "detail": "The course outline names six modules, a written and pool assessment, a DBS check and four junior awards; it does not contain the module lessons.",
+    "baselineBodyWords": 257
   },
   "boa-faq": {
     "url": "https://shop.gbuwh.co.uk/faq/",
     "decision": "expanded",
-    "detail": "Delayed, damaged and incorrect orders"
+    "detail": "Delayed, damaged and incorrect orders",
+    "baselineBodyWords": 245
   },
   "boa-history": {
     "url": "https://www.gbuwh.co.uk/page/history-uwh-boa",
     "decision": "retained",
-    "detail": "The short BOA history introduction ends with the growth of inter-club competition; Alan Blake's longer first-person account has a separate article."
+    "detail": "The short BOA history introduction ends with the growth of inter-club competition; Alan Blake's longer first-person account has a separate article.",
+    "baselineBodyWords": 250
   },
   "boa-posters": {
     "url": "https://www.gbuwh.co.uk/page/leaflets-posters-graphics",
     "decision": "retained",
-    "detail": "The BOA list names downloadable member logos, poster designs, locally labelled leaflets and two loan banners, all represented in the article."
+    "detail": "The BOA list names downloadable member logos, poster designs, locally labelled leaflets and two loan banners, all represented in the article.",
+    "baselineBodyWords": 250
   },
   "boa-results": {
     "url": "https://www.gbuwh.co.uk/page/competition-results",
     "decision": "retained",
-    "detail": "The dated results menu contains links by competition and year rather than individual finishing tables; the article describes the series and date ranges."
+    "detail": "The dated results menu contains links by competition and year rather than individual finishing tables; the article describes the series and date ranges.",
+    "baselineBodyWords": 246
   },
   "boa-sessions": {
     "url": "https://www.gbuwh.co.uk/sessions-and-events?clubid=33",
     "decision": "retained",
-    "detail": "The public locator explains its location, travel radius, event, age and weekday controls; results depend on the visitor's search."
+    "detail": "The public locator explains its location, travel radius, event, age and weekday controls; results depend on the visitor's search.",
+    "baselineBodyWords": 248
   },
   "boa-shipping": {
     "url": "https://shop.gbuwh.co.uk/delivery-shipping/",
     "decision": "expanded",
-    "detail": "Planning dispatch around an event"
+    "detail": "Planning dispatch around an event",
+    "baselineBodyWords": 242
   },
   "boa-shop": {
     "url": "https://shop.gbuwh.co.uk/",
     "decision": "expanded",
-    "detail": "Membership and equipment"
+    "detail": "Membership and equipment",
+    "baselineBodyWords": 253
   },
   "boa-welfare": {
     "url": "https://www.gbuwh.co.uk/page/safeguarding-welfare",
     "decision": "expanded",
-    "detail": "Where the paperwork goes"
+    "detail": "Where the paperwork goes",
+    "baselineBodyWords": 250
+  },
+  "brazil-acre-study": {
+    "url": "https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419",
+    "decision": "expanded",
+    "detail": "Re-read and expanded How a university extension project ran its sessions (§§3 and 4.2), Who came, and how outreach changed (§§4.2–4.3).",
+    "baselineBodyWords": 253,
+    "additionalSource": "https://periodicos.ufac.br/index.php/SAJEBTT/article/download/2419/2096"
   },
   "brazil-cbpds": {
     "url": "https://cbpds.org.br/hockey-subaquatico/",
     "decision": "expanded",
-    "detail": "Where the equipment goes"
+    "detail": "Where the equipment goes",
+    "baselineBodyWords": 245
   },
   "brazil-fesarj": {
     "url": "https://www.fesarj.org.br/",
     "decision": "expanded",
-    "detail": "What to select on the Rio federation site"
+    "detail": "What to select on the Rio federation site",
+    "baselineBodyWords": 234
   },
   "breier": {
     "url": "https://www.breier-sports.com/en/12-underwater-hockey-uwh-fins",
     "decision": "expanded",
-    "detail": "Complete fins and spare blades"
+    "detail": "Complete fins and spare blades",
+    "baselineBodyWords": 246
   },
   "breier-contact": {
     "url": "https://www.breier-sports.com/en/contact-us",
     "decision": "retained",
-    "detail": "One office address and a customer-service/webmaster contact form are the entire supplier contact page."
+    "detail": "One office address and a customer-service/webmaster contact form are the entire supplier contact page.",
+    "baselineBodyWords": 239
   },
   "breier-home": {
     "url": "https://www.breier-sports.com/en/",
     "decision": "expanded",
-    "detail": "The French workshop's range"
+    "detail": "The French workshop's range",
+    "baselineBodyWords": 249
   },
   "breier-terms": {
     "url": "https://www.breier-sports.com/en/p/3-general-terms-conditions-",
     "decision": "expanded",
-    "detail": "Production, tracking and returns (§§4–8)"
+    "detail": "Production, tracking and returns (§§4–8)",
+    "baselineBodyWords": 243
   },
   "camo": {
     "url": "https://camosub.ca/",
     "decision": "expanded",
-    "detail": "The 2026–27 invitation"
+    "detail": "The 2026–27 invitation",
+    "baselineBodyWords": 241
   },
   "canada-nationals-2026": {
     "url": "https://uwhportal.com/events/ca-2026-canadian-underwater-hockey-nationals",
     "decision": "expanded",
-    "detail": "Registration and rosters"
+    "detail": "Registration and rosters",
+    "baselineBodyWords": 257,
+    "additionalSource": "https://s3.fr-par.scw.cloud/zmvp-underwater-hockey/files/e5c6ba35-333c-4af6-b4f4-0aeb65187002.pdf"
   },
   "canam": {
     "url": "https://www.canamuwhgear.com/",
     "decision": "retained",
-    "detail": "The small home display features a puck, large-bore snorkel, Straily masks, replacement skirt and sticker pack plus links to the kit departments."
+    "detail": "The small home display features a puck, large-bore snorkel, Straily masks, replacement skirt and sticker pack plus links to the kit departments.",
+    "baselineBodyWords": 239
   },
   "canam-club": {
     "url": "https://www.canamuwhgear.com/category-s/1826.htm",
     "decision": "retained",
-    "detail": "The single starter-kit category contains seven heterogeneous listings; the article already identifies the stick set, cap set, basic kit and unrelated items."
+    "detail": "The single starter-kit category contains seven heterogeneous listings; the article already identifies the stick set, cap set, basic kit and unrelated items.",
+    "baselineBodyWords": 248
   },
   "canam-contact": {
     "url": "https://www.canamuwhgear.com/Articles.php?ID=250",
     "decision": "retained",
-    "detail": "The contact block supplies one US business address, one phone number and a form link."
+    "detail": "The contact block supplies one US business address, one phone number and a form link.",
+    "baselineBodyWords": 235
   },
   "canam-shipping": {
     "url": "https://www.canamuwhgear.com/articles.php?ID=57",
     "decision": "expanded",
-    "detail": "The international handling fee"
+    "detail": "The international handling fee",
+    "baselineBodyWords": 241
   },
   "chicago": {
     "url": "https://www.chicagounderwaterhockey.us/",
     "decision": "retained",
-    "detail": "The landing page gives a short newcomer invitation and links to the schedule, equipment, drills and rules, each already identified."
+    "detail": "The landing page gives a short newcomer invitation and links to the schedule, equipment, drills and rules, each already identified.",
+    "baselineBodyWords": 245
   },
   "city-aquatics": {
     "url": "https://www.princegeorge.ca/parks-recreation/aquatics",
     "decision": "expanded",
-    "detail": "Planning access to Canfor"
+    "detail": "Planning access to Canfor",
+    "baselineBodyWords": 237
   },
   "ckpg-2023": {
     "url": "https://ckpgtoday.ca/2023/11/21/hockey-takes-a-dive-with-the-unbc-timberwhales/",
     "decision": "retained",
-    "detail": "Corea's short 2023 report names the founding students, their biochemistry teacher and the original Monday practice at the aquatic centre."
+    "detail": "Corea's short 2023 report names the founding students, their biochemistry teacher and the original Monday practice at the aquatic centre.",
+    "baselineBodyWords": 243
   },
   "ckpg-2026": {
     "url": "https://ckpgtoday.ca/2026/05/08/unbc-timberwhales-ready-to-capsize-their-competition/",
     "decision": "retained",
-    "detail": "Tiani's brief preview identifies two players interviewed, their expectations and the May dates in Vancouver; it predates the matches."
+    "detail": "Tiani's brief preview identifies two players interviewed, their expectations and the May dates in Vancouver; it predates the matches.",
+    "baselineBodyWords": 241
   },
   "club-contact": {
     "url": "https://timberwhales.wixsite.com/unbc-timberwhales/contact",
     "decision": "retained",
-    "detail": "The contact page consists of one message form and the TimberWhales mailbox, with no practice or registration details."
+    "detail": "The contact page consists of one message form and the TimberWhales mailbox, with no practice or registration details.",
+    "baselineBodyWords": 254
   },
   "club-gear": {
     "url": "https://timberwhales.wixsite.com/unbc-timberwhales/underwater-hockey",
     "decision": "retained",
-    "detail": "The club introduction explains six-a-side play, movement above and below the puck, player equipment and one illustrated goal."
+    "detail": "The club introduction explains six-a-side play, movement above and below the puck, player equipment and one illustrated goal.",
+    "baselineBodyWords": 257
   },
   "club-home": {
     "url": "https://timberwhales.wixsite.com/unbc-timberwhales",
     "decision": "retained",
-    "detail": "The home page introduces the club's founding, links its team, shows a calendar and highlights, and offers a newsletter and email contact."
+    "detail": "The home page introduces the club's founding, links its team, shows a calendar and highlights, and offers a newsletter and email contact.",
+    "baselineBodyWords": 241
   },
   "club-prices": {
     "url": "https://timberwhales.wixsite.com/unbc-timberwhales/plans-pricing",
     "decision": "retained",
-    "detail": "The complete fee page is three membership cards, the two-practice trial and cash or e-transfer instructions."
+    "detail": "The complete fee page is three membership cards, the two-practice trial and cash or e-transfer instructions.",
+    "baselineBodyWords": 227
   },
   "club-schedule": {
     "url": "https://timberwhales.wixsite.com/unbc-timberwhales/schedule",
     "decision": "expanded",
-    "detail": "Before arriving at the pool"
+    "detail": "Before arriving at the pool",
+    "baselineBodyWords": 234
   },
   "club-team": {
     "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
     "decision": "expanded",
-    "detail": "Paths into the team"
+    "detail": "Paths into the team",
+    "baselineBodyWords": 250
   },
   "cmas-africa": {
     "url": "https://www.cmas.org/national-federations/africa.html",
     "decision": "expanded",
-    "detail": "A South African hockey enquiry"
+    "detail": "A South African hockey enquiry",
+    "baselineBodyWords": 239
   },
   "cmas-america": {
     "url": "https://www.cmas.org/national-federations/america.html",
     "decision": "expanded",
-    "detail": "Canada and the United States"
+    "detail": "Canada and the United States",
+    "baselineBodyWords": 234
   },
   "cmas-america-2024": {
     "url": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
     "decision": "retained",
-    "detail": "The original Medellín post identifies organisers, teams' two countries and all six podium positions across two divisions."
+    "detail": "The original Medellín post identifies organisers, teams' two countries and all six podium positions across two divisions.",
+    "baselineBodyWords": 243
+  },
+  "cmas-antidoping-2026": {
+    "url": "https://www.cmas.org/images/cmas_articles/84/CMAS-Anti-doping-Rules-2026.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Testing, analysis, a hearing and an appeal (articles 5–8 and 13), Duties extending beyond the athlete (articles 18 onward).",
+    "baselineBodyWords": 254
   },
   "cmas-asia": {
     "url": "https://www.cmas.org/national-federations/asia.html",
     "decision": "expanded",
-    "detail": "Two Hong Kong organisations"
+    "detail": "Two Hong Kong organisations",
+    "baselineBodyWords": 233
   },
   "cmas-calendar": {
     "url": "https://www.cmas.org/hockey/calendar.html",
     "decision": "expanded",
-    "detail": "Championships and online meetings"
+    "detail": "Championships and online meetings",
+    "baselineBodyWords": 235
+  },
+  "cmas-clean-education": {
+    "url": "https://www.cmas.org/media/pdf/Clean%20Sport%20Education%20requirements%20for%20National%20Federations.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Four ways the letter proposes reaching participants (education sections 1–4), Finding help after a session (Athlete Hub and reporting information).",
+    "baselineBodyWords": 251
   },
   "cmas-clean-sport": {
     "url": "https://www.cmas.org/clean-sport/antidoping-fight.html",
     "decision": "expanded",
-    "detail": "Using the publication year"
+    "detail": "Using the publication year",
+    "baselineBodyWords": 245
   },
   "cmas-development-2022": {
     "url": "https://www.cmas.org/media/pdf/CMAS%20UWH%20Development%20Committee%202022%20-%202024.pdf",
     "decision": "expanded",
-    "detail": "Hockey associations alongside their umbrella bodies"
+    "detail": "Hockey associations alongside their umbrella bodies",
+    "baselineBodyWords": 242
   },
   "cmas-equipment-download": {
     "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html",
     "decision": "retained",
-    "detail": "The source is a single illustrated inspection sheet, including its printed June version, kit colours, stick guidance and puck list."
+    "detail": "The source is a single illustrated inspection sheet, including its printed June version, kit colours, stick guidance and puck list.",
+    "baselineBodyWords": 249,
+    "additionalSource": "https://www.uwh.cz/wp-content/uploads/2026/07/CMAS-UWH-Equipment-Guide.pdf"
   },
   "cmas-equipment-record": {
     "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide.html",
     "decision": "retained",
-    "detail": "The publisher lists date, PDF name and file size for one equipment sheet; the separate download article explains the printed inspection guide."
+    "detail": "The publisher lists date, PDF name and file size for one equipment sheet; the separate download article explains the printed inspection guide.",
+    "baselineBodyWords": 251
   },
   "cmas-europe": {
     "url": "https://www.cmas.org/national-federations/europe.html",
     "decision": "expanded",
-    "detail": "Two Belgian entries"
+    "detail": "Two Belgian entries",
+    "baselineBodyWords": 234
   },
   "cmas-hockey": {
     "url": "https://www.cmas.org/hockey/",
     "decision": "expanded",
-    "detail": "Finding coverage from a particular court"
+    "detail": "Finding coverage from a particular court",
+    "baselineBodyWords": 239
   },
   "cmas-oceania": {
     "url": "https://www.cmas.org/national-federations/oceania.html",
     "decision": "retained",
-    "detail": "The regional source consists of exactly two organisations, with committee and discipline fields for Australia and New Zealand."
+    "detail": "The regional source consists of exactly two organisations, with committee and discipline fields for Australia and New Zealand.",
+    "baselineBodyWords": 239
   },
   "cmas-regulations": {
     "url": "https://www.cmas.org/hockey/how-to-regulations.html",
     "decision": "expanded",
-    "detail": "Competition questions that have separate decisions"
+    "detail": "Competition questions that have separate decisions",
+    "baselineBodyWords": 248
   },
   "cmas-results": {
     "url": "https://www.cmas.org/hockey/results.html",
     "decision": "expanded",
-    "detail": "Following one championship"
+    "detail": "Following one championship",
+    "baselineBodyWords": 246
   },
   "core-goals": {
     "url": "https://coreuwhgear.com/en/product/uwh-goals-stainless-two-parts/",
     "decision": "retained",
-    "detail": "One product description gives the two-part 316L steel goal construction, locking pins and precautions when lowering it; the remainder repeats the listing."
+    "detail": "One product description gives the two-part 316L steel goal construction, locking pins and precautions when lowering it; the remainder repeats the listing.",
+    "baselineBodyWords": 250
   },
   "core-home": {
     "url": "https://coreuwhgear.com/en/",
     "decision": "expanded",
-    "detail": "Soft and standard versions"
+    "detail": "Soft and standard versions",
+    "baselineBodyWords": 255
   },
   "core-shipping": {
     "url": "https://coreuwhgear.com/en/shipping/",
     "decision": "expanded",
-    "detail": "Comparing two packages"
+    "detail": "Comparing two packages",
+    "baselineBodyWords": 246
   },
   "cuga-clubs": {
     "url": "https://cuga.org/where-to-play-hockey/",
     "decision": "expanded",
-    "detail": "Searching beyond the first province"
+    "detail": "Searching beyond the first province",
+    "baselineBodyWords": 238
   },
   "cuga-home": {
     "url": "https://cuga.ca/",
     "decision": "retained",
-    "detail": "The short bilingual home menu pairs How to play with Where/When for hockey, rugby and football."
+    "detail": "The short bilingual home menu pairs How to play with Where/When for hockey, rugby and football.",
+    "baselineBodyWords": 240
   },
   "czech-library": {
     "url": "https://www.uwh.cz/dokumenty-a-odkazy/",
-    "decision": "retained",
-    "detail": "Expanded as a major source, covering named documents, national organisation, studies and media links."
+    "decision": "expanded",
+    "detail": "Re-read and expanded Choosing a playing rule, equipment sheet or competition document, From a question about a pool to a specific study.",
+    "baselineBodyWords": 246
   },
   "czech-safety-2026": {
     "url": "https://www.uwh.cz/wp-content/uploads/2026/01/Pravidla-bezpecneho-chovani-UWH-2026.pdf",
     "decision": "expanded",
-    "detail": "Travelling and reporting problems"
+    "detail": "Travelling and reporting problems",
+    "baselineBodyWords": 244
   },
   "dan-freediving-risk": {
     "url": "https://world.dan.org/alert-diver/article/freediving-risk-assessments/",
     "decision": "expanded",
-    "detail": "Calling for help at the site"
+    "detail": "Calling for help at the site",
+    "baselineBodyWords": 245
   },
   "dorsal": {
     "url": "https://www.dorsalgear.co.nz/",
     "decision": "retained",
-    "detail": "The brief home page gives the maker's design goals, intended players and a reference to Turkish players using its sticks."
+    "detail": "The brief home page gives the maker's design goals, intended players and a reference to Turkish players using its sticks.",
+    "baselineBodyWords": 252
   },
   "dorsal-contact": {
     "url": "https://www.dorsalgear.co.nz/contact.html",
     "decision": "expanded",
-    "detail": "From the Original to the Elite"
+    "detail": "From the Original to the Elite",
+    "baselineBodyWords": 241
   },
   "dorsal-dealers": {
     "url": "https://www.dorsalgear.co.nz/where-to-buy.html",
     "decision": "retained",
-    "detail": "The complete reseller list has only six geographic labels, including two New Zealand routes and an ambiguous France/Europe listing addressed in the article."
+    "detail": "The complete reseller list has only six geographic labels, including two New Zealand routes and an ambiguous France/Europe listing addressed in the article.",
+    "baselineBodyWords": 252
   },
   "dorsal-sticks": {
     "url": "https://www.dorsalgear.co.nz/sticks.html",
     "decision": "expanded",
-    "detail": "Blade, hook and handle"
+    "detail": "Blade, hook and handle",
+    "baselineBodyWords": 253
   },
   "excluded-4": {
     "url": "https://www.enlacetienda.com/en/collections/uwh/hockey-subacuatico",
     "decision": "expanded",
-    "detail": "Choosing a size and product type"
+    "detail": "Choosing a size and product type",
+    "baselineBodyWords": 244
   },
   "excluded-6": {
     "url": "https://www.anchoragetrading.co.uk/",
     "decision": "expanded",
-    "detail": "Junior swimming and snorkelling equipment"
+    "detail": "Junior swimming and snorkelling equipment",
+    "baselineBodyWords": 241
   },
   "faas-history": {
     "url": "https://www.faas.org.ar/historia",
     "decision": "expanded",
-    "detail": "Membership and training in Argentina"
+    "detail": "Membership and training in Argentina",
+    "baselineBodyWords": 239
   },
   "fedas-hockey": {
     "url": "https://fedas.es/hockey/",
     "decision": "expanded",
-    "detail": "Comparing Spanish championship editions"
+    "detail": "Comparing Spanish championship editions",
+    "baselineBodyWords": 244
+  },
+  "fedas-spanish-historical": {
+    "url": "https://fedas.es/wp-content/uploads/2015/05/Hockeysub-Reglas-Internacionales-II.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded From starting positions to a goal (§§13–16, figures 15C–15E), What follows the infringement (§17).",
+    "baselineBodyWords": 238
   },
   "fedecas": {
     "url": "https://www.fedecas.org/",
     "decision": "expanded",
-    "detail": "Colombia at the 2026 world age-group championships"
+    "detail": "Colombia at the 2026 world age-group championships",
+    "baselineBodyWords": 236
   },
   "ffessm-guide": {
     "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf",
-    "decision": "retained",
-    "detail": "Expanded after reading the four parts and evaluation annexes of the French coaches' guide."
+    "decision": "expanded",
+    "detail": "Re-read and expanded Building the game into the exercise (Part 3 and Part 4, §3), Comparing player and coach observations (Part 3, §5 and annexes).",
+    "baselineBodyWords": 242
   },
   "ffessm-ie": {
     "url": "https://hockeysub.ffessm.fr/initiateur-entraineur",
     "decision": "expanded",
-    "detail": "Learning to lead a session"
+    "detail": "Re-read and expanded What the three units assess (manual, pp. 5–7), From assessed units to a club role (pp. 5, 8–9).",
+    "baselineBodyWords": 247
   },
   "ffessm-medical": {
     "url": "https://hockeysub.ffessm.fr/medical-cnm",
     "decision": "expanded",
-    "detail": "Annual licensing in the 2023–24 notice"
+    "detail": "Annual licensing in the 2023–24 notice",
+    "baselineBodyWords": 250
   },
   "ffessm-ref-training": {
     "url": "https://hockeysub.ffessm.fr/formations-des-arbitres",
     "decision": "expanded",
-    "detail": "What changes after regional qualification"
+    "detail": "Re-read and expanded First assessment and local practice (AN1 pathway), National and international responsibility (AN2 and AN3).",
+    "baselineBodyWords": 257
   },
   "ffessm-rifahs": {
     "url": "https://hockeysub.ffessm.fr/rifahs",
-    "decision": "retained",
-    "detail": "The federation overview and short first-aid training module are covered in the access requirements, practice and assessment sections."
+    "decision": "expanded",
+    "detail": "Re-read and expanded Credits from earlier qualifications (p. 4), What instructors observe during a simulation (pp. 5–6).",
+    "baselineBodyWords": 240
   },
   "ffessm-theses": {
     "url": "https://hockeysub.ffessm.fr/memoires-ef2",
     "decision": "expanded",
-    "detail": "Two November 2015 projects"
+    "detail": "Two November 2015 projects",
+    "baselineBodyWords": 244
   },
   "ffessm-training": {
     "url": "https://hockeysub.ffessm.fr/encadrement",
     "decision": "expanded",
-    "detail": "The administrator's four steps"
+    "detail": "The administrator's four steps",
+    "baselineBodyWords": 241
   },
   "ffessm-video": {
     "url": "https://hockeysub.ffessm.fr/direct-video",
     "decision": "retained",
-    "detail": "The publisher announces one Sarcelles Division 1 weekend and six broadcast choices, split by Saturday/Sunday and commentary/courts."
+    "detail": "The publisher announces one Sarcelles Division 1 weekend and six broadcast choices, split by Saturday/Sunday and commentary/courts.",
+    "baselineBodyWords": 238
   },
   "ffessm-vol1": {
     "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/e74b8c7b6d5c0a2bb308584969a5227b6f6dd344.pdf",
-    "decision": "retained",
-    "detail": "Expanded as a major source after reviewing the playing area, goals, personal equipment, player selection and officials."
+    "decision": "expanded",
+    "detail": "Re-read and expanded Selecting the team and checking personal kit (§3, pp. 12–15), How the officials cover the pool (§4, pp. 16–18).",
+    "baselineBodyWords": 249
+  },
+  "fipsas-circular-2025-26": {
+    "url": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Entering the Coppa Italia Open (hockey chapter, article 6), Promotional activity and the season boundary (articles 7–8).",
+    "baselineBodyWords": 247
   },
   "fpas": {
     "url": "https://fpas.pt/",
     "decision": "retained",
-    "detail": "The live federation calendar shows two Porto de Mós hockey events, a referee course and the national open, alongside navigation for many other disciplines."
+    "detail": "The live federation calendar shows two Porto de Mós hockey events, a referee course and the national open, alongside navigation for many other disciplines.",
+    "baselineBodyWords": 237
   },
   "fpas-coaches": {
     "url": "https://fpas.pt/federacao/treinadores/",
     "decision": "expanded",
-    "detail": "Renewing the coaching qualification"
+    "detail": "Renewing the coaching qualification",
+    "baselineBodyWords": 250
   },
   "france-directory-2023": {
     "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/9a458d31c19a64c2fff8d6735eeaa529ce5de92c.pdf",
     "decision": "expanded",
-    "detail": "Two Auvergne Rhône-Alpes clubs"
+    "detail": "Two Auvergne Rhône-Alpes clubs",
+    "baselineBodyWords": 241
   },
   "france-hockey": {
     "url": "https://hockeysub.ffessm.fr/",
     "decision": "expanded",
-    "detail": "Which update to open"
+    "detail": "Which update to open",
+    "baselineBodyWords": 250
   },
   "fvas-course": {
     "url": "https://www.fvas.com.ve/curso-intro-hockeysub-2026-2027/",
     "decision": "expanded",
-    "detail": "From first equipment to starting a club"
+    "detail": "From first equipment to starting a club",
+    "baselineBodyWords": 247
   },
   "greenway-geocode": {
     "url": "https://www.latlong.net/place/greenway-australia-1380.html",
     "decision": "retained",
-    "detail": "The page identifies a suburb point, its coordinate pair, neighbours and local landmarks; Lakeside is mentioned without a separate point."
+    "detail": "The page identifies a suburb point, its coordinate pair, neighbours and local landmarks; Lakeside is mentioned without a separate point.",
+    "baselineBodyWords": 241
   },
   "hydro-about": {
     "url": "https://hydrouwh.com/pages/about-us",
     "decision": "retained",
-    "detail": "The supplier biography focuses on Watson's playing and coaching career and the workshop's 3D design process, both covered."
+    "detail": "The supplier biography focuses on Watson's playing and coaching career and the workshop's 3D design process, both covered.",
+    "baselineBodyWords": 240
   },
   "hydro-analysis": {
     "url": "https://hydrouwh.com/collections/resources/products/video-analysis-service",
     "decision": "expanded",
-    "detail": "Choosing the amount of footage"
+    "detail": "Choosing the amount of footage",
+    "baselineBodyWords": 240
   },
   "hydro-gear": {
     "url": "https://hydrouwh.com/",
     "decision": "expanded",
-    "detail": "Beyond the featured Straily mask"
+    "detail": "Beyond the featured Straily mask",
+    "baselineBodyWords": 237
   },
   "hydro-resources": {
     "url": "https://hydrouwh.com/collections/resources",
     "decision": "retained",
-    "detail": "This five-item collection is three downloadable coaching booklets, a school guide and a video analysis service, each identified in the article."
+    "detail": "This five-item collection is three downloadable coaching booklets, a school guide and a video analysis service, each identified in the article.",
+    "baselineBodyWords": 234
   },
   "hydro-school": {
     "url": "https://hydrouwh.com/collections/schools-starter-packs",
     "decision": "expanded",
-    "detail": "Pack options for a group"
+    "detail": "Pack options for a group",
+    "baselineBodyWords": 255
   },
   "hydro-shipping": {
     "url": "https://hydrouwh.com/pages/shipping",
     "decision": "expanded",
-    "detail": "Street delivery, weighted pucks and long fins"
+    "detail": "Street delivery, weighted pucks and long fins",
+    "baselineBodyWords": 248
   },
   "legacy-suppliers": {
     "url": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
     "decision": "expanded",
-    "detail": "Names in the 2019 directory"
+    "detail": "Names in the 2019 directory",
+    "baselineBodyWords": 240
   },
   "more-clubs": {
     "url": "https://uwhstore.more-sport.com/en/20-clubs",
     "decision": "expanded",
-    "detail": "How puck packs differ"
+    "detail": "How puck packs differ",
+    "baselineBodyWords": 251
   },
   "more-goals": {
     "url": "https://uwhstore.more-sport.com/en/home/196-pair-of-goals-for-underwater-hockey.html",
     "decision": "expanded",
-    "detail": "Buying, leasing and storing"
+    "detail": "Buying, leasing and storing",
+    "baselineBodyWords": 230
   },
   "more-home": {
     "url": "https://uwhstore.more-sport.com/en/",
     "decision": "expanded",
-    "detail": "Renting fins and fitting the pockets"
+    "detail": "Renting fins and fitting the pockets",
+    "baselineBodyWords": 242
   },
   "more-shipping": {
     "url": "https://uwhstore.more-sport.com/en/content/1-delivery",
     "decision": "retained",
-    "detail": "The complete delivery page covers home or partial shipment, free tournament pickup and collection at the confirmed office address."
+    "detail": "The complete delivery page covers home or partial shipment, free tournament pickup and collection at the confirmed office address.",
+    "baselineBodyWords": 251
   },
   "moresport": {
     "url": "https://uwhstore.more-sport.com/en/articles/11-glove-for-underwater-hockey.html",
     "decision": "expanded",
-    "detail": "How the youth sponsorship option works"
+    "detail": "How the youth sponsorship option works",
+    "baselineBodyWords": 250
   },
   "netherlands-clubs": {
     "url": "https://onderwaterhockey.nl/owh/verenigingen/",
     "decision": "retained",
-    "detail": "The Dutch landing page explains clickable club pucks, its radius selector and missing-club form; each club's own site carries local details."
+    "detail": "The Dutch landing page explains clickable club pucks, its radius selector and missing-club form; each club's own site carries local details.",
+    "baselineBodyWords": 244
   },
   "nob-ref-course": {
     "url": "https://onderwaterhockey.nl/verder-met-owh/opleidingen/scheidsrechterscursus/",
     "decision": "expanded",
-    "detail": "Preparation and assessment"
+    "detail": "Preparation and assessment",
+    "baselineBodyWords": 247
   },
   "nova-club": {
     "url": "https://www.novauwh.com/vancouver.html",
     "decision": "expanded",
-    "detail": "Vancouver and Auckland"
+    "detail": "Vancouver and Auckland",
+    "baselineBodyWords": 249
   },
   "nugss-status": {
     "url": "https://www.nugss.ca/slo-list",
     "decision": "retained",
-    "detail": "Only one row concerns the TimberWhales; the rest of this university-wide list concerns other student groups. The eligibility rule and dated row are covered."
+    "detail": "Only one row concerns the TimberWhales; the rest of this university-wide list concerns other student groups. The eligibility rule and dated row are covered.",
+    "baselineBodyWords": 236
+  },
+  "nz-concussion-2019": {
+    "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/uwhnz_concussion_protocols.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded The school's rule and the management sequence (sections C.2 and D), When the general return pathway is insufficient (end of section D and Appendix 1).",
+    "baselineBodyWords": 247
   },
   "nz-policies": {
     "url": "https://www.underwaterhockeynz.com/ABOUT-1/POLICIESREPORTS",
     "decision": "expanded",
-    "detail": "Tournament paperwork and club administration"
+    "detail": "Tournament paperwork and club administration",
+    "baselineBodyWords": 249
   },
   "nz-ref-resources": {
     "url": "https://www.underwaterhockeynz.com/REFEREE-1/REFEREE-RESOURCES",
     "decision": "retained",
-    "detail": "The adoption notice explains combining two parts into version 13, changes to advantage and timeouts, approval dates and New Zealand tournament use."
+    "detail": "The adoption notice explains combining two parts into version 13, changes to advantage and timeouts, approval dates and New Zealand tournament use.",
+    "baselineBodyWords": 247
   },
   "pucku-tourist": {
     "url": "https://pucku.org/tourist/list",
     "decision": "expanded",
-    "detail": "Examples from Australian cities"
+    "detail": "Examples from Australian cities",
+    "baselineBodyWords": 235
   },
   "quebec-instructors": {
     "url": "https://quebecsubaquatique.ca/en/diving-resources-and-regulations/underwater-activities/underwater-hockey/",
     "decision": "expanded",
-    "detail": "From online learning to pool instruction"
+    "detail": "Re-read and expanded What a new player will see (How Is It Played and club listings), What a prospective instructor submits (Prerequisites and Included).",
+    "baselineBodyWords": 245
   },
   "sa-gear": {
     "url": "https://sauwh.com.au/article-what-gear",
     "decision": "expanded",
-    "detail": "Borrowing before buying"
+    "detail": "Borrowing before buying",
+    "baselineBodyWords": 254
   },
   "sauwh-clubs": {
     "url": "https://sauwhf.co.za/local-clubs/",
     "decision": "expanded",
-    "detail": "Three Boland listings"
+    "detail": "Three Boland listings",
+    "baselineBodyWords": 232
+  },
+  "sauwhf-concussion-2024": {
+    "url": "https://sauwhf.co.za/wp-content/uploads/2025/01/Concussion-protocol-final.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Recording what happened (Appendix 2), From recognition to competition (management guidelines and Appendix 1).",
+    "baselineBodyWords": 245
   },
   "sauwhf-documentation": {
     "url": "https://sauwhf.co.za/documentation/",
     "decision": "retained",
-    "detail": "The federation's short library lists the constitution, safeguarding, behaviour, junior classification and tournament documents; the junior policy is already discussed separately."
+    "detail": "The federation's short library lists the constitution, safeguarding, behaviour, junior classification and tournament documents; the junior policy is already discussed separately.",
+    "baselineBodyWords": 240
   },
   "sauwhf-refereeing": {
     "url": "https://sauwhf.co.za/refereeing/",
     "decision": "expanded",
-    "detail": "Progressing from Level 1 to Level 2"
+    "detail": "Progressing from Level 1 to Level 2",
+    "baselineBodyWords": 254
+  },
+  "science-hemoptysis": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26029522/",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Investigating recurrent bleeding (Case report, p. 16), What changed at follow-up (Case report and Discussion, pp. 16–17).",
+    "baselineBodyWords": 246,
+    "additionalSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3969602/fullTextXML"
+  },
+  "science-submersion": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37583744/",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Reading the abstract alongside the published methods (PMID 37583744), Why a facility operator's estimate differed (Results and Discussion).",
+    "baselineBodyWords": 236,
+    "additionalSource": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Measured-Submersion-Times-in-Underwater.pdf"
   },
   "sf-new": {
     "url": "https://sfuwh.org/practices/new-joiners/",
     "decision": "expanded",
-    "detail": "Finding the entrance and paying for practice"
+    "detail": "Finding the entrance and paying for practice",
+    "baselineBodyWords": 248
   },
   "singapore": {
     "url": "https://www.underwaterhockey.sg/",
     "decision": "retained",
-    "detail": "The home page gives three historical or promotional claims, a partnership contact and one trial link, each covered in the article."
+    "detail": "The home page gives three historical or promotional claims, a partnership contact and one trial link, each covered in the article.",
+    "baselineBodyWords": 244
+  },
+  "singapore-constitution": {
+    "url": "https://www.underwaterhockey.sg/about-us/constitution",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Who carries out a decision (§§8–12), Changing rules, settling disputes and winding up (§§13–18).",
+    "baselineBodyWords": 253
   },
   "singapore-suf": {
     "url": "https://suf.org.sg/about/",
     "decision": "retained",
-    "detail": "The association profile is one short mission statement, its list of sports and affiliations and a dated executive list."
+    "detail": "The association profile is one short mission statement, its list of sports and affiliations and a dated executive list.",
+    "baselineBodyWords": 247
   },
   "spearmaster-home": {
     "url": "https://spearmaster.co.za/",
     "decision": "retained",
-    "detail": "The supplier's home page provides a single hockey department link and a general custom manufacturing contact; product details have a dedicated entry."
+    "detail": "The supplier's home page provides a single hockey department link and a general custom manufacturing contact; product details have a dedicated entry.",
+    "baselineBodyWords": 245
   },
   "spearmaster-uwh": {
     "url": "https://www.spearmaster.co.za/pg/108149/underwater-hockey",
     "decision": "expanded",
-    "detail": "Selecting a puck and fin blade"
+    "detail": "Selecting a puck and fin blade",
+    "baselineBodyWords": 244
   },
   "sportalsub": {
     "url": "https://www.sportalsub.net/blog/category/modalidades/hockey-subacuatico/",
     "decision": "expanded",
-    "detail": "Equipment alongside competition coverage"
+    "detail": "Equipment alongside competition coverage",
+    "baselineBodyWords": 237
   },
   "stalbans-geocode": {
     "url": "https://mapcarta.com/W165421069",
     "decision": "retained",
-    "detail": "There is one mapped leisure centre on Holywell Hill. Its operator, coordinates, station and theatre are already identified; nearby tourist articles are about other places."
+    "detail": "There is one mapped leisure centre on Holywell Hill. Its operator, coordinates, station and theatre are already identified; nearby tourist articles are about other places.",
+    "baselineBodyWords": 240
   },
   "stirling-diy": {
     "url": "https://suhc.wordpress.com/stirling-underwater-hockey-club-faq/",
     "decision": "expanded",
-    "detail": "Playing formats and a first trial"
+    "detail": "Playing formats and a first trial",
+    "baselineBodyWords": 251
   },
   "tasmania": {
     "url": "https://www.underwaterhockey.com.au/",
     "decision": "retained",
-    "detail": "The TUHA noticeboard announces one Pennant 2 finals evening, its celebration and short links for courses, results and buzzer sounds."
+    "detail": "The TUHA noticeboard announces one Pennant 2 finals evening, its celebration and short links for courses, results and buzzer sounds.",
+    "baselineBodyWords": 239
   },
   "tasmania-history": {
     "url": "https://www.underwaterhockey.com.au/history---honour-board.html",
     "decision": "retained",
-    "detail": "The unfinished history notice traces the 1975 nationals team, early scratch games in Hobart and the association's formation."
+    "detail": "The unfinished history notice traces the 1975 nationals team, early scratch games in Hobart and the association's formation.",
+    "baselineBodyWords": 255
   },
   "trueblue": {
     "url": "https://true-blue.com.au/",
     "decision": "expanded",
-    "detail": "Selected items from different departments"
+    "detail": "Selected items from different departments",
+    "baselineBodyWords": 243
   },
   "trueblue-fin": {
     "url": "https://true-blue.com.au/home/13-f01-fins.html",
     "decision": "retained",
-    "detail": "The F01 product page gives one model with size selection and seller policies; the other gear below it is a recommendation carousel."
+    "detail": "The F01 product page gives one model with size selection and seller policies; the other gear below it is a recommendation carousel.",
+    "baselineBodyWords": 248
   },
   "tssf-coaching": {
     "url": "https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/",
-    "decision": "retained",
-    "detail": "Expanded as a major course account with the dated technical, tactical and rules timetable and attendance instructions."
+    "decision": "expanded",
+    "detail": "Re-read and expanded Following the hockey instructor across the week (hockey timetable, 22–28 July), Who the notice was for (attendance instructions below the programmes).",
+    "baselineBodyWords": 250
   },
   "tssf-hockey": {
     "url": "https://www.tssf.gov.tr/sualti-hokeyi/",
     "decision": "expanded",
-    "detail": "From an early national team to wider competition"
+    "detail": "From an early national team to wider competition",
+    "baselineBodyWords": 251
+  },
+  "tuha-beginners": {
+    "url": "https://www.underwaterhockey.com.au/uploads/1/0/4/3/10438895/beginners_guide_to_underwater_hockey.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Tackling and leaving the court (Tackling and Substitution), Checking equipment before practice (Equipment, Mask, Snorkel and Fins).",
+    "baselineBodyWords": 251
   },
   "tuha-equipment": {
     "url": "https://www.underwaterhockey.com.au/shop.html",
     "decision": "retained",
-    "detail": "The short pool-desk notice covers Pennant nights, payment, the contact and four supplier links; it has no item specifications."
+    "detail": "The short pool-desk notice covers Pennant nights, payment, the contact and four supplier links; it has no item specifications.",
+    "baselineBodyWords": 249
+  },
+  "tuha-training": {
+    "url": "https://www.underwaterhockey.com.au/training.html",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Using the wall and free arm (Infringements 16.3.18 and 16.3.19), Recognising a legal challenge (Illegal Stop, Stick Infringements and Obstruction).",
+    "baselineBodyWords": 250
   },
   "ubc-facility": {
     "url": "https://recreation.ubc.ca/aquatics/contact/",
     "decision": "expanded",
-    "detail": "Dropping off or parking on campus"
+    "detail": "Dropping off or parking on campus",
+    "baselineBodyWords": 243
   },
   "ubc-geocode": {
     "url": "https://mapcarta.com/W341691670",
     "decision": "retained",
-    "detail": "One mapped pool building at 6080 Student Union Boulevard is relevant; nearby museum, hospital and gym descriptions are independent places."
+    "detail": "One mapped pool building at 6080 Student Union Boulevard is relevant; nearby museum, hospital and gym descriptions are independent places.",
+    "baselineBodyWords": 241
   },
   "uha-documents": {
     "url": "https://underwaterhockeyaustralia.org.au/documents.html",
     "decision": "expanded",
-    "detail": "Applying a policy in practice"
+    "detail": "Applying a policy in practice",
+    "baselineBodyWords": 237
   },
   "uha-faq-safety": {
     "url": "https://underwaterhockeyaustralia.org.au/faq.html",
     "decision": "expanded",
-    "detail": "Joining locally and moving into competition"
+    "detail": "Joining locally and moving into competition",
+    "baselineBodyWords": 249
   },
   "uha-results": {
     "url": "https://underwaterhockeyaustralia.org.au/records/nationals-results/",
     "decision": "expanded",
-    "detail": "Four podiums in Turkey in July 2026"
+    "detail": "Four podiums in Turkey in July 2026",
+    "baselineBodyWords": 228
   },
   "uha-states": {
     "url": "https://underwaterhockeyaustralia.org.au/about-uha/state-branches/",
     "decision": "expanded",
-    "detail": "Three examples from the national club list"
+    "detail": "Three examples from the national club list",
+    "baselineBodyWords": 242
   },
   "unbc-history": {
     "url": "https://www.unbc.ca/sites/default/files/sections/governance/2024-10-04-board-public-session-meeting-package-minus-minutes-corrected.pdf",
     "decision": "retained",
-    "detail": "The hockey evidence in the entire university board packet is a single biographical sentence about Dr Budac's student involvement before his 2009 graduation."
+    "detail": "The hockey evidence in the entire university board packet is a single biographical sentence about Dr Budac's student involvement before his 2009 graduation.",
+    "baselineBodyWords": 235
   },
   "usoa-club-box": {
     "url": "https://www.underwater-society.org/layout_container/show_layout_tab?layout_container_id=110521051&page_node_id=4633795&tab_element_id=318754",
     "decision": "retained",
-    "detail": "The two-column overview names club-start materials, the submersion paper and Florida/Illinois letters; it contains no further application instructions."
+    "detail": "The two-column overview names club-start materials, the submersion paper and Florida/Illinois letters; it contains no further application instructions.",
+    "baselineBodyWords": 240
   },
   "usoa-development": {
     "url": "https://www.underwater-society.org/page/show/4567140-usoa-uwh-committee",
     "decision": "expanded",
-    "detail": "Who can request development funding"
+    "detail": "Who can request development funding",
+    "baselineBodyWords": 234
   },
   "usoa-documents": {
     "url": "https://www.underwater-society.org/page/show/4633795-documents",
     "decision": "retained",
-    "detail": "The short USOA directory gives the dated US rules, composition policy, protest form and separate international volumes, all already identified."
+    "detail": "The short USOA directory gives the dated US rules, composition policy, protest form and separate international volumes, all already identified.",
+    "baselineBodyWords": 245
   },
   "usoa-faq": {
     "url": "https://www.underwater-society.org/page/show/4633834-frequently-asked-questions",
     "decision": "expanded",
-    "detail": "Tournament equipment from USOA"
+    "detail": "Tournament equipment from USOA",
+    "baselineBodyWords": 242
   },
   "usoa-home": {
     "url": "https://www.underwater-society.org/home",
     "decision": "retained",
-    "detail": "The site's substantive topics, championship disciplines, member services, screening and the invited research programme, are covered after the R3-5 revision."
+    "detail": "The site's substantive topics, championship disciplines, member services, screening and the invited research programme, are covered after the R3-5 revision.",
+    "baselineBodyWords": 246
   },
   "usoa-insurance": {
     "url": "https://www.underwater-society.org/page/show/8358677-insurance",
     "decision": "expanded",
-    "detail": "Preparing a facility certificate"
+    "detail": "Preparing a facility certificate",
+    "baselineBodyWords": 245
   },
   "usoa-referees": {
     "url": "https://www.underwater-society.org/uwhreferees",
     "decision": "expanded",
-    "detail": "Logging a game and finding an assessment"
+    "detail": "Logging a game and finding an assessment",
+    "baselineBodyWords": 246
+  },
+  "uwh-injury-study-2024": {
+    "url": "https://link.springer.com/article/10.1007/s42978-024-00280-1",
+    "decision": "expanded",
+    "detail": "Re-read and expanded How the reported injuries were distributed (Results), Implications for further work (Discussion and Conclusion).",
+    "baselineBodyWords": 253,
+    "additionalSource": "https://link.springer.com/article/10.1007/s42978-024-00280-1"
   },
   "uwh-map": {
     "url": "https://www.uwhmap.com/",
     "decision": "expanded",
-    "detail": "Recently contributed club listings"
+    "detail": "Recently contributed club listings",
+    "baselineBodyWords": 240
   },
   "uwh-map-all": {
     "url": "https://www.uwhmap.com/clubs/all",
     "decision": "expanded",
-    "detail": "Belgian clubs in the world list"
+    "detail": "Belgian clubs in the world list",
+    "baselineBodyWords": 240
+  },
+  "uwh-spums-2022": {
+    "url": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Underwater_hockey_talk_SPUMS_ASM_2022.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Comparing the player data with the other sports (slides 12–18), Proposed observations during competition (final research slides).",
+    "baselineBodyWords": 244
   },
   "uwhnews": {
     "url": "https://www.youtube.com/@UWHNEWS/streams",
     "decision": "expanded",
-    "detail": "Choosing a French championship recording"
+    "detail": "Choosing a French championship recording",
+    "baselineBodyWords": 237
   },
   "uwhnz-clubs": {
     "url": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-CLUBS",
     "decision": "retained",
-    "detail": "The short overview covers the six regional links, social and competitive clubs, interclub events and the route to club nationals."
+    "detail": "The short overview covers the six regional links, social and competitive clubs, interclub events and the route to club nationals.",
+    "baselineBodyWords": 247
   },
   "uwhnz-schools": {
     "url": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-IN-SCHOOLS-1",
     "decision": "expanded",
-    "detail": "Finding a first school team"
+    "detail": "Finding a first school team",
+    "baselineBodyWords": 256
   },
   "uwhportal": {
     "url": "https://uwhportal.com/",
     "decision": "expanded",
-    "detail": "What the tournament and club tools do"
+    "detail": "What the tournament and club tools do",
+    "baselineBodyWords": 247
+  },
+  "uwhref-l3-assessment": {
+    "url": "https://docs.google.com/spreadsheets/d/1uuFyTbr_cJpySXvrMBwop2FbC3ImNRc8/edit?ouid=104895291579976525334&rtpof=true&sd=true&usp=drive_link",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Water and deck observations (multiple fouls and game management rows), Timekeeper and scorer (closing assessment rows).",
+    "baselineBodyWords": 252
   },
   "uwhreferees-hub": {
     "url": "https://uwhreferees.org/",
     "decision": "expanded",
-    "detail": "Selection and federation representation"
+    "detail": "Selection and federation representation",
+    "baselineBodyWords": 243
   },
   "uwhshop": {
     "url": "https://www.uwhshop.com/",
     "decision": "expanded",
-    "detail": "Brand history and equipment examples"
+    "detail": "Brand history and equipment examples",
+    "baselineBodyWords": 243
   },
   "uwhshop-contact": {
     "url": "https://www.uwhshop.com/contact-2/",
     "decision": "retained",
-    "detail": "The short shop contact page lists one office, two email destinations, a telephone and a form with order, repair and servicing subjects."
+    "detail": "The short shop contact page lists one office, two email destinations, a telephone and a form with order, repair and servicing subjects.",
+    "baselineBodyWords": 243
   },
   "uwrco-about": {
     "url": "https://uwrcolombia.com/acerca-de.html",
     "decision": "expanded",
-    "detail": "Why the Colombian workshop began"
+    "detail": "Why the Colombian workshop began",
+    "baselineBodyWords": 247
   },
   "uwrco-caps": {
     "url": "https://uwrcolombia.com/gorros-personalizados",
     "decision": "expanded",
-    "detail": "Checking the flat panels"
+    "detail": "Checking the flat panels",
+    "baselineBodyWords": 244
   },
   "uwrco-home": {
     "url": "https://uwrcolombia.com/",
     "decision": "expanded",
-    "detail": "Buying in Medellín or elsewhere in Colombia"
+    "detail": "Buying in Medellín or elsewhere in Colombia",
+    "baselineBodyWords": 247
   },
   "vdst-league": {
     "url": "https://www.vdst.de/2024/12/15/hinrunde-unterwasser-hockey-liga-2024-2025/",
     "decision": "expanded",
-    "detail": "How the first weekend affected the table"
+    "detail": "How the first weekend affected the table",
+    "baselineBodyWords": 240
+  },
+  "wada-list": {
+    "url": "https://www.wada-ama.org/en/prohibited-list",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Timing and type of prohibition (S, M and P categories), Questions about medical procedures (WADA Q&A).",
+    "baselineBodyWords": 247
+  },
+  "wuha-l1-course": {
+    "url": "https://www.wuha.org.nz/referee-l1-course-videos-and-documents.html",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Following the presentations into the pool (course programme), What the practical assessor observes (UWHNZ Level 1 water assessment).",
+    "baselineBodyWords": 252
+  },
+  "wuha-l1-quickref": {
+    "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_referee_-_quick_reference_guide_v5.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Reading a sequence of signals (Part C, pp. 6–9), Using the examples in the penalty table (Part D, p. 10).",
+    "baselineBodyWords": 243
   },
   "wuha-l1-standard": {
     "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_standard_uwh-referee-level-1.pdf",
-    "decision": "retained",
-    "detail": "Expanded after re-reading both the referee standard and the organiser's course, practice and assessment requirements."
+    "decision": "expanded",
+    "detail": "Re-read and expanded Staffing a course (Part B, §§2–4), From classroom decisions to an assessed game (Part B, §§5, 10–13).",
+    "baselineBodyWords": 246
+  },
+  "wuha-signals-course": {
+    "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+    "decision": "expanded",
+    "detail": "Re-read and expanded Recognising the act before signalling (obstruction and goal examples), Penalty shot or penalty goal (slides headed Penalty Goal Process).",
+    "baselineBodyWords": 258
   }
 }

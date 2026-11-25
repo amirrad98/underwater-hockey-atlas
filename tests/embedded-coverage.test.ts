@@ -397,3 +397,27 @@ test('editorial commentary is confined to one short access limitation', () => {
     }
   }
 });
+
+test('every short read page has its own source inspection and retention reason', () => {
+  type Review = { url: string; decision: 'expanded' | 'retained'; detail: string; baselineBodyWords?: number };
+  const reviews: Record<string, Review> = read('docs/evidence/short-source-review.json');
+  const baseline = Object.values(reviews).filter(review => review.baselineBodyWords !== undefined);
+  assert.equal(baseline.length, 180, 'round 3 short-page cohort');
+  assert.ok(baseline.every(review => Number.isInteger(review.baselineBodyWords) && review.baselineBodyWords! < 260));
+  for (const [id, review] of Object.entries(reviews)) {
+    assert.equal(review.url, entries.find(e => e.id === id)?.attribution.url, id);
+    assert.ok(['expanded', 'retained'].includes(review.decision), id);
+    nonblank(review.detail);
+  }
+  const reasons = new Set<string>();
+  for (const entry of entries.filter(e => e.access.status === 'read')) {
+    const body = entry.sections.flatMap(s => [...s.paragraphs, ...(s.bullets ?? [])]).join(' ');
+    if (body.trim().split(/\s+/u).length >= 260) continue;
+    const review = reviews[entry.id];
+    assert.ok(review, 'missing short-source review: ' + entry.id);
+    assert.equal(review.decision, 'retained', entry.id);
+    assert.ok(words(review.detail).length >= 9 && !reasons.has(review.detail), entry.id);
+    reasons.add(review.detail);
+    assert.ok(!body.includes(review.detail), 'inspection reason leaked into Reading: ' + entry.id);
+  }
+});

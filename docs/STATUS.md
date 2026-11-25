@@ -167,3 +167,8 @@ B4 WIP progress delivered: 52-clubs-results-and-equipment, 6 images; receipt mes
 R3-1 WIP progress delivered: 53-officials-and-player-welfare, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:f986153f-4922-4919-9c30-2843f1140fda.
 R3-1 WIP progress delivered: 54-governance-research-and-coaching, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:af117e3a-fc87-44a5-8f0e-63eb9c3c9e1a.
 R3-1 progress delivered: 55-major-source-coverage, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:5a97ab7a-6b84-4a7a-9f5b-96579bf8301e.
+
+### B4 review of short read pages
+
+The comparison counts whitespace-delimited words in section paragraphs and bullets. It excludes titles, summaries, headings and key facts. At ae0bf30 there were 201 read pages, with a minimum of 226 words, a median of 246 and 180 below 260. After the source review there are 202 read pages, with a minimum of 221, a median of 294 and 54 below 260. The recovered French volume 2 accounts for the additional read source. The evidence file `docs/evidence/short-source-review.json` identifies the 180 baseline pages and one additional entry, with the primary URL and individual editorial decision. Every remaining short read page has a reason there. The ten shortest, in ascending order with IDs breaking ties, are club-prices (221), uwhnz-clubs (221), usoa-documents (226), uwhshop-contact (228), usoa-club-box (229), cuga-home (231), hydro-about (233), act-facility (234), hydro-resources (234) and canam-contact (235).
+B4 progress delivered: 56-short-page-decisions, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:20bd14c7-e266-4d4b-b5f7-c1108cdd4044.

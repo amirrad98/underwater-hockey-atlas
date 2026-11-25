@@ -52,7 +52,21 @@
     "publisher": "Underwater Hockey New Zealand",
     "url": "https://www.underwaterhockeynz.com/PLAY-UWH/UWH-CLUBS",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Northern clubs",
+        "url": "https://www.underwaterhockeynz.com/play-uwh/clubs-3/northern-2"
+      },
+      {
+        "label": "Central clubs",
+        "url": "https://www.underwaterhockeynz.com/play-uwh/clubs-3/central-2"
+      },
+      {
+        "label": "Southern clubs",
+        "url": "https://www.underwaterhockeynz.com/play-uwh/clubs-3/southern-2"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

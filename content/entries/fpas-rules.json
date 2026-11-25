@@ -69,7 +69,13 @@
     "publisher": "FPAS",
     "url": "https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/",
     "language": "Portuguese",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Portuguese Open regulations",
+        "url": "https://fpas.pt/wp-content/uploads/2026/11/Regulamento_Open_Nacional_Hoquei_Subaquatico_2026.pdf"
+      }
+    ]
   },
   "related": [
     "article:history",

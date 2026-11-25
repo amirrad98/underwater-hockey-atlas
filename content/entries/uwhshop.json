@@ -57,7 +57,13 @@
     "publisher": "UWHSHOP / VM Coaching",
     "url": "https://www.uwhshop.com/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Service and maintenance terms",
+        "url": "https://www.uwhshop.com/servicing-maintenance/"
+      }
+    ]
   },
   "related": [
     "article:equipment",

@@ -52,7 +52,13 @@
     "publisher": "Lakeside Leisure Centre",
     "url": "https://www.lakesideleisure.com.au/contact/getting-here/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "ACT club sessions and equipment",
+        "url": "https://www.actunderwaterhockey.com/"
+      }
+    ]
   },
   "related": [
     "act-club",

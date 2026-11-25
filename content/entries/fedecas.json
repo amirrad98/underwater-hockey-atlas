@@ -44,14 +44,20 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Rendered the JavaScript federation homepage in Chromium and waited for the discipline news and service links. Division placings checked against the July 2026 tables at https://underwaterhockeyaustralia.org.au/records/nationals-results/",
+    "method": "Read the federation homepage and its published news report of 25 July 2026 at https://www.fedecas.org/#/noticias/19. The federation’s news feed identifies the report as item 19 and gives the four Colombian finishes in Türkiye.",
     "note": "Retrieved 200 https://www.fedecas.org/ via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "FEDECAS",
     "url": "https://www.fedecas.org/",
     "language": "Spanish",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Colombia’s four teams at the 2026 age-group world championships",
+        "url": "https://www.fedecas.org/#/noticias/19"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

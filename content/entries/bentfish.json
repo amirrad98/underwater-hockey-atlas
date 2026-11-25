@@ -50,7 +50,13 @@
     "publisher": "Bentfish Design UK",
     "url": "https://www.bentfishdesign.com/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "ASAP’s Bentfish design acquisition",
+        "url": "https://asapmotorsport.com/uwh-about-us"
+      }
+    ]
   },
   "related": [
     "article:equipment",

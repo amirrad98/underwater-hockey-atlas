@@ -50,7 +50,13 @@
     "publisher": "British Octopush Association",
     "url": "https://www.gbuwh.co.uk/page/introductory-training-course",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "British Octopush Association coaching scheme",
+        "url": "https://www.gbuwh.co.uk/page/coaching"
+      }
+    ]
   },
   "related": [
     "article:first-session",

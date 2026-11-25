@@ -56,7 +56,21 @@
     "publisher": "Underwater Society of America",
     "url": "https://www.underwater-society.org/uwhreferees",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Referee game log",
+        "url": "https://cdn3.sportngin.com/attachments/document/f45b-1761164/Referee_Game_Form.pdf"
+      },
+      {
+        "label": "Water referee evaluation",
+        "url": "https://cdn3.sportngin.com/attachments/document/096e-3548296/Referee_Evaluation.pdf"
+      },
+      {
+        "label": "Protest and appeals form",
+        "url": "https://cdn2.sportngin.com/attachments/document/9a7c-3548295/Protest_-_Appeals_Form.pdf"
+      }
+    ]
   },
   "related": [
     "article:rules",

@@ -55,7 +55,17 @@
     "publisher": "FFESSM",
     "url": "https://hockeysub.ffessm.fr/encadrement",
     "language": "French",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "MEF enrolment form",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/14/cff266ad17cbd12c88ef2b99c8a814c00dc090d0.pdf"
+      },
+      {
+        "label": "Federation training matrix",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf"
+      }
+    ]
   },
   "related": [
     "article:first-session",

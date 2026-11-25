@@ -50,7 +50,13 @@
     "publisher": "CMAS Zona América / FEDECAS",
     "url": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
     "language": "Spanish",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "2018 Medellín club cup results",
+        "url": "https://www.cmasamerica.org/resultados-hockey-subacuatico-1ra-copa-america-cmas-interclubes-medellin-colombia-septiembre-2018/"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

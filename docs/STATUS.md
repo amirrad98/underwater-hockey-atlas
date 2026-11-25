@@ -302,3 +302,9 @@ E4 gates 3–6 PASS in [44-e4-club-name-pass](evidence/guardian/44-e4-club-name-
 E5 gates 3–6 PASS in [45-e5-notice-scope-pass](evidence/guardian/45-e5-notice-scope-pass.md). Match breath-hold precautions to the subject of the source. Screenshot pair 93 delivered.
 
 E6 gates 3–6 PASS in [46-e6-diagram-scroll-pass](evidence/guardian/46-e6-diagram-scroll-pass.md). Show a scroll cue when coaching diagrams overflow. Screenshot pair 94 delivered.
+
+E7 gate 6 failed in report 47. Tasmania’s results link passed, but the FEDECAS entry exposed an Australian domestic championship link from older retrieval notes as a source for Colombian world championship placings. The source link and access note require correction.
+Corrective plan passed in report 48. FEDECAS news item 19, dated 25 July, names all four Colombian finishes. The feature now links directly to that report and describes the actual verification in its access note. The initial UI run also caught “catalogue” on three Core shop citations. Those link labels now say “range.” The original reader-vocabulary assertions are intact.
+The corrected E7 export passed npm ci, typecheck, lint, all 57 unit tests, the build, all 105 applicable UI cases and all 10 offline cases. The desktop instance of the mobile-menu test retained its existing skip. The build precached 241 entries with 281,462 initial gzip bytes.
+
+E7 gates 3–6 PASS in [49-e7-citation-recheck-pass](evidence/guardian/49-e7-citation-recheck-pass.md). Cite pennant scores and other supporting publications directly. Screenshot pair 95 delivered.

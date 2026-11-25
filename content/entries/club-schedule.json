@@ -57,7 +57,13 @@
     "publisher": "UNBC TimberWhales",
     "url": "https://timberwhales.wixsite.com/unbc-timberwhales/schedule",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "September practice announcement",
+        "url": "https://www.instagram.com/p/DdNdRpuRzGU/"
+      }
+    ]
   },
   "related": [
     "fall-2026-schedule",

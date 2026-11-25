@@ -71,7 +71,13 @@
     "publisher": "Onderwaterhockey.nl",
     "url": "https://onderwaterhockey.nl/competitie/reglement/",
     "language": "Dutch",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Dutch competition regulations, 2017–18",
+        "url": "https://onderwaterhockey.nl/wp-content/uploads/2018/03/competitie-2017-2018-wedstrijdreglement-v6.0.pdf"
+      }
+    ]
   },
   "related": [
     "cmas-rules-v13",

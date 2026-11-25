@@ -63,7 +63,21 @@
     "publisher": "FFESSM",
     "url": "https://hockeysub.ffessm.fr/direct-video",
     "language": "French",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "National championship arrangements",
+        "url": "https://hockeysub.ffessm.fr/saison-2026-2027"
+      },
+      {
+        "label": "Men’s Division 1 opening round results",
+        "url": "https://hockeysub.ffessm.fr/saison-2026-2027-d1m-manche-1"
+      },
+      {
+        "label": "Women’s Division 1 opening round results",
+        "url": "https://hockeysub.ffessm.fr/saison-2026-2027-d1f-manche-1"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

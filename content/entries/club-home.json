@@ -50,7 +50,17 @@
     "publisher": "UNBC TimberWhales",
     "url": "https://timberwhales.wixsite.com/unbc-timberwhales",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Club team profiles",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team"
+      },
+      {
+        "label": "Club practice schedule",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/schedule"
+      }
+    ]
   },
   "related": [
     "article:timber-whales",

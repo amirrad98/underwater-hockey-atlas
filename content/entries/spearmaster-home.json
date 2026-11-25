@@ -56,7 +56,13 @@
     "publisher": "Spearmaster",
     "url": "https://spearmaster.co.za/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Spearmaster hockey equipment",
+        "url": "https://www.spearmaster.co.za/pg/108149/underwater-hockey"
+      }
+    ]
   },
   "related": [
     "article:equipment",

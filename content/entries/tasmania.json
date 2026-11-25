@@ -55,7 +55,13 @@
     "publisher": "Tasmanian Underwater Hockey Association",
     "url": "https://www.underwaterhockey.com.au/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "2026 pennant results and registration",
+        "url": "https://www.underwaterhockey.com.au/pennant-2-2026.html"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

@@ -50,7 +50,13 @@
     "publisher": "Federación Argentina de Actividades Subacuáticas",
     "url": "https://www.faas.org.ar/podios",
     "language": "Spanish",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "CMAS América 2024 club cup report",
+        "url": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

@@ -52,7 +52,17 @@
     "publisher": "Singapore Underwater Federation",
     "url": "https://suf.org.sg/about/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Federation sport overview",
+        "url": "https://suf.org.sg/underwater-hockey/"
+      },
+      {
+        "label": "Singapore hockey association",
+        "url": "https://www.underwaterhockey.sg/"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

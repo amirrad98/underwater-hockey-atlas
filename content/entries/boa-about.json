@@ -56,7 +56,13 @@
     "publisher": "British Octopush Association Shop",
     "url": "https://shop.gbuwh.co.uk/about/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "BOA shop membership and delivery FAQ",
+        "url": "https://shop.gbuwh.co.uk/faq/"
+      }
+    ]
   },
   "related": [
     "article:equipment",

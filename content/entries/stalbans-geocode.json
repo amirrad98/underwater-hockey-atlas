@@ -54,7 +54,13 @@
     "publisher": "Mapcarta / OpenStreetMap contributors",
     "url": "https://mapcarta.com/W165421069",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Westminster Lodge facilities and timetables",
+        "url": "https://www.everyoneactive.com/centre/westminster-lodge-leisure-centre/"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

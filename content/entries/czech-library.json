@@ -51,7 +51,17 @@
     "publisher": "Český podvodní hokej",
     "url": "https://www.uwh.cz/dokumenty-a-odkazy/",
     "language": "Czech",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "CMAS equipment guide",
+        "url": "https://www.uwh.cz/wp-content/uploads/2026/07/CMAS-UWH-Equipment-Guide.pdf"
+      },
+      {
+        "label": "CMAS playing rules, version 13",
+        "url": "https://www.uwh.cz/wp-content/uploads/2026/07/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf"
+      }
+    ]
   },
   "related": [
     "article:rules",

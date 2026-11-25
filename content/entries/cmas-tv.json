@@ -50,7 +50,13 @@
     "publisher": "CMAS",
     "url": "https://tv.cmas.org/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Bogor championship replay schedule",
+        "url": "https://tv.cmas.org/sportitemset/6a59ff02bbeb39066cc5ac38"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

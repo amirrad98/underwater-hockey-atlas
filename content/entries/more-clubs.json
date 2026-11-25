@@ -52,7 +52,13 @@
     "publisher": "UWH Store / More-Sport",
     "url": "https://uwhstore.more-sport.com/en/20-clubs",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Goal purchase and lease configurations",
+        "url": "https://uwhstore.more-sport.com/en/home/196-pair-of-goals-for-underwater-hockey.html"
+      }
+    ]
   },
   "related": [
     "article:equipment",

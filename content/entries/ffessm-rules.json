@@ -84,7 +84,13 @@
     "publisher": "FFESSM",
     "url": "https://hockeysub.ffessm.fr/regle-du-jeu",
     "language": "French",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "French federation rulebook",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/5edbdf846b9693b7381e88a9ac8d101c9b7af387.pdf"
+      }
+    ]
   },
   "related": [
     "article:rules",

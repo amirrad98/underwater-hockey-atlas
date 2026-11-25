@@ -21,7 +21,7 @@ export interface Entry {
   quotes?: { text: string; locator: string }[];
   embeds?: { provider: 'youtube' | 'vimeo'; embedUrl: string; title: string; watchUrl: string; summary: string }[];
   access: { status: 'read' | 'partial' | 'unavailable' | 'restricted'; checkedOn: string; method: string; note: string };
-  attribution: { publisher: string; url: string; language: string; rights: string };
+  attribution: { publisher: string; url: string; language: string; rights: string; additional?: { label: string; url: string }[] };
   related: string[];
 }
 

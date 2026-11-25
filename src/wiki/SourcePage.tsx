@@ -289,6 +289,13 @@ export default function SourcePage({
         <a href={entry.attribution.url} target="_blank" rel="noreferrer">
           Original source <ExternalLink size={15} />
         </a>
+        {entry.attribution.additional && (
+          <ul aria-label="Additional sources">
+            {entry.attribution.additional.map(({label, url}) => (
+              <li key={url}><a href={url} target="_blank" rel="noreferrer">{label}</a></li>
+            ))}
+          </ul>
+        )}
       </section>
       <section>
         <h2 id="source-related" tabIndex={-1}>

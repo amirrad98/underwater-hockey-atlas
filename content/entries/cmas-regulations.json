@@ -59,7 +59,13 @@
     "publisher": "CMAS",
     "url": "https://www.cmas.org/hockey/how-to-regulations.html",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "CMAS delay-of-game decision",
+        "url": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html"
+      }
+    ]
   },
   "related": [
     "article:rules",

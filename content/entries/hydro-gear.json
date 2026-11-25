@@ -57,7 +57,13 @@
     "publisher": "Hydro Underwater Hockey",
     "url": "https://hydrouwh.com/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "School starter packs",
+        "url": "https://hydrouwh.com/collections/schools-starter-packs"
+      }
+    ]
   },
   "related": [
     "article:equipment",

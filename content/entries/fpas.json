@@ -51,7 +51,13 @@
     "publisher": "Federação Portuguesa de Actividades Subaquáticas",
     "url": "https://fpas.pt/",
     "language": "Portuguese",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "FPAS coaching syllabus",
+        "url": "https://formacao.fpas.pt/courses/grau-i-atividades-subaquaticas/"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

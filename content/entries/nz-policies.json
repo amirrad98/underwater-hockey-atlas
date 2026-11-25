@@ -57,7 +57,13 @@
     "publisher": "Underwater Hockey New Zealand",
     "url": "https://www.underwaterhockeynz.com/ABOUT-1/POLICIESREPORTS",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "UWHNZ puck policy",
+        "url": "https://www.sporty.co.nz/asset/downloadasset?id=b3c9eb70-946a-4614-ad58-9221bc22271e"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

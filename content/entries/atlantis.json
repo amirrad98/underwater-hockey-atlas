@@ -69,7 +69,21 @@
     "publisher": "Atlantis Sports",
     "url": "https://wiki.atlantissports.org/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Standard curl",
+        "url": "https://wiki.atlantissports.org/players/evasive_maneuvers/standard_curl"
+      },
+      {
+        "label": "Figure six",
+        "url": "https://wiki.atlantissports.org/players/evasive_maneuvers/figure_6"
+      },
+      {
+        "label": "Star drill",
+        "url": "https://wiki.atlantissports.org/players/individual_drills/star-drill"
+      }
+    ]
   },
   "related": [
     "atlantis-level2",

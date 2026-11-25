@@ -55,7 +55,21 @@
     "publisher": "Sportalsub.net",
     "url": "https://www.sportalsub.net/blog/category/modalidades/hockey-subacuatico/",
     "language": "Spanish",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Hockey archive",
+        "url": "https://www.sportalsub.net/blog/category/hockey-subacuatico/"
+      },
+      {
+        "label": "Event calendar",
+        "url": "https://www.sportalsub.net/blog/eventos"
+      },
+      {
+        "label": "Venezuelan hockey tournament",
+        "url": "https://www.sportalsub.net/blog/1er-hockeysub-fvas-venezuela-2026"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

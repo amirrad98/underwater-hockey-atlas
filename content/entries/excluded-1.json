@@ -49,7 +49,13 @@
     "publisher": "My Octopush",
     "url": "https://myoctopush.com/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Dorsal stockists",
+        "url": "https://www.dorsalgear.co.nz/where-to-buy.html"
+      }
+    ]
   },
   "related": [
     "article:equipment",

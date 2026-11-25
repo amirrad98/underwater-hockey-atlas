@@ -51,7 +51,17 @@
     "publisher": "Club CAMO Subaquatique",
     "url": "https://camosub.ca/",
     "language": "French, English and Spanish",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Season registration",
+        "url": "https://camosub.ca/inscriptions.html"
+      },
+      {
+        "label": "Training times and pool contacts",
+        "url": "https://camosub.ca/contact.html"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

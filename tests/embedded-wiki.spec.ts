@@ -45,6 +45,10 @@ test('every canonical source has visible local reading, attribution, gap, safety
     const root = page.locator('[data-entry="' + row.id + '"]');
     await expect(root.locator('h1')).toHaveText(source.title);
     await expect(root.locator('.wk-intro')).toHaveText(source.summary);
+    const references = source.attribution.additional ?? [];
+    const links = root.locator('.wk-attribution li a');
+    await expect(links).toHaveText(references.map(ref => ref.label));
+    expect(await links.evaluateAll(nodes => nodes.map(node => node.getAttribute('href')))).toEqual(references.map(ref => ref.url));
     await expect(
       root.getByText(source.sections[0].paragraphs[0], { exact: true }).first(),
     ).toBeVisible();
@@ -692,4 +696,17 @@ test('every coaching diagram signals overflow and its far edge is reachable', as
       parseFloat(getComputedStyle(node).fontSize) * (node as SVGTextElement).getScreenCTM()!.a));
     expect(Math.min(...sizes)).toBeGreaterThanOrEqual(12);
   }
+});
+
+test('Tasmanian pennant scores cite the results archive and retain the association homepage', async ({page}) => {
+  await go(page, 'atlas/wiki/source/tasmania');
+  await expect(page.getByRole('link', {name:'2026 pennant results and registration'}))
+    .toHaveAttribute('href', 'https://www.underwaterhockey.com.au/pennant-2-2026.html');
+  await expect(page.getByRole('link', {name:'Original source'})).toHaveAttribute('href', 'https://www.underwaterhockey.com.au/');
+});
+
+test('Colombian world championship placings cite the FEDECAS event report', async ({page}) => {
+  await go(page, 'atlas/wiki/source/fedecas');
+  await expect(page.getByRole('link', {name:'Colombia’s four teams at the 2026 age-group world championships'}))
+    .toHaveAttribute('href','https://www.fedecas.org/#/noticias/19');
 });

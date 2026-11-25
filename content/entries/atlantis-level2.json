@@ -79,7 +79,29 @@
     "publisher": "Atlantis Sports",
     "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Level 2 block 1",
+        "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-1"
+      },
+      {
+        "label": "Level 2 block 2",
+        "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-2"
+      },
+      {
+        "label": "Level 2 block 3",
+        "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-3"
+      },
+      {
+        "label": "Level 2 block 4",
+        "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-4"
+      },
+      {
+        "label": "Level 2 block 5",
+        "url": "https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-5"
+      }
+    ]
   },
   "related": [
     "atlantis-support",

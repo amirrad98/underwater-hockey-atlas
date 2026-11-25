@@ -58,7 +58,13 @@
     "publisher": "Core UWH Gear",
     "url": "https://coreuwhgear.com/en/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Core equipment range, page two",
+        "url": "https://coreuwhgear.com/page/2/"
+      }
+    ]
   },
   "related": [
     "article:equipment",

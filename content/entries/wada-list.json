@@ -76,7 +76,13 @@
     "publisher": "World Anti-Doping Agency",
     "url": "https://www.wada-ama.org/en/prohibited-list",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "WADA explanatory notes for 2026",
+        "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026_list_explanatory_note_en_final_september_2025.pdf"
+      }
+    ]
   },
   "related": [
     "article:safety",

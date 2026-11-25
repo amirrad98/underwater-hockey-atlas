@@ -50,7 +50,13 @@
     "publisher": "CMAS",
     "url": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Asian championship day four, court two",
+        "url": "https://tv.cmas.org/sportitem/6a60d60aac66fc321d9e6988"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

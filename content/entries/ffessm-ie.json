@@ -69,7 +69,13 @@
     "publisher": "FFESSM",
     "url": "https://hockeysub.ffessm.fr/initiateur-entraineur",
     "language": "French",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "FFESSM qualification manual",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/19fde856e3aadfb7ea1f9662a9db424b7e2d2445.pdf"
+      }
+    ]
   },
   "related": [
     "article:first-session",

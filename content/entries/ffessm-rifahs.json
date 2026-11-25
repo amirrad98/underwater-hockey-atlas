@@ -69,7 +69,13 @@
     "publisher": "FFESSM",
     "url": "https://hockeysub.ffessm.fr/rifahs",
     "language": "French",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "RIFAHS training manual",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/01/1ad89e69a2fa172bf1036da095f468ed820a0be7.pdf"
+      }
+    ]
   },
   "related": [
     "article:rules",

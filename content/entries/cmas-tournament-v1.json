@@ -77,7 +77,13 @@
     "publisher": "CMAS Underwater Hockey Commission",
     "url": "https://www.cmas.org/document/cmas-underwater-hockey-tournament-regulations-feb-2025-02/download.html",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "CMAS tournament regulations, February 2025",
+        "url": "https://www.sporty.co.nz/asset/downloadasset?id=f2d50e2d-4edf-4473-9f12-3bcd0eb160e2"
+      }
+    ]
   },
   "related": [
     "cmas-rules-v13",

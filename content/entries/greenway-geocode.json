@@ -52,7 +52,17 @@
     "publisher": "LatLong.net",
     "url": "https://www.latlong.net/place/greenway-australia-1380.html",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Lakeside Leisure Centre directions",
+        "url": "https://www.lakesideleisure.com.au/contact/getting-here/"
+      },
+      {
+        "label": "ACT club sessions",
+        "url": "https://www.actunderwaterhockey.com/"
+      }
+    ]
   },
   "related": [
     "act-club",

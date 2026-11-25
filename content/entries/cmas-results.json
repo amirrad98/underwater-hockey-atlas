@@ -55,7 +55,17 @@
     "publisher": "CMAS",
     "url": "https://www.cmas.org/hockey/results.html",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "CMAS Asian competition newsletter",
+        "url": "https://www.cmas.org/news/underwater-hockey-newsletter-vol-1-no-2-august-2024.html"
+      },
+      {
+        "label": "French federation age-group world championship report",
+        "url": "https://ffessm.fr/actualites/championnats-du-monde-cmas-u19-u24-de-hockey-sub-le-bilan"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

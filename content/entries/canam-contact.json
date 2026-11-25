@@ -51,7 +51,17 @@
     "publisher": "CanAm Underwater Hockey Gear, LLC",
     "url": "https://www.canamuwhgear.com/Articles.php?ID=250",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "CanAm returns policy",
+        "url": "https://www.canamuwhgear.com/returns.php"
+      },
+      {
+        "label": "CanAm delivery terms",
+        "url": "https://www.canamuwhgear.com/articles.php?ID=57"
+      }
+    ]
   },
   "related": [
     "article:equipment",

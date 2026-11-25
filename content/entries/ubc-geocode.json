@@ -51,7 +51,13 @@
     "publisher": "Mapcarta / OpenStreetMap contributors",
     "url": "https://mapcarta.com/W341691670",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "UBC Aquatic Centre directions",
+        "url": "https://recreation.ubc.ca/aquatics/contact/"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

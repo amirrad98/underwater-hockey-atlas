@@ -51,7 +51,13 @@
     "publisher": "Onderwaterhockey.nl",
     "url": "https://onderwaterhockey.nl/owh/verenigingen/",
     "language": "Dutch",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Weert club programme",
+        "url": "https://www.peddemoeek.nl/"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

@@ -70,7 +70,13 @@
     "publisher": "FIPSAS",
     "url": "https://fipsas.it/agonismo-subacqueo/hockey-subacqueo/",
     "language": "Italian",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Italian national hockey regulations",
+        "url": "https://fipsas.it/wp-content/uploads/2026/02/Regolamento_Nazionale_Hockey_Subacqueo.pdf"
+      }
+    ]
   },
   "related": [
     "article:rules",

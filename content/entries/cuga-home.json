@@ -50,7 +50,17 @@
     "publisher": "Canadian Underwater Games Association experimental site",
     "url": "https://cuga.ca/",
     "language": "French and English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Canadian association background",
+        "url": "https://cuga.ca/about.html"
+      },
+      {
+        "label": "Canadian Underwater Games Association",
+        "url": "https://cuga.org"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

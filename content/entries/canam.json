@@ -54,7 +54,17 @@
     "publisher": "CanAm Underwater Hockey Gear",
     "url": "https://www.canamuwhgear.com/",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "School equipment",
+        "url": "https://www.canamuwhgear.com/category-s/1826.htm"
+      },
+      {
+        "label": "Delivery terms",
+        "url": "https://www.canamuwhgear.com/articles.php?ID=57"
+      }
+    ]
   },
   "related": [
     "article:equipment",

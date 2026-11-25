@@ -51,7 +51,13 @@
     "publisher": "British Octopush Association",
     "url": "https://www.gbuwh.co.uk/sessions-and-events?clubid=33",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "British Octopush Association event listings",
+        "url": "https://www.gbuwh.co.uk/events"
+      }
+    ]
   },
   "related": [
     "article:world-guide",

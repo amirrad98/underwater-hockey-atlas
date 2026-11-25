@@ -70,7 +70,17 @@
     "publisher": "British Octopush Association",
     "url": "https://www.gbuwh.co.uk/page/uwh-rules",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "Referee signals table",
+        "url": "https://docs.google.com/document/d/1jhamAmAap_p0W3NVBoV1Pn3TyAqL3HXzHPp8FUla-kM/edit"
+      },
+      {
+        "label": "Referee time penalties",
+        "url": "https://docs.google.com/spreadsheets/d/17a2lUVDRd6OUPrIXwu_lzXz8ohH9QK81K_z9fhJvT6w/edit"
+      }
+    ]
   },
   "related": [
     "article:rules",

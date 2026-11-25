@@ -52,7 +52,13 @@
     "publisher": "Northern Undergraduate Student Society",
     "url": "https://www.nugss.ca/slo-list",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "NUGSS club recognition requirements",
+        "url": "https://www.nugss.ca/maintaining-an-slo"
+      }
+    ]
   },
   "related": [
     "article:timber-whales",

@@ -69,7 +69,13 @@
     "publisher": "Underwater Society of America",
     "url": "https://www.underwater-society.org/uwhreftraining",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "USOA referee training programme",
+        "url": "https://cdn4.sportngin.com/attachments/document/474e-2712378/USOA_Referee_Training_Program_for_Underwater_Hockey.pdf"
+      }
+    ]
   },
   "related": [
     "article:rules",

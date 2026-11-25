@@ -51,7 +51,13 @@
     "publisher": "True Blue Underwater Hockey Supplies",
     "url": "https://true-blue.com.au/home/13-f01-fins.html",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "True Blue delivery terms",
+        "url": "https://true-blue.com.au/content/1-delivery"
+      }
+    ]
   },
   "related": [
     "article:equipment",

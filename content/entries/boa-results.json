@@ -58,7 +58,17 @@
     "publisher": "British Octopush Association",
     "url": "https://www.gbuwh.co.uk/page/competition-results",
     "language": "English",
-    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work.",
+    "additional": [
+      {
+        "label": "2026 national finals results",
+        "url": "https://docs.google.com/spreadsheets/d/1oKcwY-rnA-O9zledoHw7hCg442Y-LgClzvun49EQeVw/edit"
+      },
+      {
+        "label": "2026 Women’s Nationals results",
+        "url": "https://docs.google.com/spreadsheets/d/1k8l3Wl-x2Dn3P3TC_9mlYN0lI4ehvAGmWKyXOmqAYUE/edit"
+      }
+    ]
   },
   "related": [
     "article:history",

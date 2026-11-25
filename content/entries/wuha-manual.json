@@ -5,7 +5,7 @@
     "coaching:sources:wuha-manual"
   ],
   "category": "skills-coaching",
-  "subcategory": "coaching-manuals",
+  "subcategory": "Coach education and manuals",
   "tags": [
     "schools",
     "Wellington",
@@ -13,6 +13,12 @@
   ],
   "summary": "Wellington’s school coaching manual approaches a season through motivation, team development and the practical problems of teaching beginners. The cover identifies revision 2, edited by Steve Stoke in June 1999, and credits school coaches from 1992. The dates matter when using its equipment and coaching advice.",
   "sections": [
+    {
+      "heading": "What changes when a team changes shape",
+      "paragraphs": [
+        "Chapter 9 compares the jobs players actually perform in two formations. In 2–2–2 a midfielder can join either end of the play. The handbook observes that this flexibility can confuse assignments and constrain passing options as players develop. In its 2–1–2–1 example each wing links to the back on the same side, while a specialist midfielder connects the two sides. The deepest player links behind midfield and needs to decide when to commit. A coach can use those links to discuss who will be available after a pass."
+      ]
+    },
     {
       "heading": "The coach has to learn about the team",
       "paragraphs": [
@@ -45,7 +51,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the cover, contents and sections 2 and 6 of the 51-page school coaching PDF.",
+    "method": "Read the cover, contents and sections 2 and 6 of the 51-page school coaching PDF. Reviewed pp. 37–38, sections 9.1.2–9.3.4.",
     "note": "Retrieved 200 https://www.wuha.org.nz/uploads/6/1/4/5/6145499/word_wuha_manual_6.pdf via 1 HTTP request."
   },
   "attribution": {

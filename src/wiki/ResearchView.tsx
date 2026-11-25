@@ -1,3 +1,5 @@
+import { CollectionItem } from './CollectionItem';
+import { collectionNotes } from './collection-copy';
 import { Fragment } from 'react';
 import { catalogNames, entryHref, sourceByRecord } from './navigation';
 import {
@@ -119,7 +121,7 @@ export function Collections({ category }: { category: CategoryId }) {
             if (typeof record === 'string')
               return (
                 <p data-record={i} key={i}>
-                  {record}
+                  {collectionNotes[group.key]?.[i] ?? record}
                 </p>
               );
             const rawId = typeof record.id === 'string' ? record.id : '';
@@ -143,8 +145,7 @@ export function Collections({ category }: { category: CategoryId }) {
             return (
               <details className="wk-record" data-record={i} key={i}>
                 <summary>{title}</summary>
-                {href && <a href={href}>Open {title}</a>}
-                <Fields value={record} catalog={group.catalog} />
+                <CollectionItem record={record} kind={group.key} catalog={group.catalog} index={i} href={href} />
               </details>
             );
           })}

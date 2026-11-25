@@ -1,3 +1,4 @@
+import {entryHref, sourceForUrl} from '../wiki/navigation';
 import { useId, useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, RotateCcw } from 'lucide-react';
 import { articles, resources } from '../data';
@@ -71,7 +72,8 @@ export function FormationBoard({ compact = false }: { compact?: boolean }) {
 export function SourceEvidence({ sourceIds, editorialStatus }: { sourceIds: string[]; editorialStatus?: string }) {
   return <details className="playbook-sources"><summary>Sources & editorial context ({sourceIds.length})</summary>{editorialStatus && <p>{editorialStatus}</p>}<ul>{sourceIds.map(id => {
     const resource = resources.find(item => item.id === id);
-    return resource ? <li key={id}><a href={resource.url} target="_blank" rel="noreferrer">{resource.title} ↗</a><p>{resource.note}</p><small>{resource.publisher} · {resource.status} · {resource.checkedAt ?? resource.date}</small></li> : null;
+    const local = resource && sourceForUrl(resource.url);
+    return resource ? <li key={id}><a href={local ? entryHref(local.id) : resource.url}>{local?.title ?? resource.title}</a><p>{local?.summary}</p><small>{resource.publisher}</small></li> : null;
   })}</ul></details>;
 }
 

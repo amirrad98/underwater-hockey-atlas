@@ -5,7 +5,7 @@
     "suppliers:sources:breier-home"
   ],
   "category": "equipment",
-  "subcategory": "Shops, manufacturers and ordering",
+  "subcategory": "Manufacturers",
   "tags": [
     "suppliers",
     "equipment"
@@ -15,13 +15,15 @@
     {
       "heading": "Where hockey fits in the range",
       "paragraphs": [
-        "The navigation distinguishes fins for underwater hockey from finswimming, underwater rugby, freediving, riverboarding and other water sports. A reader searching only for composite fins could otherwise assume that any item with that material is intended for a hockey game. The maker presents products for a range of indoor and outdoor uses, including people who compete and those who take part more occasionally. Its homepage also directs the visitor towards advice about model and stiffness. Those categories make the sporting purpose the first selection and the individual configuration a further step. They do not publish a single mandatory stiffness for all hockey players or promise that one blade works equally well for all these distinct activities."
+        "Breier designs and manufactures composite swim fins at its French workshop. The homepage divides its range by aquatic discipline. Underwater hockey has its own catalogue alongside finswimming, bodysurfing, underwater rugby and rescue swimming. That distinction matters for a player arriving through the general shop. The hockey section begins with the movements a fin has to support in a pool game and then lists the products.",
+        "The manufacturer associates short fins with sharp changes of direction and quick starts over short distances. Its hockey guide relates longer fins to longer sprints. It also discusses the fit of the foot pocket and the relationship between stiffness, body size and strength. These are Breier’s own selection criteria for players comparing its products."
       ]
     },
     {
       "heading": "What can be customised",
       "paragraphs": [
-        "Breier says it designs and manufactures its fins at its workshop in France. In describing the overall offer it names four materials, six stiffness choices and several kinds of foot pocket available across sizes. These numbers describe the breadth of the manufacturer’s range. They do not demonstrate that every combination can be ordered for every hockey model, so a player should identify the particular model when enquiring about an option. A foot pocket also affects the fit in a way that specifying the material alone cannot describe. The brand refers to more than twenty years of experience in the account and provides a contact route for advice. That is manufacturer background rather than a dated delivery promise, an independent comparison of blades or evidence of federation approval for a selected configuration."
+        "The workshop describes its range in terms of four materials, six stiffness choices and several foot-pocket designs. The hockey catalogue makes a second distinction between a complete pair of bifins and a pair of replacement blades. A purchaser reading the 450 series listings will see both kinds of item, even where the stated length and composite are the same.",
+        "For example, the 450-millimetre family lists both E-glass and S-glass blades as well as C5 and C8 carbon options. The filter also includes a 500 series. Reading the item name in full identifies whether a foot pocket is included and which composite is on offer. The site provides separate routes for advice, made-to-measure work and repairs, so a player with a fit question can describe the particular configuration to the workshop."
       ]
     }
   ],
@@ -42,7 +44,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Also reviewed https://www.breier-sports.com/en/12-underwater-hockey-uwh-fins (hockey selection guide and 450-series catalogue).",
     "note": "Retrieved 200 https://www.breier-sports.com/en/ via 1 HTTP request."
   },
   "attribution": {

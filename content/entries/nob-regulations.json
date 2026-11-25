@@ -5,7 +5,7 @@
     "rules:resources:nob-regulations"
   ],
   "category": "rules-refereeing",
-  "subcategory": "national-documents",
+  "subcategory": "National rules and documents",
   "tags": [
     "Netherlands",
     "translations",
@@ -13,6 +13,12 @@
   ],
   "summary": "The Dutch competition regulations page explains the relationship between international playing rules and their Dutch translations. Its labels preserve several different editions. A reader comparing the documents needs to match the language, volume and published version before citing a clause.",
   "sections": [
+    {
+      "heading": "How a captain recorded a protest in 2017–18",
+      "paragraphs": [
+        "Article 24 of the linked Dutch league regulations gave the captain thirty minutes after the final signal to notify the chief referee. Captains had the same window to check, sign and return the match sheet. The sheet recorded the protest and any exclusions, injuries or irregularities. The captain then had twenty-four hours to email the competition leader. These are the procedures documented for that historical season."
+      ]
+    },
     {
       "heading": "A dated bilingual index",
       "paragraphs": [
@@ -44,7 +50,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed 2017–18 wedstrijdreglement, article 24, PDF p. 15 in https://onderwaterhockey.nl/wp-content/uploads/2018/03/competitie-2017-2018-wedstrijdreglement-v6.0.pdf.",
     "note": "Retrieved 200 https://onderwaterhockey.nl/competitie/reglement/ via 1 HTTP request."
   },
   "attribution": {

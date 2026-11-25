@@ -62,7 +62,7 @@ export const articleCategory = (category: string): CategoryId =>
       Clubs: 'clubs',
       Equipment: 'equipment',
       'Getting started': 'learn',
-      'Research literacy': 'learn',
+      'Research literacy': 'history-science',
       'Match analysis': 'skills-coaching',
     }) as Record<string, CategoryId>
   )[category] ?? 'skills-coaching';

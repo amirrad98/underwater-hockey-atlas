@@ -595,3 +595,19 @@ header .site-switch a[aria-current] {
 }
 /* Changing site mode must keep the foreground and background legible together. */
 .site-switch a, .wk-view button { transition: none; }
+.atlas-bar { justify-content: flex-end; }
+.atlas-bar .header-search { max-width: 34rem; width: 100%; margin: .65rem 0; }
+.atlas-bar .header-search input { width: 100%; }
+.wk-home section { margin-block: 2.5rem; }
+.wk-category-list a { align-items: flex-start; }
+.wk-category-list a > span { flex: 1; }
+.wk-category-list strong, .wk-category-list small { display: block; }
+.wk-category-list p { margin: .4rem 0 0; font-size: .92rem; font-weight: 400; }
+.wk-sidebar a { min-height: 44px; }
+.wk-diagram { margin: 1rem 0; max-width: 31rem; }
+.wk-diagram svg { width: 100%; background: #e9f4f6; border-radius: .5rem; }
+.wk-diagram text { fill: #0c2a52; font: 9px Archivo, sans-serif; }
+.wk-collection table { border-collapse: collapse; width: 100%; }
+.wk-collection th, .wk-collection td { padding: .6rem; text-align: left; border-bottom: 1px solid #c5d8df; }
+.wk-record h4 { margin-bottom: .25rem; }
+.wk-home .button.dark { background: #0c2a52; color: white; }

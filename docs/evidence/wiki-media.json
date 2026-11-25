@@ -6,7 +6,7 @@
       {
         "provider": "youtube",
         "id": "SAukrpTEvZA",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=SAukrpTEvZA",
         "label": "It’s Hockey, But Underwater"
       }
     ]
@@ -18,20 +18,23 @@
       {
         "provider": "youtube",
         "id": "B1sn26T6ZQc",
-        "basis": "Publisher HTML link or player",
-        "label": "Flick - Introduction"
+        "basis": "Read publisher’s accompanying description, example or teaching notes alongside the iframe.",
+        "label": "Flick - Introduction",
+        "companionNotes": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion"
       },
       {
         "provider": "youtube",
         "id": "azT0YnmXvak",
-        "basis": "Publisher HTML link or player",
-        "label": "G237 - EW USA vs. COL - 20th CMAS Underwater Hockey World Championships"
+        "basis": "Read publisher’s accompanying description, example or teaching notes alongside the iframe.",
+        "label": "G237 - EW USA vs. COL - 20th CMAS Underwater Hockey World Championships",
+        "companionNotes": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion"
       },
       {
         "provider": "youtube",
         "id": "z7FpsMQHGmc",
-        "basis": "Publisher HTML link or player",
-        "label": "G271 - EW NZL vs. GBR - 20th CMAS Underwater Hockey World Championships"
+        "basis": "Read publisher’s accompanying description, example or teaching notes alongside the iframe.",
+        "label": "G271 - EW NZL vs. GBR - 20th CMAS Underwater Hockey World Championships",
+        "companionNotes": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion"
       }
     ]
   },
@@ -42,14 +45,16 @@
       {
         "provider": "youtube",
         "id": "YLJ3Jmb9D9c",
-        "basis": "Publisher HTML link or player",
-        "label": "Strikes - Reaching the Puck (4/4)"
+        "basis": "Read publisher’s accompanying description, example or teaching notes alongside the iframe.",
+        "label": "Strikes - Reaching the Puck (4/4)",
+        "companionNotes": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck"
       },
       {
         "provider": "youtube",
         "id": "oh4yo2anixA",
-        "basis": "Publisher HTML link or player",
-        "label": "G100 - MM ZAF vs. GBR - 20th CMAS Underwater Hockey World Championships"
+        "basis": "Read publisher’s accompanying description, example or teaching notes alongside the iframe.",
+        "label": "G100 - MM ZAF vs. GBR - 20th CMAS Underwater Hockey World Championships",
+        "companionNotes": "https://wiki.atlantissports.org/players/individual_fundamentals/moving_in_the_water/strikes/reaching_the_puck"
       }
     ]
   },
@@ -60,44 +65,51 @@
       {
         "provider": "youtube",
         "id": "uh7H0yqzAPw",
-        "basis": "Publisher HTML link or player",
-        "label": "Starting Play"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=uh7H0yqzAPw",
+        "label": "Starting Play",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "juI7DgWQaPc",
-        "basis": "Publisher HTML link or player",
-        "label": "Delay of Game (The Corner Rule)"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=juI7DgWQaPc",
+        "label": "Delay of Game (The Corner Rule)",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "PrEQ_oZ6JdU",
-        "basis": "Publisher HTML link or player",
-        "label": "Illegal use of Free Arm"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=PrEQ_oZ6JdU",
+        "label": "Illegal use of Free Arm",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "Ek16ZqHqDv8",
-        "basis": "Publisher HTML link or player",
-        "label": "Holding the Barrier"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=Ek16ZqHqDv8",
+        "label": "Holding the Barrier",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "IkxwFAPZZbg",
-        "basis": "Publisher HTML link or player",
-        "label": "Illegally Stopping the Puck"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=IkxwFAPZZbg",
+        "label": "Illegally Stopping the Puck",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "v_Dy-izUZ_w",
-        "basis": "Publisher HTML link or player",
-        "label": "Stick Infringement"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=v_Dy-izUZ_w",
+        "label": "Stick Infringement",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "kuns2RVBvp8",
-        "basis": "Publisher HTML link or player",
-        "label": "Obstruction and Barging"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=kuns2RVBvp8",
+        "label": "Obstruction and Barging",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       }
     ]
   },
@@ -108,7 +120,7 @@
       {
         "provider": "youtube",
         "id": "UzhO5trZ7oE",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=UzhO5trZ7oE",
         "label": "À la découverte du hockey sous-marin"
       }
     ]
@@ -120,61 +132,62 @@
       {
         "provider": "youtube",
         "id": "41rIT8VbG_U",
-        "basis": "Publisher HTML link or player",
+        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=41rIT8VbG_U",
         "label": "Curl - Standard"
       },
       {
         "provider": "youtube",
         "id": "9loYrH5YTYw",
-        "basis": "Publisher HTML link or player",
+        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=9loYrH5YTYw",
         "label": "Curl - Reverse"
       },
       {
         "provider": "youtube",
         "id": "sqsDU2xQe0s",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=sqsDU2xQe0s",
         "label": "PushPull Through"
       },
       {
         "provider": "youtube",
         "id": "kGBsOe6LR4I",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=kGBsOe6LR4I",
         "label": "Star Drill A D V1"
       },
       {
         "provider": "youtube",
         "id": "uoCUA65tuy0",
-        "basis": "Publisher HTML link or player",
+        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=uoCUA65tuy0",
         "label": "Deep V - Stick Hand Side to Free Hand Side"
       },
       {
         "provider": "youtube",
         "id": "oeJEav7kSak",
-        "basis": "Publisher HTML link or player",
+        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=oeJEav7kSak",
         "label": "Deep V - Free Hand Side to Stick Hand Side"
       },
       {
         "provider": "youtube",
         "id": "IoZ6z6d_uWg",
-        "basis": "Publisher HTML link or player",
+        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=IoZ6z6d_uWg",
         "label": "Hockey drills"
       },
       {
         "provider": "youtube",
         "id": "ZyjaqC9nLBo",
-        "basis": "Publisher HTML link or player",
+        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=ZyjaqC9nLBo",
         "label": "Figure 6 - Free Hand Side to Stick Hand Side"
       },
       {
         "provider": "youtube",
         "id": "B1sn26T6ZQc",
-        "basis": "Publisher HTML link or player",
-        "label": "Flick - Introduction"
+        "basis": "Read publisher’s accompanying description, example or teaching notes alongside the iframe.",
+        "label": "Flick - Introduction",
+        "companionNotes": "https://wiki.atlantissports.org/players/individual_fundamentals/puck_handling/passes/flicks_full_motion"
       },
       {
         "provider": "youtube",
         "id": "K7Uu7SPvLps",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=K7Uu7SPvLps",
         "label": "Dryland Puckwork"
       }
     ]
@@ -186,8 +199,9 @@
       {
         "provider": "youtube",
         "id": "wvN_U16Zmhk",
-        "basis": "Publisher HTML link or player",
-        "label": "You provide the footage,  and our resident Video Analysis geek (Liam) will do a video analysis session with it and send the footage back to you with coaching cues, technical advice or trouble-shooting"
+        "basis": "Read publisher’s accompanying description, example or teaching notes alongside the iframe.",
+        "label": "You provide the footage,  and our resident Video Analysis geek (Liam) will do a video analysis session with it and send the footage back to you with coaching cues, technical advice or trouble-shooting",
+        "companionNotes": "https://hydrouwh.com/collections/resources/products/video-analysis-service"
       }
     ]
   },
@@ -198,37 +212,37 @@
       {
         "provider": "youtube",
         "id": "eBDjFJQQbPg",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=eBDjFJQQbPg",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Commentaires"
       },
       {
         "provider": "youtube",
         "id": "lnqFz5lJRkA",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=lnqFz5lJRkA",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Terrain 1"
       },
       {
         "provider": "youtube",
         "id": "Tz-io958rJM",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=Tz-io958rJM",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Terrain 2"
       },
       {
         "provider": "youtube",
         "id": "5Z9qmi8LDCA",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=5Z9qmi8LDCA",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Commentaires"
       },
       {
         "provider": "youtube",
         "id": "WH0vgpjkwCc",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=WH0vgpjkwCc",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Terrain 1"
       },
       {
         "provider": "youtube",
         "id": "USHWOtB_Xcg",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=USHWOtB_Xcg",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Terrain 2"
       }
     ]
@@ -240,181 +254,181 @@
       {
         "provider": "youtube",
         "id": "3B42Jw0XIEM",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=3B42Jw0XIEM",
         "label": "ON AVOINE !! L'EMISSION QUI NE MANQUE PAS D'AIR !! Saison 5 - Emission #2"
       },
       {
         "provider": "youtube",
         "id": "WH0vgpjkwCc",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=WH0vgpjkwCc",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Terrain 1"
       },
       {
         "provider": "youtube",
         "id": "USHWOtB_Xcg",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=USHWOtB_Xcg",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Terrain 2"
       },
       {
         "provider": "youtube",
         "id": "5Z9qmi8LDCA",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=5Z9qmi8LDCA",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 2 - Commentaires"
       },
       {
         "provider": "youtube",
         "id": "eBDjFJQQbPg",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=eBDjFJQQbPg",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Commentaires"
       },
       {
         "provider": "youtube",
         "id": "lnqFz5lJRkA",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=lnqFz5lJRkA",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Terrain 1"
       },
       {
         "provider": "youtube",
         "id": "Tz-io958rJM",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=Tz-io958rJM",
         "label": "Championnat de France D1 (2026-2027) - Manche 1 - Jour 1 - Terrain 2"
       },
       {
         "provider": "youtube",
         "id": "2wjvpWvnfO4",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=2wjvpWvnfO4",
         "label": "[Le Puy - Jour 2 - Terrain 1] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique (6x6)"
       },
       {
         "provider": "youtube",
         "id": "XOaouFyC0Qk",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=XOaouFyC0Qk",
         "label": "[Le Puy - Jour 2 - Terrain 2] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique (6x6)"
       },
       {
         "provider": "youtube",
         "id": "r28WjxFteoQ",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=r28WjxFteoQ",
         "label": "[Le Puy - Jour 2 - Commentaires] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique"
       },
       {
         "provider": "youtube",
         "id": "K_3I4dILrLw",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=K_3I4dILrLw",
         "label": "[Le Puy - Jour 1 - Commentaires] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique"
       },
       {
         "provider": "youtube",
         "id": "qUxHk7KvGkM",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=qUxHk7KvGkM",
         "label": "[Le Puy - Jour 1 - Terrain 1] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique (6x6)"
       },
       {
         "provider": "youtube",
         "id": "wWY-l76Rl6E",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=wWY-l76Rl6E",
         "label": "[Le Puy - Jour 1 - Terrain 2] Ligue des Opens Jeunes More-Sport UWH - Saison 6 - Etape Unique (6x6)"
       },
       {
         "provider": "youtube",
         "id": "VIOVeGV1daU",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=VIOVeGV1daU",
         "label": "[Cahors - Jour 2] Ligue des Opens More-Sport UWH - Saison 6 - Etape 1 (3v3)"
       },
       {
         "provider": "youtube",
         "id": "jLQ1EGVHxtI",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=jLQ1EGVHxtI",
         "label": "[Cahors - Jour 1] Ligue des Opens More-Sport UWH - Saison 6 - Etape 1 (3v3)"
       },
       {
         "provider": "youtube",
         "id": "ELaxJm4Ubiw",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=ELaxJm4Ubiw",
         "label": "ON AVOINE !! L'EMISSION QUI NE MANQUE PAS D'AIR !! Saison 5 - Emission #1"
       },
       {
         "provider": "youtube",
         "id": "GmkVgphq6uU",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=GmkVgphq6uU",
         "label": "[Ile-de-France - France] Championnat Régional - Barrage Division B / Sivision C - Chelles"
       },
       {
         "provider": "youtube",
         "id": "BNAULXXdJG4",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=BNAULXXdJG4",
         "label": "[Podiums] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
       },
       {
         "provider": "youtube",
         "id": "0Gxf2Udi8iw",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=0Gxf2Udi8iw",
         "label": "[UWH - Commentaires - Jour 2] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
       },
       {
         "provider": "youtube",
         "id": "frl_3T-Op_E",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=frl_3T-Op_E",
         "label": "[UWH - Benjamins - Jour 2] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
       },
       {
         "provider": "youtube",
         "id": "hfEAATDC_6o",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=hfEAATDC_6o",
         "label": "[UWH - Cadets - Jour 2] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
       },
       {
         "provider": "youtube",
         "id": "05d5W0DQris",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=05d5W0DQris",
         "label": "[UWH - Benjamins - Jour 1] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
       },
       {
         "provider": "youtube",
         "id": "dpeOGPQ4z4I",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=dpeOGPQ4z4I",
         "label": "[UWH - Commentaires - Jour 1] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
       },
       {
         "provider": "youtube",
         "id": "E3mjNnH0Jg4",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=E3mjNnH0Jg4",
         "label": "[UWH - Cadets - Jour 1] Championnat de France Hockey Subaquatique 2025/2026 - Lagny-sur-Marne"
       },
       {
         "provider": "youtube",
         "id": "FZ2LK1fXa3M",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=FZ2LK1fXa3M",
         "label": "[TDL SARCELLES - Jour 2 - Commentaires] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
       },
       {
         "provider": "youtube",
         "id": "ce50-wpQnx0",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=ce50-wpQnx0",
         "label": "[TDL SARCELLES - Jour 2 - Terrain 2] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
       },
       {
         "provider": "youtube",
         "id": "C9de2yHWdIk",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=C9de2yHWdIk",
         "label": "[TDL SARCELLES - Jour 2 - Terrain 1] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
       },
       {
         "provider": "youtube",
         "id": "5nfjxF8FXkg",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=5nfjxF8FXkg",
         "label": "[TDL SARCELLES - Jour 1 - Terrain 2] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
       },
       {
         "provider": "youtube",
         "id": "2knFhCelTPE",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=2knFhCelTPE",
         "label": "[TDL SARCELLES - Jour 1 - Terrain 1] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
       },
       {
         "provider": "youtube",
         "id": "3WQvFZUzHUg",
-        "basis": "Publisher stream listing",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=3WQvFZUzHUg",
         "label": "[TDL SARCELLES - Jour 1 - Commentaires] Ligue des Opens UWH More-Sport - Saison 5 - Etape 5 Finale"
       }
     ]
@@ -426,7 +440,7 @@
       {
         "provider": "youtube",
         "id": "f8l_wT4OeNE",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=f8l_wT4OeNE",
         "label": "CAMO Montreal 6v6, Sponsored by CANAM Underwater Hockey"
       }
     ]
@@ -438,7 +452,7 @@
       {
         "provider": "youtube",
         "id": "HS9nJ5JeWgA",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=HS9nJ5JeWgA",
         "label": "UWH Glovemaking Step 1 - The Base Layer"
       }
     ]
@@ -450,121 +464,128 @@
       {
         "provider": "youtube",
         "id": "UbSKrg2W_XU",
-        "basis": "Publisher HTML link or player",
-        "label": "The Referee's"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=UbSKrg2W_XU",
+        "label": "The Referees: Advantage, Timeouts"
       },
       {
         "provider": "youtube",
         "id": "ywsCHKXi_mI",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=ywsCHKXi_mI",
         "label": "The Kit"
       },
       {
         "provider": "youtube",
         "id": "uh7H0yqzAPw",
-        "basis": "Publisher HTML link or player",
-        "label": "Starting Play"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=uh7H0yqzAPw",
+        "label": "Starting Play",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "p5D5WwRsGo4",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=p5D5WwRsGo4",
         "label": "The Scoring Process"
       },
       {
         "provider": "youtube",
         "id": "mj4l-zj1FJU",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=mj4l-zj1FJU",
         "label": "Equal Puck"
       },
       {
         "provider": "youtube",
         "id": "Hr8XxlIDVAc",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=Hr8XxlIDVAc",
         "label": "Advantage Puck"
       },
       {
         "provider": "youtube",
         "id": "EKDFSvj7LK0",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=EKDFSvj7LK0",
         "label": "Breaking (False Start)"
       },
       {
         "provider": "youtube",
         "id": "ndw4lyVxDlk",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=ndw4lyVxDlk",
         "label": "Illegal Advancement"
       },
       {
         "provider": "youtube",
         "id": "v_Dy-izUZ_w",
-        "basis": "Publisher HTML link or player",
-        "label": "Stick Infringement"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=v_Dy-izUZ_w",
+        "label": "Stick Infringement",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "kuns2RVBvp8",
-        "basis": "Publisher HTML link or player",
-        "label": "Obstruction and Barging"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=kuns2RVBvp8",
+        "label": "Obstruction and Barging",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "d-YHqMC97EQ",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=d-YHqMC97EQ",
         "label": "Puck out of Bounds"
       },
       {
         "provider": "youtube",
         "id": "Ek16ZqHqDv8",
-        "basis": "Publisher HTML link or player",
-        "label": "Holding the Barrier"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=Ek16ZqHqDv8",
+        "label": "Holding the Barrier",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "IkxwFAPZZbg",
-        "basis": "Publisher HTML link or player",
-        "label": "Illegally Stopping the Puck"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=IkxwFAPZZbg",
+        "label": "Illegally Stopping the Puck",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "juI7DgWQaPc",
-        "basis": "Publisher HTML link or player",
-        "label": "Delay of Game (The Corner Rule)"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=juI7DgWQaPc",
+        "label": "Delay of Game (The Corner Rule)",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "4nZUjTNwvdU",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=4nZUjTNwvdU",
         "label": "Illegal Substitution"
       },
       {
         "provider": "youtube",
         "id": "PrEQ_oZ6JdU",
-        "basis": "Publisher HTML link or player",
-        "label": "Illegal use of Free Arm"
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=PrEQ_oZ6JdU",
+        "label": "Illegal use of Free Arm",
+        "companionNotes": "https://www.underwaterhockey.com.au/training.html"
       },
       {
         "provider": "youtube",
         "id": "fhYjlDVpuKE",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=fhYjlDVpuKE",
         "label": "Unsportsmanlike Conduct"
       },
       {
         "provider": "youtube",
         "id": "Re7Q20rzx-4",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=Re7Q20rzx-4",
         "label": "Penalty Shot"
       },
       {
         "provider": "youtube",
         "id": "pW3Jg3Q_6Rg",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=pW3Jg3Q_6Rg",
         "label": "Penalty Goal"
       },
       {
         "provider": "youtube",
         "id": "9RBVe2-Chlo",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=9RBVe2-Chlo",
         "label": "The Sin Bin"
       }
     ]
@@ -576,13 +597,13 @@
       {
         "provider": "youtube",
         "id": "wRuHvpEWvW4",
-        "basis": "Publisher HTML link or player",
+        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=wRuHvpEWvW4",
         "label": "Jihočeská televize 8. 5. 2017"
       },
       {
         "provider": "vimeo",
         "id": "141181443",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://vimeo.com/141181443",
         "label": "BUD PIG CUP 2015"
       }
     ]
@@ -594,7 +615,7 @@
       {
         "provider": "youtube",
         "id": "5fF30E82qQA",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=5fF30E82qQA",
         "label": "The underwater hockey sport that you may not have heard of"
       }
     ]
@@ -606,13 +627,13 @@
       {
         "provider": "youtube",
         "id": "SAukrpTEvZA",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=SAukrpTEvZA",
         "label": "It’s Hockey, But Underwater"
       },
       {
         "provider": "youtube",
         "id": "JoiUTu4emcE",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=JoiUTu4emcE",
         "label": "This is underwater hockey !"
       }
     ]
@@ -624,7 +645,7 @@
       {
         "provider": "youtube",
         "id": "_6H79OXCbAM",
-        "basis": "Publisher HTML link or player",
+        "basis": "Publisher label; watch page returned no readable description on 2026-11-25: https://www.youtube.com/watch?v=_6H79OXCbAM",
         "label": "UBC Aquatic Centre"
       }
     ]
@@ -636,7 +657,7 @@
       {
         "provider": "youtube",
         "id": "BOR-n8rH08g",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=BOR-n8rH08g",
         "label": "Canfor Leisure Pool - Accessibility Tour"
       }
     ]
@@ -648,7 +669,7 @@
       {
         "provider": "youtube",
         "id": "NZhyocxR3Co",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=NZhyocxR3Co",
         "label": "Underwater Hockey (1967)"
       }
     ]
@@ -660,19 +681,19 @@
       {
         "provider": "youtube",
         "id": "56avnlsMZuo",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=56avnlsMZuo",
         "label": "Underwater Hockey Freestyle 3 - Ocean Edition"
       },
       {
         "provider": "youtube",
         "id": "suIUd1aOTtQ",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=suIUd1aOTtQ",
         "label": "Underwater Hockey freestyle"
       },
       {
         "provider": "youtube",
         "id": "QCxGtEP1h8I",
-        "basis": "Publisher HTML link or player",
+        "basis": "Public player description and publisher label reviewed on 2026-11-25: https://www.youtube.com/watch?v=QCxGtEP1h8I",
         "label": "Underwater Hockey Freestyle II"
       }
     ]

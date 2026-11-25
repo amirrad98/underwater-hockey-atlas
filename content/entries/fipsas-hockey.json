@@ -6,13 +6,19 @@
     "world:sources:fipsas-hockey"
   ],
   "category": "rules-refereeing",
-  "subcategory": "Competition and officials",
+  "subcategory": "National rules and documents",
   "tags": [
     "Italian",
     "competition"
   ],
   "summary": "The Italian federation’s introduction gives the match format, playing area and officiating crew, then links to the national regulation and championship material. A reader can distinguish the sport overview from the technical requirements and a result in the news feed.",
   "sections": [
+    {
+      "heading": "Qualifying for a championship and choosing the court",
+      "paragraphs": [
+        "Section 2 of the national regulations distinguishes a tournament from a national championship. Where qualifying competitions are organised, regional or zonal results can determine who earns a championship place. Section 2.1 directs organisers towards a 300-square-metre pool area with a maximum floor slope of five per cent. If the facility cannot meet the area target, a smaller court requires the tournament referee’s approval and must still meet the other conditions."
+      ]
+    },
     {
       "heading": "What an Italian newcomer is told",
       "paragraphs": [
@@ -43,7 +49,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the federation discipline page and the title page and contents of its linked Italian national regulation.",
+    "method": "Read the federation discipline page and the title page and contents of its linked Italian national regulation. Reviewed national hockey regulation, PDF p. 4, sections 2 and 2.1 in https://fipsas.it/wp-content/uploads/2026/02/Regolamento_Nazionale_Hockey_Subacqueo.pdf.",
     "note": "Additional document inspected: Regolamento Nazionale HOCKEY SUBACQUEO, https://fipsas.it/wp-content/uploads/2026/02/Regolamento_Nazionale_Hockey_Subacqueo.pdf . See the sections identified in the reading method. Retrieved 200 https://fipsas.it/agonismo-subacqueo/hockey-subacqueo/ via 1 HTTP request."
   },
   "attribution": {

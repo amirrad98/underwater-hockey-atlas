@@ -5,7 +5,7 @@
     "world:sources:boa-clubs"
   ],
   "category": "world",
-  "subcategory": "National and club records",
+  "subcategory": "Europe",
   "tags": [
     "club history",
     "places"
@@ -15,13 +15,13 @@
     {
       "heading": "A region count and a club count measure different things",
       "paragraphs": [
-        "The North filter showed nineteen clubs and 443 members when reviewed. London showed nine and 300, the Midlands nine and 145, and Scotland seven and 131. The interface also includes a non-UK grouping and a British Isles grouping. The figures are the association’s registration snapshot. A region with fewer clubs can still have a larger membership than another region, and a reported member count does not specify how many people attended a particular practice. The region selector appears in more than one part of the page for navigation. Adding the same figures from both presentations would double the numbers. The association directs visitors to each club’s mini-site for more information."
+        "The North filter showed nineteen clubs and 443 members when reviewed. London showed nine and 300, the Midlands nine and 145, and Scotland seven and 131. The interface also includes a non-UK grouping and a British Isles grouping. The figures are the association’s registration snapshot. In the reviewed list the London total was 300 members against 145 in the Midlands, even though each had nine clubs. The region selector appears in more than one part of the page for navigation. Adding the same figures from both presentations would double the numbers. The association directs visitors to each club’s mini-site for more information."
       ]
     },
     {
       "heading": "How to read a club card",
       "paragraphs": [
-        "York Octopush is listed in the North with forty-four members, thirteen referees, seven coaches and two session locations in the reviewed display. Xarifa in East Manchester has three locations and is shown with sixty members, thirty-two referees and seven coaches. Worcester is assigned to the Midlands with fourteen members and a single session location. These counts should remain in their own fields. A member who is also qualified as a coach or referee does not become a separate team by appearing in a different role count. Neither a count of locations nor the club’s registered status identifies a suitable junior, student or adult session at a particular hour. The separate BOA location finder and club contacts are designed to take the visitor from a registered organisation to a specific activity."
+        "York Octopush is listed in the North with forty-four members, thirteen referees, seven coaches and two session locations in the reviewed display. Xarifa in East Manchester has three locations and is shown with sixty members, thirty-two referees and seven coaches. Worcester is assigned to the Midlands with fourteen members and a single session location. These counts should remain in their own fields. The mini-site links next to a registered team lead from the regional comparison to that team’s own details. Neither a count of locations nor the club’s registered status identifies a suitable junior, student or adult session at a particular hour. The separate BOA location finder and club contacts are designed to take the visitor from a registered organisation to a specific activity."
       ]
     }
   ],
@@ -59,7 +59,7 @@
     {
       "provider": "youtube",
       "title": "The underwater hockey sport that you may not have heard of",
-      "summary": "The linked video introduces underwater hockey to people unfamiliar with the sport, according to its provider title. The link is listed in the club directory.",
+      "summary": "An introduction to Octopush presents underwater hockey as a fast-moving, non-contact sport.",
       "watchUrl": "https://www.youtube.com/watch?v=5fF30E82qQA",
       "embedUrl": "https://www.youtube-nocookie.com/embed/5fF30E82qQA"
     }

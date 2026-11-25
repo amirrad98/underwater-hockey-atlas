@@ -1,3 +1,4 @@
+import { readingDate } from './date';
 import { sourceForUrl, entryHref } from "./navigation";
 import type { Article } from '../data';
 import { drills, scenarios } from '../playbook/data';
@@ -25,7 +26,7 @@ export function ArticleSections({ article }: { article: Article }) {
     {!!article.checklist?.length && <section className="reading-checklist"><h2>Put it into practice</h2><p>Use these prompts to discuss the session with your coach.</p><ul>{article.checklist.map((item, index) => <li key={item}><label><input type="checkbox" name={`checklist-${index}`} /> <span>{item}</span></label></li>)}</ul></section>}
     {!!article.selfChecks?.length && <section className="article-self-checks"><h2>Check your understanding</h2>{article.selfChecks.map(check => <details key={check.question}><summary>{check.question}</summary><p>{check.answer}</p></details>)}</section>}
     {!!article.linkedConcepts?.length && <section className="lesson-concepts"><h2>Useful concepts</h2>{article.linkedConcepts.map(id => { const concept = wikiCatalog.conceptGlossary.find(item => item.id === id); return concept && <details key={id}><summary>{concept.title}</summary><p>{concept.definition}</p><a href={`#/atlas/glossary/${id}`}>Open in the local glossary →</a></details>; })}</section>}
-    {(article.editorialStatus || article.updatedAt) && <p className="editorial-status">{article.editorialStatus}{article.updatedAt && <> · Reviewed {article.updatedAt}</>}</p>}
+    {article.updatedAt && <p className="editorial-status">Reviewed {readingDate(article.updatedAt)}</p>}
   </>;
 }
 
@@ -42,7 +43,7 @@ export function articleSearchText(article: Article): string {
 
 export function LessonSourceNotes({ article }: { article: Article }) {
   if (!article.sourceNotes?.length) return null;
-  return <div className="lesson-source-notes"><h3>What the sources support</h3>{article.sourceNotes.map(note => <div key={note.sourceId}><p>{note.supports}</p>{note.notClaimed && <p className="evidence-boundary">{note.notClaimed}</p>}<a href={note.url} target="_blank" rel="noreferrer">Inspect original source ↗</a>{sourceForUrl(note.url) && <a data-lesson-citation={note.sourceId} href={entryHref(sourceForUrl(note.url)!.id)}>Read the local source page →</a>}</div>)}</div>;
+  return <div className="lesson-source-notes"><h3>What the sources support</h3>{article.sourceNotes.map(note => <div key={note.sourceId}><p>{note.supports}</p><a href={note.url} target="_blank" rel="noreferrer">Inspect original source ↗</a>{sourceForUrl(note.url) && <> · <a data-lesson-citation={note.sourceId} href={entryHref(sourceForUrl(note.url)!.id)}>Read the local source page →</a></>}</div>)}</div>;
 }
 
 export function Glossary({ id }: { id?: string }) {

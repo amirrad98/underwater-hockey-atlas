@@ -101,25 +101,22 @@ test('mobile navigation has distinct touch targets and does not cover the page',
   test.skip(!isMobile, 'Mobile menu test');
   for (const width of [320, 390]) {
     await page.setViewportSize({ width, height: 844 });
-    await page.goto('/underwater-hockey-atlas/#/atlas/board');
-    await page.getByRole('button', { name: 'Toggle navigation' }).click();
+    await page.goto('/underwater-hockey-atlas/#/join');
+    const toggle = page.getByRole('button', {name:'Toggle navigation'});
+    await toggle.click();
     await expect(page.locator('header > nav a').first()).toBeFocused();
     await page.keyboard.press('Escape');
-    await expect(page.getByRole('button', { name: 'Toggle navigation' })).toBeFocused();
+    await expect(toggle).toBeFocused();
     await page.keyboard.press('Enter');
-    const links = page.locator('header > nav a');
-    for (const link of await links.all()) {
-      const box = await link.boundingBox();
-      expect(box!.height).toBeGreaterThanOrEqual(44);
-    }
+    for (const link of await page.locator('header > nav a').all()) expect((await link.boundingBox())!.height).toBeGreaterThanOrEqual(44);
     const navBox = await page.locator('header > nav').boundingBox();
     const mainBox = await page.locator('main').boundingBox();
     expect(navBox!.y + navBox!.height).toBeLessThanOrEqual(mainBox!.y);
-    await page.locator('header > nav').getByRole('link', { name: 'UWH Atlas', exact: true }).click();
-    await expect(page.getByRole('button', { name: 'Toggle navigation' })).toHaveAttribute('aria-expanded', 'false');
+    await page.getByRole('navigation',{name:'Site mode'}).getByRole('link',{name:'UWH Wiki'}).click();
     await expect(page).toHaveURL(/#\/atlas$/);
-    for (const link of await page.locator('nav.subnav a').all()) expect((await link.boundingBox())!.height).toBeGreaterThanOrEqual(44);
-    await page.locator('nav.subnav').getByRole('link', { name: 'Board', exact: true }).click();
+    await page.getByRole('button',{name:'Browse wiki'}).click();
+    for (const link of await page.locator('#wiki-navigation a').all()) expect((await link.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    await page.locator('#wiki-navigation').getByRole('link',{name:'Tactical board'}).click();
     await expect(page).toHaveURL(/#\/atlas\/board$/);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
   }

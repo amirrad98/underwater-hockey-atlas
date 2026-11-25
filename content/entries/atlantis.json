@@ -5,7 +5,7 @@
     "coaching:sources:atlantis"
   ],
   "category": "learn",
-  "subcategory": "introductions",
+  "subcategory": "Game introductions",
   "tags": [
     "equipment",
     "player development",
@@ -66,7 +66,7 @@
     {
       "provider": "youtube",
       "title": "Underwater hockey in action",
-      "summary": "Atlantis introduces this player as game footage alongside its explanation of advancing the puck along the pool floor. This description follows the host page’s caption.",
+      "summary": "The US team captain introduces the pace and agility of hockey played on a pool floor in this Great Big Story profile.",
       "watchUrl": "https://www.youtube.com/watch?v=SAukrpTEvZA",
       "embedUrl": "https://www.youtube-nocookie.com/embed/SAukrpTEvZA"
     }

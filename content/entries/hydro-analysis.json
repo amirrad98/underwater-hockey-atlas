@@ -5,7 +5,7 @@
     "coaching:sources:hydro-analysis"
   ],
   "category": "skills-coaching",
-  "subcategory": "video-analysis",
+  "subcategory": "Team play and analysis",
   "tags": [
     "video review",
     "coaching",
@@ -62,7 +62,7 @@
     {
       "provider": "youtube",
       "title": "Hydro video analysis example",
-      "summary": "The Hydro page places this example beside its offer of a session analysing footage supplied by the player. The editorial description is based on the surrounding service text.",
+      "summary": "Hydro presents this clip alongside its example of a footage review. A player supplies match film and receives coaching cues and technical feedback from Liam.",
       "watchUrl": "https://www.youtube.com/watch?v=wvN_U16Zmhk",
       "embedUrl": "https://www.youtube-nocookie.com/embed/wvN_U16Zmhk"
     }

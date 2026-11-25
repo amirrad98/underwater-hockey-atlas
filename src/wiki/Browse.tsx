@@ -1,3 +1,4 @@
+import topics from './topics.json';
 import { useState, useEffect, lazy, Suspense } from 'react';
 import {
   ArrowUpRight,
@@ -65,7 +66,7 @@ export function CategoryTiles() {
       {Object.entries(taxonomy).map(([id, label]) => (
         <a key={id} href={categoryHref(id)}>
           <BookOpen size={16} />
-          <strong>{label}</strong>
+          <span><strong>{label}</strong><small>{sourceIndex.filter(source => source.category === id).length} sources</small><p>{introductions[id as CategoryId]}</p></span>
           <ArrowUpRight size={14} />
         </a>
       ))}
@@ -94,10 +95,9 @@ export function Browse({
   const chosen = params.get('category') || category;
   const pool = sourceIndex.filter((s) => !chosen || s.category === chosen);
   const localItems = items.filter((i) => i.category === category);
-  const groups = unique([
-    ...pool.map((s) => s.subcategory),
-    ...localItems.map((i) => i.subcategory),
-  ]);
+  const topicDescriptions: Record<string,string> = category ? topics[category] : {};
+  const groups = Object.keys(topicDescriptions);
+  const selectedTopic = groups.find(group => subSlug(group) === sub);
   const visible = pool.filter(
     (s) =>
       (!sub || subSlug(s.subcategory) === sub) &&
@@ -142,10 +142,10 @@ export function Browse({
       <div className="wk-kicker">
         {category ? 'Field guide category' : 'UWH Wiki'}
       </div>
-      <h1>{category ? taxonomy[category] : 'Source library'}</h1>
+      <h1>{selectedTopic ?? (category ? taxonomy[category] : 'Source library')}</h1>
       <p className="wk-intro">
         {category
-          ? introductions[category]
+          ? (topicDescriptions[selectedTopic ?? ''] || introductions[category])
           : 'Read the local account of each source, compare what different publishers say, and inspect the records behind each article.'}
       </p>
       {category && (
@@ -227,7 +227,7 @@ export function Browse({
               <option value="">All</option>
               {values.map((v) => (
                 <option value={v} key={v}>
-                  {names?.[v] || v}
+                  {names?.[v] || v.replaceAll('_', ' ')}
                 </option>
               ))}
             </select>

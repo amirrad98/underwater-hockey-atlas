@@ -8,7 +8,7 @@
     "playbook:sources:chicago-drills"
   ],
   "category": "skills-coaching",
-  "subcategory": "video-instruction",
+  "subcategory": "Individual technique",
   "tags": [
     "curls",
     "puck control",
@@ -65,70 +65,70 @@
     {
       "provider": "youtube",
       "title": "Standard curl",
-      "summary": "Chicago labels this tutorial as the standard turn with the puck. The subject is identified from its heading and player title.",
+      "summary": "Only the publisher’s title was available.",
       "watchUrl": "https://www.youtube.com/watch?v=41rIT8VbG_U",
       "embedUrl": "https://www.youtube-nocookie.com/embed/41rIT8VbG_U"
     },
     {
       "provider": "youtube",
       "title": "Reverse curl",
-      "summary": "The second player is identified by Chicago as the reverse version of the curl, paired with the preceding standard version.",
+      "summary": "Only the publisher’s title was available.",
       "watchUrl": "https://www.youtube.com/watch?v=9loYrH5YTYw",
       "embedUrl": "https://www.youtube-nocookie.com/embed/9loYrH5YTYw"
     },
     {
       "provider": "youtube",
       "title": "Push-pull through",
-      "summary": "The host lists push-pull practice here and the embedded recording names the through movement in its title.",
+      "summary": "The drill pairs inward and outward touches with pushing the puck through and pulling it back.",
       "watchUrl": "https://www.youtube.com/watch?v=sqsDU2xQe0s",
       "embedUrl": "https://www.youtube-nocookie.com/embed/sqsDU2xQe0s"
     },
     {
       "provider": "youtube",
       "title": "Star drill",
-      "summary": "Chicago identifies this tutorial as its star-pattern puckwork example. The source gives no breakdown into timed segments.",
+      "summary": "The listing supplies a title and promotional links only.",
       "watchUrl": "https://www.youtube.com/watch?v=kGBsOe6LR4I",
       "embedUrl": "https://www.youtube-nocookie.com/embed/kGBsOe6LR4I"
     },
     {
       "provider": "youtube",
       "title": "Deep V from the stick side",
-      "summary": "The title of the first deep V recording identifies the direction as stick hand toward free hand.",
+      "summary": "Only the publisher’s title was available.",
       "watchUrl": "https://www.youtube.com/watch?v=uoCUA65tuy0",
       "embedUrl": "https://www.youtube-nocookie.com/embed/uoCUA65tuy0"
     },
     {
       "provider": "youtube",
       "title": "Deep V from the free side",
-      "summary": "The second deep V player names the opposite direction, bringing the puck from the free side toward the playing hand.",
+      "summary": "Only the publisher’s title was available.",
       "watchUrl": "https://www.youtube.com/watch?v=oeJEav7kSak",
       "embedUrl": "https://www.youtube-nocookie.com/embed/oeJEav7kSak"
     },
     {
       "provider": "youtube",
       "title": "Figure eight, tic tac and under-body variations",
-      "summary": "The host heading identifies three related puckwork patterns for this single embedded tutorial.",
+      "summary": "Only the publisher’s title was available.",
       "watchUrl": "https://www.youtube.com/watch?v=IoZ6z6d_uWg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/IoZ6z6d_uWg"
     },
     {
       "provider": "youtube",
       "title": "Figure six",
-      "summary": "The player title specifies figure-six practice in the direction from the free hand toward the stick hand.",
+      "summary": "Only the publisher’s title was available.",
       "watchUrl": "https://www.youtube.com/watch?v=ZyjaqC9nLBo",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ZyjaqC9nLBo"
     },
     {
       "provider": "youtube",
       "title": "Introduction to the flick",
-      "summary": "Chicago presents this recording as an introductory flick lesson between the figure-pattern tutorials and dryland work.",
+      "summary": "Atlantis pairs the demonstration with its account of leg drive, shoulder movement and wrist action during the release.",
       "watchUrl": "https://www.youtube.com/watch?v=B1sn26T6ZQc",
       "embedUrl": "https://www.youtube-nocookie.com/embed/B1sn26T6ZQc"
     },
     {
       "provider": "youtube",
       "title": "Dryland puckwork",
-      "summary": "The last heading and player title identify individual puck handling on land as the focus of this recording.",
+      "summary": "The dryland puck exercise comes from USA Underwater Hockey’s beginner DVD.",
       "watchUrl": "https://www.youtube.com/watch?v=K7Uu7SPvLps",
       "embedUrl": "https://www.youtube-nocookie.com/embed/K7Uu7SPvLps"
     }

@@ -8,7 +8,7 @@
     "playbook:sources:atlantis-flick"
   ],
   "category": "skills-coaching",
-  "subcategory": "individual-technique",
+  "subcategory": "Individual technique",
   "tags": [
     "flick",
     "direction",
@@ -65,21 +65,21 @@
     {
       "provider": "youtube",
       "title": "Flick demonstration",
-      "summary": "The coaching page places this demonstration immediately after the body, arm and wrist explanation. The summary is based on that placement and the lesson text.",
+      "summary": "Atlantis pairs the demonstration with its account of leg drive, shoulder movement and wrist action during the release.",
       "watchUrl": "https://www.youtube.com/watch?v=B1sn26T6ZQc",
       "embedUrl": "https://www.youtube-nocookie.com/embed/B1sn26T6ZQc"
     },
     {
       "provider": "youtube",
       "title": "Wall attack and forward pass",
-      "summary": "The adjacent match caption identifies black number two carrying up the wall and sending the puck forward to a teammate.",
+      "summary": "Atlantis points out the black team’s number two carrying up the wall and lifting a pass to a teammate ahead.",
       "watchUrl": "https://www.youtube.com/watch?v=azT0YnmXvak&clip=Ugkx935K7QFF-yKCZaF-Or8vbfpqoTTmEdmZ&clipt=EMDoNhjzmDc",
       "embedUrl": "https://www.youtube-nocookie.com/embed/azT0YnmXvak?clip=Ugkx935K7QFF-yKCZaF-Or8vbfpqoTTmEdmZ&clipt=EMDoNhjzmDc"
     },
     {
       "provider": "youtube",
       "title": "Passing from an advantage",
-      "summary": "Atlantis describes this clip as a black-team player collecting the puck from an advantage and flicking forward. The caption supplies the play description.",
+      "summary": "In Atlantis’s example, a black-team player takes the restart puck and flicks it forward.",
       "watchUrl": "https://www.youtube.com/watch?v=z7FpsMQHGmc&clip=UgkxGdtUay3uer_ed9ZQ84EPoNgU-3NL3MTP&clipt=ELTi2gEYvInbAQ",
       "embedUrl": "https://www.youtube-nocookie.com/embed/z7FpsMQHGmc?clip=UgkxGdtUay3uer_ed9ZQ84EPoNgU-3NL3MTP&clipt=ELTi2gEYvInbAQ"
     }

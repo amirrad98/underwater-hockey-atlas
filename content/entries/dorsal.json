@@ -5,7 +5,7 @@
     "suppliers:suppliers:dorsal"
   ],
   "category": "equipment",
-  "subcategory": "Shops, manufacturers and ordering",
+  "subcategory": "Manufacturers",
   "tags": [
     "suppliers",
     "equipment"
@@ -15,13 +15,15 @@
     {
       "heading": "What Dorsal wanted to change",
       "paragraphs": [
-        "The manufacturer describes a brief that combined durability, no repainting, freedom from splinters, adaptability and comfort. That combination is more informative than a simple claim of strength. A production stick could be made repeatably yet still allow its user to alter the shape to suit their hand or preferred playing edge. The goals address both the time spent maintaining a stick and the control a player wants over its shape. The homepage states the intended result in broad language. It does not give blade dimensions, a numerical material hardness, a test protocol for durability or the precise alterations that would remain legal at a particular competition. Those questions require more specific model information and the rules in effect for the event."
+        "Dorsal describes its starting point as the maintenance of a wooden hockey stick. The company wanted a stick that a player could shape, keep comfortable in the hand and use without repainting. Splinters and breakage also figure in its account of the older equipment. Its linked Sticks page explains the construction it chose. The sticks are injection moulded from a plastic and rubber composite. Dorsal attributes strength to the plastic and some flexibility to the rubber.",
+        "The surface treatment makes the material choice visible. According to the maker, a wood rasp roughens the surface enough to expose rubber fibres, producing the heavy texture it offers. The model page also describes a lifetime replacement guarantee and gives email as the way to request a replacement for a broken stick."
       ]
     },
     {
       "heading": "Who the company says uses its sticks",
       "paragraphs": [
-        "Under its result heading the company mentions elite, club and beginner players. A further heading associates the sticks with Turkish players in a world final. The homepage uses that reference to illustrate adoption of the product. It gives no score, date, division or evidence that every player in an entire championship chose the same model. A result archive would need additional event evidence before attaching the reference to a particular final. The navigation directs readers separately to sticks, a where-to-buy list and a contact page. Those routes answer different questions for a player who likes a design seen in footage. First identify the model and handedness, then look for a regional seller and check availability for that specific choice."
+        "On the homepage, the company describes use by beginners, club players and elite competitors. It singles out Turkish players in a world final. For readers choosing equipment, the more useful comparison is on its model page. The Original has a recess for the player’s name and a cranked handle intended to lift the fingers while keeping the stick close to the floor.",
+        "Dorsal lists the Original as right-handed, 290 millimetres long and 70 millimetres wide. The Elite has a tighter hook and comes in left- and right-handed versions. Its listed length is 275 millimetres and its width 60 millimetres. Both model descriptions say the stick floats. The dealer list and contact page are separate routes from the homepage for players looking for local stock."
       ]
     }
   ],
@@ -42,7 +44,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Also reviewed https://www.dorsalgear.co.nz/sticks.html (construction, lifetime guarantee and Original/Elite model specifications).",
     "note": "Retrieved 200 https://www.dorsalgear.co.nz/ via 1 HTTP request."
   },
   "attribution": {
@@ -59,21 +61,21 @@
     {
       "provider": "youtube",
       "title": "Underwater Hockey Freestyle 3 - Ocean Edition",
-      "summary": "The title identifies an ocean edition of the third underwater hockey freestyle film. Dorsal places it among its hockey features.",
+      "summary": "The uploader places the third freestyle film in Croatia in 2013.",
       "watchUrl": "https://www.youtube.com/watch?v=56avnlsMZuo",
       "embedUrl": "https://www.youtube-nocookie.com/embed/56avnlsMZuo"
     },
     {
       "provider": "youtube",
       "title": "Underwater Hockey freestyle",
-      "summary": "The video is labelled as underwater hockey freestyle, distinct from a competitive fixture in the manufacturer’s other references.",
+      "summary": "Jake and Jess use Dorsal sticks in a freestyle sequence involving glove touches and flicks. The uploader describes the flicking as hazardous.",
       "watchUrl": "https://www.youtube.com/watch?v=suIUd1aOTtQ",
       "embedUrl": "https://www.youtube-nocookie.com/embed/suIUd1aOTtQ"
     },
     {
       "provider": "youtube",
       "title": "Underwater Hockey Freestyle II",
-      "summary": "Provider metadata identifies the second underwater hockey freestyle film in the series shown on the Dorsal homepage.",
+      "summary": "The uploader identifies the returning New Zealand players in this second freestyle film.",
       "watchUrl": "https://www.youtube.com/watch?v=QCxGtEP1h8I",
       "embedUrl": "https://www.youtube-nocookie.com/embed/QCxGtEP1h8I"
     }

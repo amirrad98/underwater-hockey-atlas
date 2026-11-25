@@ -5,7 +5,7 @@
     "world:sources:act-facility"
   ],
   "category": "world",
-  "subcategory": "oceania",
+  "subcategory": "Oceania",
   "tags": [
     "facility access",
     "Greenway",
@@ -16,15 +16,15 @@
     {
       "heading": "Read the directions from the facility side",
       "paragraphs": [
-        "The centre describes its position in Greenway relative to the lake and city centre. In the Driving section it suggests access by the Tuggeranong highway and gives an approximate seventeen-minute drive from the city centre. That is the operator’s orientation for visitors. It is not a measured journey time for a particular day or a precise location for the playing court inside the building. A traveller comparing map results should first identify the centre and its suburb, then use the access guidance.",
-        "The parking paragraph places free parking directly outside and says accessible parking is available. It does not tell a visitor whether a particular bay will be empty at practice time. That distinction matters if someone is working backward from a fixed pool booking."
+        "The ACT club and the leisure centre use the same Greenway landmark. The club gives the corner of Athllon Drive and Anketell Street in Tuggeranong as its session address. Its parking guidance places free spaces immediately outside the building, including accessible parking.",
+        "For a visit by bus, use the stop named for Lakeside Leisure Centre on Anketell Street. The centre identifies the R4 route. Greenway is the suburb, Tuggeranong is the district and Lakeside is the pool name. Those three names help match the club notice to the stop and the building when comparing a journey planner with the practice announcement."
       ]
     },
     {
       "heading": "Match the bus stop with the hockey listing",
       "paragraphs": [
-        "For public transport the page names route R4 and the Lakeside Leisure Centre stop on Anketell Street. The street and centre names provide a more useful cross-check for arrival than a pin for Greenway as a whole. The ACT club’s own notice independently places its Thursday social game at Lakeside. The club and the facility are answering different practical questions.",
-        "Together the sources let an Atlas reader connect a team’s stated venue with the operator’s suggested arrival route. The centre’s directions alone contain no team registration, beginner equipment offer or session time. A visit for hockey therefore still depends on the organizer’s session information as well as access to the building."
+        "The ACT club lists a Thursday evening social game from eight until nine at this venue. It invites newcomers to message before a first session and advertises the first visit as free. New players with basic water competency can try the sport alongside experienced club members. The club also lists training evenings, social activities and competitions alongside its regular social match.",
+        "For a first visit, the club asks players to bring swimwear and a towel. Its loan kit covers the pieces that distinguish hockey from an ordinary swim, including the short stick, protective glove and cap. Players who already own a mask, snorkel or fins are encouraged to bring them. The directions and the session notice together give a newcomer a route to the building and a practical list for the pool deck."
       ]
     }
   ],
@@ -45,7 +45,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the source through the web retrieval service after direct HTTP access failed.",
+    "method": "Read the source through the web retrieval service after direct HTTP access failed. Also reviewed https://www.actunderwaterhockey.com/ (Thursday social games, Club Activities and Gear & What to Bring).",
     "note": "The public facility directions were readable using the secondary retrieval service. Retrieved 403 https://www.lakesideleisure.com.au/contact/getting-here/ via 2 HTTP requests."
   },
   "attribution": {

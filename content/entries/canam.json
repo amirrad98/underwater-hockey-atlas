@@ -8,7 +8,7 @@
     "suppliers:suppliers:canam"
   ],
   "category": "equipment",
-  "subcategory": "Suppliers and club equipment",
+  "subcategory": "Suppliers",
   "tags": [
     "equipment",
     "buying guide"
@@ -62,7 +62,7 @@
     {
       "provider": "youtube",
       "title": "CAMO Montreal 6v6, Sponsored by CANAM Underwater Hockey",
-      "summary": "The publisher’s title identifies six-a-side footage from CAMO Montréal and names CanAm as sponsor.",
+      "summary": "Mark Borgiasz visits CAMO’s 2014 six-a-side tournament. The report moves from the pool deck and support staff to underwater play.",
       "watchUrl": "https://www.youtube.com/watch?v=f8l_wT4OeNE",
       "embedUrl": "https://www.youtube-nocookie.com/embed/f8l_wT4OeNE"
     }

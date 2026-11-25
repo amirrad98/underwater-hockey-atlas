@@ -5,7 +5,7 @@
     "rules:resources:wuha-l1-course"
   ],
   "category": "rules-refereeing",
-  "subcategory": "Referee education",
+  "subcategory": "Referee education and assessment",
   "tags": [
     "New Zealand",
     "Level 1",
@@ -59,141 +59,141 @@
   "embeds": [
     {
       "provider": "youtube",
-      "title": "The Referee's",
-      "summary": "The course begins with a video about the officials themselves. Topic identified from the publisher title and course listing.",
+      "title": "The Referees: Advantage, Timeouts",
+      "summary": "This Level 1 lesson introduces the referee’s responsibilities and signals. Wellington groups it with advantage decisions and timeouts.",
       "watchUrl": "https://www.youtube.com/watch?v=UbSKrg2W_XU",
       "embedUrl": "https://www.youtube-nocookie.com/embed/UbSKrg2W_XU"
     },
     {
       "provider": "youtube",
       "title": "The Kit",
-      "summary": "The equipment module introduces what an official takes to the pool. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=ywsCHKXi_mI",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ywsCHKXi_mI"
     },
     {
       "provider": "youtube",
       "title": "Starting Play",
-      "summary": "The opening-play item concerns the referee’s role when the game starts. Topic identified from the publisher title and course listing.",
+      "summary": "TUHA’s accompanying example shows why a hand must be visible at the end line before the starting signal.",
       "watchUrl": "https://www.youtube.com/watch?v=uh7H0yqzAPw",
       "embedUrl": "https://www.youtube-nocookie.com/embed/uh7H0yqzAPw"
     },
     {
       "provider": "youtube",
       "title": "The Scoring Process",
-      "summary": "This lesson follows the decision process around a goal. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=p5D5WwRsGo4",
       "embedUrl": "https://www.youtube-nocookie.com/embed/p5D5WwRsGo4"
     },
     {
       "provider": "youtube",
       "title": "Equal Puck",
-      "summary": "This item identifies the equal-puck restart. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=mj4l-zj1FJU",
       "embedUrl": "https://www.youtube-nocookie.com/embed/mj4l-zj1FJU"
     },
     {
       "provider": "youtube",
       "title": "Advantage Puck",
-      "summary": "The topic is restarting play with an advantage puck. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=Hr8XxlIDVAc",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Hr8XxlIDVAc"
     },
     {
       "provider": "youtube",
       "title": "Breaking (False Start)",
-      "summary": "The course treats leaving early at the start as a distinct offence. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=EKDFSvj7LK0",
       "embedUrl": "https://www.youtube-nocookie.com/embed/EKDFSvj7LK0"
     },
     {
       "provider": "youtube",
       "title": "Illegal Advancement",
-      "summary": "This segment concerns moving the puck forward illegally. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=ndw4lyVxDlk",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ndw4lyVxDlk"
     },
     {
       "provider": "youtube",
       "title": "Stick Infringement",
-      "summary": "The focus is illegal use of the stick. Topic identified from the publisher title and course listing.",
+      "summary": "The linked teaching notes discuss first contact in a tackle and a second player using a stick to push a teammate’s stick.",
       "watchUrl": "https://www.youtube.com/watch?v=v_Dy-izUZ_w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/v_Dy-izUZ_w"
     },
     {
       "provider": "youtube",
       "title": "Obstruction and Barging",
-      "summary": "Two interference offences share one course segment, obstruction and barging. Topic identified from the publisher title and course listing.",
+      "summary": "TUHA uses the clip to discuss blocked routes to the puck and physical contact with an opponent.",
       "watchUrl": "https://www.youtube.com/watch?v=kuns2RVBvp8",
       "embedUrl": "https://www.youtube-nocookie.com/embed/kuns2RVBvp8"
     },
     {
       "provider": "youtube",
       "title": "Puck out of Bounds",
-      "summary": "This segment addresses a puck that leaves the playing area. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=d-YHqMC97EQ",
       "embedUrl": "https://www.youtube-nocookie.com/embed/d-YHqMC97EQ"
     },
     {
       "provider": "youtube",
       "title": "Holding the Barrier",
-      "summary": "The topic is using the barrier as a handhold during play. Topic identified from the publisher title and course listing.",
+      "summary": "TUHA distinguishes incidental contact with the barrier from pulling on it to move or hold position.",
       "watchUrl": "https://www.youtube.com/watch?v=Ek16ZqHqDv8",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Ek16ZqHqDv8"
     },
     {
       "provider": "youtube",
       "title": "Illegally Stopping the Puck",
-      "summary": "The module concerns methods of stopping the puck that the rules prohibit. Topic identified from the publisher title and course listing.",
+      "summary": "The lesson asks whether a player moved into the puck’s path or was hit by a puck already moving.",
       "watchUrl": "https://www.youtube.com/watch?v=IkxwFAPZZbg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/IkxwFAPZZbg"
     },
     {
       "provider": "youtube",
       "title": "Delay of Game (The Corner Rule)",
-      "summary": "The course connects the corner rule with delay of game. Topic identified from the publisher title and course listing.",
+      "summary": "The accompanying TUHA lesson looks at successive players holding the puck in the corner and the need to bring it out.",
       "watchUrl": "https://www.youtube.com/watch?v=juI7DgWQaPc",
       "embedUrl": "https://www.youtube-nocookie.com/embed/juI7DgWQaPc"
     },
     {
       "provider": "youtube",
       "title": "Illegal Substitution",
-      "summary": "The referee course covers substitutions that break the rules. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=4nZUjTNwvdU",
       "embedUrl": "https://www.youtube-nocookie.com/embed/4nZUjTNwvdU"
     },
     {
       "provider": "youtube",
       "title": "Illegal use of Free Arm",
-      "summary": "This item concerns prohibited use of the arm that is free of the stick. Topic identified from the publisher title and course listing.",
+      "summary": "TUHA asks whether the player uses the free arm to gain an advantage over an opponent.",
       "watchUrl": "https://www.youtube.com/watch?v=PrEQ_oZ6JdU",
       "embedUrl": "https://www.youtube-nocookie.com/embed/PrEQ_oZ6JdU"
     },
     {
       "provider": "youtube",
       "title": "Unsportsmanlike Conduct",
-      "summary": "The course sets aside a segment for unsportsmanlike conduct. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=fhYjlDVpuKE",
       "embedUrl": "https://www.youtube-nocookie.com/embed/fhYjlDVpuKE"
     },
     {
       "provider": "youtube",
       "title": "Penalty Shot",
-      "summary": "The penalty shot has its own course item. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=Re7Q20rzx-4",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Re7Q20rzx-4"
     },
     {
       "provider": "youtube",
       "title": "Penalty Goal",
-      "summary": "A penalty goal is listed separately from the penalty shot. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=pW3Jg3Q_6Rg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/pW3Jg3Q_6Rg"
     },
     {
       "provider": "youtube",
       "title": "The Sin Bin",
-      "summary": "The concluding item names the penalty area where excluded players serve time. Topic identified from the publisher title and course listing.",
+      "summary": "The uploader describes the rule topic only.",
       "watchUrl": "https://www.youtube.com/watch?v=9RBVe2-Chlo",
       "embedUrl": "https://www.youtube-nocookie.com/embed/9RBVe2-Chlo"
     }

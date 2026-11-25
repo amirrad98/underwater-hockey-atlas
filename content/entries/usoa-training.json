@@ -5,13 +5,19 @@
     "rules:resources:usoa-training"
   ],
   "category": "rules-refereeing",
-  "subcategory": "National refereeing resources",
+  "subcategory": "Referee education and assessment",
   "tags": [
     "national federation",
     "officials"
   ],
   "summary": "USOA separates a basic rules course with learning materials and a test from public overviews of referee grades. Its training index also distinguishes the deck staff introduction from the dated national training plan and player survey.",
   "sections": [
+    {
+      "heading": "From deck duty to evaluated water games",
+      "paragraphs": [
+        "The programme distinguishes the qualification from the assignment. A player who passes the basic rules course can act as a volunteer official while competing. A dedicated referee is assigned to the tournament schedule and does not compete in it. Deck duty covers timing and scoring. A trained reviewer checks logbooks, while an evaluator observes performance and coaches the referee. The basic standards specify five logged water games and a recommendation before the Level 1 course."
+      ]
+    },
     {
       "heading": "What a learner can actually find",
       "paragraphs": [
@@ -42,7 +48,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed 2022 referee training programme, Definitions p. 7 and Basic Referee Quality Standards in https://cdn4.sportngin.com/attachments/document/474e-2712378/USOA_Referee_Training_Program_for_Underwater_Hockey.pdf.",
     "note": "Retrieved 200 https://www.underwater-society.org/uwhreftraining via 1 HTTP request."
   },
   "attribution": {

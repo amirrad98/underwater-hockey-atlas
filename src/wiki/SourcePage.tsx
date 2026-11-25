@@ -1,3 +1,4 @@
+import { readingDate } from './date';
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { BookOpen, ClipboardList, ExternalLink, Play } from 'lucide-react';
 import { articles } from '../data';
@@ -288,7 +289,7 @@ export default function SourcePage({
         </h2>
         <p>
           {entry.attribution.publisher} · {entry.attribution.language} · Checked{' '}
-          {entry.access.checkedOn}
+          {readingDate(entry.access.checkedOn)}
         </p>
         <p>{entry.attribution.rights}</p>
         <a href={entry.attribution.url} target="_blank" rel="noreferrer">

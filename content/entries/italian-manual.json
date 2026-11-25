@@ -4,8 +4,8 @@
   "inventoryIds": [
     "coaching:sources:italian-manual"
   ],
-  "category": "learn",
-  "subcategory": "Handbooks",
+  "category": "skills-coaching",
+  "subcategory": "Coach education and manuals",
   "tags": [
     "Italy",
     "history",
@@ -13,6 +13,12 @@
   ],
   "summary": "This Italian first edition combines a participant’s history of the sport in Bologna with a coaching handbook. The most distinctive material connects the early clubs and competitions to practical advice on decisions made by an entire team.",
   "sections": [
+    {
+      "heading": "Learning to feel the puck before changing direction",
+      "paragraphs": [
+        "Sections 7.3 and 7.4 pair two stick skills. In the first, the player rolls the puck along both edges of the stick and feels its weight through the blade. In the V movement the player brings the puck from ahead on one side, under the body, and out ahead on the opposite side. Raising the chest while keeping the hips low creates space to change direction. The manual returns to the same idea in section 7.6, where the defender follows a recovered puck through the change of direction."
+      ]
+    },
     {
       "heading": "Bologna as a starting point",
       "paragraphs": [
@@ -43,7 +49,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the 2015 Italian PDF, including the historical account, almanac, contents and positional material.",
+    "method": "Read the 2015 Italian PDF, including the historical account, almanac, contents and positional material. Reviewed sections 7.3–7.6, PDF pp. 65–66.",
     "note": "Retrieved 200 https://www.circoloinzani.it/wp/wp-content/uploads/2020/02/LEONE-TAROZZI-UWH-FOR-DUMMIES.pdf via 1 HTTP request."
   },
   "attribution": {

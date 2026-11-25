@@ -1,0 +1,33 @@
+export const collectionNotes: Record<string,string[]> = {
+  gaps_and_next_checks: [
+    'CMAS document coverage varies by edition. The source pages identify available federation copies.',
+    'The Czech library has conflicting translation listings.',
+    'The equivalence of translated editions across federations remains uncertain.',
+    'US training requirements vary by qualification and programme date.',
+    'The languages and revision of the Level 3 workbook remain uncertain.',
+    'The collection has no federation-approved, medically reviewed hockey conditioning programme.',
+    'Concussion and return-to-play policies have different dates and jurisdictions.',
+    'Course dates, fees and admissions can change between intakes.',
+    'Rights to diagrams, films, slides and rulebooks remain with their publishers.',
+  ],
+  coverage_gaps: [
+    'Some national entries identify a federation without a confirmed local training session.',
+    'Latin American coverage is strongest in Argentina and Colombia. The Brazilian sources include historical programmes.',
+    'South Africa provides the directory’s detailed African club sample.',
+    'Mapped points have different precision. A suburb marker can cover several possible venues.',
+    'Access to individual videos and document editions varies by publisher.',
+    'The directory describes organisations and venues. Club membership lists are outside its scope.',
+  ],
+  qualityFlags: [
+    'Two versions of the fifth Atlantis block describe different subjects, support play and formation under pressure.',
+    'An older German manual encourages suppressing the urge to breathe. Follow the supervised safety guidance in this wiki.',
+    'A coaching manual’s tactical advice and the rule edition used at an event can have different dates.',
+    'Club kit lists reflect local pool requirements. Check the event regulations for competition equipment.',
+    'Some Atlantis teaching pages have changed or refer to unfinished videos.',
+    'Some CMAS downloads require an account. The individual reading pages identify accessible copies.',
+    'CanAm’s official contact address is in the United States.',
+    'Retail prices, shipping offers and performance claims come from the seller.',
+    'Asian and African coaching materials have limited representation in this collection.',
+    'Some training platforms restrict access to registered participants.',
+  ],
+};

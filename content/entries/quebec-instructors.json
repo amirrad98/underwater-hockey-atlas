@@ -5,7 +5,7 @@
     "coaching:sources:quebec-instructors"
   ],
   "category": "skills-coaching",
-  "subcategory": "Coach education",
+  "subcategory": "Coach education and manuals",
   "tags": [
     "Quebec",
     "recreational instruction",
@@ -60,7 +60,7 @@
     {
       "provider": "youtube",
       "title": "Discovering underwater hockey",
-      "summary": "Québec Subaquatique lists this French-language introduction in its hockey resources. The video title and federation listing identify its subject.",
+      "summary": "Robert Frosi introduces the Canadian club scene as Québec prepares to host the twentieth world championships.",
       "watchUrl": "https://www.youtube.com/watch?v=UzhO5trZ7oE",
       "embedUrl": "https://www.youtube-nocookie.com/embed/UzhO5trZ7oE"
     }

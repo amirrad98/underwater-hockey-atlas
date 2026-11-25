@@ -765,7 +765,7 @@ export const clubProfile: ClubProfile = {
       "id": "fall_2026_schedule",
       "title": "Fall-semester practice announcement",
       "url": "https://www.instagram.com/p/DdNdRpuRzGU/",
-      "note": "Displayed date September 12; DOM timestamp 2026-09-13T02:17:53.000Z. Specifies fall semester and first practice September 13.",
+      "note": "Specifies fall semester and first practice September 13.",
       "checkedAt": "2026-10-02",
       "publishedDate": "2026-09-12"
     },
@@ -773,7 +773,7 @@ export const clubProfile: ClubProfile = {
       "id": "latest_social",
       "title": "After-practice team social",
       "url": "https://www.instagram.com/p/Dd0TIBNAOkB/",
-      "note": "Post timestamp 2026-09-28T04:14:18.000Z. Caption describes a completed after-practice social at the Dudley; date is local Pacific conversion.",
+      "note": "Caption describes a completed after-practice social at the Dudley.",
       "checkedAt": "2026-10-02",
       "publishedDate": "2026-09-27"
     },
@@ -781,7 +781,7 @@ export const clubProfile: ClubProfile = {
       "id": "nationals_2026_report",
       "title": "Club report from 2026 Canadian Nationals",
       "url": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
-      "note": "Displayed date May 18; post timestamp 2026-05-19T00:38:50.000Z. Reports second nationals for revived team, scoring in every game, and thanks NOVA.",
+      "note": "Reports second nationals for revived team, scoring in every game, and thanks NOVA.",
       "checkedAt": "2026-10-02",
       "publishedDate": "2026-05-18"
     },
@@ -789,7 +789,7 @@ export const clubProfile: ClubProfile = {
       "id": "leadership_2025",
       "title": "Public leadership handover",
       "url": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
-      "note": "Original timestamp 2025-04-03T23:43:20.000Z. Ella hands over co-presidency to Keegan and Phoenix. Does not establish October 2026 officers.",
+      "note": "Ella hands over co-presidency to Keegan and Phoenix. Does not establish October 2026 officers.",
       "checkedAt": "2026-10-02",
       "publishedDate": "2025-04-03"
     },
@@ -797,7 +797,7 @@ export const clubProfile: ClubProfile = {
       "id": "agm_2026",
       "title": "2026 AGM announcement",
       "url": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
-      "note": "Announces March 25 AGM with executive positions open. Displayed March 14; timestamp 2026-03-15T00:59:10.000Z. Election results not found.",
+      "note": "Announces March 25 AGM with executive positions open. Election results not found.",
       "checkedAt": "2026-10-02",
       "publishedDate": "2026-03-14"
     },
@@ -805,7 +805,7 @@ export const clubProfile: ClubProfile = {
       "id": "tournament_3v3_2026",
       "title": "Third annual 3v3 tournament report",
       "url": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
-      "note": "Timestamp 2026-03-30T17:42:47.000Z. Reports completed end-of-semester third annual 3v3 tournament; precise event day not stated.",
+      "note": "Reports completed end-of-semester third annual 3v3 tournament; precise event day not stated.",
       "checkedAt": "2026-10-02",
       "publishedDate": "2026-03-30"
     },
@@ -837,7 +837,7 @@ export const clubProfile: ClubProfile = {
       "id": "city_map",
       "title": "Canfor Leisure Pool map linked by City",
       "url": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
-      "note": "Destination coordinates encoded in City-linked place URL; use !3d/!4d values, not map viewport coordinates.",
+      "note": "The City links to the Canfor Leisure Pool entrance on Google Maps.",
       "checkedAt": "2026-10-02",
       "publishedDate": null
     },

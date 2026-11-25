@@ -5,7 +5,7 @@
     "rules:resources:cmas-clean-sport"
   ],
   "category": "safety-health",
-  "subcategory": "Safety evidence and guidance",
+  "subcategory": "Clean sport",
   "tags": [
     "health",
     "supervision"
@@ -15,13 +15,13 @@
     {
       "heading": "From the code to the correct edition of the list",
       "paragraphs": [
-        "The page starts with a heading for published sanctions and then groups WADA rules and information together. Within that second group, the World Anti-Doping Code, international standards, information for athletes and support personnel, and a list of accredited laboratories have separate destinations. These are different layers of the system. A reader trying to identify the prohibited status of a substance needs the applicable list and its definitions, while a reader checking an analytical laboratory needs the accreditation information. The portal includes both the 2027 list and a separate summary of major modifications with explanatory notes. A change summary helps explain differences between editions. It does not replace checking the version applicable on the date of a competition."
+        "The page starts with a heading for published sanctions and then groups WADA rules and information together. Within that second group, the World Anti-Doping Code, international standards, information for athletes and support personnel, and a list of accredited laboratories have separate destinations. These are different layers of the system. A reader trying to identify the prohibited status of a substance needs the applicable list and its definitions, while a reader checking an analytical laboratory needs the accreditation information. The portal includes both the 2027 list and a separate summary of major modifications with explanatory notes. A change summary helps explain differences between editions. For an event near the change of year, the date of competition determines which edition to consult."
       ]
     },
     {
       "heading": "Education, administration and reporting",
       "paragraphs": [
-        "The CMAS portal includes an e-learning route and an ADAMS login. An athlete accessing an administrative system is undertaking a different activity from reading general educational material. The displayed list also identifies a video tutorial and describes an athlete user guide as pending. Elsewhere on the page the federation identifies education requirements for national federations under its own rules, with the version marked 2023. A confidential reporting route through REVEAL is presented for information that may support investigation of violations or criminal behaviour. The presence of a reporting mechanism does not establish that a named athlete has committed an offence. For a hockey club, the page’s value is to distinguish the official resource for learning, checking an applicable edition, managing a record or communicating a concern."
+        "The CMAS portal includes an e-learning route and an ADAMS login. An athlete accessing an administrative system is undertaking a different activity from reading general educational material. The displayed list also identifies a video tutorial and describes an athlete user guide as pending. Elsewhere on the page the federation identifies education requirements for national federations under its own rules, with the version marked 2023. A confidential reporting route through REVEAL is presented for information that may support investigation of violations or criminal behaviour. The reporting channel is a separate destination from the published sanctions list that opens this portal. For a hockey club, the page’s value is to distinguish the official resource for learning, checking an applicable edition, managing a record or communicating a concern."
       ]
     }
   ],

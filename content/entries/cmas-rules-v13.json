@@ -6,7 +6,7 @@
     "playbook:sources:cmas-rules-v13"
   ],
   "category": "rules-refereeing",
-  "subcategory": "rulebooks",
+  "subcategory": "International rulebooks and regulations",
   "tags": [
     "CMAS",
     "version 13",
@@ -15,6 +15,26 @@
   ],
   "summary": "The February 2025 Rules of Play bring the two previous playing-rule volumes into one 53-page document. The pool, squad, match clock and referee decisions each have separate clauses. Several details change what a reader might conclude from the sport’s short introductory descriptions.",
   "sections": [
+    {
+      "heading": "Equipment at inspection",
+      "paragraphs": [
+        "Rules 3.3.2–3.3.6 cover the hand, face and head. A glove must contrast with the stick and puck, and must have neither rigid reinforcement nor webbing that assists propulsion. Players use a pliable non-metal snorkel, protection against mouth injuries, and a cap with firm ear protectors. Rule 3.3.7 permits soft knee and elbow protection."
+      ]
+    },
+    {
+      "heading": "From an infringement to the restart",
+      "paragraphs": [
+        "The severity of the foul determines the personal sanction under rule 17.1. A minor incident can draw a caution. The referee can also send a player out for one, two or five minutes, or dismiss the player for the rest of the match. Table 17.7.1 relates the offence to intent and repetition. For example, standing on the playing area accidentally on a first infringement calls for a caution in the table, while a deliberate first infringement carries a minute.",
+        "The scoring opportunity matters separately. When a foul within the three-metre goal area prevents a likely goal, rule 17.8 stops the clock for a penalty shot. Two eligible attackers face one defender. Under 17.9 a severe foul that denies an almost certain goal can instead produce a penalty goal, even when the offence took place away from the trough."
+      ]
+    },
+    {
+      "heading": "Deciding a goal and signalling the decision",
+      "paragraphs": [
+        "Rule 15.4.1 requires the whole puck to enter the scoring space after travelling off a stick. Inside that space it must touch the back or bottom of the frame. Passing above the trough without making that contact does not score. Figures 15D and 15E illustrate the boundary cases. Under rule 13.1.8 the officials first confirm their agreement with a finger pointed up near the head, then raise both arms with open hands.",
+        "Two other signals help spectators follow a stoppage. Crossed fists overhead mean an equal puck (13.1.4). For a time penalty the referee indicates the player and then the penalty box with one arm, showing the duration overhead with the other hand (13.1.6)."
+      ]
+    },
     {
       "heading": "Check the pool as a whole",
       "paragraphs": [
@@ -58,7 +78,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read PDF text on pp. 1–5, 12–14 and the pages containing rules 14.2 and 16.1; checked figure 1A labels.",
+    "method": "Read PDF text on pp. 1–5, 12–14 and the pages containing rules 14.2 and 16.1; checked figure 1A labels. Reviewed rules 13.1 and 15.4. Reviewed rules 17.1 and 17.7–17.9. Reviewed rules 3.3.2–3.3.7.",
     "note": "Australian federation mirror of the 53-page CMAS v13.0 edition approved 8 February 2025. Retrieved 200 https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf via 1 HTTP request."
   },
   "attribution": {

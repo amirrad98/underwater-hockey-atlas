@@ -136,6 +136,8 @@ function validate(e: Entry, seen: Map<string, string>) {
     }
   }
   checkEntryProse(blocks);
+  const proseWords = words(e.sections.flatMap(section => section.paragraphs).join(' '));
+  assert.ok(new Set(proseWords).size >= proseWords.length * 0.24, 'insufficient vocabulary diversity');
   let quoted = 0;
   for (const q of e.quotes ?? []) {
     nonblank(q.text); nonblank(q.locator);
@@ -275,4 +277,14 @@ test('README and provenance state the same complete access totals as the live co
 test('each source has a distinct title in search and the library', () => {
   const titles = entries.map(entry => entry.title.normalize('NFKC').toLowerCase().trim());
   assert.equal(new Set(titles).size, entries.length);
+});
+
+test('every entry has a controlled topic and beginning players have a dedicated starting collection', () => {
+  const topics = read('src/wiki/topics.json');
+  const beginners = ['atlantis', 'atlantis-beginners', 'boa-intro', 'brazil-cbpds', 'club-gear', 'fvas-course', 'stirling-diy', 'tuha-beginners', 'uha-videos'];
+  assert.deepEqual(entries.filter(e => e.category === 'learn').map(e => e.id).sort(), beginners.sort());
+  for (const e of entries) {
+    assert.ok(Object.keys(topics[e.category]).length <= 8);
+    assert.ok(topics[e.category][e.subcategory ?? '']?.length > 40, e.id);
+  }
 });

@@ -1,0 +1,53 @@
+{
+  "learn": {
+    "Game introductions": "Start with a federation or club overview of how six swimmers move the puck. Compare equipment and team roles before reading the competition rules.",
+    "First sessions and courses": "These clubs and federations describe a first practice, a trial class or an introductory course. Look for what to bring, who supervises and how to join."
+  },
+  "rules-refereeing": {
+    "International rulebooks and regulations": "Start with the CMAS Rules of Play for decisions in the water. Tournament regulations and commission documents cover event administration.",
+    "CMAS determinations and interpretations": "Use commission rulings to follow a specific dispute about play, eligibility or ranking. Check the ruling date and the competition it addresses.",
+    "National rules and documents": "National federations publish translations, domestic amendments and season regulations. Match the language, edition and event before applying a clause.",
+    "Referee education and assessment": "Find signals, conduct expectations and course material for officials. Compare beginner instruction with the assessment standards for experienced referees.",
+    "Commentary": "These language editions present an author’s perspective on fouls. Each page identifies what can be learned from the public book listing."
+  },
+  "equipment": {
+    "Supplier history and exclusions": "Trace former suppliers, changes in ownership and shops with uncertain ordering information. These records explain the limits of the directory.",
+    "Club and pool equipment": "Read about goals, team pucks and equipment for schools or clubs. Start with the equipment used by the whole group.",
+    "Equipment guidance and specifications": "Compare stick profiles, fin designs, caps and federation equipment requirements. Look at fit and the rules for the event where the kit will be used.",
+    "Manufacturers": "Explore makers’ accounts of their designs and the equipment they produce for underwater play. Product claims are attributed to the maker.",
+    "Suppliers": "Follow shop, contact and ordering information for individual suppliers. Check the listed destination and delivery terms before arranging an order."
+  },
+  "clubs": {
+    "Governance and insurance": "Look up club administration, affiliation, insurance and federation policies. Each organisation sets the scope of its own documents.",
+    "Participation and development": "Read how clubs recruit, develop junior programmes and welcome members. Compare national development resources with Tasmania’s club example.",
+    "TimberWhales in Prince George": "Find practice announcements, membership, team history and competition reports. Dates distinguish an archived event from current participation information."
+  },
+  "world": {
+    "Africa": "Explore hockey in Africa. Start with a federation listing and check the club or venue record for local details.",
+    "Asia": "Explore hockey in Asia. Start with a federation listing and check the club or venue record for local details.",
+    "Europe": "Explore hockey in Europe. Start with a federation listing and check the club or venue record for local details.",
+    "North America": "Explore hockey in North America. Start with a federation listing and check the club or venue record for local details.",
+    "Oceania": "Explore hockey in Oceania. Start with a federation listing and check the club or venue record for local details.",
+    "South America": "Explore hockey in South America. Start with a federation listing and check the club or venue record for local details.",
+    "International directories": "Compare directories that span borders. The CMAS Americas register covers both North and South America."
+  },
+  "competition": {
+    "Events and results": "Find calendar entries, championship reports and results archives. The event, year and division identify which teams a result covers.",
+    "Match broadcasts": "Find video channels, tournament coverage and federation footage policies. Availability depends on the event and broadcaster."
+  },
+  "skills-coaching": {
+    "Individual technique": "Study puck control, passing and the approach to a contested puck. The techniques link the position of the stick to the next playable touch.",
+    "Team play and analysis": "Study support, overloads and team shape, then use match analysis to examine a decision in context.",
+    "Coach education and manuals": "Read coaching handbooks and federation courses. Compare worked practices and assessment requirements at the level you coach."
+  },
+  "safety-health": {
+    "Breath-hold safety": "Read guidance from sporting and diving bodies about supervision and underwater blackout. Research observations describe groups and cannot set safe individual limits.",
+    "Concussion and medical response": "Federation guidance covers medical preparation, concussion recognition and return to play. Check the policy date and jurisdiction.",
+    "Clean sport": "Compare the prohibited list with federation education for athletes and officials. Each edition has its own effective period.",
+    "Club welfare and travel": "Read national guidance on participant welfare, club responsibilities and travel safety."
+  },
+  "history-science": {
+    "History and development": "Follow accounts of the early sport and the growth of particular clubs. Local reports date specific events in each community.",
+    "Research studies": "Read about player movement, physiology and injury. Study design, sample size and measurements determine which conclusions a paper supports."
+  }
+}

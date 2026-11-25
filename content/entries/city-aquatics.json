@@ -5,7 +5,7 @@
     "club:sources:city_aquatics"
   ],
   "category": "world",
-  "subcategory": "Clubs and facilities",
+  "subcategory": "North America",
   "tags": [
     "local evidence",
     "place"
@@ -59,7 +59,7 @@
     {
       "provider": "youtube",
       "title": "Canfor Leisure Pool - Accessibility Tour",
-      "summary": "The city identifies a guided tour of accessibility features at Canfor Leisure Pool. The description comes from the municipal link and the provider title.",
+      "summary": "The City’s accessibility tour identifies the water elevator that helps visitors enter and leave the water at Canfor Leisure Pool.",
       "watchUrl": "https://www.youtube.com/watch?v=BOR-n8rH08g",
       "embedUrl": "https://www.youtube-nocookie.com/embed/BOR-n8rH08g"
     }

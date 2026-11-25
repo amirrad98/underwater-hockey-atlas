@@ -57,7 +57,7 @@ export const collections: Collection[] = [
   {
     catalog: 'coaching',
     key: 'diagramSpecs',
-    title: 'Diagram descriptions',
+    title: 'Coaching diagrams',
     category: 'skills-coaching',
   },
   {
@@ -130,19 +130,19 @@ export const collections: Collection[] = [
     catalog: 'wiki',
     key: 'chapters',
     title: 'Local lessons',
-    category: 'learn',
+    category: 'skills-coaching',
   },
   {
     catalog: 'wiki',
     key: 'conceptGlossary',
     title: 'Concept glossary',
-    category: 'learn',
+    category: 'skills-coaching',
   },
   {
     catalog: 'wiki',
     key: 'readingPaths',
     title: 'Reading paths',
-    category: 'learn',
+    category: 'skills-coaching',
   },
   {
     catalog: 'playbook',
@@ -197,6 +197,8 @@ export const collectionItems = (c: Collection) =>
   catalogs[c.catalog][c.key] as (Raw | string)[];
 export function recordTitle(item: Raw | string) {
   if (typeof item === 'string') return item;
+  if (item.topic === 'Do not treat old manuals as current rulebooks') return 'Rule editions in older manuals';
+  if (typeof item.supplierId === 'string') return citedSource('suppliers', item.supplierId)?.title ?? item.supplierId.replaceAll('-', ' ');
   for (const key of [
     'title',
     'name',

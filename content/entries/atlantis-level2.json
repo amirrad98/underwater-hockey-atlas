@@ -7,7 +7,7 @@
     "playbook:sources:atlantis-level2"
   ],
   "category": "skills-coaching",
-  "subcategory": "coaching-courses",
+  "subcategory": "Coach education and manuals",
   "tags": [
     "curriculum",
     "decision making",
@@ -15,6 +15,12 @@
   ],
   "summary": "Atlantis organizes its second coaching level around five changes in what a player can do with the puck and with teammates. The lesson plan explains where to start, how the blocks build on one another and what a coach should look for before introducing more elaborate tactics.",
   "sections": [
+    {
+      "heading": "What a coach looks for in the first block",
+      "paragraphs": [
+        "Block 1 links a balanced position on the floor to a controlled entry into play. A player keeps the hips low, lifts the chest and looks ahead with the stick ready on the bottom. The surface reset exercise asks players to recognise when they have lost position, surface and choose a new entry. The block ends with a short game under light pressure. The exit standard looks for timely resurfacing and re-entry as well as control of the dive."
+      ]
+    },
     {
       "heading": "Who can start the second level",
       "paragraphs": [
@@ -52,7 +58,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed linked Block 1, Surface Reset, Game Integration and Exit Standard in https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2/Level-2-Block-1.",
     "note": "Retrieved 200 https://wiki.atlantissports.org/en/Coaching/Level-2/Lesson-Plan-2 via 2 HTTP requests."
   },
   "attribution": {

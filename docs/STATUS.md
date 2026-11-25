@@ -85,3 +85,7 @@ Corrected view of round 1 under S1–S3: D3 loses the navigation point (A5); the
 
 Gate 1 round two FAIL (report 07). PG-R2-01: historical matrix omitted new criteria, named rule groups and explicit checks. PG-R2-02: progress delivery workflow untraced. Both corrected in revision 5 for re-audit.
 Gate 1 re-audit PASS (report 08); implementation authorized, all remediation rows open.
+
+Round 2 reader checkpoint 27 (wiki home, library and lesson), delivered to the owner thread. Receipt d34efc11-5dad-4752-a5c8-9f86cb77db73. Reopened criteria await gate 6.
+
+Round 2 progress records, in addition to the previous session’s 24–26 captures, are 27-wiki-reading, 28-wiki-subjects, 29-rulebooks-and-coaching, 30-collections, 31-video-notes and 32-source-prose. Delivery receipts end in 46048383-0017-4faa-b63a-e3fd26a27934 (corrected 27–28 path listing), 2bc65d97-a17f-4ee9-818a-96d36f4bd83a, f1b28081-f807-4b4e-b923-bdd3f6ad86b0, 22282a6f-0857-45ec-bbb8-c4e2af534a57 and 5378eb4d-9685-41cb-a2a0-5fd293596531. The first UI run found insufficient contrast on the home-page beginner link. The expanded-reader scan found catalogue notes in the formation board and a rules lesson. The implementation now resolves board citations locally, presents plain-language rulebook guidance, and uses navy and white on the home-page link.

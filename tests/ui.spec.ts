@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test'
-import { resources } from '../src/data'
+import { sourceIndex, sourceByRecord, entryHref } from '../src/wiki/navigation'
 import { suppliers } from '../src/suppliers'
 
 test('shared search opens references and browser history remains usable', async ({ page }) => {
@@ -24,22 +24,21 @@ test('shared search opens references and browser history remains usable', async 
 
 test('resources expose functional filters and source links', async ({ page }) => {
   await page.goto('/underwater-hockey-atlas/#/atlas/resources')
-  for (const label of ['Topic', 'Language', 'Audience', 'Authority', 'Access']) {
-    const filter = page.getByLabel(label, { exact: true })
-    await expect(filter).toBeVisible()
-    const options = await filter.locator('option').all()
-    expect(options.length).toBeGreaterThan(1)
-    const selected = await options[1].textContent()
-    await filter.selectOption({ index: 1 })
-    const key = label.toLowerCase() as 'topic' | 'language' | 'audience' | 'authority' | 'access'
-    await expect(page.locator('.resource-grid .source')).toHaveCount(resources.filter(resource => resource[key] === selected).length)
-    await filter.selectOption({ index: 0 })
+  const cards = page.locator('.wk-card[data-source]')
+  await expect(cards).toHaveCount(241)
+  for (const [label, key] of [['Wiki category','category'], ['Reading status','status'], ['Source language','language'], ['Source catalogue','catalogs'], ['Source authority','authorities']] as const) {
+    const filter = page.getByRole('combobox', {name:label})
+    const selected = await filter.selectOption({index:1})
+    const expected = sourceIndex.filter(s => Array.isArray(s[key]) ? (s[key] as string[]).includes(selected[0]) : s[key] === selected[0])
+    await expect(cards).toHaveCount(expected.length)
+    await filter.selectOption('')
   }
-  expect(await page.locator('main a[href^="https://"]').count()).toBeGreaterThan(0)
-  await page.getByRole('textbox', { name: 'Search resources', exact: true }).fill('definitely-no-resource-zzzz')
-  await expect(page.getByRole('heading', { name: 'No matching resources' })).toBeVisible()
-  await page.getByRole('button', { name: /Reset filters/ }).click()
-  await expect(page.locator('.resource-grid .source')).toHaveCount(resources.length)
+  expect(await cards.evaluateAll(els => els.every(el => el.getAttribute('href')?.startsWith('#/atlas/wiki/source/')))).toBe(true)
+  await expect(page.locator('main a[href^="https://"]')).toHaveCount(0)
+  await page.getByRole('textbox', {name:'Find a source'}).fill('definitely-no-resource-zzzz')
+  await expect(page.getByText('No source pages match these filters.')).toBeVisible()
+  await page.getByRole('link',{name:'Clear source filters'}).click()
+  await expect(cards).toHaveCount(sourceIndex.length)
 })
 
 test('all sections support repeat navigation without overflow', async ({ page }, testInfo) => {
@@ -92,8 +91,8 @@ test('wiki category controls and article links resolve', async ({ page }) => {
 test('keyboard can reach navigation and open a page', async ({ page }) => {
   await page.goto('/underwater-hockey-atlas/#/atlas')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  const wiki = page.locator('nav').getByRole('link', { name: 'Wiki', exact: true })
-  if (!(await wiki.isVisible())) await page.getByRole('button', { name: 'Toggle navigation' }).click()
+  const wiki = page.locator('nav').getByRole('link', { name: 'Articles', exact: true })
+  if (!(await wiki.isVisible())) await page.getByRole('button', { name: 'Browse wiki' }).click()
   await wiki.focus()
   await page.keyboard.press('Enter')
   await expect(page).toHaveURL(/#\/atlas\/wiki$/)
@@ -110,7 +109,7 @@ test('supplier directory filters and resets verified records', async ({ page }) 
   await expect(cards.locator('.source-head')).toHaveText(suppliers.map(supplier => supplier.country))
   await expect(cards.getByRole('link')).toHaveText(suppliers.map(supplier => supplier.name))
   for (const supplier of suppliers) {
-    await expect(cards.getByRole('link', { name: supplier.name, exact: true })).toHaveAttribute('href', supplier.url)
+    await expect(cards.getByRole('link', { name: supplier.name, exact: true })).toHaveAttribute('href', entryHref(sourceByRecord.get('suppliers:suppliers:'+supplier.id)!.id))
   }
   await expect(cards.locator('details, .badge, a svg')).toHaveCount(0)
   await expect(cards.getByText(/^Checked \d{4}/)).toHaveCount(0)
@@ -132,7 +131,7 @@ test('club is the home page and earlier atlas links still resolve', async ({ pag
   await page.goto('/underwater-hockey-atlas/#/wiki/passing')
   await expect(page).toHaveURL(/#\/atlas\/wiki\/passing$/)
   await expect(page.getByRole('heading', { name: 'Article not found' })).toHaveCount(0)
-  await expect(page.locator('nav.subnav a[aria-current]')).toHaveText('Wiki')
+  await expect(page.locator('#wiki-navigation a[aria-current]')).toHaveText('Articles')
   await page.goto('/underwater-hockey-atlas/#/club')
   await expect(page).toHaveURL(/#\/$/)
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Swim as one')

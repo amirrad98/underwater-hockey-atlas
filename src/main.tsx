@@ -2,21 +2,16 @@ import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
   Search,
-  Waves,
-  Globe2,
-  BookOpen,
   ArrowUpRight,
-  Compass,
   Menu,
   X,
   ExternalLink,
-  SlidersHorizontal,
   MapPin,
 } from "lucide-react";
 import { articles, resources, places, type Article } from "./data";
 import { WorldMap } from "./WorldMap";
 import "./style.css";
-import { SiteSwitch, WikiBreadcrumbs, WikiSidebar } from "./wiki/Shell";
+import { wikiTools, SiteSwitch, WikiBreadcrumbs, WikiSidebar } from "./wiki/Shell";
 import "./wiki/wiki.css";
 import { suppliers } from "./suppliers";
 import { equipment } from "./equipment";
@@ -29,7 +24,7 @@ import { ClubHome, ClubJoin, ClubTeam, ClubGalleryPage, ClubAbout } from "./Club
 import { localClubAsset } from "./ClubMedia";
 import { wikiCatalog, resolveArticleId } from "./wiki/catalog";
 import type { CategoryId } from "./wiki/taxonomy";
-import { entryHref, sourceForUrl, updateQuery } from "./wiki/navigation";
+import { entryHref, sourceByRecord, sourceForUrl } from "./wiki/navigation";
 const Browse = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.Browse})));
 const CategoryTiles = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.CategoryTiles})));
 const WikiSearch = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.WikiSearch})));
@@ -38,20 +33,11 @@ const EarlierReference = React.lazy(()=>import("./wiki/EarlierReference"));
 const SourcePage = React.lazy(()=>import("./wiki/SourcePage"));
 const link = (id: string) => `#/atlas/wiki/${id}`;
 const clubNav = [
-  ["", "Home"],
+
   ["join", "Join"],
   ["team", "Team"],
   ["gallery", "Gallery"],
   ["about", "About"],
-];
-const atlasSections = [
-  ["", "Overview"],
-  ["wiki", "Wiki"],
-  ["board", "Board"],
-  ["drills", "Drills"],
-  ["world", "World"],
-  ["resources", "Resources"],
-  ["suppliers", "Suppliers"],
 ];
 // Earlier releases served the atlas at the site root; keep those links working.
 const legacyRoute = /^#\/(wiki|board|drills|glossary|world|resources|suppliers|search)(?=[/?]|$)/;
@@ -113,11 +99,11 @@ function App() {
           <img src={localClubAsset("brand/horizontal-light.svg")} width={251} height={68} alt="UNBC TimberWhales" />
         </a>
         <div className="mode-container"><SiteSwitch wiki={inAtlas}/></div>
-        <nav id="main-navigation" aria-label="Main navigation" className={menu ? "open" : ""}>
-          {(inAtlas ? [["atlas/resources", "Library"], ["atlas/glossary", "Glossary"], ["atlas/world", "World map"]] : clubNav).map(([id, name]) => (
+        {!inAtlas && <><nav id="main-navigation" aria-label="Main navigation" className={menu ? "open" : ""}>
+          {clubNav.map(([id, name]) => (
             <a key={id} onClick={focusMain} href={`#/${id}`} aria-current={path === `#/${id}` ? "page" : undefined}>{name}</a>
           ))}
-          <a onClick={focusMain} href="#/atlas" aria-current={inAtlas ? "page" : undefined}>UWH Atlas</a>
+
         </nav>
         <button
           className="menu"
@@ -127,23 +113,10 @@ function App() {
           onClick={() => setMenu(!menu)}
         >
           {menu ? <X /> : <Menu />}
-        </button>
+        </button></>}
       </header>
       {inAtlas && (
         <div className="atlas-bar">
-        <nav className="subnav" aria-label="Atlas sections">
-          <span>UWH ATLAS</span>
-          {atlasSections.map(([id, name]) => (
-            <a
-              key={id}
-              onClick={focusMain}
-              href={id ? `#/atlas/${id}` : "#/atlas"}
-              aria-current={(section === "glossary" ? "wiki" : section) === id ? "page" : undefined}
-            >
-              {name}
-            </a>
-          ))}
-        </nav>
         <form
           className="header-search"
           onSubmit={(e) => {
@@ -154,7 +127,7 @@ function App() {
           <Search size={17} />
           <input
             aria-label="Search atlas and wiki"
-            placeholder="Search the atlas"
+            placeholder="Search the wiki"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
@@ -196,7 +169,7 @@ function App() {
         ) : section === "resources" && sub?.startsWith("reference/") ? (
           <React.Suspense fallback={<p>Loading reference…</p>}><EarlierReference id={sub.slice(10)}/></React.Suspense>
         ) : section === "resources" && !sub ? (
-          <><React.Suspense fallback={<p>Loading library…</p>}><Browse search={hash.split("?")[1] ?? ""}/></React.Suspense><Resources/></>
+          <React.Suspense fallback={<p>Loading library…</p>}><Browse search={hash.split("?")[1] ?? ""}/></React.Suspense>
         ) : section === "suppliers" && !sub ? (
           <Suppliers />
         ) : section === "search" && !sub ? (
@@ -220,11 +193,11 @@ function App() {
           <strong>Swim as one</strong>
         </div>
         <nav className="footer-nav" aria-label="Footer">
-          <a href="#/join">Join a practice</a>
+          <a href="#/join">Join</a>
           <a href="#/team">Team</a>
           <a href="#/gallery">Gallery</a>
           <a href="#/about">About</a>
-          <a href="#/atlas">UWH Atlas</a>
+
           <a href="mailto:timberwhales@unbc.ca">timberwhales@unbc.ca</a>
         </nav>
         <p className="footer-note">
@@ -235,149 +208,20 @@ function App() {
   );
 }
 function Atlas() {
-  return (
-    <>
-      <section className="hero">
-        <div className="hero-copy">
-          <h1>
-            A different
-            <br />
-            depth of play.
-          </h1>
-          <p>
-            Six players. One puck. A whole new perspective.
-            <br />
-            Explore the game, understand the craft, and find
-            <br className="desktop" /> your place in the underwater hockey
-            world.
-          </p>
-          <div className="hero-actions">
-            <a className="button aqua" href="#/atlas/wiki">
-              Open the field guide <BookOpen size={17} />
-            </a>
-            <a className="text-link" href="#/atlas/world">
-              Find your community <ArrowUpRight size={17} />
-            </a>
-          </div>
-          <div className="hero-foot">
-            <span>01 — EXPLORE & UNDERSTAND</span>
-            <span>FOUNDATION EDITION / 2026</span>
-          </div>
-        </div>
-        <div className="hero-board">
-          <Board />
-        </div>
-      </section>
-      <section className="section">
-        <div className="section-heading">
-          <div>
-            <div className="eyebrow">CHOOSE YOUR DEPTH</div>
-            <h2>Every way into the game.</h2>
-          </div>
-          <a className="text-link" href="#/atlas/wiki">
-            All wiki articles <ArrowUpRight size={17} />
-          </a>
-        </div>
-        <div className="explore-grid">
-          {[
-            {
-              id: "first-session",
-              n: "01",
-              title: "Start at the surface",
-              sub: "NEW TO THE SPORT",
-              body: "Your first session, the rhythm of the game, and what to bring.",
-              icon: <Waves />,
-            },
-            {
-              id: "puck-control",
-              n: "02",
-              title: "Develop your craft",
-              sub: "SKILLS & TACTICS",
-              body: "Puck control, support, positioning, and playing as a team.",
-              icon: <Compass />,
-            },
-            {
-              id: "equipment",
-              n: "03",
-              title: "Know your kit",
-              sub: "EQUIPMENT GUIDE",
-              body: "From mask to fins: understand the tools of the sport.",
-              icon: <Equipment />,
-            },
-            {
-              id: "rules",
-              n: "04",
-              title: "Understand the game",
-              sub: "RULES & REFERENCE",
-              body: "Official rules, local variations, and the difference between them.",
-              icon: <BookOpen />,
-            },
-          ].map((c) => (
-            <a href={link(c.id)} className="explore-card" key={c.id}>
-              <div className="card-art">
-                {c.icon}
-                <span>{c.n}</span>
-              </div>
-              <small>{c.sub}</small>
-              <h3>{c.title}</h3>
-              <p>{c.body}</p>
-            </a>
-          ))}
-        </div>
-      </section>
-      <section className="community">
-        <div>
-          <div className="eyebrow">THE GAME HAS NO SINGLE HOME</div>
-          <h2>
-            One sport.
-            <br />A world of communities.
-          </h2>
-          <p>
-            Meet the organizations and clubs keeping the puck moving. Start with
-            our home-water spotlight in northern British Columbia.
-          </p>
-          <a className="button dark" href="#/atlas/world">
-            Explore the world directory <Globe2 size={18} />
-          </a>
-        </div>
-        <a className="club-feature" href="#/">
-          <img className="club-mark" src={localClubAsset("brand/primary-light.svg")} width={134} height={85} alt="" />
-          <div>
-            <small>HOME CLUB / PRINCE GEORGE, CANADA</small>
-            <h3>UNBC TimberWhales</h3>
-            <p>A northern community with a story beneath the surface.</p>
-            <span className="text-link">Meet the club</span>
-          </div>
-        </a>
-      </section>
-      <section className="section learning">
-        <div>
-          <div className="eyebrow">A LITTLE DIRECTION</div>
-          <h2>Your first three dives.</h2>
-          <p>A reading path for your first club session.</p>
-        </div>
-        {[
-          [
-            "first-session",
-            "Get your bearings",
-            "What to expect when you arrive.",
-          ],
-          [
-            "equipment",
-            "Meet the equipment",
-            "Fit, function, and club guidance.",
-          ],
-          ["safety", "Play with care", "Supervision and safe participation."],
-        ].map(([id, title, body], i) => (
-          <a href={link(id)} key={id}>
-            <span>0{i + 1}</span>
-            <h3>{title}</h3>
-            <p>{body}</p>
-          </a>
-        ))}
-      </section>
-    </>
-  );
+  return <article className="wk-page wk-home">
+    <h1>Underwater Hockey Wiki</h1>
+    <p className="wk-intro">Learn to play, plan a practice or look up a referee’s decision. This field guide brings coaching lessons, rulebooks and club directories together with local accounts of each source.</p>
+    <a className="button dark" href={link("first-session")}>Start here for your first pool session →</a>
+    <section><h2>Explore by subject</h2><React.Suspense fallback={<p>Loading subjects…</p>}><CategoryTiles/></React.Suspense></section>
+    <section><h2>Featured reading</h2><ul className="wk-item-list">
+      <li><a href={link("passing")}>Passing the puck</a></li>
+      <li><a href={entryHref("cmas-rules-v13")}>International rules of play, edition 13</a></li>
+      <li><a href={entryHref("uwh-submersion-study-2023")}>How researchers measured player submersions</a></li>
+    </ul></section>
+    <section><h2>Practice and directory tools</h2><ul className="wk-item-list">
+      {wikiTools.map(([path, title]) => <li key={path}><a href={"#/atlas/" + path}>{title}</a></li>)}
+    </ul></section>
+  </article>;
 }
 function Equipment() {
   return (
@@ -557,110 +401,10 @@ function ArticlePage({ id }: { id: string }) {
 function Source({ r }: { r: (typeof resources)[number] }) {
   const entry = sourceForUrl(r.url);
   const local = entry ? entryHref(entry.id) : earlierReferences[r.id] ? earlierHref(r.id) : undefined;
-  return (
-    <div className="source" data-resource-id={r.id}>
-      <div className="source-head">
-        <span className="badge">{r.authority}</span>
-        <span>
-          {r.language} · {r.access}
-        </span>
-      </div>
-      {local ? <a href={local}>{r.title} <ArrowUpRight size={15}/></a> : <a href={r.url} target="_blank" rel="noreferrer">{r.title} <ExternalLink size={15}/></a>}
-      {local && <small><a href={r.url} target="_blank" rel="noreferrer">Publisher website ↗</a></small>}
-      <p>{r.note}</p>
-      <small>
-        {r.publisher} · {r.status} · {r.date}
-        {r.checkedAt && <> · Catalog review {r.checkedAt}</>}
-      </small>
-      <details className="source-context">
-        <summary>Version, geography & reuse</summary>
-        <dl>
-          <dt>Version / edition</dt>
-          <dd>{r.version || "See source; no single edition asserted"}</dd>
-          <dt>Jurisdiction / geography</dt>
-          <dd>{r.jurisdiction || "See source context"}</dd>
-          <dt>Rights</dt>
-          <dd>
-            {r.rights ||
-              "Link only. No permission to redistribute third-party media is assumed."}
-          </dd>
-        </dl>
-      </details>
-    </div>
-  );
-}
-function Resources() {
-  const params = new URLSearchParams(location.hash.split("?")[1]);
-  const q = params.get("originalQuery") ?? "";
-  const filters = Object.fromEntries(["topic","language","audience","authority","access"].map(key => [key, params.get("original-"+key) ?? ""]));
-  const keys = [
-    "topic",
-    "language",
-    "audience",
-    "authority",
-    "access",
-  ] as const;
-  const result = resources.filter(
-    (r) =>
-      (r.title + " " + r.note + " " + r.publisher)
-        .toLowerCase()
-        .includes(q.toLowerCase()) &&
-      keys.every((k) => !filters[k] || r[k] === filters[k]),
-  );
-  return (
-    <div className="page">
-      <h2>Original research catalogue</h2><p>Inspect the earlier catalogue records and filter by their original editorial labels.</p>
-      <div className="filters">
-        <label className="resource-search">
-          <Search size={18} />
-          <input
-            aria-label="Search resources"
-            placeholder="Search resources"
-            value={q}
-            onChange={(e) => updateQuery("originalQuery", e.target.value, true)}
-          />
-        </label>
-        {keys.map((k) => (
-          <label key={k}>
-            {k[0].toUpperCase() + k.slice(1)}
-            <select
-              aria-label={k[0].toUpperCase() + k.slice(1)}
-              value={filters[k] || ""}
-              onChange={(e) => updateQuery("original-"+k, e.target.value)}
-            >
-              <option value="">All</option>
-              {[...new Set(resources.map((r) => r[k]))].map((v) => (
-                <option key={v}>{v}</option>
-              ))}
-            </select>
-          </label>
-        ))}
-      </div>
-      <div className="results-line">
-        <span>{result.length} earlier catalogue summaries</span>
-        <button
-          onClick={() => {
-            for (const key of keys) params.delete("original-"+key);
-            params.delete("originalQuery");
-            location.hash = "#/atlas/resources" + (params.size ? "?" + params : "");
-          }}
-        >
-          Reset filters <SlidersHorizontal size={15} />
-        </button>
-      </div>
-      <div className="resource-grid">
-        {result.map((r) => (
-          <Source key={r.id} r={r} />
-        ))}
-      </div>
-      {!result.length && (
-        <div className="empty">
-          <h2>No matching resources</h2>
-          <p>Try another term or reset your filters.</p>
-        </div>
-      )}
-    </div>
-  );
+  return <div className="source" data-resource-id={r.id}>
+    <a href={local ?? r.url}>{entry?.title ?? r.title}</a>
+    <p>{entry?.publisher ?? r.publisher}</p>
+  </div>;
 }
 function World({initialPlace}: {initialPlace:string|null}) {
   const [view, setView] = useState("Map");
@@ -823,7 +567,7 @@ function Suppliers() {
         {result.map((s) => (
           <div className="source supplier" key={s.id}>
             <div className="source-head">{s.country}</div>
-            <a href={s.url} target="_blank" rel="noreferrer">
+            <a href={entryHref(sourceByRecord.get("suppliers:suppliers:"+s.id)!.id)}>
               {s.name}
             </a>
             <p>{s.note}</p>

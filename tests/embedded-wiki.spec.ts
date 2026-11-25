@@ -1,3 +1,4 @@
+import {collectionNotes} from '../src/wiki/collection-copy';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -224,7 +225,7 @@ test('category contents reconcile with the catalogues, guides and local director
         '[data-collection="' + group.catalog + ':' + group.key + '"]',
       );
       await collection.locator('> summary').click();
-      const expected = originalRecords(group.catalog,group.key).map(recordTitle);
+      const expected = originalRecords(group.catalog,group.key).map((record: Parameters<typeof recordTitle>[0], i:number) => typeof record === 'string' ? collectionNotes[group.key]?.[i] ?? record : recordTitle(record));
       expect(
         await collection
           .locator('> [data-record]')
@@ -327,18 +328,17 @@ test('official players wait for activation and the site switch works from the ke
   await expect(page).toHaveURL(/#\/atlas$/);
 });
 
-test('original catalogue filters and search keep their own shareable state', async ({page}) => {
+test('library filters and text query survive reload and retain local reading links', async ({page}) => {
   await go(page,'atlas/resources?status=partial');
-  await page.getByLabel('Topic',{exact:true}).selectOption({index:1});
-  await page.getByRole('textbox',{name:'Search resources',exact:true}).fill('mask');
-  await expect(page).toHaveURL(/originalQuery=mask/);
+  await page.getByLabel('Source language',{exact:true}).selectOption({index:1});
+  await page.getByRole('textbox',{name:'Find a source',exact:true}).fill('mask');
+  await expect(page).toHaveURL(/q=mask/);
   await page.reload();
-  await expect(page.getByRole('textbox',{name:'Search resources',exact:true})).toHaveValue('mask');
-  await expect(page.getByLabel('Topic',{exact:true})).not.toHaveValue('');
+  await expect(page.getByRole('textbox',{name:'Find a source',exact:true})).toHaveValue('mask');
+  await expect(page.getByLabel('Source language',{exact:true})).not.toHaveValue('');
   await expect(page.getByLabel('Reading status',{exact:true})).toHaveValue('partial');
-  await page.getByRole('button',{name:'Reset filters'}).click();
-  await expect(page).toHaveURL(/resources\?status=partial$/);
-  await expect(page.locator('.resource-grid .source a[href^="#/atlas/wiki/source/"]').first()).toBeVisible();
+  await page.getByRole('link',{name:'Clear source filters'}).click();
+  await expect(page.locator('a.wk-card[href^="#/atlas/wiki/source/"]')).toHaveCount(index.length);
 });
 
 test('all wiki route families have category navigation and a breadcrumb, and article contents moves focus', async ({page,isMobile}) => {
@@ -364,4 +364,59 @@ test('all wiki route families have category navigation and a breadcrumb, and art
   const target=articles.find(a=>a.id==='passing')!.sections[0].heading;
   await page.locator('.article-contents').getByRole('button',{name:target,exact:true}).click();
   await expect(page.locator('#article-section-0')).toBeFocused();
+});
+
+test('the home page orients readers and navigation uses one name per destination', async ({page,isMobile})=>{
+  await page.setViewportSize({width:isMobile?390:1440,height:isMobile?844:900});
+  const labels=new Map<string,string>(), paths=new Map<string,string>();
+  for(const route of ['join','atlas']){
+    await go(page,route);
+    await expect(page.locator('main h1')).toBeVisible();
+    const nav=page.locator('nav:not(.wk-crumbs) a');
+    for(const link of await nav.all()){
+      const href=await link.getAttribute('href'), label=(await link.textContent())!.trim();
+      if(!href) continue;
+      expect(labels.get(href) ?? label).toBe(label);
+      expect(paths.get(label) ?? href).toBe(href);
+      labels.set(href,label); paths.set(label,href);
+    }
+  }
+  const search=page.getByLabel('Search atlas and wiki');
+  await expect(search).toBeInViewport();
+  await expect(page.locator('.wk-home')).toContainText('first pool session');
+  await expect(page.locator('.wk-home')).toContainText('Featured reading');
+  for(const [id,label] of Object.entries(taxonomy)){
+    const card=page.locator('.wk-category-list a[href="#/atlas/wiki/category/'+id+'"]');
+    await expect(card).toContainText(label);
+    await expect(card.locator('small')).toHaveText(index.filter(e=>e.category===id).length+' sources');
+    await expect(card.locator('p')).not.toBeEmpty();
+  }
+});
+
+test('reading pages including expanded citations have reader-facing copy',async({page})=>{
+  test.setTimeout(180000);
+  const routes=['join','about','atlas/resources',...Object.keys(taxonomy).map(id=>'atlas/wiki/category/'+id),...articles.filter(a=>a.id!=='timber-whales').map(a=>'atlas/wiki/'+a.id),...index.filter((_,i)=>i%9===0).map(s=>'atlas/wiki/source/'+s.id+'?view=reading')];
+  const issues:string[]=[];
+  for(const route of routes){
+    await page.goto('/underwater-hockey-atlas/#/'+route);
+    await page.locator('main h1').waitFor();
+    if(route.includes('/category/'))await page.locator('.wk-collections').count();
+    await page.locator('main details').evaluateAll(els=>els.forEach(e=>e.setAttribute('open','')));
+    const body=await page.locator('main').innerText();
+    const bad=body.match(/Original research catalogue|Link the original|do not (?:invent|reproduce|redistribute|claim|publish|copy)|verified_(?:content|current)|Source Ids|Original true|DOM timestamp|\d{4}-\d\d-\d\dT\d\d:\d\d|↗Read/i);
+    if(bad)issues.push(route+' — '+bad[0]);
+  }
+  expect(issues).toEqual([]);
+});
+test('coaching diagrams and practice cards expose their teaching content',async({page})=>{
+  await go(page,'atlas/wiki/category/skills-coaching');
+  const group=page.locator('[data-collection="coaching:diagramSpecs"]');
+  await group.locator('>summary').click();
+  await expect(group.locator('svg[role="img"][aria-label]')).toHaveCount(18);
+  for(const card of await group.locator('[data-record]').all()){
+    await card.locator('summary').click();
+    await expect(card.locator('svg')).toBeVisible();
+    expect(await card.locator('svg').getAttribute('aria-label')).toBeTruthy();
+    await expect(card.locator('figcaption')).not.toBeEmpty();
+  }
 });

@@ -5,7 +5,7 @@
     "world:sources:nova-club"
   ],
   "category": "world",
-  "subcategory": "Clubs and facilities",
+  "subcategory": "North America",
   "tags": [
     "local evidence",
     "place"
@@ -59,14 +59,14 @@
     {
       "provider": "youtube",
       "title": "It’s Hockey, But Underwater",
-      "summary": "The publisher title describes an introduction comparing hockey with its underwater form. NOVA offers it to first-time visitors; summary based on metadata.",
+      "summary": "The US team captain introduces the pace and agility of hockey played on a pool floor in this Great Big Story profile.",
       "watchUrl": "https://www.youtube.com/watch?v=SAukrpTEvZA",
       "embedUrl": "https://www.youtube-nocookie.com/embed/SAukrpTEvZA"
     },
     {
       "provider": "youtube",
       "title": "This is underwater hockey!",
-      "summary": "NOVA includes this general introduction for prospective players. Its public video title identifies the subject, without identifying particular athletes or matches.",
+      "summary": "The listing supplies a title and promotional links only.",
       "watchUrl": "https://www.youtube.com/watch?v=JoiUTu4emcE",
       "embedUrl": "https://www.youtube-nocookie.com/embed/JoiUTu4emcE"
     }

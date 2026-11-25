@@ -6,7 +6,7 @@
     "suppliers:suppliers:core-uwh"
   ],
   "category": "equipment",
-  "subcategory": "Shops, manufacturers and ordering",
+  "subcategory": "Manufacturers",
   "tags": [
     "suppliers",
     "equipment"
@@ -16,13 +16,13 @@
     {
       "heading": "Reading the model name before comparing the price",
       "paragraphs": [
-        "The first page of the catalogue reported items one through twelve of twenty-four, sorted by latest. A soft P7 275 and a P7 275 appeared separately. Their displayed prices were 48 and 37 euros respectively. The listing also included a P7 290 at 37 euros, so a buyer searching only for P7 would have multiple matches. Likewise a soft Classic Alien 285 and a Classic Alien 285 appeared as distinct lines. The number and model family need to be kept with the softness designation when recording an order or asking a teammate which stick they used. The differences in the product titles are visible evidence. The overview itself does not explain the material formulation or establish a measured performance difference between those versions."
+        "The first page of the catalogue reported items one through twelve of twenty-four, sorted by latest. A soft P7 275 and a P7 275 appeared separately. Their displayed prices were 48 and 37 euros respectively. The listing also included a P7 290 at 37 euros, so a buyer searching only for P7 would have multiple matches. Likewise a soft Classic Alien 285 and a Classic Alien 285 appeared as distinct lines. The number and model family need to be kept with the softness designation when recording an order or asking a teammate which stick they used. The differences in the product titles are visible evidence. For a model comparison, the shop separates the standard and soft versions into their own listings, each with a product page."
       ]
     },
     {
       "heading": "Gear beyond sticks and stock uncertainty",
       "paragraphs": [
-        "The Minisub mask, Core underwater hockey glove and an underwater hockey puck appear among the same twelve results. The glove offered selectable options, while the puck presented a direct add-to-cart action. The soft Axe 266 showed a read-more action and the soft Axe 278 showed a price with selectable variants. Those interface differences tell a visitor where more decisions or information may be needed. A read-more label alone does not prove why buying directly from the list was unavailable. The catalogue also allows sorting by popularity, rating and price. Changing the sort order changes which products may appear together on the first page, so the total, visible range and selected ordering should accompany any snapshot used for comparing equipment."
+        "The Minisub mask, Core underwater hockey glove and an underwater hockey puck appear among the same twelve results. The glove offered selectable options, while the puck presented a direct add-to-cart action. The soft Axe 266 showed a read-more action and the soft Axe 278 showed a price with selectable variants. Those interface differences tell a visitor where more decisions or information may be needed. The Minisub mask and the soft Axe 266 both have links to further details. Other items, such as the puck, show a direct basket control. The catalogue also allows sorting by popularity, rating and price. Changing the sort order changes which products may appear together on the first page, so the total, visible range and selected ordering should accompany any snapshot used for comparing equipment."
       ]
     }
   ],

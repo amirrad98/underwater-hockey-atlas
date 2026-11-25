@@ -5,13 +5,19 @@
     "rules:resources:ffessm-rules"
   ],
   "category": "rules-refereeing",
-  "subcategory": "French federation resources",
+  "subcategory": "National rules and documents",
   "tags": [
     "France",
     "federation"
   ],
   "summary": "The French federation describes where to find domestic competition procedures, rules used in the water and explanations of difficult calls. Its index is particularly useful when a question involves age categories or tournament structure rather than a passage of play.",
   "sections": [
+    {
+      "heading": "Reading a French variation beside the international clause",
+      "paragraphs": [
+        "On page 5 the rulebook places two depth provisions side by side. Wi.1.1.4 gives the international range of 2 to 3.65 metres, with a ten per cent tolerance subject to approval. Fr.1.1.4 gives the domestic range as 1.80 to 4.00 metres. For a French pool shallower than two metres, the national competition commissioner or a delegate must assess its suitability. Figure 1A on the next page shows both ranges over the same pool plan."
+      ]
+    },
     {
       "heading": "Which volume covers a French championship?",
       "paragraphs": [
@@ -42,7 +48,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed linked Règle du jeu, pp. 5–6 in https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/5edbdf846b9693b7381e88a9ac8d101c9b7af387.pdf.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/regle-du-jeu via 1 HTTP request."
   },
   "attribution": {

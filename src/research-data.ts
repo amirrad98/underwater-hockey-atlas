@@ -9686,10 +9686,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Signs of progress",
         "body": "You can identify your team, follow the puck, use your equipment comfortably, make a controlled pass, and find another player after releasing it. These are more useful early milestones than distance or breath-hold scores."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -9720,10 +9716,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "What a coach can observe",
         "body": "Does the puck remain within usable reach? Can the player look up? Is the next movement controlled? Is the free hand staying clear of opponents? Observe quality before increasing pressure."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -9754,10 +9746,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Coaching questions",
         "body": "Was the lane open? Was the receiver ready? Could a shorter or sideways pass have preserved possession? For flick mechanics, use a qualified coach and the linked demonstrations rather than copying a still picture."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -9787,10 +9775,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Rule boundary",
         "body": "This is a tactical discussion. Starting positions, permitted entry, and restart procedure come from the applicable current rules, not an old coaching clip."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -9820,10 +9804,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Availability is dynamic",
         "body": "Players surface whenever needed. Teammates can read who is available and fill a useful role; tactical structure must never pressure someone to extend a breath hold."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -9853,10 +9833,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Avoid false certainty",
         "body": "No diagram guarantees success. Actual positions change with the puck, wall, available players, and opposition. The examples below are original schematic layouts, not mandatory or optimal positions."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -9887,10 +9863,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Training question",
         "body": "Pause a small-sided game at a turnover. Ask each player to name their next job and show one alternative. Replay the same starting picture with a different response."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -9921,10 +9893,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Keep the task playable",
         "body": "If the challenge overwhelms the skill, simplify it. If the task is easy, add one decision. Rest, surface access, and supervision are prerequisites, not rewards for success."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -9958,10 +9926,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Rights and consent",
         "body": "Link public broadcasts at their original publisher. Use team footage only with appropriate permission, particularly where children are involved. Do not rehost or publish identifiable coaching clips by default."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -9996,10 +9960,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Buying across borders",
         "body": "Compare the full landed cost, available sizes, return policy, lead time, and replacement parts. Ask whether a club order can reduce shipping; never assume a directory's old shipping offer still applies."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -10031,10 +9991,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Keep a repair log",
         "body": "For club equipment, record defects and who checked them. Separate serviceable items from those awaiting repair. Replacement decisions should prioritize safe function."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -10064,10 +10020,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Leave high-risk systems to specialists",
         "body": "This atlas does not provide lead-smelting, underwater electrical-buzzer, or load-bearing goal-construction instructions. Pool operators and qualified specialists should approve systems used in the pool."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -10097,10 +10049,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Make the next session better",
         "body": "Choose one learning objective, explain the task clearly, observe a behavior, and adapt. Invite player feedback and keep selection and playing-time decisions transparent."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -10135,10 +10083,6 @@ export const importedArticles: Article[] = [
       {
         "heading": "Respect the author's work",
         "body": "Use short original summaries with direct links. Keep photographs, diagrams, paid manuals, and videos at their original publisher unless a clear license or permission allows reuse."
-      },
-      {
-        "heading": "Editorial status",
-        "body": "Original editorial synthesis for educational use; technical review by a qualified UWH coach recommended before public release."
       }
     ],
     "sourceIds": [
@@ -10169,7 +10113,7 @@ export const importedArticles: Article[] = [
       },
       {
         "heading": "Evidence boundary",
-        "body": "Never let an old translated PDF appear to supersede the current applicable official text."
+        "body": "A translated edition may predate the rules in force for the event. Check the edition named by the organisers."
       }
     ],
     "sourceIds": [
@@ -10267,7 +10211,7 @@ export const importedArticles: Article[] = [
       },
       {
         "heading": "Evidence boundary",
-        "body": "Do not copy quick-start dimensions from federation marketing pages when the rulebook differs."
+        "body": "Use the dimensions in the applicable rulebook. A federation introduction can describe the pool in more general terms."
       }
     ],
     "sourceIds": [
@@ -10299,7 +10243,7 @@ export const importedArticles: Article[] = [
       },
       {
         "heading": "Evidence boundary",
-        "body": "Adjacent freediving material needs hockey context; do not import deep-dive procedures as hockey rules."
+        "body": "Freediving material concerns a different setting. The club and pool determine the emergency procedures for hockey."
       }
     ],
     "sourceIds": [
@@ -10331,7 +10275,7 @@ export const importedArticles: Article[] = [
       },
       {
         "heading": "Evidence boundary",
-        "body": "Some linked national documents are older; version and jurisdiction must be displayed. CMAS policy body could not be retrieved in this pass."
+        "body": "Check the federation and edition named in each policy. Older guidance may still appear alongside newer releases."
       }
     ],
     "sourceIds": [
@@ -10811,7 +10755,7 @@ export const importedPlaces: Place[] = [
     "lat": null,
     "lon": null,
     "precision": "club region only; session finder must be checked · unpinned",
-    "description": "Southsea/Portsmouth area · listed; current session not independently confirmed · Do not substitute club-name city for a current practice pool.",
+    "description": "Southsea/Portsmouth area · listed; current session not independently confirmed · The listed town and current practice pool may differ.",
     "url": "https://www.gbuwh.co.uk/clubs",
     "sourceIds": [
       "world-boa-clubs",

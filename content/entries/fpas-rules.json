@@ -5,7 +5,7 @@
     "rules:resources:fpas-rules"
   ],
   "category": "rules-refereeing",
-  "subcategory": "National federation guides",
+  "subcategory": "National rules and documents",
   "tags": [
     "Portugal",
     "history",
@@ -13,6 +13,12 @@
   ],
   "summary": "The Portuguese federation introduces hockey through domestic history, a simplified rule set and a description of the equipment. It provides a useful historical distinction between early experiments in Portugal, the first official club and the first national championship.",
   "sections": [
+    {
+      "heading": "How the Portuguese Open forms its teams",
+      "paragraphs": [
+        "Article 8 of the 2026 Open rules brings players from the registered clubs into a draw at the technical meeting. The pools for that draw distinguish national-team experience, at least three years of play, one to three years, and less than a year. At least two teams take part, with six to ten players per side. The organisers balance team sizes if the entry warrants adjustment. Under article 7 the officials meet separately to allocate each match’s chief, water and table roles and check the equipment and court."
+      ]
+    },
     {
       "heading": "A Portuguese chronology",
       "paragraphs": [
@@ -43,7 +49,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed 2026 Open regulations, PDF p. 6, articles 7–8 in https://fpas.pt/wp-content/uploads/2026/11/Regulamento_Open_Nacional_Hoquei_Subaquatico_2026.pdf.",
     "note": "Retrieved 200 https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/ via 2 HTTP requests."
   },
   "attribution": {

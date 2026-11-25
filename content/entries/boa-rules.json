@@ -5,13 +5,19 @@
     "rules:resources:boa-rules"
   ],
   "category": "rules-refereeing",
-  "subcategory": "National refereeing resources",
+  "subcategory": "National rules and documents",
   "tags": [
     "national federation",
     "officials"
   ],
   "summary": "The British rules download page offers four resources. The two numbered manuals cover playing rules and tournament administration, while separate signal and time-penalty tables give officials shorter references for putting a decision into practice.",
   "sections": [
+    {
+      "heading": "Using the poolside signals sheet",
+      "paragraphs": [
+        "The BOA links a referee sheet that pairs decisions with pictures. Its first group juxtaposes readiness and stopping play with two ways of playing the puck illegally. The next group distinguishes an illegal free arm from obstruction and from encroachment at the start. Later rows separate a goal from a defended penalty shot and identify the time-penalty signal. A new official can practise recognising the decision first, then use the full rules to check when it applies."
+      ]
+    },
     {
       "heading": "Using the four choices together",
       "paragraphs": [
@@ -42,7 +48,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed linked Referees Signals Table, opening rows and goal signals in https://docs.google.com/document/d/1jhamAmAap_p0W3NVBoV1Pn3TyAqL3HXzHPp8FUla-kM/export?format=txt.",
     "note": "Retrieved 200 https://www.gbuwh.co.uk/page/uwh-rules via 1 HTTP request."
   },
   "attribution": {

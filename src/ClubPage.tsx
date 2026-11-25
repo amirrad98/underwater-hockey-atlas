@@ -1,3 +1,4 @@
+import { readingDate } from './wiki/date';
 import { ArrowUpRight, Mail, Instagram } from 'lucide-react';
 import { clubProfile } from './club-profile';
 import { clubSectionPage } from './club-pages';
@@ -12,7 +13,7 @@ function ClubEvidence({ ids }: { ids: string[] }) {
     const entry = source && sourceForUrl(source.url);
     const gallerySeason = id === 'club_gallery_2023_2024' ? '2023-2024' : id === 'club_gallery_2024_2025' ? '2024-2025' : undefined;
     const local = entry ? entryHref(entry.id) : gallerySeason ? '#/gallery?season=' + gallerySeason : undefined;
-    return source && <li key={id}>{local && <a href={local} data-club-citation={id}>Read locally · {entry?.title ?? source.title}</a>}<a href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a><p>{source.note}</p><small>{source.publishedDate ? `Published ${source.publishedDate}` : 'Publication date not established'} · Checked {source.checkedAt}</small></li>;
+    return source && <li key={id}>{local && <a href={local} data-club-citation={id}>Read locally · {entry?.title ?? source.title}</a>}{local && " · "}<a href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a><p>{source.note}</p><small>{source.publishedDate ? `Published ${readingDate(source.publishedDate)}` : 'Publication date not established'} · Checked {readingDate(source.checkedAt)}</small></li>;
   })}</ul></details>;
 }
 

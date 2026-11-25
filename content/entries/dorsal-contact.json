@@ -5,7 +5,7 @@
     "suppliers:sources:dorsal-contact"
   ],
   "category": "equipment",
-  "subcategory": "Shops, manufacturers and ordering",
+  "subcategory": "Suppliers",
   "tags": [
     "suppliers",
     "equipment"
@@ -59,7 +59,7 @@
     {
       "provider": "youtube",
       "title": "Underwater Hockey (1967)",
-      "summary": "Dorsal presents this as a historical film about underwater hockey from 1967. The date and subject are in the provider title and the surrounding heading.",
+      "summary": "Archival footage follows the preparation of a lido for play, the referee’s coin toss and the players entering the pool with snorkels and short sticks.",
       "watchUrl": "https://www.youtube.com/watch?v=NZhyocxR3Co",
       "embedUrl": "https://www.youtube-nocookie.com/embed/NZhyocxR3Co"
     }

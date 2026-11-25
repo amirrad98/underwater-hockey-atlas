@@ -5,7 +5,7 @@
     "coaching:sources:tuha-training"
   ],
   "category": "rules-refereeing",
-  "subcategory": "Interpreting play",
+  "subcategory": "Referee education and assessment",
   "tags": [
     "restarts",
     "delay of game",
@@ -60,49 +60,49 @@
     {
       "provider": "youtube",
       "title": "Starting Play",
-      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on starting play with the written explanation. The title identifies the subject.",
+      "summary": "TUHA’s accompanying example shows why a hand must be visible at the end line before the starting signal.",
       "watchUrl": "https://www.youtube.com/watch?v=uh7H0yqzAPw",
       "embedUrl": "https://www.youtube-nocookie.com/embed/uh7H0yqzAPw"
     },
     {
       "provider": "youtube",
       "title": "Delay of Game (The Corner Rule)",
-      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on delay of game (the corner rule) with the written explanation. The title identifies the subject.",
+      "summary": "The accompanying TUHA lesson looks at successive players holding the puck in the corner and the need to bring it out.",
       "watchUrl": "https://www.youtube.com/watch?v=juI7DgWQaPc",
       "embedUrl": "https://www.youtube-nocookie.com/embed/juI7DgWQaPc"
     },
     {
       "provider": "youtube",
       "title": "Illegal use of Free Arm",
-      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on illegal use of free arm with the written explanation. The title identifies the subject.",
+      "summary": "TUHA asks whether the player uses the free arm to gain an advantage over an opponent.",
       "watchUrl": "https://www.youtube.com/watch?v=PrEQ_oZ6JdU",
       "embedUrl": "https://www.youtube-nocookie.com/embed/PrEQ_oZ6JdU"
     },
     {
       "provider": "youtube",
       "title": "Holding the Barrier",
-      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on holding the barrier with the written explanation. The title identifies the subject.",
+      "summary": "TUHA distinguishes incidental contact with the barrier from pulling on it to move or hold position.",
       "watchUrl": "https://www.youtube.com/watch?v=Ek16ZqHqDv8",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Ek16ZqHqDv8"
     },
     {
       "provider": "youtube",
       "title": "Illegally Stopping the Puck",
-      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on illegally stopping the puck with the written explanation. The title identifies the subject.",
+      "summary": "The lesson asks whether a player moved into the puck’s path or was hit by a puck already moving.",
       "watchUrl": "https://www.youtube.com/watch?v=IkxwFAPZZbg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/IkxwFAPZZbg"
     },
     {
       "provider": "youtube",
       "title": "Stick Infringement",
-      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on stick infringement with the written explanation. The title identifies the subject.",
+      "summary": "The linked teaching notes discuss first contact in a tackle and a second player using a stick to push a teammate’s stick.",
       "watchUrl": "https://www.youtube.com/watch?v=v_Dy-izUZ_w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/v_Dy-izUZ_w"
     },
     {
       "provider": "youtube",
       "title": "Obstruction and Barging",
-      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on obstruction and barging with the written explanation. The title identifies the subject.",
+      "summary": "TUHA uses the clip to discuss blocked routes to the puck and physical contact with an opponent.",
       "watchUrl": "https://www.youtube.com/watch?v=kuns2RVBvp8",
       "embedUrl": "https://www.youtube-nocookie.com/embed/kuns2RVBvp8"
     }

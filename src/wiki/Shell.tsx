@@ -6,6 +6,11 @@ import { articles, resources } from '../data';
 import { resolveArticleId, wikiCatalog } from './catalog';
 import { drills, scenarios } from '../playbook/data';
 
+export const wikiTools = [
+  ['board', 'Tactical board'], ['drills', 'Practice drills'],
+  ['world', 'World map'], ['suppliers', 'Supplier directory'],
+] as const;
+
 export function WikiBreadcrumbs({
   section,
   sub,
@@ -117,8 +122,8 @@ export function WikiSidebar({ path }: { path: string }) {
         aria-label="Wiki categories"
         onClick={() => setOpen(false)}
       >
-        <a className="wk-nav-title" href="#/atlas/wiki">
-          <BookOpen /> Field guide
+        <a className="wk-nav-title" href="#/atlas/wiki" aria-current={path === "#/atlas/wiki" || (path.startsWith("#/atlas/wiki/") && !path.includes("/category/") && !path.includes("/source/")) ? "page" : undefined}>
+          <BookOpen /> Articles
         </a>
         <a className="wk-library-link" href="#/atlas/resources">
           <Layers /> Source library
@@ -135,6 +140,7 @@ export function WikiSidebar({ path }: { path: string }) {
             {label}
           </a>
         ))}
+        {wikiTools.map(([id, title]) => <a key={id} href={"#/atlas/"+id} aria-current={path.startsWith("#/atlas/"+id) ? "page" : undefined}>{title}</a>)}
         <a className="wk-library-link" href="#/atlas/glossary">
           <Compass /> Glossary
         </a>

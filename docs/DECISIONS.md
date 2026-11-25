@@ -45,3 +45,21 @@ carry secondary topics. Every category with > 25 items has subcategories (e.g. `
   `#/atlas/world`, `#/atlas/suppliers`, `#/atlas/glossary…`, `#/atlas/search?q=`, club routes, and
   legacy redirects. `category` and `source` are reserved and must not collide with article ids
   (tested).
+
+### Reader navigation
+
+The site-mode switch takes readers between TimberWhales club and UWH Wiki. Club navigation offers Join, Team, Gallery and About. Wiki navigation groups Articles, Source library, the nine subjects, the practice and directory tools, and Glossary in one sidebar. On small screens Browse wiki opens that same list. Breadcrumbs identify the current location. The shared search covers the full wiki.
+
+### Controlled subjects
+
+Learn the game groups introductions, first sessions, beginner FAQs and introductory courses. Multi-level coaching manuals belong with coach education. Geography follows the primary directory coverage. Turkey is listed with its European federation neighbours for this directory. The CMAS Americas register spans two continents and belongs with international directories. South America currently has one continent-specific source, Colombia’s federation. Its own landing preserves continent navigation as coverage grows.
+
+- learn — Game introductions, First sessions and courses.
+- rules-refereeing — International rulebooks and regulations, CMAS determinations and interpretations, National rules and documents, Referee education and assessment, Commentary.
+- equipment — Supplier history and exclusions, Club and pool equipment, Equipment guidance and specifications, Manufacturers, Suppliers.
+- clubs — Governance and insurance, Participation and development, TimberWhales in Prince George.
+- world — Africa, Asia, Europe, North America, Oceania, South America, International directories.
+- competition — Events and results, Match broadcasts.
+- skills-coaching — Individual technique, Team play and analysis, Coach education and manuals.
+- safety-health — Breath-hold safety, Concussion and medical response, Clean sport, Club welfare and travel.
+- history-science — History and development, Research studies.

@@ -10,7 +10,9 @@ function ClubEvidence({ ids }: { ids: string[] }) {
   return <details className="club-evidence"><summary>Supporting source notes</summary><ul>{[...new Set(ids)].map(id => {
     const source = clubProfile.sources.find(item => item.id === id);
     const entry = source && sourceForUrl(source.url);
-    return source && <li key={id}>{entry && <a href={entryHref(entry.id)} data-club-citation={id}>Read the local source page · {entry.title}</a>}<a href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a><p>{source.note}</p><small>{source.publishedDate ? `Published ${source.publishedDate}` : 'Publication date not established'} · Checked {source.checkedAt}</small></li>;
+    const gallerySeason = id === 'club_gallery_2023_2024' ? '2023-2024' : id === 'club_gallery_2024_2025' ? '2024-2025' : undefined;
+    const local = entry ? entryHref(entry.id) : gallerySeason ? '#/gallery?season=' + gallerySeason : undefined;
+    return source && <li key={id}>{local && <a href={local} data-club-citation={id}>Read locally · {entry?.title ?? source.title}</a>}<a href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a><p>{source.note}</p><small>{source.publishedDate ? `Published ${source.publishedDate}` : 'Publication date not established'} · Checked {source.checkedAt}</small></li>;
   })}</ul></details>;
 }
 
@@ -110,7 +112,16 @@ export function ClubTeam() {
   </div>;
 }
 
-export function ClubGalleryPage() {
+export function ClubGalleryPage({season}: {season: string|null}) {
+  if (season === '2024-2025') {
+    const notice = clubProfile.sources.find(source=>source.id==='club_gallery_2024_2025')!;
+    return <div className="page club-body club-profile">
+      <ClubHeading tag="GALLERY / 2024–2025" title="2024–2025 team gallery notice" body="The club published an invitation to check back for team photographs."/>
+      <section className="wk-attribution"><h2>What the club published</h2><p>The original gallery page still displayed its advance notice when reviewed on 25 November 2026. The season label belongs to that notice. The photographs in the local 2023–2024 collection have their own season and credits.</p>
+      <a href={notice.url} target="_blank" rel="noreferrer">Original club gallery notice ↗</a></section>
+      <a href="#/gallery?season=2023-2024">View the 2023–2024 photographs →</a>
+    </div>;
+  }
   return <div className="page club-body club-profile">
     <ClubHeading tag="GALLERY / 2023–2024" title="The club in pictures" body={clubProfile.galleryNote} />
     <ClubGallery />

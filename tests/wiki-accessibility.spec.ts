@@ -65,11 +65,15 @@ test('every article, lesson and inventoried TimberWhales citation opens its corr
   await evidence.locator('summary').click();
   for (const source of clubProfile.sources) {
     const local = sourceForUrl(source.url);
-    if (local)
-      await expect(
-        evidence.locator('[data-club-citation="' + source.id + '"]'),
-      ).toHaveAttribute('href', entryHref(local.id));
+    const galleryTargets: Record<string,string> = {club_gallery_2023_2024:'#/gallery?season=2023-2024',club_gallery_2024_2025:'#/gallery?season=2024-2025'};
+    const href=local ? entryHref(local.id) : galleryTargets[source.id];
+    expect(href).toBeTruthy();
+    await expect(evidence.locator('[data-club-citation="'+source.id+'"]')).toHaveAttribute('href',href);
   }
+  await page.goto(base+'#/gallery?season=2024-2025');
+  await expect(page.locator('h1')).toHaveText('2024–2025 team gallery notice');
+  await page.getByRole('link',{name:/View the 2023–2024 photographs/}).click();
+  await expect(page.locator('.club-photo-grid figure')).toHaveCount(clubProfile.gallery.length);
 });
 test('all wiki routes fit phone and desktop widths, with branded readable text and keyboard navigation', async ({
   page,

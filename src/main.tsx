@@ -173,7 +173,7 @@ function App() {
         ) : path === "#/team" ? (
           <ClubTeam />
         ) : path === "#/gallery" ? (
-          <ClubGalleryPage />
+          <ClubGalleryPage season={new URLSearchParams(hash.split("?")[1]).get("season")} />
         ) : path === "#/about" ? (
           <ClubAbout />
         ) : !inAtlas ? (

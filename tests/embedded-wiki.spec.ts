@@ -467,6 +467,11 @@ test('coaching diagrams and practice cards expose their teaching content',async(
     await expect(card.locator('svg')).toBeVisible();
     expect(await card.locator('svg').getAttribute('aria-label')).toBeTruthy();
     await expect(card.locator('figcaption')).not.toBeEmpty();
+    const sizes = await card.locator('svg text').evaluateAll(nodes => nodes.map(node => {
+      const text = node as SVGTextElement;
+      return parseFloat(getComputedStyle(text).fontSize) * text.getScreenCTM()!.a;
+    }));
+    for (const size of sizes) expect(size).toBeGreaterThanOrEqual(12);
   }
 });
 

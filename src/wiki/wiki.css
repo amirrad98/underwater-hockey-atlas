@@ -605,7 +605,8 @@ header .site-switch a[aria-current] {
 .wk-category-list p { margin: .4rem 0 0; font-size: .92rem; font-weight: 400; }
 .wk-sidebar a { min-height: 44px; }
 .wk-diagram { margin: 1rem 0; max-width: 31rem; }
-.wk-diagram svg { width: 100%; background: #e9f4f6; border-radius: .5rem; }
+.wk-diagram-scroll { max-width: 100%; overflow-x: auto; }
+.wk-diagram svg { display: block; width: 100%; min-width: 401px; background: #e9f4f6; border-radius: .5rem; }
 .wk-diagram text { fill: #0c2a52; font: 9px Archivo, sans-serif; }
 .wk-collection table { border-collapse: collapse; width: 100%; }
 .wk-collection th, .wk-collection td { padding: .6rem; text-align: left; border-bottom: 1px solid #c5d8df; }

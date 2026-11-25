@@ -268,7 +268,7 @@ function ArticleCard({ a }: { a: Article }) {
         <ArrowUpRight size={18} />
       </h3>
       <p>{a.summary}</p>
-      <span>{a.sourceIds.length} source references</span>
+      <span>{a.sourceIds.length} source reference{a.sourceIds.length === 1 ? "" : "s"}</span>
     </a>
   );
 }
@@ -362,7 +362,7 @@ function ArticlePage({ id }: { id: string }) {
           <ArticlePractice article={a} />
           <section>
             <h2>Sources & further reading</h2>
-            <details className="article-sources"><summary>Open {a.sourceIds.length} supporting source notes</summary>
+            <details className="article-sources"><summary>Open {a.sourceIds.length} supporting source note{a.sourceIds.length === 1 ? "" : "s"}</summary>
             <LessonSourceNotes article={a} />
             <div className="source-list">
               {a.sourceIds.map((id) => {
@@ -389,7 +389,7 @@ function ArticlePage({ id }: { id: string }) {
             Coaching diagrams are conceptual, not official rule illustrations.
           </p>
           <a href="#/atlas/resources">
-            Source library <ExternalLink size={16} />
+            Source library
           </a>
         </aside>
       </div>

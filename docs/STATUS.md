@@ -158,3 +158,4 @@ B4's "under 200 words" rule is replaced. 200 is the coverage floor, so no read e
 3. The rater reports read-entry minimum, median and count under 260, before and after. The 10 shortest read entries left unexpanded go into the D2 sample, each judged on whether its source justifies the length. If more than a handful have substantially fuller sources, the thin-filler cap (≤ 89) applies.
 The supervising rater replaced the B4 threshold with 260 section-body words and requires an evidence-only reason for each remaining short read page. PLANS and TRACEABILITY reflect the revised criterion.
 Gate 1 B4 amendment PASS at 0a0515e (report 16). Baseline 201 read, minimum 226, median 246, 180 below 260. Capture reasons for all candidate short entries, including those entering the group after editorial changes.
+B3 progress delivered: 47-public-wording, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:76346c1c-6c6d-4d0e-8fc1-e84cf901a30a.

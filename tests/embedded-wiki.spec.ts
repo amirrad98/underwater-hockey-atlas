@@ -510,6 +510,14 @@ test('in-page links use the destination name on every reading surface', async ({
     await go(page,href.slice(2));
     await page.locator('main h1').waitFor();
     if (collections.some(g => href.endsWith('/category/' + g.category))) await page.locator('.wk-collection').first().waitFor({state:'attached'});
+    if (href.includes('/wiki/source/')) {
+      const id = href.split('/wiki/source/')[1].split('?')[0];
+      await expect(page.locator('main h1')).toHaveText(index.find(s => s.id === id)!.title);
+    }
+    await page.locator('main details').evaluateAll(nodes => nodes.forEach(d => d.setAttribute('open', '')));
+    const reading = await page.locator('main').innerText();
+    const internal = reading.match(/\bcatalog(?:ue)?(?:s|d|ued)?\b|research record|\bindexed\b|geocod\w*|unpinned|crowd.map|version conflict|\bthe record\b|\bthis entry\b/i);
+    if (internal) errors.add(href + ' contains ' + reading.slice(Math.max(0, internal.index! - 30), internal.index! + 60));
     for (const link of await page.locator('a[href^="#/"]').evaluateAll(nodes => nodes.map(a => ({
       href: a.getAttribute('href')!, label: (a.querySelector('h3,strong')?.textContent || a.getAttribute('aria-label') || a.textContent || '').trim(),
     })))) {

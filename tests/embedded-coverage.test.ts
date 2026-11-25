@@ -367,7 +367,7 @@ test('Chicago and Wellington video notes connect each topic with instruction', (
 
 test('entry reading fields and attributions avoid internal source terminology', () => {
   for (const entry of entries) {
-    const reading = [entry.title, entry.summary, entry.tags, entry.sections, entry.keyFacts, entry.attribution.publisher, entry.embeds];
-    assert.doesNotMatch(strings(reading).join(' '), /\bcatalog(?:ue)?(?:s|d|ued)?\b|research record/i, entry.id);
+    const reading = [entry.title, entry.summary, entry.tags, entry.sections, entry.keyFacts, entry.attribution.publisher, entry.attribution.rights, entry.embeds];
+    assert.doesNotMatch(strings(reading).join(' '), /\bcatalog(?:ue)?(?:s|d|ued)?\b|research record|\bindexed\b|geocod\w*|unpinned|crowd.map|version conflict|\bthe record\b|\bthis entry\b/i, entry.id);
   }
 });

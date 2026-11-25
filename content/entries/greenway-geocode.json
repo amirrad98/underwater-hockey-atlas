@@ -7,7 +7,7 @@
   "category": "world",
   "subcategory": "Oceania",
   "tags": [
-    "geocoding",
+    "map locations",
     "suburb precision",
     "Canberra"
   ],
@@ -31,7 +31,7 @@
   "keyFacts": [
     {
       "locator": "Geographic Information, Country Code",
-      "fact": "AU is the country code in the record."
+      "fact": "The country code for Australia is AU."
     },
     {
       "locator": "Geographic Information, Category",

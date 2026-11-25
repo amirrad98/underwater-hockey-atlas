@@ -13,7 +13,7 @@
   "summary": "The FAAS podiums page labels hockey alongside several other underwater disciplines. Its public interface identifies types of competition records but exposes no dated hockey ranking, team placing or score that could be transcribed reliably.",
   "sections": [
     {
-      "heading": "Read the discipline labels before the record type",
+      "heading": "Finding results by discipline",
       "paragraphs": [
         "The page displays underwater hockey and spearfishing near a heading for podiums, marks, records and rankings. Underwater photography, freediving and finswimming also appear in the discipline selection. The available HTML links include dedicated destinations for spearfishing marks, photography marks and freediving marks. It would be unsafe to copy an achievement from one of those linked disciplines into a hockey table merely because the general page includes a hockey label. The federation website also offers a 2026 calendar elsewhere in its navigation. A calendar link is not a ranking or evidence of a podium finish."
       ]

@@ -7,13 +7,13 @@
   "category": "equipment",
   "subcategory": "Supplier history and exclusions",
   "tags": [
-    "indexed products",
+    "equipment listings",
     "excluded suppliers"
   ],
   "summary": "An earlier search result for SA Underwater Sports Gear listed equipment for underwater hockey. The supplier reviewers could not inspect a readable storefront and kept that distinction visible in their exclusions.",
   "sections": [
     {
-      "heading": "An indexed equipment listing",
+      "heading": "Equipment shown in search results",
       "paragraphs": [
         "The supplier archive attributes an underwater hockey product listing at sausgear.com to SA Underwater Sports Gear. The search result described equipment offered by the shop. A buyer can compare that discovery record with the local page for Core, where the manufacturer lists a puck and a glove individually and gives model names for its sticks. The two records illustrate different stages in finding kit, from identifying a possible retailer to selecting a particular product."
       ]
@@ -21,7 +21,7 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "The sausgear.com host could not be resolved on either attempt on 25 November 2026. This review could therefore check neither the indexed products nor a current means of ordering them. The earlier supplier list preserves the description from that search result."
+        "The sausgear.com host could not be resolved on either attempt on 25 November 2026. The current product range and ordering arrangements could not be confirmed. The earlier supplier list preserves the description from that search result."
       ]
     }
   ],
@@ -32,7 +32,7 @@
     },
     {
       "locator": "Exclusion, reason",
-      "fact": "Indexed product information was the basis for considering this supplier."
+      "fact": "An earlier search result identified equipment associated with this supplier."
     },
     {
       "locator": "Exclusion, URL",

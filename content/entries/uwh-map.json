@@ -10,7 +10,7 @@
     "directory",
     "federation"
   ],
-  "summary": "This crowd-maintained map exposes changes to club records as well as the pins themselves. Its change list identifies the club, a location, a status, a contributor and whether the record was added or edited, making uncertainty part of the directory.",
+  "summary": "This crowd-maintained map exposes changes to club records as well as the pins themselves. The change list names a club, its location and status, the contributor and whether the listing is new or updated.",
   "sections": [
     {
       "heading": "How a club gets onto the map",
@@ -21,7 +21,7 @@
     {
       "heading": "Status is attached to the individual record",
       "paragraphs": [
-        "The changes panel shows active on several recent records, including the entry at Playa del Carmen. The Truckee entry is marked unknown. Both kinds are visible in the same interface, so simply counting all displayed markers as active clubs would misrepresent the publisher’s own data. The times beside changes are relative to the observation of the page. A label such as five days ago should not be republished as the club’s founding date or its last training session. The map also offers a club-name display control and region shortcuts including North America, Europe, Asia and Oceania. For a club near a traveller’s route, use the marker to identify the organisation, inspect the record’s status and then check the local source for a pool and session time."
+        "The changes panel shows active on several recent records, including the entry at Playa del Carmen. The Truckee entry is marked unknown. Both kinds are visible in the same interface, so simply counting all displayed markers as active clubs would misrepresent the publisher’s own data. The times beside changes are relative to the observation of the page. A label such as five days ago should not be republished as the club’s founding date or its last training session. The map also offers a club-name display control and region shortcuts including North America, Europe, Asia and Oceania. Select a club marker to see its name and activity status. Check the club’s own page for its pool and practice time."
       ]
     }
   ],

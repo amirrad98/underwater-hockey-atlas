@@ -55,7 +55,7 @@
       "url": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
       "status": "restricted",
       "checkedOn": "2026-11-25",
-      "reason": "The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. An earlier attempt reached a member sign-in screen. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception."
+      "reason": "The CMAS listing displayed the title on 25 November 2026. Repeated download requests were refused and another attempt timed out. An earlier attempt reached a member sign-in screen. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception."
     },
     {
       "entry": "cmas-eligibility",
@@ -71,7 +71,7 @@
       "url": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the indexed page exposed a CMAS player link. Direct access to the event page and the separate raw player did not expose a verified YouTube or Vimeo video identifier. The federation’s title and calendar support the description above. Without a playable recording or transcript it would be misleading to describe a goal, identify individual players or supply a timestamp. The official watch page remains the source for anyone seeking the actual broadcast."
+      "reason": "On 25 November 2026 the public listing included a link to the CMAS player. Direct access to the event page and the separate raw player did not expose a verified YouTube or Vimeo video identifier. The federation’s title and calendar support the description above. Without a playable recording or transcript it would be misleading to describe a goal, identify individual players or supply a timestamp. The official watch page remains the source for anyone seeking the actual broadcast."
     },
     {
       "entry": "cmas-internal-2024",
@@ -87,7 +87,7 @@
       "url": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The indexed Worlds download refused direct requests on 25 November 2026. The separately circulated code has a placeholder in its board approval line. Neither its February date nor the reference to Worlds in its revision history establishes that it is identical to the event-specific file. The event and document type here rely on the CMAS index; the clause numbers refer only to the committee’s long version."
+      "reason": "Direct requests to the Worlds download failed on 25 November 2026. The separately circulated code has a placeholder in its board approval line. Neither its February date nor the reference to Worlds in its revision history establishes that it is identical to the event-specific file. The event and document type here rely on the CMAS index; the clause numbers refer only to the committee’s long version."
     },
     {
       "entry": "cmas-ref-course",
@@ -167,7 +167,7 @@
       "url": "https://sausgear.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "The sausgear.com host could not be resolved on either attempt on 25 November 2026. This review could therefore check neither the indexed products nor a current means of ordering them. The earlier supplier list preserves the description from that search result."
+      "reason": "The sausgear.com host could not be resolved on either attempt on 25 November 2026. The current product range and ordering arrangements could not be confirmed. The earlier supplier list preserves the description from that search result."
     },
     {
       "entry": "faas-podiums",
@@ -327,7 +327,7 @@
       "url": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The host failed DNS resolution on both direct requests on 25 November 2026. A cached PDF preview exposed the first two pages, but a request to inspect further pages failed. The conduct guidance on the opening page asks coaches to plan sessions or arrange cover, treat players equitably, communicate feedback respectfully and work professionally with officials. The role descriptions referenced at the back and the full list of eligibility conditions could not be inspected. This entry is limited to the readable preview of those first pages."
+      "reason": "The host failed DNS resolution on both direct requests on 25 November 2026. A cached PDF preview exposed the first two pages, but a request to inspect further pages failed. The conduct guidance on the opening page asks coaches to plan sessions or arrange cover, treat players equitably, communicate feedback respectfully and work professionally with officials. The role descriptions referenced at the back and the full list of eligibility conditions could not be inspected. Only the opening pages were available in the preview."
     }
   ]
 }

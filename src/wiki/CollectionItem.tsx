@@ -1,7 +1,7 @@
 import { CoachingDiagram } from './CoachingDiagram';
 import { citedSource, type Raw, type Value } from './research';
 import {entryHref, sourceByRecord} from './navigation';
-import { articleTitle } from '../data';
+import { articleTitle, places } from '../data';
 import {resolveArticleId} from './catalog';
 import {collectionNotes, directoryConsequences} from './collection-copy';
 
@@ -21,9 +21,10 @@ export function CollectionItem({record:r,kind,catalog,index,href}:{record:Raw;ki
     case 'wiki_sections':body=<><p>{str(r.intro)}</p><Bullets value={r.subtopics}/></>;break;
     case 'qualityFlags':body=<p><strong>{str(r.severity)} priority</strong> · {collectionNotes.qualityFlags[index]}</p>;break;
     case 'quality_findings':body=<p><strong>{str(r.severity)} priority</strong> · {collectionNotes.quality_findings[index]}</p>;break;
-    case 'data_quality_flags':body=<p><strong>{directoryConsequences[str(r.id)]}</strong> · {str(r.finding)}</p>;break;
+    case 'data_quality_flags':body=<p><strong>{directoryConsequences[str(r.id)]}</strong> · {r.id === 'q-web-failures' ? 'Some club websites and interactive maps could not be opened. Contact the club before travelling.' : str(r.finding)}</p>;break;
     case 'national_organizations':case 'representative_locations': {
-      const rows=kind==='national_organizations'?[['Federation',r.umbrella_organization],['Hockey organisation',r.hockey_organization],['Directory listing',r.status]]:[['City',r.city],['Country',r.country],['Venue',r.venue_or_area],['Location precision',r.coordinate_precision],['Activity',r.status]];
+      const place = places.find(p => p.id === r.id);
+      const rows=kind==='national_organizations'?[['Federation',r.umbrella_organization],['Hockey organisation',r.hockey_organization],['Directory listing',r.status]]:[['City',r.city],['Country',r.country],['Venue',r.venue_or_area],['Map location',place?.precision],['Activity',place?.description]];
       body=<table><tbody>{rows.filter(([,v])=>str(v)).map(([k,v])=><tr key={str(k)}><th scope="row">{str(k)}</th><td>{str(v)}</td></tr>)}</tbody></table>;break;
     }
     case 'readingPaths':body=<ol>{list(r.chapterIds).map(id=><li key={id}><a href={'#/atlas/wiki/'+resolveArticleId(id)}>{articleTitle(resolveArticleId(id))}</a></li>)}</ol>;break;

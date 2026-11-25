@@ -64,7 +64,7 @@ export const earlierReferences: Record<string, EarlierReference> = {
     category: 'equipment',
     status: 'Read',
     method:
-      'Read the indexed Brisbane club article by Greg Pickers on 25 November 2026 after the direct host returned a challenge.',
+      'Read a search copy of the Brisbane club article by Greg Pickers on 25 November 2026 after the direct host returned a challenge.',
     headings: ['Fit before buying', 'Caps, snorkels and fins'],
     paragraphs: [
       'The Brisbane article encourages borrowing kit and checking with the host club before reusing equipment from another sport. Its face-mask section emphasises a seal that fits the player, a sturdy strap and unobtrusive buckles. It distinguishes separate lenses and curved acrylic designs from a single tempered-glass lens.',

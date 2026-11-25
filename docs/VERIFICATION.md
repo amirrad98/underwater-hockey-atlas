@@ -1,6 +1,6 @@
 # Embedded wiki verification · 25 November 2026
 
-The application and tests at local commit `47fa398` were exported with `git archive` to an empty temporary directory. A fresh dependency installation and separate dev and preview servers exercised the exported files. The working branch is `feat/embedded-wiki`.
+The application and tests at local commit `3af88b0` were exported with `git archive` to an empty temporary directory. A fresh dependency installation and separate dev and preview servers exercised the exported files. The working branch is `feat/embedded-wiki`.
 
 | Command | Result |
 |---|---|
@@ -12,7 +12,7 @@ The application and tests at local commit `47fa398` were exported with `git arch
 | `CI=1 npm run test:ui` | 69 passed, zero failed, one pre-existing desktop skip for a mobile-only menu test |
 | `CI=1 npm run test:offline` | 10 passed, zero failed or skipped |
 
-On desktop and phone the club homepage requested one JavaScript file totalling **278,016 gzip bytes**, against the 379,203-byte limit. The measurement includes all requested JavaScript after network idle with the service worker blocked. A separate build check reconciles all entry chunks with the cache.
+On desktop and phone the club homepage requested one JavaScript file totalling **278,304 gzip bytes**, against the 379,203-byte limit. The measurement includes all requested JavaScript after network idle with the service worker blocked. A separate build check reconciles all entry chunks with the cache.
 
 The browser opened all 241 source pages in Reading and Evidence at 375px and 1280px and exercised all category, article, glossary, drill and sequence routes. Axe reported zero serious or critical violations across the checked pages on both devices. An offline production test started at the club homepage, disconnected, then navigated to an unvisited category, source, library and Evidence view. The video fallback remained present.
 

@@ -1,6 +1,7 @@
 import { CollectionItem } from './CollectionItem';
 import { collectionNotes } from './collection-copy';
-import { Fragment } from 'react';
+import { collectionId } from './collections';
+import { Fragment, useEffect } from 'react';
 import { catalogNames, entryHref, sourceByRecord } from './navigation';
 import {
   collections,
@@ -101,8 +102,16 @@ export function EvidenceRecords({ ids }: { ids: string[] }) {
     </section>
   );
 }
-export function Collections({ category }: { category: CategoryId }) {
+export function Collections({ category, selected }: { category: CategoryId; selected: string | null }) {
   const groups = collections.filter((c) => c.category === category);
+  useEffect(() => {
+    const target = selected && document.getElementById('collection-' + selected);
+    if (target instanceof HTMLDetailsElement) {
+      target.open = true;
+      target.querySelector('summary')?.focus({ preventScroll: true });
+      target.scrollIntoView();
+    }
+  }, [category, selected]);
   if (!groups.length) return null;
   return (
     <section className="wk-collections">
@@ -110,6 +119,7 @@ export function Collections({ category }: { category: CategoryId }) {
       {groups.map((group) => (
         <details
           className="wk-collection"
+          id={'collection-' + collectionId(group)}
           key={group.catalog + group.key}
           data-collection={group.catalog + ':' + group.key}
         >

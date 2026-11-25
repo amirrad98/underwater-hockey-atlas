@@ -469,3 +469,24 @@ test('coaching diagrams and practice cards expose their teaching content',async(
     await expect(card.locator('figcaption')).not.toBeEmpty();
   }
 });
+
+test('every collection has a subject landing link and practice cards label their instructions', async ({ page }) => {
+  for (const category of new Set(collections.map(g => g.category))) {
+    await page.goto('/underwater-hockey-atlas/#/atlas/wiki/category/' + category);
+    for (const group of collections.filter(g => g.category === category)) {
+      const id = group.catalog + '-' + group.key;
+      const link = page.locator('.wk-collection-menu').getByRole('link', { name: group.title, exact: true });
+      await expect(link).toHaveAttribute('href', '#/atlas/wiki/category/' + category + '?collection=' + id);
+      await link.click();
+      const target = page.locator('#collection-' + id);
+      await expect(target).toHaveJSProperty('open', true);
+      if (group.key === 'practiceCards') {
+        for (const card of await target.locator('[data-record]').all()) {
+          await card.locator('summary').first().click();
+          for (const name of ['Purpose','Format','Players','Equipment','Watch for','Adjust'])
+            await expect(card.getByRole('heading', { name, exact: true })).toBeVisible();
+        }
+      }
+    }
+  }
+});

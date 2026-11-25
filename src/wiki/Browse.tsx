@@ -17,6 +17,7 @@ import {
   updateQuery,
   type SourceCard,
 } from './navigation';
+import { collections, collectionId } from './collections';
 import { items, type WikiItem } from './items';
 import { loadEntry } from './entries';
 const Collections = lazy(() =>
@@ -203,6 +204,14 @@ export function Browse({
           ))}
         </nav>
       )}
+      {category && !sub && collections.some(group => group.category === category) && (
+        <details className="wk-collection-menu" open>
+          <summary>Explore collections</summary>
+          <ul>{collections.filter(group => group.category === category).map(group => (
+            <li key={collectionId(group)}><a href={categoryHref(category) + '?collection=' + collectionId(group)}>{group.title}</a></li>
+          ))}</ul>
+        </details>
+      )}
       <section className="wk-filters" aria-label="Source filters">
         <div className="wk-filter-title">
           <SlidersHorizontal size={16} /> Filter sources
@@ -263,7 +272,7 @@ export function Browse({
           {!sub && (
             <Suspense fallback={<p>Loading collections…</p>}>
               <div id="wk-research-groups" tabIndex={-1}>
-                <Collections category={category} />
+                <Collections category={category} selected={params.get('collection')} />
               </div>
             </Suspense>
           )}

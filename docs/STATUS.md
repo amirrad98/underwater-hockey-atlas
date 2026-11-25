@@ -145,3 +145,4 @@ R3-4 progress delivered: 39-beginner-path, 4 images; receipt message:mcp:ab9f109
 B2 progress delivered: 40-atlantis-support, 2 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:aa48d612-2067-46d5-8d40-3e7824d7da00.
 B1 progress delivered: 41-world-directory, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:5205f1de-c4d0-432b-8952-e24a3d32274b.
 R3-7 progress delivered: 42-source-relevance, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:458201f8-c127-4b1e-ad69-0172a4527fb3.
+R3-8 progress delivered: 43-collection-navigation, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:e7bcce7f-4163-4233-947e-7dcd7f9d2e01.

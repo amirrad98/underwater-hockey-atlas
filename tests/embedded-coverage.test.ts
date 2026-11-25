@@ -314,3 +314,8 @@ test('edition dates and the apnea experiment retain their primary-source context
   assert.match(study, /slowing of the heart could help explain the smaller oxygen loss/);
   assert.match(study, /Never practise breath holding alone or hyperventilate/);
 });
+
+test('entry titles identify the subject and edition without editorial notes', () => {
+  for (const entry of entries) assert.doesNotMatch(entry.title, /version conflict|research note|unverified|could not verify/i);
+  assert.equal(entries.find(e => e.id === 'atlantis-support')?.title, 'Atlantis Level 2: support after a pass');
+});

@@ -1,6 +1,6 @@
 {
   "id": "atlantis-support",
-  "title": "Atlantis Level 2 Block 5 (version conflict)",
+  "title": "Atlantis Level 2: support after a pass",
   "inventoryIds": [
     "coaching:sources:atlantis-support",
     "wiki:sources:atlantis-support",
@@ -13,7 +13,7 @@
     "passing",
     "curriculum revisions"
   ],
-  "summary": "The Block 5 page opened for this review teaches support after a pass. Seven activities develop a passing option behind or beside the puck without assigning a formation. Its heading differs from the lesson index and from an earlier direct observation in the coaching catalog.",
+  "summary": "Seven activities teach a player to offer a second passing option behind or beside the puck. The Atlantis session builds from a return pass to continuous movement in a small-sided game. Coaches watch the timing and angle of support.",
   "sections": [
     {
       "heading": "From a first pass to a second option",
@@ -31,7 +31,7 @@
     {
       "heading": "Identifying this revision",
       "paragraphs": [
-        "The retrieved session is headed Support & Connection. The parent curriculum currently describes its fifth block as game understanding. The earlier catalog also records a direct view describing work on a 2-3-1 under pressure. The session flow described here belongs to the support version. A coach comparing lesson plans should match the session heading and activity names as well as the block number."
+        "Atlantis calls this session Support & Connection. Its Level 2 index gives Block 5 a different subject, game understanding. An earlier description of the same numbered block concerned a 2-3-1 formation under pressure. Use the heading and the sequence of seven activities to identify the support session."
       ]
     }
   ],

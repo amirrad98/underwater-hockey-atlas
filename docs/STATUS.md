@@ -290,3 +290,5 @@ P1 gates 3–6 PASS in [41-p1-source-recheck-pass](evidence/guardian/41-p1-sourc
 P2 gates 3–6 PASS in [38-p2-collection-pass](evidence/guardian/38-p2-collection-pass.md). Collection items now appear on opening the collection. Progress pair 87 delivered.
 
 P3 gates 3–6 PASS in [39-p3-category-list-pass](evidence/guardian/39-p3-category-list-pass.md). Group labels sit above the list, with clean item names. Progress pair 88 delivered.
+
+E1 gates 3–6 PASS in [40-e1-rulebook-pass](evidence/guardian/40-e1-rulebook-pass.md). All 24 rule 16.3 clauses checked against CMAS v13. Progress pair 89 delivered.

@@ -615,3 +615,11 @@ test('the Czech pool instructions and Portuguese course assessment each appear o
   assert.equal((instructions.match(/\bjump(?:ing)?\b/gi) ?? []).length, 1);
   assert.equal((instructions.match(/enter(?:ing)? the water/gi) ?? []).length, 1);
 });
+
+test('the v13 infringements are individually numbered and the sanction guide identifies repeat offences', () => {
+  const sections = entries.find(entry => entry.id === 'cmas-rules-v13')!.sections;
+  const clauses = sections.find(section => section.heading.includes('rule 16.3'))!.bullets!;
+  assert.deepEqual(clauses.map(clause => clause.split(' — ')[0]), Array.from({length: 24}, (_, i) => '16.3.' + (i + 1)));
+  assert.match(clauses[23], /flick/i);
+  assert.match(sections.flatMap(section => section.paragraphs).join(' '), /17\.7\.1.*first and second.*accidental and deliberate.*third occurrence/);
+});

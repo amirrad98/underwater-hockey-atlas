@@ -16,6 +16,38 @@
   "summary": "The February 2025 Rules of Play bring the two previous playing-rule volumes into one 53-page document. The pool, squad, match clock and referee decisions each have separate clauses. The rulebook defines the corner by distance and gives the clock operator special instructions for the closing two minutes.",
   "sections": [
     {
+      "heading": "The 24 infringements (rule 16.3, pp. 41–42)",
+      "paragraphs": [
+        "Rule 16.3 covers offences by players during a match. The numbers below identify the individual clauses in the February 2025 edition."
+      ],
+      "bullets": [
+        "16.3.1 — Starting or restarting play contrary to the prescribed procedure.",
+        "16.3.2 — Interfering with play by standing on or pushing away from the pool floor.",
+        "16.3.3 — Delaying the game.",
+        "16.3.4 — Playing with more than six in the water or sending a substitute in for a penalised or dismissed player, subject to the free-substitution provision after a goal in rule 15.2.",
+        "16.3.5 — Moving or attempting to play the puck with anything except the stick’s playing surface.",
+        "16.3.6 — Using either hand to handle the puck, including guiding or trapping it with a finger or thumb. Incidental contact with the back of the playing hand is permitted unless used to propel it.",
+        "16.3.7 — Balancing the puck on the stick to lift or carry it.",
+        "16.3.8 — Blocking an opponent while out of possession.",
+        "16.3.9 — Conduct that the officials judge unsporting.",
+        "16.3.10 — Using something other than the stick’s playing surface to stop or try to stop a goal.",
+        "16.3.11 — Denying another player access to the puck by covering it with the body or equipment while out of possession.",
+        "16.3.12 — Trying to win the puck by obstruction. Active obstruction includes using a locked free arm to keep an opponent away even in possession. A stationary player may draw the puck underneath while keeping it on the stick.",
+        "16.3.13 — Gripping, pushing or pulling another player or their stick with the hands, arms or body.",
+        "16.3.14 — Taking off or trying to take off an opponent’s equipment.",
+        "16.3.15 — Insulting a player or official verbally or through a gesture.",
+        "16.3.16 — Refusing an official’s decision.",
+        "16.3.17 — Attacking or intentionally hurting an opponent, or striking or attempting a strike with the body or equipment, including retaliation.",
+        "16.3.18 — Using a grip on a barrier or goal to gain an advantage.",
+        "16.3.19 — Using the free arm illegally.",
+        "16.3.20 — Taking the puck back out of the goal.",
+        "16.3.21 — Playing in a dangerous manner.",
+        "16.3.22 — Returning from the penalty box in breach of the entry procedure in rule 17.3.1.2.2.",
+        "16.3.23 — Using the stick for a purpose other than lawful puck play.",
+        "16.3.24 — Sending the puck out of the playing area with a flick."
+      ]
+    },
+    {
       "heading": "Equipment at inspection",
       "paragraphs": [
         "Rules 3.3.2–3.3.6 cover the hand, face and head. A glove must contrast with the stick and puck, and must have neither rigid reinforcement nor webbing that assists propulsion. Players use a pliable non-metal snorkel, protection against mouth injuries, and a cap with firm ear protectors. Rule 3.3.7 permits soft knee and elbow protection."
@@ -65,13 +97,31 @@
     {
       "heading": "Selecting a sanction (rule 17.7, pp. 48–49)",
       "paragraphs": [
-        "The table arranges offences by their nature, whether the action could have been accidental, and whether the player or team has infringed before. It pairs each row with the relevant hand signal. For an illegal substitution, the example of a substitution used to prevent a breakaway goal changes the severity of the response. The decision diagram separates a minor infringement, where the advantage puck can suffice, from a moderate offence that calls for a minute out and a team warning. A major offence can warrant two or five minutes. A serious offence can remove a player for the rest of the game. The table is a guide to that judgement, not a substitute for identifying what actually happened in the water."
+        "Table 17.7.1 gives indicative sanctions. The first and second offences each have separate recommendations for accidental and deliberate actions. From the third occurrence one column covers both. It pairs each row with the relevant hand signal. For an illegal substitution, the example of a substitution used to prevent a breakaway goal changes the severity of the response. The decision diagram separates a minor infringement, where the advantage puck can suffice, from a moderate offence that calls for a minute out and a team warning. A major offence can warrant two or five minutes. A serious offence can remove a player for the rest of the game."
       ]
     },
     {
       "heading": "Completing a penalty shot (rule 17.8, p. 51)",
       "paragraphs": [
         "The water referees allow five seconds for an attacker to take possession. Failure to do so is a successful defence. After possession, either attacker may play the puck within the shooting area. If either side sends it completely beyond that area, the defence has succeeded. An attacking foul cancels the shot even when a goal enters before the official can stop it. An infringement by the defender instead awards the goal. The water referees indicate the result to the chief. The game and penalty clocks stop on the award and the attempt takes place even if match time has expired."
+      ]
+    },
+    {
+      "heading": "Goal construction (chapter 2, figure 2A)",
+      "paragraphs": [
+        "Each end has an open-ended frame fixed at its midpoint. A goal measures 3.36 metres overall and the rear wall carries two vertical marks defining the three-metre scoring span. CMAS allows steel sheet at least two millimetres thick, fibreglass or a similar frame. Sharp edges must be removed or protected."
+      ]
+    },
+    {
+      "heading": "Officiating from the deck and the water (rules 4.2–4.4)",
+      "paragraphs": [
+        "The chief referee works from a position overlooking the court, watches substitutions and appoints qualified referees to inspect equipment before the match. The water referees keep the goals aligned, place the puck and signal when play can resume. In an accident they signal a stop and immediately assist the injured player to the poolside. Beside the chief, the timing and scoring officials track penalty time, announce goals and display the score."
+      ]
+    },
+    {
+      "heading": "Protests, abandonment and forfeit (rules 5.1–5.3)",
+      "paragraphs": [
+        "A captain or team manager may protest the conduct of a match. Only the captain may challenge a player’s penalty with the water referee. The player goes to the penalty area while the captain takes the matter to the chief. Once the decision is announced play resumes, with a further protest possible after the game. Circumstances outside the organisers’ control can cause abandonment before or during play. A team failing to take its starting position within two minutes of the scheduled start can forfeit. For both abandonment and forfeit the technical delegate decides what happens next."
       ]
     }
   ],

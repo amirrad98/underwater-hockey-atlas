@@ -411,7 +411,20 @@ test('reading pages including expanded citations have reader-facing copy',async(
     if(route==='atlas/world'){
       const citations=page.locator('.place-evidence a');
       expect(await citations.count()).toBeGreaterThan(20);
-      for(const href of await citations.evaluateAll(as=>as.map(a=>a.getAttribute('href')))) expect(href).toMatch(/^#\/atlas\/wiki\/source\//);
+      const rows = await page.locator('.place-evidence p').evaluateAll(paragraphs => paragraphs.map(p => ({
+        href: p.querySelector('a')?.getAttribute('href'), text: p.textContent,
+        date: p.querySelector('time')?.getAttribute('datetime'), displayed: p.querySelector('time')?.textContent,
+      })));
+      expect(rows.length).toBe(await citations.count());
+      for (const row of rows) {
+        expect(row.href).toMatch(/^#\/atlas\/wiki\/source\//);
+        const source = entry(row.href!.split('/').pop()!);
+        const checked = source.access.checkedOn;
+        const date = new Date(checked+'T00:00:00Z').toLocaleDateString('en-CA', {day:'numeric', month:'long', year:'numeric', timeZone:'UTC'});
+        expect(row.date).toBe(checked);
+        expect(row.displayed).toBe(date);
+        expect(row.text).toContain(source.attribution.publisher+' · Reviewed '+date);
+      }
       for(const text of await page.locator('.place-evidence').allTextContents()) expect(text).not.toMatch(/Indexed|See source notes|\d{4}-\d{2}-\d{2}/);
     }
     const body=await page.locator('main').innerText();
@@ -433,6 +446,22 @@ test('coaching diagrams and practice cards expose their teaching content',async(
   await expect(gear.locator('text')).toContainText(['Mask', 'vision','Snorkel + mouthguard','breathing / protection']);
   const sources = group.locator('svg[aria-label^="Six source types"]');
   await expect(sources.locator('text')).toHaveCount(6);
+  const stages = group.locator('svg[aria-label^="Five connected learning stages"]');
+  await expect(stages.locator('text')).toContainText(['Coach feedback','Equipment confidence','Puck control','A useful pass','Supporting a teammate','Reading a game']);
+  const feedback = stages.locator('path[aria-label^="Return to equipment"]');
+  await expect(feedback).toHaveAttribute('marker-end','url(#coach-feedback-tip)');
+  await expect(feedback).toHaveAttribute('d','M18 145 V154 H202 V8 H18 V14');
+  const sequence = group.locator('svg[aria-label^="Three frames show a pass"]');
+  await expect(sequence.locator('[aria-label="Puck route"]')).toHaveCSS('stroke-dasharray','none');
+  await expect(sequence.locator('[aria-label="Player movement"]')).toHaveCSS('stroke-dasharray',/3px, 2px/);
+  const choices = group.locator('svg[aria-label^="Two attackers face"]');
+  await expect(choices.locator('text')).toContainText(['Pass','Carry','Carrier','Teammate','Defender']);
+  const pass = choices.locator('path[aria-label="Pass to teammate"]');
+  const carry = choices.locator('path[aria-label="Carry into open water"]');
+  await expect(pass).toHaveAttribute('marker-end','url(#choice-tip)');
+  await expect(carry).toHaveAttribute('marker-end','url(#choice-tip)');
+  await expect(pass).toHaveCSS('stroke-dasharray','none');
+  await expect(carry).toHaveCSS('stroke-dasharray',/4px, 3px/);
   for(const card of await group.locator('[data-record]').all()){
     await card.locator('summary').click();
     await expect(card.locator('svg')).toBeVisible();

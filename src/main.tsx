@@ -21,6 +21,7 @@ import { DrillsPage } from "./playbook/Drills";
 import { ArticleContents, ArticleSections, ArticlePractice, LessonSourceNotes, Glossary } from "./wiki/ArticleContent";
 import { registerOffline } from "./offline";
 import { ClubHome, ClubJoin, ClubTeam, ClubGalleryPage, ClubAbout } from "./ClubPage";
+import { readingDate } from "./wiki/date";
 import { localClubAsset } from "./ClubMedia";
 import { wikiCatalog, resolveArticleId } from "./wiki/catalog";
 import type { CategoryId } from "./wiki/taxonomy";
@@ -470,7 +471,7 @@ function World({initialPlace}: {initialPlace:string|null}) {
                     const source = resources.find((r) => r.id === id);
                     const local = source && sourceForUrl(source.url);
                     return local ? (
-                      <p key={id}><a href={entryHref(local.id)}>{local.title}</a> · {local.publisher}</p>
+                      <p key={id}><a href={entryHref(local.id)}>{local.title}</a> · {local.publisher} · Reviewed <time dateTime={local.checkedOn}>{readingDate(local.checkedOn)}</time></p>
                     ) : null;
                   })}
                 </details>

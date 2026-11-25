@@ -8,6 +8,7 @@ export interface SourceCard {
   category: CategoryId;
   subcategory: string;
   status: string;
+  checkedOn: string;
   language: string;
   publisher: string;
   catalogs: string[];

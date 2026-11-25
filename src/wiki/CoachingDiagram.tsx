@@ -35,7 +35,11 @@ function Drawing({spec}:{spec:Diagram}) {
         return <g key={label}><rect x={x} y={y} width="137" height="34" rx="5" fill="#cde4e7"/><text x={x+68} y={y+20} textAnchor="middle">{label}</text></g>;
       })}</>;
     }
-    return <>{nodes.map((name,i)=>{
+    return <>{spec.id==='learning-path' && <g>
+      <defs><marker id="coach-feedback-tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#23767a"/></marker></defs>
+      <path aria-label="Return to equipment confidence with coach feedback" d="M18 145 V154 H202 V8 H18 V14" stroke="#23767a" strokeWidth="2" fill="none" markerEnd="url(#coach-feedback-tip)"/>
+      <text x="210" y="75">Coach feedback</text>
+    </g>}{nodes.map((name,i)=>{
       const y=20+i*30;
       return <g key={name}>{i>0 && <path d={`M18 ${y-24}v20`} stroke="#23767a"/>}<circle cx="18" cy={y} r="5" fill="#23767a"/><text x="32" y={y+4}>{name}</text></g>;
     })}</>;
@@ -43,10 +47,24 @@ function Drawing({spec}:{spec:Diagram}) {
   if(spec.frames) return <>{spec.frames.map((frame,i)=><g key={i} transform={`translate(${i*100} 0)`}>
     <rect x="1" y="1" width="96" height="108" fill="#d7ecf0"/>
     {frame.players.map(([x,y],j)=><Marker key={j} x={x*95} y={y*100} label={String(j+1)}/>)}
-    {(frame.playerPath ?? frame.puckPath) && <polyline points={(frame.playerPath ?? frame.puckPath)!.map(([x,y])=>[x*95,y*100].join(',')).join(' ')} stroke="#0c2a52" strokeDasharray="3 2"/>}
+    {frame.puckPath && <polyline aria-label="Puck route" points={frame.puckPath.map(([x,y])=>[x*95,y*100].join(',')).join(' ')} fill="none" stroke="#0c2a52" strokeWidth="2"/>}
+    {frame.playerPath && <polyline aria-label="Player movement" points={frame.playerPath.map(([x,y])=>[x*95,y*100].join(',')).join(' ')} fill="none" stroke="#0c2a52" strokeWidth="2" strokeDasharray="3 2"/>}
     <circle cx={frame.puck[0]*95} cy={frame.puck[1]*100} r="3" fill="#bd471f"/>
     <text x="48" y="126" textAnchor="middle">Stage {i+1}</text></g>)}</>;
   if(spec.shapes) return <><rect x="60" y="45" width="180" height="108" rx="48" fill="none" stroke="#23767a" strokeDasharray="5 4"/><ellipse cx="150" cy="99" rx="12" ry="19" fill="#18666c"/><circle cx="120" cy="90" r="4" fill="#bf4114"/></>;
+  if(spec.id==='two-versus-one' && spec.players && spec.puck) {
+    const carrier=spec.players.find(p=>p.id==='A')!;
+    const receiver=spec.players.find(p=>p.id==='B')!;
+    const x=carrier.x*290, y=carrier.y*170, targetX=receiver.x*290, targetY=receiver.y*170;
+    return <>
+      <defs><marker id="choice-tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#155d64"/></marker></defs>
+      <path aria-label="Pass to teammate" d={`M${x+9} ${y-2} L${targetX-9} ${targetY+1}`} fill="none" stroke="#155d64" strokeWidth="2" markerEnd="url(#choice-tip)"/>
+      <path aria-label="Carry into open water" d={`M${x-6} ${y-8} Q46 90 62 57`} fill="none" stroke="#155d64" strokeWidth="2" strokeDasharray="4 3" markerEnd="url(#choice-tip)"/>
+      <text x="140" y="99">Pass</text><text x="28" y="87">Carry</text>
+      {spec.players.map(player=><Marker key={player.id} x={player.x*290} y={player.y*170} label={player.id==='D'?'Defender':player.id==='A'?'Carrier':'Teammate'}/>)}
+      <circle cx={spec.puck[0]*290} cy={spec.puck[1]*170} r="4" fill="#b33b0a"/>
+    </>;
+  }
   const links=spec.lines?.filter((l):l is string[]=>Array.isArray(l)) ?? [];
   return <>{links.map(pair=>{
     const a=spec.players?.find(p=>p.id===pair[0]), b=spec.players?.find(p=>p.id===pair[1]);

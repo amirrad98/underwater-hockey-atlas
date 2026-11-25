@@ -20,7 +20,7 @@ def build():
             authority = raw.get('authority') or raw.get('publisherType') or raw.get('publisher_type') or row['type']
             authorities.add(str(authority))
         entries.append(dict(id=e['id'], title=e['title'], summary=e['summary'], category=e['category'], subcategory=e['subcategory'],
-            status=e['access']['status'], language=e['attribution']['language'], publisher=e['attribution']['publisher'],
+            status=e['access']['status'], checkedOn=e['access']['checkedOn'], language=e['attribution']['language'], publisher=e['attribution']['publisher'],
             catalogs=sorted({m['catalog'] for m in members}), authorities=sorted(authorities), inventoryIds=e['inventoryIds'],
             urls=list(dict.fromkeys([m['url'] for m in members]+[m['canonicalKey'] for m in members]))))
     return json.dumps(entries, ensure_ascii=False, separators=(',', ':')) + '\n'

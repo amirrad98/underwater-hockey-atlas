@@ -174,3 +174,8 @@ These regression criteria implement findings PG-R2-03 through PG-R2-08. All revi
 - R2-A5 checks the link-label bijection across category, subcategory and breadcrumb navigation as well as the home and club surfaces.
 - R2-F6 inspects restricted and unavailable entries together with their gap paragraphs. Source limitations are consolidated in the dated gap, with other sections giving positive, attributed context.
 - R2-progress reconciles earlier screenshots 24–26 against actual receipts. If an original receipt cannot be recovered, an explicitly retrospective delivery records the historical limitation.
+
+### Round 2 positive assertions (revision 7)
+
+- PG-R2-09, R2-A2/A4. Every expanded world citation displays its publisher, local source link and a labelled review date matching the source entry's access record. Check the rendered date and its meaning at both widths.
+- PG-R2-10, R2-F2. Render and inspect separate solid puck and dashed player paths in the passing sequence, a visible coach feedback loop in the learning path, and identifiable pass and carry routes in the two-against-one drawing. Verify the visible labels, paths and styles against their descriptions at both widths.

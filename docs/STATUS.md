@@ -318,3 +318,23 @@ Each owner update included the desktop and phone screenshot paths, the fix and i
 A second clean installation and default run from git archive of commit 9fe79d1 passed typecheck, lint, all 57 unit tests, the production build, 105 UI cases with one existing desktop skip, and all 10 offline cases. Report 49 records that several publishers restrict automated retrieval.
 
 Gate 8 passed in [report 51](evidence/guardian/51-final-polish-gate8-pass.md). The guardian verified all 1,029 committed files against the release export and approved this documentation-only completion commit.
+
+## Publication (2026-11-25)
+
+The owner chose polish, then publish. The rater checked the polish commit a6fc7ab on a clean RAM-disk export:
+- typecheck and lint: pass;
+- npm test: 57/57;
+- build: 281,462 gzip bytes;
+- test:ui: 105 passed, plus the 1 pre-existing skip;
+- test:offline: 10/10;
+- E1–E7 and P1–P3 confirmed on the built site.
+
+The supervising audit confirmed it independently and found nothing blocking. `main` was fast-forwarded from edd2e8c to a6fc7ab and pushed (no merge commit, no force). The rater's polish screenshots are in docs/screenshots/progress/polish-rating/.
+
+### Known follow-ups for the owner (non-blocking, from the supervising publication check)
+
+- The Rules & refereeing collections still show "Public document access is incomplete — medium priority · Several CMAS downloads lead to account sign-in". That is out of date now that the nine CMAS documents are read, and "medium priority" is a research label.
+- The supplier-directory description says "explicitly identify defunct leads" (library, equipment category, search card). The SA Underwater Sports Gear page says "The supplier archive attributes…" and has two unrelated sentences about Core.
+- The French broadcast page is titled "FFESSM direct-video hub", which names the web page rather than the Sarcelles round it reports.
+- The Tasmanian page's key facts name private individuals for minor matters (door-prize voucher donors, an award winner, a video producer). Consider trimming it to the results.
+- On practice cards, the task description is the one part without a label.

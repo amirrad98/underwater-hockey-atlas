@@ -11,7 +11,7 @@
     "selection",
     "junior coaches"
   ],
-  "summary": "Version 2.3 of the Western Australian junior state coach guidelines distinguishes the selection of coaches from the selection of players. The opening pages identify who assesses each group and describe how coaches are expected to work with young players, captains and officials.",
+  "summary": "Western Australia’s junior coaching guidelines explain how coaches and players are selected for a state team, which travel expenses the association covers, and how captains, chaperones and coaches support a junior squad through training, match selection and tournaments.",
   "sections": [
     {
       "heading": "Two selection processes",
@@ -21,9 +21,30 @@
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Applying for the role and paying for travel (selection criteria and reimbursements)",
       "paragraphs": [
-        "The host failed DNS resolution on both direct requests on 25 November 2026. A cached PDF preview exposed the first two pages, but a request to inspect further pages failed. The conduct guidance on the opening page asks coaches to plan sessions or arrange cover, treat players equitably, communicate feedback respectfully and work professionally with officials. The role descriptions referenced at the back and the full list of eligibility conditions could not be inspected. Only the opening pages were available in the preview."
+        "The panel asks junior applicants how the proposed programme will develop players. A candidate can bring playing experience, training or qualifications to that discussion, but the selection table also asks for a workable plan and a reference from someone familiar with the applicant’s ability to organise a team. A coach who also expects to referee needs to address availability. Coaches are responsible for arranging cover when they cannot attend training.",
+        "Version 2.3 distinguishes coaches who are also playing from those who travel only to coach. For a playing coach, the allowance covers half the team flight and half the cost of the team bathers and polo shirt. Two playing coaches share the allowance. A non-playing coach can receive the full team flight and the listed uniform costs. Someone choosing separate accommodation is reimbursed at the team accommodation rate. The document treats the rash vest and incidental expenses separately."
+      ]
+    },
+    {
+      "heading": "The coach, captains and travelling adults (Working with captains and Behaviour of players)",
+      "paragraphs": [
+        "The junior captain represents the standards the team wants to practise. Examples include taking responsibility after a mistake and listening to a teammate. The coach keeps more of the administration than on a senior team. A captain can still organise a meeting, collect cap numbers for the manager or explain what happened in a game from a player’s point of view. The coach can draw on that information when discussing positions and the next match.",
+        "The association’s separate chaperone instructions give the travel arrangements a practical setting. Chaperones and room supervisors share work at the accommodation. They plan meals around the young players’ dietary needs, and players select their own lunches for the pool. Chaperones keep the necessary family, team and emergency contacts. A minor disagreement can often be handled by the adult looking after the group. A more serious conflict, violence or breach of the conduct rules goes to the managers and the association official."
+      ]
+    },
+    {
+      "heading": "Choosing a ten-player match squad (Sitting players out of games)",
+      "paragraphs": [
+        "On a tour with eleven or twelve players, inclusion in the travelling squad does not guarantee a place in every match. The junior guide asks coaches to make their selection approach clear before the tournament. If performance affects selection, players should know which observable parts of their game count. Age, size and gender are not measures of how someone has played. Discuss the decision with the captains, then explain it privately to the player before announcing the team. The player should have time to ask questions.",
+        "The August 2025 revision, version 3.1, also describes the potential tension between sharing match time and fielding the strongest side. A player who rotated regularly during the round robin may be taken by surprise if the approach changes for the finals. Setting expectations early and giving specific feedback during the competition make it possible to discuss the decision in terms of the team’s declared goals."
+      ]
+    },
+    {
+      "heading": "Support during a season and after the tournament (Coaches Review and Coaching Skillset)",
+      "paragraphs": [
+        "The coordinator supports the selectors, makes training resources available, helps coaches learn from one another and provides a route for escalating complaints. The association describes reviewing the coach against the criteria used in selection, so feedback after a campaign can feed into preparation for another. The framework at the end covers technical teaching as well as communication, planning, risk assessment, game management and collaboration. The appended role description is labelled for adult teams. In the junior sections it is the development of the young players that guides the coach’s choices."
       ]
     }
   ],
@@ -42,10 +63,10 @@
     }
   ],
   "access": {
-    "status": "partial",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read cached PDF pp. 1–2 through web retrieval; two direct requests failed DNS. Rechecked in Chromium on 25 November 2026.",
-    "note": "The remainder of the 12-page PDF was not accessible for review. No HTTP response from https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf via 2 HTTP requests."
+    "method": "Read the complete searchable text of the original 12-page UWHWA version 2.3 (14 January 2024), from Purpose to the final Coaching Skillset section. The direct host failed DNS; web retrieval exposed all 357 numbered lines. Compared the later version 3.1 and the association’s separate chaperone guidance.",
+    "note": "Original federation PDF at the attributed URL. Related official publications: https://www.waunderwaterhockey.com/resources/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V3.1.pdf and https://www.waunderwaterhockey.com/resources/Nationals_2021/WA_UWH_State_Team_Chaperone_Guidelines.pdf."
   },
   "attribution": {
     "publisher": "WA Underwater Hockey",
@@ -56,5 +77,7 @@
   "related": [
     "boa-coaching",
     "article:first-session"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 12
 }

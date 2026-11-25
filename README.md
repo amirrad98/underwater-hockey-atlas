@@ -4,7 +4,7 @@
 
 The wiki source library opens at `#/atlas/resources`. Choose **UWH Wiki** in the header, browse one of nine categories or search article and source text. Reading shows the local write-up. Evidence shows how the source was accessed and preserves each contributing catalogue record.
 
-The seven research catalogues contain 301 records representing 241 distinct sources. The 25 November 2026 review found **202 read, 24 partial, 9 restricted and 6 unavailable**. Every source has a local page, including a dated explanation when material could only be checked in part. The [gap register](research/embedded-gaps.json) lists every affected page.
+The seven research catalogues contain 301 records representing 241 distinct sources. The 25 November 2026 review found **203 read, 23 partial, 9 restricted and 6 unavailable**. Every source has a local page, including a dated explanation when material could only be checked in part. The [gap register](research/embedded-gaps.json) lists every affected page.
 
 The production service worker caches the local pages after the initial online visit. Official video players load on request and require a network connection. Five additional references inherited from the early Atlas have separate local notes outside the 241-source inventory.
 

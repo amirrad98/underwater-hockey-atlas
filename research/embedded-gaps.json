@@ -1,8 +1,8 @@
 {
   "canonicalSources": 241,
   "accessCounts": {
-    "read": 202,
-    "partial": 24,
+    "read": 203,
+    "partial": 23,
     "restricted": 9,
     "unavailable": 6
   },
@@ -312,14 +312,6 @@
       "status": "partial",
       "checkedOn": "2026-11-25",
       "reason": "On 25 November 2026 the original path redirected to /about. The page linked to the federation’s YouTube channel without identifying a recording for the old video address. The rendered content also gives steps for getting gear, finding a club and competing, and lists administrative roles including chief referee and sports integrity officer. Those features document the replacement. They do not establish what appeared in the historical video collection. Treat a match’s observed submersions as descriptions, never training targets or safety limits. All in-water practice needs appropriate supervision, without solo breath holds or hyperventilation."
-    },
-    {
-      "entry": "wa-junior-coaches",
-      "title": "Western Australia junior team coaching guidelines",
-      "url": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
-      "status": "partial",
-      "checkedOn": "2026-11-25",
-      "reason": "The host failed DNS resolution on both direct requests on 25 November 2026. A cached PDF preview exposed the first two pages, but a request to inspect further pages failed. The conduct guidance on the opening page asks coaches to plan sessions or arrange cover, treat players equitably, communicate feedback respectfully and work professionally with officials. The role descriptions referenced at the back and the full list of eligibility conditions could not be inspected. Only the opening pages were available in the preview."
     }
   ]
 }

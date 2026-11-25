@@ -14,38 +14,38 @@
   "summary": "The Singapore Underwater Federation identifies itself as a national sports association covering several underwater disciplines, including hockey. Its About page describes a connection to international and Asian federations, its competitive aims and an executive committee explicitly labelled for 2024.",
   "sections": [
     {
-      "heading": "Where hockey fits in Singapore’s organization",
+      "heading": "The national body and its sports",
       "paragraphs": [
-        "The federation places hockey alongside finswimming, underwater rugby, freediving, scuba diving and other sport diving. It describes work in association with Sport Singapore. For a reader trying to find the right type of organization in the world directory, that wording identifies an umbrella sports body. A visit to this page answers which disciplines sit within its remit. The disciplines named alongside hockey include underwater rugby, finswimming and freediving. The federation describes its work in association with Sport Singapore.",
-        "The federation also identifies membership in CMAS and the Asian Underwater Federation. These are two separate relationships, one international and one regional. Someone comparing the Singapore entry with country organizations elsewhere should preserve both relationships and keep the federation’s own description as their source."
+        "Singapore Underwater Federation works with Sport Singapore as the national sports association for underwater disciplines. Its remit spans two team games, hockey and rugby, as well as finswimming, freediving, CMAS scuba diving and other forms of sport diving. The federation belongs to CMAS internationally and to the Asian Underwater Federation at the regional level.",
+        "SUF aims to establish local championship events in hockey, rugby, finswimming and CMAS freediving. It treats those home events as part of developing high-performance underwater sport for Singapore. The local hockey organisation dates its community to 2004 and reports four gold medals at the 2019 Southeast Asian Games."
       ]
     },
     {
-      "heading": "Events and dated executive roles",
+      "heading": "Hockey and the 2024 executive",
       "paragraphs": [
-        "The page links the development of underwater championships at home with a route toward high-performance sport for Singapore. It specifically names hockey among the disciplines for which it aims to establish events. This statement of intent explains why the organization belongs in a directory used to research competition as well as governance. The federation links local event development to its aim of building high-performance underwater sport in Singapore.",
-        "The executive section is marked 2024 and names roles including president, secretary, deputy secretary and vice presidents with scientific and technical responsibilities. Its year label belongs with any citation of that list. A name recorded there documents how the federation presented its leadership in that period, while a present-day officer or hockey-specific organizer requires more recent evidence."
+        "The federation describes hockey as a limited-contact team sport played along the pool floor. Players use fins to swim and a short stick to propel a puck towards the opposite goal. Each player returns to the surface to breathe. SUF traces the game to England in 1954 and identifies CMAS as its international governing body. SUF describes gliding with fins and coordinating with teammates as part of the game’s appeal.",
+        "The federation names six officers for its 2024 executive. Yip Kwan Guan held the presidency and Ron Yap served as secretary. Faiz Suhaimi served as deputy secretary. The vice-presidencies divided scientific and technical responsibilities between Jon Auyong Tian Eng and Gary Lee respectively. Doris Liam held the office of deputy treasurer."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "About SUF, opening paragraph",
-      "fact": "Underwater hockey is expressly included among the federation’s sports."
+      "locator": "Hockey association, partnership",
+      "fact": "The local hockey association gives uwhsg.president@gmail.com for partnership enquiries."
     },
     {
-      "locator": "About SUF, membership",
-      "fact": "The federation names both CMAS and the Asian Underwater Federation."
+      "locator": "Singapore hockey, regional competition",
+      "fact": "Underwater Hockey Singapore describes its teams as ranked first in Asia."
     },
     {
-      "locator": "EXCO Members 2024",
-      "fact": "The committee list separately identifies technical and scientific vice presidents."
+      "locator": "Hockey association, participation",
+      "fact": "New players can request a trial through the national hockey organisation."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the SUF sport overview at https://suf.org.sg/underwater-hockey/ and the hockey association’s own account at https://www.underwaterhockey.sg/",
     "note": "Retrieved 200 https://suf.org.sg/about/ via 1 HTTP request."
   },
   "attribution": {

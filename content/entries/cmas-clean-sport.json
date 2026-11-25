@@ -10,33 +10,35 @@
     "health",
     "supervision"
   ],
-  "summary": "The CMAS clean-sport portal connects athletes and support staff to the international code, laboratory information, education and confidential reporting. Dated lists and educational materials coexist on the page, so the date and role of the selected resource matter.",
+  "summary": "CMAS requires competitors to complete anti-doping education and provides information for athletes, support personnel and national federations. The federation also names an independent service for confidential reports. Its training includes resources specifically for young competitors.",
   "sections": [
     {
-      "heading": "From the code to the correct edition of the list",
+      "heading": "Education for athletes and federations",
       "paragraphs": [
-        "The page starts with a heading for published sanctions and then groups WADA rules and information together. Within that second group, the World Anti-Doping Code, international standards, information for athletes and support personnel, and a list of accredited laboratories have separate destinations. These are different layers of the system. A reader trying to identify the prohibited status of a substance needs the applicable list and its definitions, while a reader checking an analytical laboratory needs the accreditation information. The portal includes both the 2027 list and a separate summary of major modifications with explanatory notes. A change summary helps explain differences between editions. For an event near the change of year, the date of competition determines which edition to consult."
+        "Since 1 January 2025 CMAS has required athletes taking part in its competitions to hold the ADEL certificate issued by WADA. Athletes register for the anti-doping course and upload their certificate to their CMAS Portal account. The federation supplies a video demonstration of both steps. National federations have their own education requirements under CMAS rules, with education guidelines dated 2023.",
+        "On 9 December 2026 the International Testing Agency scheduled an online session addressing young competitors’ questions about clean sport. Members of its education team planned to discuss athletes’ rights and responsibilities using examples from their work with young people. The hour-long event was scheduled for 14:00 Central European Time."
       ]
     },
     {
-      "heading": "Education, administration and reporting",
+      "heading": "Rules, laboratory work and confidential reporting",
       "paragraphs": [
-        "The CMAS portal includes an e-learning route and an ADAMS login. An athlete accessing an administrative system is undertaking a different activity from reading general educational material. The displayed list also identifies a video tutorial and describes an athlete user guide as pending. Elsewhere on the page the federation identifies education requirements for national federations under its own rules, with the version marked 2023. A confidential reporting route through REVEAL is presented for information that may support investigation of violations or criminal behaviour. The reporting channel is a separate destination from the published sanctions list that opens this portal. For a hockey club, the page’s value is to distinguish the official resource for learning, checking an applicable edition, managing a record or communicating a concern."
+        "The World Anti-Doping Code and its international standards sit alongside the CMAS anti-doping rules for 2026. The materials include the 2023 standards for therapeutic use exemptions and for testing and investigations. The accredited laboratory list identifies centres recognised by WADA. Athletes can study the doping control process in a WADA film and practise with an anti-doping quiz.",
+        "CMAS provides the prohibited lists for 2026 and 2027, explanatory notes about the changes and the corresponding monitoring programmes. For 2027 there is also a marked-up list showing edits. ADAMS is the system for anti-doping administration. A separate service, REVEAL, lets people share information anonymously about suspected doping or possible criminal activity. The International Testing Agency operates that service independently."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "CMAS, intelligence and investigations",
-      "fact": "The International Testing Agency independently manages the confidential REVEAL reporting service."
+      "locator": "ITA December webinar, presenters",
+      "fact": "The named educators were Nikki Hamblin and Anita Hartung."
     },
     {
-      "locator": "Publication list",
-      "fact": "CMAS identifies both a 2027 list and an explanation of modifications."
+      "locator": "ITA December webinar, interpretation",
+      "fact": "The English session offered Arabic, French, Russian and Spanish interpretation."
     },
     {
-      "locator": "National federation education",
-      "fact": "The identified education requirements include a version year in their label."
+      "locator": "Mobile applications",
+      "fact": "WADA makes Athlete Central available for both Apple and Android devices."
     }
   ],
   "access": {

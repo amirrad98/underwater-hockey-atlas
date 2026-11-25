@@ -10,39 +10,41 @@
     "club administration",
     "directory"
   ],
-  "summary": "The Dutch association finder uses puck-shaped map links to take visitors to individual clubs. The underlying map distinguishes several clubs in the same city, while an address and radius search supports a visitor starting from a place rather than a club name.",
+  "summary": "The Dutch association lists clubs across the Netherlands, including two Tilburg clubs and associations in Venlo, Rotterdam, Delft and Leiden. Members of the same city can play for different teams.",
   "sections": [
     {
-      "heading": "What a puck on the map represents",
+      "heading": "Clubs and their home towns",
       "paragraphs": [
-        "The Dutch introduction explains that selecting a puck leads to the club’s own website. In the published image map, Manta is identified with Amsterdam and OSCD with Dordrecht. Other labels pair LOV Calypso with Leiden, O.S.V. Quintus with Venlo, De Aquanauten with Den Helder and Pontos with Wijchen. Two separate areas identify RBT 98 and TRB-RES with Tilburg. That pair is an important example for a directory editor. A city can legitimately have more than one club entry, and the correct way to distinguish them is the club name and destination. The numeric coordinates embedded in the image’s clickable areas locate spots on the illustration. They are not geographical latitude and longitude and should not be imported as pool coordinates."
+        "Tilburg is home to both RBT 98 and TRB-RES. Rotterdam’s association is Aqua Viva, while Aqua Delfia plays in Delft. In the west of the country the federation also identifies LOV Calypso in Leiden, Barramoenda in Rijswijk, the Vlaardingen rescue brigade and HRB in Heemstede. Alphense Duikvereniging Atlantis is based in Alphen aan den Rijn. Farther north the federation pairs De Aquanauten with Den Helder and GOV with Bussum.",
+        "O.S.V. Quintus represents Venlo and De Peddemoeek is based in Weert. Z.O.N. S&S is the Hoensbroek association. The list also includes Duikteam De Kaaiman of Nijmegen and Pontos of Wijchen. There are two different Piranha associations, OSV Piranha in Geldermalsen and Piranha in Enschede."
       ]
     },
     {
-      "heading": "Search by distance and report an omission",
+      "heading": "More associations and club activities",
       "paragraphs": [
-        "The location finder accepts a postcode or address and offers distances in kilometres, from one kilometre through five, ten, twenty-five, fifty, seventy-five and one hundred to larger radii up to three hundred. The page includes a message for a search that returns no results. A blank radius result describes the search state, not the absence of underwater hockey throughout the Netherlands. The publisher also asks associations missing from the map to use its form. This offers two routes when a club appears to be absent: change the search radius to look farther afield, and use the published correction route if the organisation itself is missing. The local websites remain the appropriate sources for which pool, practice day and age groups a club currently serves."
+        "Other affiliated groups named on the national map include Astacus, Baracuda, GBD Calamari, Galathea, Heiduikers, OSVH, Sepia, V.Z.V. Njord, Watervrienden and Argonauta. The federation accepts additions from associations missing from its list. The distance search accepts a postcode or street address and select a distance in kilometres. The shortest radius is one kilometre and the longest is three hundred.",
+        "One example is Weert’s multisport diving club. De Peddemoeek’s own 2027 programme scheduled club championships at De IJzeren Man pool and the clubhouse on 6 March from five until nine in the evening. Its general meeting the following week was scheduled for 13 March in the clubhouse."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Map areas, Tilburg",
-      "fact": "The map distinguishes RBT 98 from TRB-RES in the same city."
+      "locator": "Map, Manta",
+      "fact": "Manta is the Amsterdam club."
     },
     {
-      "locator": "Search radius",
-      "fact": "The radius options are expressed in kilometres."
+      "locator": "Map, OSCD",
+      "fact": "Dordrecht is represented by OSCD."
     },
     {
-      "locator": "Missing association prompt",
-      "fact": "The publisher provides a form for reporting a missing club."
+      "locator": "Finder, distance",
+      "fact": "The search includes 25, 50 and 75 kilometre radii for trips outside the immediate neighbourhood."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the Dutch location page and the club names and destinations of its HTML image-map areas.",
+    "method": "Read the Dutch location page and the club names and destinations of its HTML image-map areas. Read Weert’s club programme at https://www.peddemoeek.nl/",
     "note": "Retrieved 200 https://onderwaterhockey.nl/owh/verenigingen/ via 1 HTTP request."
   },
   "attribution": {

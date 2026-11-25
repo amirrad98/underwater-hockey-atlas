@@ -10,39 +10,40 @@
     "local evidence",
     "place"
   ],
-  "summary": "The City’s aquatics page distinguishes Canfor Leisure Pool on Quebec Street from the Prince George Aquatic Centre. Its dated closure and seasonal schedules are facility evidence that must be checked separately from any team’s announcement of a practice.",
+  "summary": "Canfor Leisure Pool offers public swims, lane swimming, club sessions and lessons in Prince George. The City lists a separate renovation closure for the Prince George Aquatic Centre. The City offers discounted access to eligible residents.",
   "sections": [
     {
-      "heading": "Two facilities with different operating information",
+      "heading": "Canfor and the Aquatic Centre",
       "paragraphs": [
-        "The municipal entry for Canfor Leisure Pool gives 670 Quebec Street and a phone number of 250-561-7636. It describes accessible amenities including a water elevator, together with a waterslide, leisure pool, hot tub, sauna and steam room. A separate heading farther down the page identifies the Prince George Aquatic Centre as closed for renovation effective 1 January 2026 and directs readers to the project page. The facilities have different names and operating information. A researcher who sees a historical TimberWhales reference to the Aquatic Centre cannot move that booking to Canfor simply because the City publishes an open pool schedule there. Confirming the public facility and confirming a team booking are different steps."
+        "Canfor Leisure Pool is at 670 Quebec Street. A water elevator helps people enter and leave the water. Inside, families can use a leisure pool with play features and a large waterslide. The facility also has a hot tub, steam room, sauna and a NinjaCross obstacle course. Canfor’s holiday opening times and public swim programme apply to this facility. The Prince George Aquatic Centre closed for renovation on 1 January 2026."
       ]
     },
     {
-      "heading": "Reading a public schedule for a possible visit",
+      "heading": "Public swimming in autumn 2026",
       "paragraphs": [
-        "The Canfor schedule shown on review covers 8 September to 18 December 2026 and distinguishes public swimming from lessons, clubs and adults. There are also activity-specific rows, including sensory-friendly swim, waterslide and NinjaCross. Separate holiday notices list closures on 25 and 26 December and a shortened day on 24 December. These are examples of why a regular weekday pattern should not be extended automatically over a holiday. For someone organising a visit beyond the public programme, the page provides routes for rentals and group bookings, parking, fees and the Leisure Access Program. It distinguishes applications by an individual participant from a referral agency’s application. None of those links names a particular hockey group as occupying a lane at the time of the public swim."
+        "The 8 September to 18 December timetable reserves a 4 to 7 p.m. block on Mondays through Thursdays for lessons, clubs and adults. Friday public swimming runs from 6 a.m. to 10 p.m. The Saturday programme pauses public swimming between 8:30 a.m. and 12:30 p.m. On both weekend days the obstacle course opens from 3 to 4 p.m. and again from 7 to 8 p.m.",
+        "Lane swimmers choose slow, medium or fast lanes. The City asks them to keep to the right when swimming in a circle and to rest at a corner of the wall so the centre stays clear for turns. For its holiday schedule, Canfor closes at 2 p.m. on Christmas Eve and remains closed on 25 and 26 December."
       ]
     },
     {
       "heading": "Leisure Access for Prince George residents",
       "paragraphs": [
-        "The City lists a Leisure Access Program for eligible permanent residents inside its municipal boundaries. The programme includes 52 complimentary admissions. After those are used, swim passes are discounted by 75 per cent. For swimming programmes such as lessons, the page lists a 75 per cent reduction up to a $50 credit. Municipal assistance for admission and lessons is separate from the TimberWhales’ club membership."
+        "The City lists a Leisure Access Program for eligible permanent residents inside its municipal boundaries. The programme includes 52 complimentary admissions. After those are used, swim passes are discounted by 75 per cent. For swimming programmes such as lessons, the page lists a 75 per cent reduction up to a $50 credit. Applicants provide photo identification and proof of annual household income. Approved referral agencies may also apply for their clients."
       ]
     }
   ],
   "keyFacts": [
     {
       "locator": "Canfor Leisure Pool",
-      "fact": "The City identifies the Quebec Street facility as accessible and equipped with a water elevator."
+      "fact": "Telephone the pool at 250-561-7636."
     },
     {
       "locator": "Holiday schedule",
-      "fact": "The displayed holiday hours vary by date rather than following one weekday template."
+      "fact": "On 31 December Canfor opens at 6 a.m. and closes at 7 p.m."
     },
     {
-      "locator": "Prince George Aquatic Centre",
-      "fact": "The renovation notice specifies 1 January 2026 as the effective closure date."
+      "locator": "Sensory friendly swim",
+      "fact": "The autumn timetable includes sensory-friendly swimming on Monday, Wednesday and Friday from 2:30 to 3:30 p.m."
     }
   ],
   "access": {

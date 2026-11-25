@@ -85,8 +85,8 @@
   },
   "belgium-clubs": {
     "url": "https://www.belgiumuwh.be/clubs-in-belgium/",
-    "decision": "expanded",
-    "detail": "From Bruges to Waterloo. Black Swaens lists LAGO Brugge Olympia on Doornstraat in Bruges, with Wednesday evening and Saturday sessions.",
+    "decision": "retained",
+    "detail": "The federation lists nine named clubs with pool addresses, local contacts and dated weekly time slots, all represented in the account.",
     "baselineBodyWords": 230
   },
   "blake-evolution": {
@@ -207,7 +207,7 @@
   "camo": {
     "url": "https://camosub.ca/",
     "decision": "retained",
-    "detail": "The season invitation and reopening notice already cover Joseph-Charbonneau, both sports, the three equipment-inclusive trials, payment options and the registration service.",
+    "detail": "The dated club rates, training evenings, introductory time, transport and membership conditions cover the public season announcement.",
     "baselineBodyWords": 241
   },
   "canada-nationals-2026": {
@@ -220,7 +220,7 @@
   "canam": {
     "url": "https://www.canamuwhgear.com/",
     "decision": "retained",
-    "detail": "The small home display features a puck, large-bore snorkel, Straily masks, replacement skirt and sticker pack plus links to the kit departments.",
+    "detail": "Named masks, pucks, replacement and team equipment, documented prices and the directly linked shipping conditions cover the storefront.",
     "baselineBodyWords": 239
   },
   "canam-club": {
@@ -232,7 +232,7 @@
   "canam-contact": {
     "url": "https://www.canamuwhgear.com/Articles.php?ID=250",
     "decision": "retained",
-    "detail": "The contact block supplies one US business address, one phone number and a form link.",
+    "detail": "The seller publishes one business address, a phone and form, plus its linked short returns and shipping terms.",
     "baselineBodyWords": 235
   },
   "canam-shipping": {
@@ -309,8 +309,8 @@
   },
   "cmas-america": {
     "url": "https://www.cmas.org/national-federations/america.html",
-    "decision": "expanded",
-    "detail": "Canada and the United States",
+    "decision": "retained",
+    "detail": "All listed hockey bodies and distinctions among the Brazilian, Canadian and US organisations are covered alongside neighbouring national disciplines.",
     "baselineBodyWords": 234
   },
   "cmas-america-2024": {
@@ -346,7 +346,7 @@
   "cmas-clean-sport": {
     "url": "https://www.cmas.org/clean-sport/antidoping-fight.html",
     "decision": "retained",
-    "detail": "The clean sport landing lists the annual editions, athlete services and named standards; it does not reproduce their articles.",
+    "detail": "The federation names the education requirement, monitoring materials, ITA youth event and anonymous reporting service.",
     "baselineBodyWords": 245
   },
   "cmas-development-2022": {
@@ -436,8 +436,8 @@
   },
   "czech-safety-2026": {
     "url": "https://www.uwh.cz/wp-content/uploads/2026/01/Pravidla-bezpecneho-chovani-UWH-2026.pdf",
-    "decision": "expanded",
-    "detail": "Travelling and reporting problems",
+    "decision": "retained",
+    "detail": "The single travel sheet has eleven general rules, seven pool rules and three provisions for the gym.",
     "baselineBodyWords": 244
   },
   "dan-freediving-risk": {
@@ -503,7 +503,7 @@
   "fedecas": {
     "url": "https://www.fedecas.org/",
     "decision": "retained",
-    "detail": "The Colombian home reports the three medals in the age-group hockey competition alongside its other federation news.",
+    "detail": "The federation identifies the Colombian hockey placings, its distinct finswimming results and its national services and other events.",
     "baselineBodyWords": 236
   },
   "ffessm-guide": {
@@ -569,7 +569,7 @@
   "fpas": {
     "url": "https://fpas.pt/",
     "decision": "retained",
-    "detail": "The live federation calendar shows two Porto de Mós hockey events, a referee course and the national open, alongside navigation for many other disciplines.",
+    "detail": "The federation publishes two consecutive Porto de Mós hockey events and a general coaching intake alongside other disciplines.",
     "baselineBodyWords": 237
   },
   "fpas-coaches": {
@@ -695,7 +695,7 @@
   "nugss-status": {
     "url": "https://www.nugss.ca/slo-list",
     "decision": "retained",
-    "detail": "Only one row concerns the TimberWhales; the rest of this university-wide list concerns other student groups. The eligibility rule and dated row are covered.",
+    "detail": "The register supplies one hockey team status and date, supplemented by the society’s own procedures for benefits and annual renewal.",
     "baselineBodyWords": 236
   },
   "nz-concussion-2019": {
@@ -847,7 +847,7 @@
   "trueblue-fin": {
     "url": "https://true-blue.com.au/home/13-f01-fins.html",
     "decision": "retained",
-    "detail": "The F01 product page gives one model with size selection and seller policies; the other gear below it is a recommendation carousel.",
+    "detail": "The listed sizes, model, price, related equipment and dispatch and return conditions exhaust the substantive product description.",
     "baselineBodyWords": 248
   },
   "tssf-coaching": {
@@ -889,7 +889,7 @@
   "ubc-geocode": {
     "url": "https://mapcarta.com/W341691670",
     "decision": "retained",
-    "detail": "One mapped pool building at 6080 Student Union Boulevard is relevant; nearby museum, hospital and gym descriptions are independent places.",
+    "detail": "The map gives building characteristics, coordinates and nearby landmarks, supplemented by the university’s arrival and parking details.",
     "baselineBodyWords": 241
   },
   "uha-documents": {

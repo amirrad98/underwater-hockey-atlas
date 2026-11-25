@@ -11,41 +11,41 @@
     "suburb precision",
     "Canberra"
   ],
-  "summary": "This coordinate record is for Greenway as a suburb of Australia. It gives the same location in several coordinate formats and explicitly labels the feature type. The coordinates locate the suburb in the ACT. The separate Lakeside Leisure Centre directions take visitors to the pool itself.",
+  "summary": "Greenway is a Canberra suburb in the Australian Capital Territory. Its landmarks include the Lakeside Leisure Centre, where the ACT hockey club runs its social game, and the Southern Cross Basketball Stadium.",
   "sections": [
     {
-      "heading": "What the numbers locate",
+      "heading": "Greenway in Canberra",
       "paragraphs": [
-        "The geographic table gives latitude −35.418491 and longitude 149.068253. The negative latitude places the point south of the equator and the positive longitude east of Greenwich. The same table supplies a degrees-minutes-seconds representation, with south and east labels. Those two forms are different ways to write one position. They do not amount to two independent confirmations that a pool is located at the point.",
-        "The table also includes easting and northing fields, the country code AU and a zoom level. The most consequential field for a club directory is Category: it identifies the feature as a suburb. A large number of digits after the decimal point can make a plotted dot look very exact even though the named feature is an entire neighborhood."
+        "Established in 1988, Greenway takes its name from architect Francis Greenway. The suburb lies south of Kambah, west of Monash and northwest of Bonython. The area includes the Tuggeranong Stone Wall, Pine Island Reserve and the Murrumbidgee Discovery Track. The Lakeside Leisure Centre and the Southern Cross Basketball Stadium are among its sports facilities.",
+        "LatLong places Greenway at latitude −35.418491 and longitude 149.068253. The point marks the suburb as a whole. The geographic table also expresses the position in degrees, minutes and seconds and gives its east and north coordinates in metres on the UTM grid. Greenway lies south of the equator and east of Greenwich."
       ]
     },
     {
-      "heading": "Why a nearby venue needs its own evidence",
+      "heading": "Getting to the hockey pool",
       "paragraphs": [
-        "The ACT club names Lakeside Leisure Centre in its weekly notice, and the facility operator gives directions for reaching the centre in Greenway. These are useful connections to the suburb, but they answer two additional questions the coordinate page never asks: which organization plays and which building hosts it. Copying the suburb coordinates into a field labelled pool entrance would turn a correct observation about Greenway into an unsupported observation about the venue.",
-        "In a directory, keeping the place name and precision label together allows a reader to find the right general area. A link to the facility then helps with the last part of the trip. The coordinate record contains no evidence of training times or bookings."
+        "The hockey venue is Lakeside Leisure Centre at the corner of Athllon Drive and Anketell Street in Greenway, in the Tuggeranong district. Drivers can approach along the Tuggeranong highway. The leisure centre offers free parking immediately outside, including accessible spaces. The R4 bus stops on Anketell Street at the stop named for Lakeside Leisure Centre.",
+        "The ACT club publishes its social game for Thursday evenings from 8 to 9 p.m. Players range from beginners to experienced competitors. For a first visit the club asks the player to send a message beforehand and bring swimwear and a towel. The club can lend the rest of the playing equipment. The introductory session is free."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Geographic Information, Country Code",
-      "fact": "The country code for Australia is AU."
+      "locator": "Geographic information, UTM",
+      "fact": "The listed easting is 687,779.08 metres and the northing is 6,078,581.57 metres."
     },
     {
-      "locator": "Geographic Information, Category",
-      "fact": "The feature is classified under suburbs."
+      "locator": "Geographic information, country",
+      "fact": "The table uses the two-letter country code AU."
     },
     {
-      "locator": "Coordinates information",
-      "fact": "Decimal degrees and degrees-minutes-seconds both describe the same Greenway point."
+      "locator": "Geographic information, map",
+      "fact": "The published map zoom level is 12."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the source through the web retrieval service after direct HTTP access failed.",
+    "method": "Read the source through the web retrieval service after direct HTTP access failed. Checked the pool directions and game details at https://www.lakesideleisure.com.au/contact/getting-here/ and https://www.actunderwaterhockey.com/",
     "note": "Read the named location, coordinate table and category through public web retrieval. Retrieved 403 https://www.latlong.net/place/greenway-australia-1380.html via 2 HTTP requests."
   },
   "attribution": {

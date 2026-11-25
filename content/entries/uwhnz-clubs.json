@@ -11,42 +11,41 @@
     "club finder",
     "regional competition"
   ],
-  "summary": "Underwater Hockey New Zealand introduces club play through six regional links. Its overview describes a range from social clubs to competitive squads and explains how weekly club sessions relate to island competitions, the national club tournament and smaller interclub events.",
+  "summary": "New Zealand clubs range from social groups to high-performance squads. Players can join weekly games, train with their club, play regional tournaments and meet teams from around the country at Club Nationals.",
   "sections": [
     {
-      "heading": "Use the regional labels to narrow the search",
+      "heading": "Weekly play and club competitions",
       "paragraphs": [
-        "The page offers Northern, Mid North, Central, Top of South, Mid South and Southern as the six directions into the directory. That organization is useful before looking for a specific pool. Begin with the region, then follow the local club’s contact details. The page describes clubs of different sizes and purposes. It specifically includes social groups, high-performance squads and organizations that cater to a broader mix of players.",
-        "A regional category is therefore distinct from a playing level. The local group can confirm whether a session is for beginners, competitive training or social play.",
-        "Most clubs play on one or two evenings, and some run whole-club sessions devoted to training or practising skills."
+        "Most New Zealand clubs have hockey on one or two evenings a week. Some set aside sessions for the whole club to train or practise skills together. The membership can range from people who want a social game to players in a competitive squad. Some clubs cater for both. Club teams can enter North Island or South Island regional competitions and the national club tournament. Auckland and Wellington also host smaller interclub events.",
+        "UWHNZ groups clubs by six areas. Three are Northern, Mid North and Central. On the South Island the groupings are Top of South, Mid South and Southern. The Northern area covers the territory north of the Bombay Hills. Its association is Auckland Underwater Hockey Association Inc."
       ]
     },
     {
-      "heading": "Read the competition pathway at club level",
+      "heading": "The Central and Southern regions",
       "paragraphs": [
-        "The national body identifies North and South Island club regionals and Club Nationals as opportunities for competition. It also names Auckland and Wellington as places with smaller interclub competitions. The overview describes most clubs as playing on one or two nights and says that some offer skill or training sessions for their wider membership. That is a general account across clubs. It is insufficient to book a particular night at any one pool.",
-        "For a school player progressing into club play, this page answers a different question from the secondary schools overview. The regional routes lead toward club organizations, while the school pathway identifies school teams and school championships. A player may use both sources without treating a school listing as proof of a particular club membership."
+        "The Central regional boundary runs across the North Island from Waitara through Taupo to Napier and Hastings. The region covers the area south of that line and excludes the towns on the line. The Wellington Underwater Hockey Association represents players there. The federation names three Wellington clubs, Crocodylus Underwater Hockey Club, Phoenix Underwater Hockey Club and Knights of McGinley.",
+        "Southern covers the area south of a line drawn from Haast on the west coast to Timaru on the east. The boundary towns themselves are outside Southern. For a club inquiry in the Northern or Central region the regional associations publish direct contacts."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Overview, club range",
-      "fact": "The federation describes both social and high-performance options."
+      "locator": "Northern, association",
+      "fact": "The Auckland association takes enquiries at aucklandunderwaterhockey@gmail.com."
     },
     {
-      "locator": "Overview, tournaments",
-      "fact": "The smaller interclub examples are Auckland and Wellington."
+      "locator": "Central, association",
+      "fact": "The Wellington association can be reached at secretary@wuha.org.nz."
     },
     {
-      "locator": "Clubs overview, playing opportunities",
-      "fact": "The national programme includes separate North and South Island regional club tournaments."
+      "locator": "Central, address",
+      "fact": "The Wellington association gives PO Box 11-537, Manners Street, as its postal address."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the regional boundaries, clubs and association details at https://www.underwaterhockeynz.com/play-uwh/clubs-3/northern-2 , https://www.underwaterhockeynz.com/play-uwh/clubs-3/central-2 and https://www.underwaterhockeynz.com/play-uwh/clubs-3/southern-2",
     "note": "Retrieved 200 https://www.underwaterhockeynz.com/PLAY-UWH/UWH-CLUBS via 1 HTTP request."
   },
   "attribution": {

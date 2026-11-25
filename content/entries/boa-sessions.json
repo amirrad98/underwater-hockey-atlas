@@ -13,36 +13,38 @@
   "summary": "The BOA location finder searches regular sessions and events separately. It combines travel distance, day, session age and event type, so a visitor can distinguish a club that exists nearby from a suitable activity they can actually attend.",
   "sections": [
     {
-      "heading": "Begin with travel and audience",
+      "heading": "Weekly play and one-off events",
       "paragraphs": [
-        "The location finder asks where to search and how far the visitor would travel. Its distance options run from five, ten and twenty-five miles through fifty and one hundred, with an unrestricted choice as well. A target control offers the visitor’s current location. The session audience can be all, adult, junior or student. All seven days appear as individual weekday options. A student looking for an evening near university and a parent looking for weekend junior hockey therefore have different ways to narrow the same geographical search. The public form states the criteria and options; a distance radius alone cannot establish that a pool has beginner space or that a club welcomes a visitor on a particular date."
+        "The British Octopush Association publishes regular club sessions for adults, juniors and students. Its location service can limit a search to any day of the week and to a distance in miles from a chosen place. The distance choices are five, ten, twenty-five, fifty and a hundred miles, or any distance. The search can also start from a visitor’s current location.",
+        "The events programme includes come-and-try sessions for newcomers, coaching courses, referee courses and training sessions. Teams can enter some competitions through the event registration. Other events are for meetings or social gatherings. Someone who wants to watch a tournament can find the host venue and date in the upcoming programme."
       ]
     },
     {
-      "heading": "A recurring session and a dated event",
+      "heading": "British events in winter 2026–27",
       "paragraphs": [
-        "The main controls separate clubs and sessions from events. In the event-type list, competition and competition with team registration appear separately. Other choices include come-and-try, coaching course, referee course, training session, meeting, social and miscellaneous. A nearby pool can have different sessions for different age groups. A referee course is an opportunity to learn officiating, not an invitation to join a team practice. At the bottom the page provides alternative routes to the upcoming event list and the registered-clubs list. The latter describes organisations, while the former helps identify something to watch or attend. A reader who does not yet know their travel radius can start with the region-based club list, then use the location finder’s days and age choices to check which activities suit them."
+        "Six British national squads were due to train together in Leeds on 28 and 29 November 2026. The invitation covered women and men at under-19, under-24 and elite level. The camp was at the John Charles Centre for Sport in Middleton Grove, Belle Isle.",
+        "Sussex Underwater Hockey Club scheduled the fourth edition of its Christmas invitational for 5 December at K2 Leisure Centre in Crawley. It invited local and international teams. Britain’s elite men also had a camp at K2 on 19 and 20 December, paid for by the participants outside their monthly standing order."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Search distance",
-      "fact": "The distance selector uses miles and includes an unrestricted option."
+      "locator": "Events, January 2027",
+      "fact": "The masters men booked the dive pit for 11 a.m. to 3 p.m. on 23 January and 10 a.m. to 2 p.m. on 24 January."
     },
     {
-      "locator": "Session age",
-      "fact": "Student is a separately named option alongside adult and junior."
+      "locator": "December GB elite men training",
+      "fact": "The elite men’s Saturday dive-pit booking began at 11 a.m. and ran until 6 p.m."
     },
     {
-      "locator": "Event types",
-      "fact": "Come-and-try and referee course are different selections."
+      "locator": "Sessions and Events",
+      "fact": "The finder includes a student age-group choice for regular practices."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the dated BOA listings and camp venues at https://www.gbuwh.co.uk/events",
     "note": "Retrieved 200 https://www.gbuwh.co.uk/sessions-and-events?clubid=33 via 1 HTTP request."
   },
   "attribution": {

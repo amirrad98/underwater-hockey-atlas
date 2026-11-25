@@ -10,39 +10,44 @@
     "local evidence",
     "place"
   ],
-  "summary": "The Westminster Lodge Leisure Centre record places the St Albans facility on Holywell Hill and supplies a feature identifier and nearby railway landmark. The leisure centre is on Holywell Hill. Contact the club for its hockey timetable.",
+  "summary": "Westminster Lodge Leisure Centre stands on Holywell Hill in St Albans, near the Abbey Theatre and St Albans Abbey station. Everyone Active operates the centre, which has a ten-lane main swimming pool.",
   "sections": [
     {
-      "heading": "Identify the correct Westminster Lodge",
+      "heading": "Westminster Lodge and its neighbours",
       "paragraphs": [
-        "The place record locates the centre in the City and District of St Albans, Hertfordshire, England. It gives Holywell Hill and postcode AL1 2DL and identifies the Everyone Active brand. Its map reference is latitude 51.74562 north, longitude 0.34422 west. The corresponding decimal longitude is −0.34422, a small number that would move the marker to the opposite side of the Greenwich meridian if its sign were lost during entry. The location code 9C3XPMW4+68 and OpenStreetMap way 165421069 provide two more identifiers for matching records. They are useful when a club calls its pool simply Westminster Lodge and other sources give the fuller leisure centre name. The displayed point represents the sports-centre feature, without distinguishing individual pool entrances."
+        "Westminster Lodge is on Holywell Hill in St Albans, Hertfordshire, north of London. The Abbey railway station is about 160 metres southeast of the leisure centre. The station’s parking area is also to the southeast, about 150 metres from the sports building. There is a bus stop at St Albans Abbey Railway Station. The Abbey Theatre is another nearby landmark.",
+        "From the pool, St Albans Cathedral lies about 560 metres to the north. The archaeological site at Verulamium, once a town in Roman Britain, is about a kilometre and a quarter to the northwest. Closer to the pool, the Abbey Church of England primary school is about 320 metres north and Ye Olde Fighting Cocks is about 420 metres northwest. These approximate distances are between the mapped places."
       ]
     },
     {
-      "heading": "What a map visitor can infer",
+      "heading": "The swimming facility",
       "paragraphs": [
-        "Mapcarta places St Albans Abbey railway station about 160 metres southeast of the centre and lists the Abbey Theatre nearby. The station distance is a relationship between mapped features, not a promised walking distance or accessible route. Opening hours on the listing distinguish weekdays from weekends, with an earlier opening on weekdays and the same stated evening close. Those are whole-facility hours from a map listing. For a directory, the street, postcode, operator brand, map feature and nearby railway station together provide strong clues for identifying the location. Current opening arrangements belong with the operator and a club evening belongs with the organiser."
+        "The building is at 51.74562 degrees north and 0.34422 degrees west. Everyone Active runs a ten-lane, 25-metre pool, a teaching pool and a leisure swimming area with slides and fountains. Swimmers who use a wet wheelchair can enter the main pool via a platform that lowers them into the water. The pool has a movable floor and steps with handrails. The operator publishes a specific swimming timetable because the lanes and other parts of the centre can have different availability. The complex also has a gym, a spa and a climbing wall."
       ]
     }
   ],
   "keyFacts": [
     {
       "locator": "Key facts",
-      "fact": "The OpenStreetMap record is a way, numbered 165421069."
+      "fact": "The OpenStreetMap building identifier is way 165421069."
     },
     {
       "locator": "Address",
-      "fact": "The postcode associated with Holywell Hill is AL1 2DL."
+      "fact": "The facility postcode is AL1 2DL."
     },
     {
-      "locator": "Nearby places",
-      "fact": "The listing distinguishes the leisure centre from St Albans Abbey railway station."
+      "locator": "Contact",
+      "fact": "Everyone Active’s listed telephone is +44 1727 736080."
+    },
+    {
+      "locator": "Key facts, location code",
+      "fact": "The centre’s Open Location Code is 9C3XPMW4+68."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the operator’s pool features, accessible entry and timetables at https://www.everyoneactive.com/centre/westminster-lodge-leisure-centre/",
     "note": "Retrieved 200 https://mapcarta.com/W165421069 via 1 HTTP request."
   },
   "attribution": {

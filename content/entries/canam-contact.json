@@ -10,39 +10,41 @@
     "suppliers",
     "equipment"
   ],
-  "summary": "The CanAm contact page identifies a US equipment business in Remington, Virginia. It gives buyers a telephone number, a postal address and distinct routes for account, order, shipping and returns questions, alongside its specialist equipment departments.",
+  "summary": "CanAm Underwater Hockey Gear handles equipment, exchange and delivery questions from its business in Remington, Virginia. Its buyer policies identify which products can be returned and who pays for shipping.",
   "sections": [
     {
-      "heading": "Contacting the seller",
+      "heading": "Reaching CanAm",
       "paragraphs": [
-        "CanAm identifies the business using the LLC name and gives 23231 Hubbards Road in Remington, Virginia, with ZIP code 22734. The telephone number on the page uses a 224 area code. For directory purposes the address supplied by the shop is the geographic evidence. Inferring a different home state solely from the telephone prefix would contradict that address. The retailer also presents a web form route. This page provides a way to enquire about products, but it gives no opening hours for a showroom and does not invite walk-in fittings. Someone planning a visit or a collection should ask whether that service is actually available at the published address before making travel arrangements."
+        "CanAm gives 23231 Hubbards Road, Remington, Virginia 22734 as the mailing address for its United States business. A buyer can telephone the shop or submit a written enquiry using its contact form. The seller handles individual equipment such as masks, replacement straps, snorkels and fins as well as the starter kits bought by schools or clubs. For a rush order, CanAm asks the customer to request an expedited shipping quote before purchasing.",
+        "The shop gives two to six weeks as its normal time for domestic and international delivery and says customs or courier problems can extend it. When goods go missing or arrive damaged, its shipping policy directs the buyer to make a claim with the courier."
       ]
     },
     {
-      "heading": "Matching the enquiry to the department",
+      "heading": "Asking for a refund or exchange",
       "paragraphs": [
-        "An existing buyer can use order status, account help, shipping or returns from the site navigation. A volunteer outfitting a school has a different starting point in the school and club starter kits department. There are separate categories for sticks, gloves, snorkels and mouth guards, and for ear protection and water polo caps. The contact page links colour swatches and training materials too. Those categories are evidence that the business addresses a range of hockey questions. They are not itemised promises of stock, bundle quantities or delivery dates. For a question about a club order, the most useful identifying details are therefore the particular kit or department and whether the buyer is tracing an existing order or asking about a future one."
+        "CanAm accepts returns of unused products, subject to exclusions. On an accepted refund the retailer deducts a 15 per cent restocking fee. For an exchange, the buyer pays for transport to the seller and for the replacement shipment back. If an item was used, CanAm refuses a refund, exchange or store credit and sends it back at the buyer’s expense.",
+        "Before sending back personal equipment, check the product type. The retailer excludes snorkels, mouthpieces, bite tabs and bathing suits from returns. These exclusions apply even though unused equipment in other product groups can qualify. The shop specifically invites customers to contact it with questions about a return."
       ]
     }
   ],
   "keyFacts": [
     {
+      "locator": "Contact",
+      "fact": "The public shop telephone is 224-402-3333."
+    },
+    {
       "locator": "Business identification",
-      "fact": "The shop gives Remington, Virginia, as its postal location."
+      "fact": "The seller trades as CanAm Underwater Hockey Gear, LLC."
     },
     {
-      "locator": "Help menu",
-      "fact": "Order status and returns have separate destinations."
-    },
-    {
-      "locator": "Products navigation",
-      "fact": "School and club starter kits appear separately from individual sticks."
+      "locator": "Shipping policies",
+      "fact": "Fins, bags and player kits carry a shipping charge outside the United States."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read https://www.canamuwhgear.com/returns.php and https://www.canamuwhgear.com/articles.php?ID=57",
     "note": "Retrieved 200 https://www.canamuwhgear.com/Articles.php?ID=250 via 1 HTTP request."
   },
   "attribution": {

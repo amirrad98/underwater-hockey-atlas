@@ -10,39 +10,41 @@
     "local evidence",
     "place"
   ],
-  "summary": "The map record locates UBC Aquatic Centre using a building feature, coordinates, a location code and nearby landmarks. Its identification can corroborate NOVA’s published address while leaving session times and entrance arrangements to the club and university.",
+  "summary": "UBC Aquatic Centre stands on Student Union Boulevard beside the Student Recreation Centre. The campus pool is close to UBC Exchange, War Memorial Gymnasium and the Irving K. Barber Learning Centre.",
   "sections": [
     {
-      "heading": "A point for a named building",
+      "heading": "The campus pool",
       "paragraphs": [
-        "The published coordinates are 49.26779 north and 123.24861 west. In signed decimal form the longitude is negative, which matters when transferring this point to a map. Its location code is 84XR7Q92+4H and the underlying OpenStreetMap feature is way 341691670. A way can represent the mapped building outline. The representative coordinate consequently identifies the facility rather than a particular door, lane or meeting point. The listing names UBC Recreation as operator and gives the civic address as 6080 Student Union Boulevard, Vancouver V6T 1Z1. This agrees with the address on the university’s own aquatic contact page and with NOVA’s description of its practice venue. Use the facility address for directions to the pool and check with NOVA for the hockey timetable."
+        "UBC Recreation operates the aquatic centre at 6080 Student Union Boulevard, Vancouver, BC V6T 1Z1. The mapped building has three floors and a gabled roof. Its coordinates are 49.26779 degrees north and 123.24861 degrees west. These coordinates are for the building as a whole. The UBC Bird Coop fitness club, the Student Recreation Centre and The ARC are nearby. The Life Building is about 110 metres west of the pool.",
+        "The library at the Irving K. Barber Learning Centre lies approximately 300 metres to the west. War Memorial Gymnasium is closer, about 130 metres to the southeast. Farther south is the Beaty Biodiversity Museum, roughly 540 metres from the aquatic centre. West Point Grey, the Vancouver neighbourhood east of campus, is around three and a half kilometres away."
       ]
     },
     {
-      "heading": "Landmarks as a cross-check",
+      "heading": "Arriving for a swim",
       "paragraphs": [
-        "The map places War Memorial Gymnasium about 130 metres southeast, the Irving K. Barber Learning Centre roughly 300 metres west and Beaty Biodiversity Museum roughly 540 metres south of the aquatic centre. These relative positions help distinguish this building from another recreation facility on campus. The page also names the Student Recreation Centre and UBC Bird Coop nearby. Its list of map categories includes swimming, building and recreation area, fields describing a physical feature rather than a user group. An atlas can use the coordinates and identifier for spatial matching, consult the university for accessible arrival arrangements and use the hockey organisation for confirmed practice information. The approximate distances describe the map’s positions and are not measured walking routes."
+        "Several bays of the UBC Exchange bus station serve the area around the pool. The university recommends walking, cycling or taking public transit. For a passenger drop-off it identifies the west end of the Student Union Boulevard turnaround and the University Boulevard lot. The driver must stay with the vehicle in the turnaround.",
+        "For a stay of up to two hours the university lists more than 100 short-term spaces at the University Boulevard lot. Its North Parkade has 60 signed visitor spaces and offers day parking for longer visits. Thunderbird Parking provides overflow space. The aquatic centre’s front desk answers questions about the pools, amenities and scheduled programmes."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Key facts, coordinates",
-      "fact": "The western longitude is represented as −123.24861 in decimal degrees."
+      "locator": "Key facts, OpenStreetMap",
+      "fact": "OpenStreetMap identifies the building as way 341691670."
     },
     {
-      "locator": "Key facts, OSM ID",
-      "fact": "The facility is represented by a way numbered 341691670."
+      "locator": "Key facts, location code",
+      "fact": "Its Open Location Code is 84XR7Q92+4H."
     },
     {
-      "locator": "Nearby landmarks",
-      "fact": "War Memorial Gymnasium is listed southeast of the aquatic centre."
+      "locator": "UBC Aquatics, contact",
+      "fact": "The pool’s public telephone is 604-822-4501."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read UBC arrival and parking information at https://recreation.ubc.ca/aquatics/contact/",
     "note": "Retrieved 200 https://mapcarta.com/W341691670 via 1 HTTP request."
   },
   "attribution": {

@@ -10,34 +10,41 @@
     "club history",
     "places"
   ],
-  "summary": "The Australian records archive preserves international results across several decades while expressly acknowledging missing years. The July 2026 tables distinguish age and sex divisions and show why a medal claim needs its precise category.",
+  "summary": "New Zealand won both under-24 divisions in Türkiye in 2026. The Australian federation also records youth, elite and masters results from earlier world championships, including three Australian golds at Stellenbosch in 2016.",
   "sections": [
     {
-      "heading": "Read the complete division heading",
+      "heading": "Türkiye, July 2026",
       "paragraphs": [
-        "In the July 2026 Turkey section, the under-24 men’s table places New Zealand first, South Africa second and Australia third. Colombia is fourth, Argentina fifth and France sixth, followed by Great Britain, Turkey, the Netherlands and the United States. The under-24 women’s table begins differently after first place. New Zealand is first there as well, followed by Turkey and Colombia, with France fourth and Argentina fifth. A statement that South Africa finished second at the event would therefore be incomplete without the men’s category. The tables give final places for named teams, not a match score, a date for a particular final or evidence of the route each team took through the draw."
+        "In the men’s under-24 standings, New Zealand finished ahead of South Africa and Australia. Colombia took fourth, Argentina fifth and France sixth. Great Britain, Türkiye, the Netherlands and the United States completed the field in that order. In the women’s under-24 competition Türkiye won silver and Colombia bronze. France and Argentina were fourth and fifth, followed by Great Britain, South Africa, Australia and the United States.",
+        "The host country won the under-19 men’s division. Colombia and France completed the podium, with New Zealand fourth and Australia fifth. Colombia won the under-19 women’s title ahead of New Zealand and France. Türkiye finished fourth among those seven teams, just ahead of Great Britain."
       ]
     },
     {
-      "heading": "What the archive says about its own coverage",
+      "heading": "Kuala Lumpur and the Gold Coast",
       "paragraphs": [
-        "The opening note says some years are missing and asks people with additional results to email the UHA records officer. The navigation mixes recent individual years with earlier decades. Older headings identify world championship locations such as Quebec in 2018, Stellenbosch in 2016, Eger in 2013, Durban in 2008 and Sheffield in 2006. In 2011 the archive has entries for both Coimbra and Dordrecht. A search keyed solely to the year could therefore conflate material from different places. Keep the host and division with the year, and distinguish a missing result from a documented absence of a team. The archive’s request for corrections recognises that a published history can be expanded as contemporary records emerge.",
-        "In the 2026 under-19 men's competition Turkey finished ahead of Colombia and France. Colombia won the under-19 women's division, with New Zealand second and France third."
+        "At Kuala Lumpur in July 2024, New Zealand finished first in both under-24 competitions and in under-19 men. Australia won under-19 women, France took silver and New Zealand bronze. In the under-24 women’s event France finished second ahead of Colombia and Türkiye.",
+        "On the Gold Coast in 2023, Australia’s elite women won gold ahead of France and Colombia. New Zealand won elite men and the United States won masters men. France took gold in masters women, with Australia second and New Zealand third."
+      ]
+    },
+    {
+      "heading": "Placings from the 2010s",
+      "paragraphs": [
+        "At Stellenbosch, Australia won elite men and both masters divisions. At Québec in 2018 its top finish was silver in masters women. The Australian elite men placed seventh, while elite women and masters men both placed sixth. Two tournaments took place in 2011. In Coimbra, Australia beat the rest of the men’s field and the United Kingdom topped the women’s. In Dordrecht, South Africa won juniors and New Zealand took silver."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "July 2026, under-24 men",
-      "fact": "Australia occupies third place behind New Zealand and South Africa."
+      "locator": "Kuala Lumpur, U24 men",
+      "fact": "Great Britain won the under-24 men’s bronze medal in Malaysia."
     },
     {
-      "locator": "July 2026, under-24 women",
-      "fact": "Turkey is listed second and Colombia third."
+      "locator": "Dordrecht 2011, juniors",
+      "fact": "Australia placed fourth in the junior competition in the Netherlands."
     },
     {
       "locator": "Records introduction",
-      "fact": "The federation invites missing results via its records officer."
+      "fact": "UHA accepts historical results missing from its collection at records@underwaterhockeyaustralia.org.au."
     }
   ],
   "access": {

@@ -13,39 +13,41 @@
     "equipment",
     "buying guide"
   ],
-  "summary": "The CanAm storefront separates equipment worn by an individual, equipment shared by a club and smaller replacement parts. The featured list includes complete masks, a replacement skirt service, a large-bore snorkel and the supplier’s Uni2 puck.",
+  "summary": "CanAm sells individual playing gear, school and club kits and replacement parts. Its featured range includes two 2025 Straily masks, a replacement skirt service, a large-bore snorkel and the Uni2 puck.",
   "sections": [
     {
-      "heading": "Read the categories as a kit list",
+      "heading": "Playing gear and replacement parts",
       "paragraphs": [
-        "For the head and face, the navigation separates masks and straps, snorkels and mouthguards, and ear guards and polo caps. Fins appear together with fin keepers, while sticks and gloves each have their own heading. Someone replacing a failed strap can therefore look in a different place from a coach ordering caps for several players. The categories also distinguish school and club starter kits from training materials. A team building its first kit basket may have both needs, but the headings describe different kinds of purchase. Bags, swimwear, apparel and stickers occupy further categories. They show that an item appearing on this storefront need not be part of the equipment worn during a game."
+        "In November 2026 CanAm advertised its black Straily mask and the Artist Choice version at $115 each. For a player who already owned the mask, the Straily re-skirt service cost $50. Mask straps were also available separately. The large-bore snorkel cost $25, while a Uni2 puck for play or practice cost $80. A sticker pack was $7. The supplier also sold gloves, sticks, mouth guards, ear guards and polo caps. Fin keepers were available alongside the fins.",
+        "Clubs could buy training materials and carry playing gear in equipment bags. The school range included a Basic Starter Kit at $375. CanAm advertised a club stick set at $195, reduced from $245, and a full set of water polo caps at $320. A referee or rookie water polo cap cost $15 individually."
       ]
     },
     {
-      "heading": "What the featured products establish",
+      "heading": "Shipping a club order",
       "paragraphs": [
-        "At the time of review the supplier displayed two 2025 Straily mask listings at a dollar amount of 115 each. Another listing offered a Straily re-skirt at 50. A re-skirt is listed as its own product and should not be counted as another complete mask when comparing how many masks a club could acquire. The CanAm Uni2 puck was listed at 80 and the large-bore snorkel at 25. A sticker pack at 7 appeared in the same featured group. These are figures printed on the landing page, before the contents of a cart, any shipping calculation or confirmation of availability. Order status, shipping, returns and contact all have separate destinations, so the storefront provides a starting point for product identification without settling the delivered price."
+        "CanAm’s policy gives ordinary domestic and overseas delivery times of two to six weeks, with possible delays in customs or with the courier. An expedited order requires a separate quote. Shipping and handling are normally free within North America. There is an exception for bulky items shipped outside the United States. Fins, bags and player kits incur shipping charges because of their size or weight.",
+        "For a destination outside North America a handling fee of $5 applies to orders of $100 or less. CanAm waives that fee on larger orders. A buyer whose parcel arrives damaged or goes missing must make the claim with the courier."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Featured mask listings",
-      "fact": "The artist-choice and black 2025 mask cards carry the same displayed amount."
-    },
-    {
-      "locator": "School and club packages",
-      "fact": "CanAm supplies equipment packages for school and club hockey programmes."
-    },
-    {
       "locator": "Featured snorkel",
-      "fact": "The initials LBS are expanded by the shop as large bore snorkel."
+      "fact": "CanAm uses LBS as the abbreviation for its large-bore snorkel."
+    },
+    {
+      "locator": "School and club equipment",
+      "fact": "The club department also offered embroidery at $13."
+    },
+    {
+      "locator": "Product range",
+      "fact": "Besides pool equipment, CanAm supplies swimwear and hockey apparel."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed the school range at https://www.canamuwhgear.com/category-s/1826.htm and the delivery terms at https://www.canamuwhgear.com/articles.php?ID=57",
     "note": "Retrieved 200 https://www.canamuwhgear.com/ via 1 HTTP request."
   },
   "attribution": {

@@ -10,39 +10,35 @@
     "club administration",
     "directory"
   ],
-  "summary": "The Belgian listing gives contact routes, sessions and pool addresses club by club. Its entries show why a directory should attach each day to the correct facility, especially when one team trains at two different pools.",
+  "summary": "Belgian clubs publish sessions in Brussels, Antwerp, Bilzen, Genk, Bruges and other cities. Zuunse Karpers plays in Halle during the week and moves to Sint-Pieters-Leeuw on Saturday evenings.",
   "sections": [
     {
-      "heading": "Match the weekday with the pool",
+      "heading": "Brussels, Antwerp and Halle",
       "paragraphs": [
-        "Zuunse Karpers lists Tuesday and Thursday evenings at Sportoase Halle, Nederhem 35 in Halle. Saturday is at the Wildersportcomplex on Sportlaan 11 in Sint-Pieters-Leeuw and has a different finishing time. Copying the first pool against every listed day would send a visitor to the wrong town on Saturday. CVD Antwerpen lists Monday and Wednesday sessions from 21:15 to 23:00 at De Wezenberg on Desguinlei. BUWH in Brussels gives a Monday evening session at Neptunium, Rue de Jérusalem 56 in Schaerbeek. The club and venue names allow a traveller to match these rows with local facility maps, while the contact addresses provide a way to check a possible change before travelling."
+        "Zuunse Karpers trains at Sportoase Halle, Nederhem 35, on Tuesdays and Thursdays from 21:00 to 22:00. On Saturdays the club plays from 21:00 to 22:30 at the Wildersportcomplex, Sportlaan 11, in Sint-Pieters-Leeuw. Floor Van Schoors is the club contact. For Brussels, BUWH has a Monday evening slot from nine until ten at Neptunium, 56 Rue de Jérusalem in Schaerbeek. Its named contact is Quentin Maillard Geffroy.",
+        "In Antwerp, CVD meets at De Wezenberg, Desguinlei 17–18, on Monday and Wednesday evenings from 21:15 to 23:00. Wim De Craene is the contact for the Antwerp team."
       ]
     },
     {
-      "heading": "Separate neighbouring groups and successive slots",
+      "heading": "Practices in six other towns",
       "paragraphs": [
-        "Holy Squid names Zwembad De Kimpel on Eikenlaan in Bilzen and gives two consecutive one-hour periods on Wednesday evening as well as successive Saturday periods. The source does not label each interval by skill level in those lines, so a beginner should ask which one to attend. Koraal names SportinGenk on Emiel Van Dorenlaan in Genk and a Tuesday slot from 21:00 to 22:00. The Mantis entry gives both a Monday evening and a Saturday daytime time. Together these examples show the value of the listing’s own spellings, time ranges and local contacts. They also explain why the presence of the same pool in a world map cannot establish that a particular hour is correct for every group using it."
-      ]
-    },
-    {
-      "heading": "From Bruges to Waterloo",
-      "paragraphs": [
-        "Black Swaens lists LAGO Brugge Olympia on Doornstraat in Bruges, with Wednesday evening and Saturday sessions. Farther south, EPO gives Wednesday 19:45–22:00 at Piscine de Blocry in Ottignies-Louvain-la-Neuve. The Waterloo Diving Club lists Friday 20:45–22:30 at Piscine Nausicaa on Rue Théophile Delbar. Each row has its own club contact."
+        "Holy Squid plays at De Kimpel, Eikenlaan 29 in Bilzen. On Wednesdays the first hour begins at 20:00 and the second at 21:00. On Saturdays the starting times are 17:00 and 18:00. In Genk, Koraal plays from 21:00 to 22:00 on Tuesdays at SportinGenk, Emiel Van Dorenlaan 144.",
+        "Mantis plays at Bekaertstraat 4 in Zwevegem on Monday from 20:45 to 21:45 and on Saturday from 11:00 to noon. The Black Swaens meet at LAGO Brugge Olympia, Doornstraat 110, on Wednesday from 20:30 to 22:00 and on Saturday from 17:00 to 19:00. EPO plays at Piscine de Blocry in Ottignies-Louvain-la-Neuve on Wednesday from 19:45 until 22:00. Waterloo Diving Club plays at Piscine Nausicaa on Friday from 20:45 to 22:30."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Zuunse Karpers",
-      "fact": "The listed Saturday venue differs from the Tuesday and Thursday venue."
+      "locator": "Koraal",
+      "fact": "Silvio Pastrani is the contact for Genk at uwhgenk@gmail.com."
     },
     {
-      "locator": "CVD Antwerpen",
-      "fact": "The same evening window is printed for Monday and Wednesday."
+      "locator": "EPO",
+      "fact": "The EPO contact is Sylvain Bernard at hsa@epo-plongee.be."
     },
     {
-      "locator": "Bilzen, pool and practice times",
-      "fact": "The Wednesday Bilzen sessions at De Kimpel begin at 20:00 and 21:00."
+      "locator": "WDC",
+      "fact": "The Waterloo pool is at 33 Rue Théophile Delbar."
     }
   ],
   "access": {

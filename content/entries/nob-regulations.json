@@ -11,7 +11,7 @@
     "translations",
     "editions"
   ],
-  "summary": "The Dutch competition regulations page explains the relationship between international playing rules and their Dutch translations. Its labels preserve several different editions. A reader comparing the documents needs to match the language, volume and published version before citing a clause.",
+  "summary": "Dutch clubs work from international playing rules and their Dutch translation. The federation also publishes national league regulations governing player eligibility, protests, standings and the officials appointed to each match.",
   "sections": [
     {
       "heading": "How a captain recorded a protest in 2017–18",
@@ -20,16 +20,16 @@
       ]
     },
     {
-      "heading": "A dated bilingual index",
+      "heading": "English and Dutch editions",
       "paragraphs": [
-        "The introduction says Dutch competition uses international rules and that these have been translated into Dutch. It describes a two-volume arrangement. In the explanation on this page, tournament regulations and requirements for the playing area belong in the first volume, with playing rules in the second. That organization helps explain references from officials using those documents. It differs from the single combined Rules of Play in the CMAS thirteenth edition, so an old volume number alone is insufficient to identify a present rule.",
-        "In the Dutch group the page labels both volumes version 10.05 and dates them to August 2012. The English group also has two volumes, but their labels identify version 11.0 from July 2018. A side-by-side comparison would consequently involve a change of edition as well as a change of language. A different number on each side is a reason to check the source edition before deciding that a translator changed a requirement."
+        "The international material comes in two volumes in these editions. The first covers tournament requirements and the playing area. The second gives the playing rules. The Dutch translations of both volumes belong to version 10.05, issued in August 2012. The two English volumes are from version 11.0, issued in July 2018."
       ]
     },
     {
-      "heading": "Competition paperwork has its own place",
+      "heading": "Penalties for league infringements (2017–18, art. 35)",
       "paragraphs": [
-        "Alongside the Dutch volumes are a match form and a separate competition regulation labelled version 6.0 for the 2017–2018 season. The form, seasonal regulation and international volumes have different jobs. A referee seeking a sheet to record a match needs a different item from a reader investigating the origin of a rule. The index supports identifying those items by their visible labels. It does not by itself show that the association reissued the linked texts for the current season."
+        "Version 6.0 of the Dutch competition regulations gave the competition leader authority to penalise a team for breaches of the league regulations, including breaches by its individual players. A minor infringement could draw a warning. A more serious breach, or a repeated minor one, could cost the side one competition point or lead to a suspension for the player or captain. A severe infringement or a repeated serious offence could cost two points, change the match result to a 10–0 defeat or lead to team disqualification.",
+        "There were specific cases. Fielding a player from a higher division on a lower-division side cost two competition points and a 10–0 loss. A player whose identity the chief referee doubted and who could not produce identification could cost the side one point per match, up to three points per playing day. The same daily limit applied if the player was absent from the submitted squad list."
       ]
     },
     {
@@ -40,9 +40,10 @@
       ]
     },
     {
-      "heading": "Eligibility and match administration in the same edition",
+      "heading": "Who records a league match (2017–18, art. 33)",
       "paragraphs": [
-        "The season regulations place registration and the match result in separate parts of the procedure. Articles 11–13 deal with the conditions for entering the competition, new teams or affiliated clubs and the player list. Articles 15–17 then take up appearing for more than one team, withdrawing a side and transferring players. A correctly completed match sheet cannot by itself settle whether a player was entitled to take part. The competition has a distinct article for an ineligible appearance. The match officials also have assigned roles in this document: articles 30–32 cover referees, their presence and authority, and article 33 turns to the secretary and timekeeper. These season provisions sit alongside the editions of the playing rules on the federation page."
+        "The secretary and the timekeeper work under the chief referee. For a match at a Dutch federation club, the host association provides both officials from the federation membership. In a tournament competition an association designated beforehand provides the secretary and timekeeper. When the assigned officials are absent, the chief referee assumes these duties.",
+        "The secretary checks the match sheets and the players’ identities, records the score at halftime and full time and maintains the scoreboard. Referees and captains sign the completed sheets. The secretary alerts a captain to a mistake in the paperwork so that it can be corrected before a fine becomes due. If an official excludes a player for the rest of the game, the secretary also draws the captain’s attention to the relevant regulations. The timekeeper follows playing rule 13."
       ]
     }
   ],
@@ -63,7 +64,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Reviewed 2017–18 wedstrijdreglement, article 24, PDF p. 15 in https://onderwaterhockey.nl/wp-content/uploads/2018/03/competitie-2017-2018-wedstrijdreglement-v6.0.pdf. Read the 2017–18 Dutch competition regulations, arts. 9–18 and 23–33, with the English and Dutch edition listings.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed 2017–18 wedstrijdreglement, article 24, PDF p. 15 in https://onderwaterhockey.nl/wp-content/uploads/2018/03/competitie-2017-2018-wedstrijdreglement-v6.0.pdf. Read the 2017–18 Dutch competition regulations, arts. 9–18 and 23–33, with the English and Dutch edition listings. Also reviewed art. 35 on pp. 19–20.",
     "note": "Retrieved 200 https://onderwaterhockey.nl/competitie/reglement/ via 1 HTTP request."
   },
   "attribution": {

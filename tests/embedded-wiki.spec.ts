@@ -612,3 +612,30 @@ test('the corrected rule, retail and event pages give decisions, products and sc
     await expect(article).not.toContainText(/separate labels|navigation entry|more accurate to preserve the duration|earlier specialist equipment directory omitted/);
   }
 });
+
+test('directory cards and expanded articles give the actual venues, services and results', async ({page}) => {
+  const facts = {
+    'uha-results': 'New Zealand won elite men',
+    'fedecas': 'under-19 divisions the women won gold',
+    'cmas-america': 'Professional Institute of Dive Educators',
+    'city-aquatics': 'water elevator',
+    'ubc-geocode': 'The Life Building is about 110 metres west',
+    'camo': 'Beginners pay $200 for the season',
+    'canam': 'club stick set at $195',
+    'sauwh-clubs': 'Dylan Petzer',
+    'czech-safety-2026': 'coach’s explicit agreement before jumping',
+    'fpas-course': 'six final subject tests',
+  };
+  await go(page, 'atlas/resources');
+  for (const id of Object.keys(facts)) {
+    await expect(page.locator('[data-source="' + id + '"]')).toContainText(entry(id).summary);
+  }
+  for (const [id, fact] of Object.entries(facts)) {
+    await go(page, 'atlas/wiki/source/' + id + '?view=reading');
+    const article = page.locator('[data-entry="' + id + '"]');
+    await expect(article).toBeVisible();
+    await article.locator('details').evaluateAll(nodes => nodes.forEach(d => d.setAttribute('open', '')));
+    await expect(article).toContainText(fact);
+    await expect(article).not.toContainText(/a researcher who|an atlas collecting|in an atlas|spatial matching|the navigation mixes/i);
+  }
+});

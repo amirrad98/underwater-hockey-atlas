@@ -13,9 +13,10 @@
   "summary": "South Africa’s federation directory organises hockey by province or district and separates a regional representative from individual clubs and venues. Some contacts have no venue listed, which the page marks explicitly.",
   "sections": [
     {
-      "heading": "From regional heading to local pool",
+      "heading": "Provincial and district contacts",
       "paragraphs": [
-        "The navigation includes Boland, Eastern Cape or Border, Free State, Gauteng, Gauteng North, KwaZulu-Natal and several further areas. North West Rustenburg and North West Potch are separate destinations. South West or Eden, West Coast and Western Cape likewise appear as different groups. A visitor searching only Western Cape could therefore miss a named group listed under a neighbouring district heading. Within Boland, the page first gives a provincial representative and then distinct records for Bredasdorp, Winelands and Worcester. The representative is a regional contact. Their details should not automatically be assigned as the coach or local contact at every venue in that province."
+        "For Boland the federation names Jack van Blerk as the provincial representative. The Bredasdorp club contact is Nuwie van der Walt, while Sonja Els represents Winelands and Riaan le Roux represents Worcester. In the Eastern Cape and Border district, Dylan Petzer is both the regional representative and the contact for Border Undersea Club in East London. Its clubhouse is on the beachfront at Orient Beach.",
+        "Franco van der Merwe is the provincial contact for Free State. Gauteng and Gauteng North have different representatives, Kevin Cooke and Johann Prinsloo respectively. Richard Phillips represents the West Coast and Nicolas Lipinski represents Western Cape. Leanne and Ken Walmsley are the South West Districts and Eden representatives."
       ]
     },
     {
@@ -35,16 +36,16 @@
   ],
   "keyFacts": [
     {
-      "locator": "Western Cape, Cape Town Underwater Club",
-      "fact": "Cape Town Underwater Club gives Long Street Swimming Pool as its venue."
+      "locator": "Western Cape, Cape Town",
+      "fact": "The federation gives Alex Bonaconsa as a second Cape Town club contact."
     },
     {
-      "locator": "KwaZulu-Natal",
-      "fact": "Durban Underwater Club plays at Kings Park Swimming Pool."
+      "locator": "North West Potch",
+      "fact": "Pamela Mackor is the representative for Potchefstroom and the contact for Potch Sub Aqua."
     },
     {
-      "locator": "Boland, Winelands",
-      "fact": "Winelands lists a pool on High Street in Paarl."
+      "locator": "Boland, MUC",
+      "fact": "The My Underwater Hockey Club venue is on Doornbosch Road in Stellenbosch."
     }
   ],
   "access": {

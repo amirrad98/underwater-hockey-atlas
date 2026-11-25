@@ -13,36 +13,38 @@
   "summary": "Colombia’s national federation combines competition registration, licensing and education with discipline-specific news. A July 2026 hockey report documents results from four Colombian national selections, distinct from the club results published by CMAS Zona América.",
   "sections": [
     {
-      "heading": "Hockey in the federation’s news feed",
+      "heading": "Colombia at the 2026 world championships",
       "paragraphs": [
-        "The article preview dated 25 July 2026 identifies a world hockey championship in Türkiye. FEDECAS says all four participating Colombian selections finished in the first four positions of their respective categories. It reports one championship, one silver medal and one bronze. The statement concerns four teams across categories, not four medals for a single team. The homepage also leads with four Colombian medals at a different world championship in Egypt. That headline and summary concern open-water finswimming. An atlas collecting search hits for Colombia, championships and medals must keep the discipline attached to each result or it could transfer a completely different achievement to the hockey programme. Neither headline supplies individual hockey scores."
+        "FEDECAS reported on 25 July that four Colombian hockey teams had finished in the top four in their age groups in Türkiye. Three reached the podium. In the under-19 divisions the women won gold and the men won silver. The under-24 women earned bronze and the under-24 men finished fourth.",
+        "Colombia also won four medals at the open-water finswimming worlds in Egypt. The swimmers took one gold and three silvers through Juan David Vivas, Samuel Roa and Alexander Jiménez. Earlier in June its delegation for the finswimming championship in South Korea comprised 24 athletes and two coaches."
       ]
     },
     {
-      "heading": "The administrative routes",
+      "heading": "Competition and training at home",
       "paragraphs": [
-        "The site distinguishes Oceano event registration, the FEDECAS academy, a federation licence and the CMAS portal. Those four links are useful to different readers: an event entrant, a learner, someone dealing with national registration and someone needing an international system. The navigation separates disciplines, results, calendar and gallery. The footer gives a Bogotá office in Barrio San Miguel and a public federation contact. It also presents FURI as a channel for reporting violence or risk to the equity and diversity commission. This reporting route has a different purpose from ordinary sporting enquiries. For a pool and practice time, check the relevant club’s invitation. Local clubs and event announcements provide that more precise evidence."
+        "Colombian athletes register for national events through Oceano. Federated athletes can consult their licence history and competition results through the federation. FEDECAS Academy serves learners, and the federation’s results service publishes times and scores, national records and the standings of affiliated clubs. Its sports programmes encompass underwater rugby, freediving, sport diving, underwater photography and adapted underwater activities as well as hockey and finswimming. The federation publishes its board resolutions by year. Its public archive includes decisions from 2024, 2025 and 2026.",
+        "Cali hosted CMAS diving and freediving training from 15 to 18 October 2026, including discussion of developing adapted activities through Colombian leagues and clubs. The federation’s first national underwater photography tournament was held in Taganga, near Santa Marta. The organising programme ran from 27 to 30 August."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Hockey news, 25 July 2026",
-      "fact": "The federation reports four teams in the top four and three medals among them."
+      "locator": "Contacto",
+      "fact": "The Bogotá federation office is at Avenida Carrera 30, No. 64–81, office 607, in Barrio San Miguel."
     },
     {
-      "locator": "Opening service links",
-      "fact": "Event registration and federation licensing have separate destinations."
+      "locator": "Comisión de Equidad de Género y Diversidad",
+      "fact": "FURI accepts reports of violence or situations of risk."
     },
     {
-      "locator": "Footer",
-      "fact": "FURI is identified as a protection reporting channel."
+      "locator": "Contacto",
+      "fact": "The federation’s public email address is fedecas.colombia@gmail.com."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Rendered the JavaScript federation homepage in Chromium and waited for the discipline news and service links.",
+    "method": "Rendered the JavaScript federation homepage in Chromium and waited for the discipline news and service links. Division placings checked against the July 2026 tables at https://underwaterhockeyaustralia.org.au/records/nationals-results/",
     "note": "Retrieved 200 https://www.fedecas.org/ via 2 HTTP requests."
   },
   "attribution": {

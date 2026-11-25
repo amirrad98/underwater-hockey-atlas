@@ -11,40 +11,41 @@
     "university recognition",
     "Prince George"
   ],
-  "summary": "The student society’s list of recognized organizations identifies the UNBC TimberWhales Underwater Hockey Team by name, status and approval date. Its eligibility note explains why both the status label and its date are relevant when documenting university club recognition.",
+  "summary": "The Northern Undergraduate Student Society approved the UNBC TimberWhales as an established student-led organisation on 15 October 2026. Recognition gives the team access to society services and comes with annual renewal obligations.",
   "sections": [
     {
-      "heading": "Locate the organization in the register",
+      "heading": "Hockey’s status at UNBC",
       "paragraphs": [
-        "The team’s line carries the status Established. Its listing includes email and Instagram contact routes, followed by an approval date of 15 October 2026. The approval applies to the UNBC TimberWhales Underwater Hockey Team as a student organisation. It identifies the body in the student society’s register independently of the team’s own description on its website. A club historian can cite the register for that administrative fact without having to infer recognition from a social post or a photograph."
+        "The student society identifies the team as the UNBC TimberWhales Underwater Hockey Team and gives both email and Instagram contacts. A current approval date together with either Established or Probationary standing makes an organisation eligible for the society’s full club benefits. The hockey team meets those conditions. Timberwolves Student Athlete Services is a separate organisation and was listed as inactive and suspended.",
+        "A recognised club can reserve meeting rooms in the Northern Undergraduate Student Centre and certain Wintergarden tables through the society office. If the centre has no suitable space, the club can arrange a different room through UNBC Conference and Event Services. Club officers receive society correspondence through the organisation’s university email address."
       ]
     },
     {
-      "heading": "Read the condition attached to recognition",
+      "heading": "Keeping club recognition",
       "paragraphs": [
-        "The note at the top of the list says that the full benefits of a recognized student organization are available to those with Established or Probationary status and an approval date. Consequently the recorded date is part of the evidence, alongside the word Established. The team meets the conditions as displayed on the inspected listing. The note does not itemize the value of a particular benefit in the team row or specify a payment made to the team.",
-        "The neighboring entries also make exact identification important. An organization with Timberwolves in its name is listed separately and carries a different status. Matching only the university prefix or an approximate animal name could therefore produce a visibly wrong result. Use the full team name and the approval date when referring to this register. Its scope is administrative recognition, so practice times, current officers and participation in a specific tournament should be traced to records that address those topics."
+        "Club executives must hold an annual general meeting, elect their successors and notify the office manager of their names and roles. Minutes or election results support the change. On annual renewal, the organisation submits its renewal form, its updated constitution and its internal appeals and complaints process. Missing the renewal deadline suspends access to the society’s benefits.",
+        "For an event other than an on-campus club meeting, the society asks for details at least two weeks in advance so it can confirm insurance coverage. Depending on the activity, participants may need waivers. A club seeking a sponsorship or grant must submit its budget, application and current bank statements ahead of the committee meeting."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Eligibility note",
-      "fact": "The society recognizes both Established and Probationary statuses for full benefits if accompanied by an approval date."
+      "locator": "Register, TimberWhales",
+      "fact": "The approval date for the hockey team was 15 October 2026."
     },
     {
-      "locator": "Team listing",
-      "fact": "The TimberWhales are recorded as Established."
+      "locator": "Maintaining an SLO, room access",
+      "fact": "Only club executives may apply for keycard access to the student-organisation room."
     },
     {
-      "locator": "Approval date under team name",
-      "fact": "The team entry records 15 October 2026."
+      "locator": "Maintaining an SLO, equipment",
+      "fact": "The society asks for an inventory of stored items within three months of recognition."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed the society’s club requirements at https://www.nugss.ca/maintaining-an-slo",
     "note": "Retrieved 200 https://www.nugss.ca/slo-list via 1 HTTP request."
   },
   "attribution": {

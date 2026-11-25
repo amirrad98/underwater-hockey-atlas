@@ -11,41 +11,40 @@
     "product sizes",
     "stock"
   ],
-  "summary": "True Blue’s F01 product page advertises a fin intended to balance speed with maneuverability. Its controls distinguish selectable sizes from the stock indication on the current page state. The product reference, delivery note and return condition are more specific than its broad description of the intended player.",
+  "summary": "True Blue offers its F01 fins in five paired sizes. The Australian supplier describes a fin for both starting players and experienced competitors and gives a dispatch estimate for orders sent by Australia Post.",
   "sections": [
     {
-      "heading": "Identify the item before comparing sizes",
+      "heading": "Fins, sizes and stock",
       "paragraphs": [
-        "The page heading uses F01 Fins, while the product reference below the description is F1. Those labels appear together on the same listing and need not be counted as two separate designs in an equipment inventory. At inspection the visible price was seventy dollars, labelled tax included. The selector displayed five paired sizes, beginning with 38–39 and ending with 46–47. The initially displayed size was 38–39.",
-        "The page carried a low-stock message and a one-item stock figure in the product details. Since a size selector is present, it would be unsafe to turn that one displayed count into a statement that each of the five sizes had a pair available. A buyer needs the state of the selected option at the time of ordering."
+        "True Blue advertised its F01 fins for $70 including tax in November 2026. Its product reference is F1. The seller describes the design as a balance between speed and the ability to change direction, and markets it from beginner through elite level. The five sizes begin at 38–39, move in pairs through 40–41, 42–43 and 44–45, and end at 46–47. The storefront showed low stock with one item when it displayed the smallest size. Availability for larger sizes was unconfirmed.",
+        "Players buying equipment for the pool could also buy polyester socks at $18 or a mouthguard at $15. The shop offered two types of puck, the soft and the multipurpose, both at $60. It also advertised the Rapier and Gladius at $60 each. The Moray mask was available in black or clear. Either colour carried the same discount. For a player assembling a mask and fin set, the store’s advertised fin price and either discounted mask came to $110 before postage. Adding the polyester socks brought that equipment total to $128."
       ]
     },
     {
-      "heading": "What the policy and description establish",
+      "heading": "Dispatch and returns",
       "paragraphs": [
-        "The seller presents the model as suitable for beginners through elite players and describes a compromise between speed and turning ability. The page contains no independent comparison of swim times, stiffness measurements or reported fit by different players. The comments area reported no customer reviews when opened. Those observations bound how much can be concluded from the general performance language.",
-        "The delivery note identifies Australia Post and states a dispatch period of two to three business days. A separate return note allows refund or exchange for an unused item. Neither line provides a delivered price to Canada or guarantees arrival by a tournament date. For a club comparison those missing details should be kept separate from the manufacturer’s reference and clearly listed size choices."
+        "The fin listing gave an expected dispatch time of two to three business days by Australia Post. The shop’s general delivery conditions count from receipt of payment and include handling, packing and postage in the shipping charge. The buyer can return unused fins for a refund or exchange. The product price includes tax, while delivery costs depend on the shipment."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Product details",
-      "fact": "The short product reference is F1."
+      "locator": "Equipment for the same sport",
+      "fact": "The store advertised a pair of caps at $40."
     },
     {
-      "locator": "Size selector",
-      "fact": "The available size labels include 42–43 and 44–45."
+      "locator": "Product recommendations, Moray masks",
+      "fact": "The price of each Moray mask fell from $60 to $40."
     },
     {
-      "locator": "Return policy",
-      "fact": "The stated condition for refund or exchange is that the item be unused."
+      "locator": "Equipment for the same sport",
+      "fact": "True Blue listed its Columbian Glove at $80."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Read the complete delivery terms at https://true-blue.com.au/content/1-delivery",
     "note": "Retrieved 200 https://true-blue.com.au/home/13-f01-fins.html via 2 HTTP requests."
   },
   "attribution": {

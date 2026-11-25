@@ -13,36 +13,38 @@
   "summary": "Montréal’s CAMO club announces the reopening of the Joseph-Charbonneau pool and describes registration for its 2026–27 underwater hockey and rugby season. New players can try three sessions with loan equipment before choosing a fee arrangement.",
   "sections": [
     {
-      "heading": "What a new player can book",
+      "heading": "Hockey evenings at Joseph-Charbonneau",
       "paragraphs": [
-        "CAMO’s season notice says the first three practices are free for people new to the club. The trial offer includes loaner gear. After the trial, the advertised arrangements include an annual registration, a half season or a punch card. A player comparing the options should distinguish the number of introductory practices from the number of visits covered by a later purchase. The latter information belongs with the detailed fee schedule. The registration link goes to Zeffy, and the club separately links full rates and details. Nothing in the short notice specifies a price for the entire season or guarantees that a particular size of loan equipment is available for every newcomer. Those practical questions can go to the club before a visit."
+        "CAMO resumed training after repairs to its regular pool in Montréal. For 2026–27 the club gives Tuesday and Friday evenings for hockey. Rugby players use the pool on Wednesday and Saturday evenings. The summer timetable drops the Friday and Saturday sessions in July and August. Beginners can attend an introductory session for either discipline on Tuesday from 7:30 to 8:30 p.m., before the regular practice.",
+        "The pool is at 8200 rue Rousselot. From the Orange Line the club suggests travelling to Jarry or Crémazie and continuing by bus 99 or 193. Free parking is available at the school. General questions go to info@camosub.ca."
       ]
     },
     {
-      "heading": "How the pool and sport fit together",
+      "heading": "Trying the sport and joining for the season",
       "paragraphs": [
-        "CAMO reports that repairs to the Joseph-Charbonneau pool are complete and that its regular practices in Montréal have resumed according to the usual timetable. Hockey and rugby both use the facility, so knowing the pool name alone is insufficient to select the right session. The disciplines and introductory training page explains the two games, while the contact and directions route deals with getting to the pool. The presentation repeats the reopening and trial announcements in French, English and Spanish. These language versions describe one club offer and should count as a single local lead in an atlas. The notice is explicitly seasonal. Keeping 2026–27 with the trial and pricing details helps a future reader know when to check again."
+        "Newcomers can try three practices free. The club can lend a mask, snorkel, fins and stick for those sessions. The playing season runs from 1 September 2026 to 31 August 2027. Beginners pay $200 for the season or $100 for either half. A beginner wanting occasional games can pay $10 per visit, $25 for three or $50 for ten.",
+        "Experienced players pay $395 for the year. The first half, September through February, costs $225. The second half costs $170. An occasional player can instead pay $15 for one session or $100 for ten. CAMO accepts card payments through Zeffy and also offers Interac and PayPal. Players using either of the latter methods must also complete the registration form."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Reopening notice",
-      "fact": "Regular hockey and rugby practices resumed at Joseph-Charbonneau."
+      "locator": "Registration, payment deadline",
+      "fact": "The club set 30 September 2026 as the deadline for completed membership forms and payments."
     },
     {
-      "locator": "New-player offer",
-      "fact": "The first three practices are free and loan equipment is included."
+      "locator": "Annual general meeting",
+      "fact": "The club scheduled its online annual meeting for 26 October at 7 p.m. and reserved voting for members in good standing."
     },
     {
-      "locator": "Season registration",
-      "fact": "The payment options include half-season registration and a punch card."
+      "locator": "Contact, hockey",
+      "fact": "The hockey contact is camo_underwater@hotmail.com."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Public season terms at https://camosub.ca/inscriptions.html and practice times, transit and contacts at https://camosub.ca/contact.html",
     "note": "Retrieved 200 https://camosub.ca/ via 1 HTTP request."
   },
   "attribution": {

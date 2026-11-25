@@ -594,3 +594,24 @@ test('Québec club venues appear once when the game and instructor sections are 
   ] };
   assert.throws(() => check([...entry.sections, repeated]), /repeated or missing venue/);
 });
+
+test('directories and results give readers the subject without instructions for editors', () => {
+  const editorial = /\ba researcher (?:who|looking)|\b(?:an|the) atlas (?:collecting|can use|should)|for a directory editor|in an atlas|spatial matching|a search keyed solely|keep the host and division|the navigation (?:mixes|separates)|when documenting university club recognition/i;
+  for (const e of entries) {
+    const fields = [e.summary, ...e.sections.flatMap(s => [s.heading, ...s.paragraphs, ...(s.bullets ?? [])]), ...e.keyFacts.map(f => f.fact)];
+    for (const field of fields) assert.doesNotMatch(field, editorial, e.id);
+  }
+});
+
+test('the Czech pool instructions and Portuguese course assessment each appear once', () => {
+  const course = entries.find(e => e.id === 'fpas-course')!;
+  const publicText = course.sections.filter(s => s.heading !== 'What we could not verify').flatMap(s => s.paragraphs);
+  assert.doesNotMatch(publicText.join(' '), /learner account|login|log in/i);
+  const courseText = [...publicText, ...course.keyFacts.map(f => f.fact)].join(' ');
+  assert.equal((courseText.match(/(?:thirteen|13) tests/gi) ?? []).length, 1);
+  const sheet = entries.find(e => e.id === 'czech-safety-2026')!;
+  const pool = sheet.sections.find(s => /pool/i.test(s.heading))!;
+  const instructions = pool.paragraphs.join(' ');
+  assert.equal((instructions.match(/\bjump(?:ing)?\b/gi) ?? []).length, 1);
+  assert.equal((instructions.match(/enter(?:ing)? the water/gi) ?? []).length, 1);
+});

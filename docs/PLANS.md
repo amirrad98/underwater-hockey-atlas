@@ -240,3 +240,22 @@ These regression criteria implement findings PG-R2-03 through PG-R2-08. All revi
 For R4-2 compare every rule in the Czech sheet and every assessment group in the public FPAS syllabus. Give each permission and assessment total once and keep the login limitation in the dated gap. Reconcile short-source evidence.
 
 For R4-4 and C4 reread the eight identified archives, federations, club, supplier and pool sources. Replace publishing, research and navigation directions with dates, subjects, competition outcomes, activities, products or contact details. Inspect equivalent expressions in every summary, section, bullet and key fact. Add a corpus regression for the demonstrated language and browser checks of the revised expanded entries and library cards at 1440 and 390 pixels. Validate all six commands and repeat gate 6 before the rating handoff.
+
+### Final polish following the round 4 PASS
+
+- P1 (M1). Compare ffessm-video, wuha-l1-standard, wuha-l1-quickref and the identified Article 11 commentary in cmas-antidoping-2026 against their sources. Replace reading directions with distinct source facts, including the published broadcast competitions, rounds, participants, days and courts. Sweep the corpus for equivalent directions. Preserve safety cautions and the existing coverage, length, relevance and restatement checks.
+- P2 (M2/M3). Each category collection's items are readable after one disclosure or a direct jump. Preserve collection anchors, labelled practice cards, keyboard access and phone layout. Exercise the interaction at 1440 and 390 pixels.
+- P3 (M2/M3). Show each subcategory label once per group or through existing list scope. Preserve destinations and assert clean link names on category and scoped views at both widths.
+- For each fix capture up to four real-build screenshots across both widths, send a progress receipt and obtain an independent milestone PASS before its local commit. Run the six default validation commands from a clean export, obtain gate 6 for affected milestones and gates 7 and 8 for final completion.
+
+### Supervising audit additions to final polish
+
+- E1 (M1). Re-read CMAS v13, list all 24 rule 16.3 offences with their numbers and explain table 17.7.1 grading. Cover chapters 2, 4, 5 and advantage in 16.1 where supported. Preserve independent restatement and coverage checks.
+- E2 (M2/M3). Use UWH Wiki in reader-facing text, including the footer, earlier references, search and coaching collections. Preserve route paths and sweep reader surfaces.
+- E3 (M1/M2). Replace researcher uses of “lead” on the South African supplier and World surfaces and add vocabulary regression coverage.
+- E4 (M2/M3). Use TimberWhales on article and directory surfaces and check spelling across the site.
+- E5 (M2/M3). Restrict the exercise safety notice to relevant breath-hold, in-water or training content and test both wada-list and sauwhf-concussion-2024.
+- E6 (M2/M3). Make all 24 diagrams readable at 390 pixels with a visible horizontal-scroll cue or stacked layout. Test the cue or stacking and maintain a rendered text size of at least 12px.
+- E7 (M1/M2). Link the Tasmanian pennant scores to their specific published page, inspect analogous subpage-based facts and preserve inventory and canonical keys.
+- Apply the milestone screenshot, progress receipt, independent review and separate local commit procedure to E1–E7. After clean validation and final independent gates, send the rater the final local commit, command totals and disposition of every polish requirement.
+- P1 remediation after report 36. Replace the remaining viewer directions in cmas-tv and category-card instructions in more-clubs with verified court coverage and actual product configurations, preserving the account and pricing limitations. Recheck the six verification commands.

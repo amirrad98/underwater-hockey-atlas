@@ -562,7 +562,7 @@ test('results, manufacturers and broadcasts identify their subject in concrete t
   for (const [id, details] of Object.entries({
     'cmas-results': [/5–4 in sudden death/, /China won three golds/],
     'spearmaster-home': [/pink model is soft/i, /webbing 25 millimetres/],
-    'ffessm-video': [/Division 1/, /Sarcelles/],
+    'ffessm-video': [/Division 1/, /Sarcelles/, /Dinan/, /Le Chesnay/, /7 and Sunday 8 November/, /court one and court two/],
   })) {
     const e = entries.find(s => s.id === id)!;
     for (const pattern of details) assert.match(e.sections.flatMap(s => s.paragraphs).join(' '), pattern,id);

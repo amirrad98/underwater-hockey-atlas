@@ -12,46 +12,51 @@
     "Division 1",
     "livestream"
   ],
-  "summary": "The federation’s direct-video page provides six feeds for the opening round of French division one at Sarcelles. Each day has a commentary option and separate coverage for courts one and two, so a viewer can choose a day and playing area.",
+  "summary": "Dinan won the men’s opening round of the French Division 1 championship and Le Chesnay won the women’s round. FFESSM broadcast both days of the November 2026 competition at Sarcelles.",
   "sections": [
     {
       "heading": "Opening round of French Division 1",
       "paragraphs": [
-        "The French federation presents the first round of the national Division 1 championship from Sarcelles. The video titles identify the 2026–27 season. Play is covered on two courts over a Saturday and a Sunday. A person following one court through the weekend has two recordings to choose from, one for each competition day. The commentary programme is an additional production with a different focus from a fixed court feed."
+        "The 2026–27 French championship opened at Sarcelles on Saturday 7 and Sunday 8 November. Ten men’s teams and eight women’s teams contested the first round of Division 1. On Saturday the federation broadcast play from court one and court two, alongside a commentary programme. Sunday’s coverage continued on both courts with a second day of commentary."
       ]
     },
     {
-      "heading": "Saturday and Sunday programmes",
+      "heading": "Men’s opening round",
       "paragraphs": [
-        "On day one the federation offers the Saturday commentary and the two Saturday court broadcasts. The next day has its own commentary team feed and coverage of the two playing areas. A viewer interested in following the whole first round can move between the courts on a given day or follow the commentary for that day. The federation does not give a match-by-match list of teams and start times alongside these recordings."
+        "Dinan finished first, followed by Moirans and Fontenay-Trésigny. Rennes took fourth place and Pessac fifth. The remaining places went to Pontoise, Nantes, Diderot XII, La Rochelle and Clamart, in that order. Dinan also had the round’s leading scorer. Hyacinthe Flandrin scored ten goals, one more than Julien Potier of Fontenay-Trésigny. Two players shared third place on seven goals apiece, James Christen for Pontoise and Maxime Piaser for Moirans."
       ]
     },
     {
-      "heading": "Other French competition coverage",
+      "heading": "Women’s opening round",
       "paragraphs": [
-        "The federation also points to national competition calendars for the 2025–26 and 2024–25 seasons and to a photographic account of the 2024 Masters championship. The photographs concern masters competition, a separate event from the Division 1 round. The publication line on the federation article is 28 March 2025. The season attached to the six recordings comes from the individual broadcast titles.",
-        "The 2026–27 national championship instructions list three rounds for men’s and women’s Division 1. Clubs entering any of those rounds had to provide their coaching and supervision information by 23:59 on 18 October 2026. The adult championship registration fee was €180, payable through the registration form."
+        "Le Chesnay finished ahead of Saint-Malo and Dinan. HOPE placed fourth, followed by Pontoise, Moirans, Fontenay-Trésigny and Clamart. The leading scorer came from the fifth-placed side. Lorine Lacombe scored nine for Pontoise, Julie Beaupère had eight for Le Chesnay and Tess Fauqueux scored seven for HOPE. Three players finished one goal behind Fauqueux on six each, Laurine Guého, Perrine Meunier and Sabrina Oviedo."
+      ]
+    },
+    {
+      "heading": "The national season",
+      "paragraphs": [
+        "Sarcelles was the first of three Division 1 rounds in the national programme. For clubs entering any of those rounds, the deadline for supplying coaching and supervision details was 18 October at 23:59. The national entry fee for an adult division was €180. Teams had to send their forms to the competition commissioner and pay online three weeks before competition."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Saturday broadcasts",
-      "fact": "Saturday is day one of the championship round."
+      "locator": "D1M and D1F round standings",
+      "fact": "Dinan reached the podium in both competitions."
     },
     {
-      "locator": "Sunday broadcasts",
-      "fact": "Both playing areas have dedicated coverage on the second day."
+      "locator": "Women’s scoring table",
+      "fact": "Players from three different clubs occupied the first three places in the scoring table."
     },
     {
-      "locator": "Programme titles",
-      "fact": "The federation identifies the venue as Sarcelles in the French national championship."
+      "locator": "Men’s scoring table",
+      "fact": "Seven goals earned a share of third place among the men’s scorers."
     }
   ],
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the federation broadcast listing and retrieved oEmbed titles for all six video destinations. Read national competition arrangements, quotas and Division 1 rounds at https://hockeysub.ffessm.fr/saison-2026-2027 .",
+    "method": "Read the federation broadcast listing and retrieved oEmbed titles for all six video destinations. Read national competition arrangements, quotas and Division 1 rounds at https://hockeysub.ffessm.fr/saison-2026-2027 . Compared the official standings and scorer sheets at https://hockeysub.ffessm.fr/saison-2026-2027-d1m-manche-1 and https://hockeysub.ffessm.fr/saison-2026-2027-d1f-manche-1 .",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/direct-video via 1 HTTP request."
   },
   "attribution": {

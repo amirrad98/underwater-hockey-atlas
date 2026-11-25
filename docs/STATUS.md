@@ -282,3 +282,7 @@ All six commands pass in the rater's clean run on a separate export (56 unit; 93
 - steering residue on four pages;
 - collections two levels deep;
 - repeated subcategory suffixes in link lists.
+
+Final polish began on 820c1a8. Readiness gates 1–2 passed in reports 34 and 35. P1 scope review failed in report 36 on cmas-tv (court selection and timestamps) and more-clubs (category card and price directions). Both entries require source comparison and recheck.
+
+P1 gates 3–6 PASS in [41-p1-source-recheck-pass](evidence/guardian/41-p1-source-recheck-pass.md). Corrected eight entries. All six default commands passed in the isolated export, including 56 unit, 93 UI and 10 offline cases. Report 37 approved the remediation. Progress pair 86 delivered.

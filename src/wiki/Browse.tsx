@@ -1,0 +1,354 @@
+import { useState, useEffect, lazy, Suspense } from 'react';
+import {
+  ArrowUpRight,
+  BookOpen,
+  Search,
+  SlidersHorizontal,
+} from 'lucide-react';
+import { taxonomy, introductions, type CategoryId } from './taxonomy';
+import {
+  sourceIndex,
+  subSlug,
+  entryHref,
+  categoryHref,
+  accessLabels,
+  catalogNames,
+  updateQuery,
+  type SourceCard,
+} from './navigation';
+import { items, type WikiItem } from './items';
+import { loadEntry } from './entries';
+const Collections = lazy(() =>
+  import('./ResearchView').then((m) => ({ default: m.Collections })),
+);
+function SourceTile({ source }: { source: SourceCard }) {
+  return (
+    <a className="wk-card" href={entryHref(source.id)} data-source={source.id}>
+      <small>
+        {taxonomy[source.category]} · {accessLabels[source.status]}
+      </small>
+      <strong>{source.title}</strong>
+      <p>{source.summary}</p>
+      <span>
+        {source.publisher} <ArrowUpRight size={14} />
+      </span>
+    </a>
+  );
+}
+function ItemGroups({ matches }: { matches: WikiItem[] }) {
+  return (
+    <>
+      {[...new Set(matches.map((i) => i.type))].map((type) => (
+        <section key={type} data-type={type}>
+          <h2>
+            {type}{' '}
+            <small>{matches.filter((i) => i.type === type).length}</small>
+          </h2>
+          <ul className="wk-item-list">
+            {matches
+              .filter((i) => i.type === type)
+              .map((item) => (
+                <li key={item.id}>
+                  <a href={item.href}>{item.title}</a>{' '}
+                  <small>{item.subcategory}</small>
+                </li>
+              ))}
+          </ul>
+        </section>
+      ))}
+    </>
+  );
+}
+export function CategoryTiles() {
+  return (
+    <div className="wk-category-list">
+      {Object.entries(taxonomy).map(([id, label]) => (
+        <a key={id} href={categoryHref(id)}>
+          <BookOpen size={16} />
+          <strong>{label}</strong>
+          <ArrowUpRight size={14} />
+        </a>
+      ))}
+    </div>
+  );
+}
+const unique = (values: string[]) =>
+  [...new Set(values)].sort((a, b) => a.localeCompare(b));
+export function Browse({
+  category,
+  sub,
+  search,
+}: {
+  category?: CategoryId;
+  sub?: string;
+  search: string;
+}) {
+  if (category && !Object.hasOwn(taxonomy, category))
+    return (
+      <div className="wk-page">
+        <h1>Category not found</h1>
+        <a href="#/atlas/resources">Browse all sources</a>
+      </div>
+    );
+  const params = new URLSearchParams(search);
+  const chosen = params.get('category') || category;
+  const pool = sourceIndex.filter((s) => !chosen || s.category === chosen);
+  const localItems = items.filter((i) => i.category === category);
+  const groups = unique([
+    ...pool.map((s) => s.subcategory),
+    ...localItems.map((i) => i.subcategory),
+  ]);
+  const visible = pool.filter(
+    (s) =>
+      (!sub || subSlug(s.subcategory) === sub) &&
+      (!params.get('status') || s.status === params.get('status')) &&
+      (!params.get('language') || s.language === params.get('language')) &&
+      (!params.get('catalog') || s.catalogs.includes(params.get('catalog')!)) &&
+      (!params.get('authority') ||
+        s.authorities.includes(params.get('authority')!)) &&
+      [s.title, s.summary, s.publisher, ...s.catalogs]
+        .join(' ')
+        .toLowerCase()
+        .includes((params.get('q') || '').toLowerCase()),
+  );
+  const controls: [string, string, string[], Record<string, string>?][] = [
+    ['category', 'Wiki category', Object.keys(taxonomy), taxonomy],
+    ['status', 'Reading status', Object.keys(accessLabels), accessLabels],
+    ['language', 'Source language', unique(pool.map((s) => s.language))],
+    [
+      'catalog',
+      'Source catalogue',
+      unique(pool.flatMap((s) => s.catalogs)),
+      catalogNames,
+    ],
+    [
+      'authority',
+      'Source authority',
+      unique(pool.flatMap((s) => s.authorities)),
+    ],
+  ];
+  function select(key: string, value: string) {
+    if (key === 'category' && category && value !== category) {
+      const next = new URLSearchParams(search);
+      if (value) next.set('category', value);
+      else next.delete('category');
+      location.hash =
+        (value ? categoryHref(value) : '#/atlas/resources') +
+        (next.size ? '?' + next : '');
+    } else updateQuery(key, value);
+  }
+  return (
+    <div className="wk-page wk-browse">
+      <div className="wk-kicker">
+        {category ? 'Field guide category' : 'UWH Wiki'}
+      </div>
+      <h1>{category ? taxonomy[category] : 'Source library'}</h1>
+      <p className="wk-intro">
+        {category
+          ? introductions[category]
+          : 'Read the local account of each source, compare what different publishers say, and inspect the records behind each article.'}
+      </p>
+      {category && (
+        <div className="wk-jumps" aria-label="Category contents">
+          {[
+            ['wk-source-list', 'Source pages'],
+            ['wk-local-guides', 'Local guides'],
+            ['wk-research-groups', 'Research collections'],
+          ]
+            .filter(
+              ([id]) =>
+                id === 'wk-source-list' ||
+                (id === 'wk-local-guides'
+                  ? localItems.length > 0
+                  : !sub &&
+                    [
+                      'learn',
+                      'skills-coaching',
+                      'rules-refereeing',
+                      'equipment',
+                      'world',
+                      'clubs',
+                    ].includes(category)),
+            )
+            .map(([id, label]) => (
+              <button
+                key={id}
+                onClick={() => {
+                  const target = document.getElementById(id);
+                  target?.focus({ preventScroll: true });
+                  target?.scrollIntoView();
+                }}
+              >
+                {label} ↓
+              </button>
+            ))}
+        </div>
+      )}
+      {category && (
+        <nav className="wk-subgroups" aria-label="Subcategories">
+          <a
+            href={categoryHref(category)}
+            aria-current={!sub ? 'page' : undefined}
+          >
+            All topics
+          </a>
+          {groups.map((group) => (
+            <a
+              key={group}
+              href={categoryHref(category, group)}
+              aria-current={subSlug(group) === sub ? 'page' : undefined}
+            >
+              {group}
+            </a>
+          ))}
+        </nav>
+      )}
+      <section className="wk-filters" aria-label="Source filters">
+        <div className="wk-filter-title">
+          <SlidersHorizontal size={16} /> Filter sources
+        </div>
+        <label className="wk-filter-query">
+          <Search size={17} />
+          <input
+            aria-label="Find a source"
+            placeholder="Title, publisher or subject"
+            value={params.get('q') || ''}
+            onChange={(e) => updateQuery('q', e.target.value, true)}
+          />
+        </label>
+        {controls.map(([key, label, values, names]) => (
+          <label key={key}>
+            {label}
+            <select
+              aria-label={label}
+              value={params.get(key) || (key === 'category' && category) || ''}
+              onChange={(e) => select(key, e.target.value)}
+            >
+              <option value="">All</option>
+              {values.map((v) => (
+                <option value={v} key={v}>
+                  {names?.[v] || v}
+                </option>
+              ))}
+            </select>
+          </label>
+        ))}
+        {params.size > 0 && (
+          <a href={category ? categoryHref(category) : '#/atlas/resources'}>
+            Clear source filters
+          </a>
+        )}
+      </section>
+      <h2 tabIndex={-1} id="wk-source-list">
+        Sources <small aria-live="polite">{visible.length}</small>
+      </h2>
+      {visible.length ? (
+        <div className="wk-card-grid">
+          {visible.map((s) => (
+            <SourceTile key={s.id} source={s} />
+          ))}
+        </div>
+      ) : (
+        <p>No source pages match these filters.</p>
+      )}
+      {category && (
+        <>
+          <div id="wk-local-guides" tabIndex={-1}>
+            <ItemGroups
+              matches={localItems.filter(
+                (i) => !sub || subSlug(i.subcategory) === sub,
+              )}
+            />
+          </div>
+          {!sub && (
+            <Suspense fallback={<p>Loading collections…</p>}>
+              <div id="wk-research-groups" tabIndex={-1}>
+                <Collections category={category} />
+              </div>
+            </Suspense>
+          )}
+        </>
+      )}
+    </div>
+  );
+}
+let corpus: Promise<Map<string, string>> | undefined;
+function getCorpus() {
+  return (corpus ??= Promise.all(
+    sourceIndex.map(async (s) => {
+      const e = await loadEntry(s.id);
+      const text = e
+        ? [
+            e.title,
+            e.summary,
+            ...e.tags,
+            ...e.sections.flatMap((x) => [
+              x.heading,
+              ...x.paragraphs,
+              ...(x.bullets ?? []),
+            ]),
+            ...e.keyFacts.map((f) => f.fact),
+          ].join(' ')
+        : '';
+      return [s.id, text.toLowerCase()] as const;
+    }),
+  ).then((pairs) => new Map(pairs)));
+}
+export function WikiSearch({ query }: { query: string }) {
+  const [full, setFull] = useState<Map<string, string>>();
+  useEffect(() => {
+    let live = true;
+    if (query.trim())
+      getCorpus().then((data) => {
+        if (live) setFull(data);
+      });
+    return () => {
+      live = false;
+    };
+  }, [query]);
+  const needle = query.trim().toLowerCase();
+  const matches = needle
+    ? items.filter((i) =>
+        (i.title + ' ' + i.text).toLowerCase().includes(needle),
+      )
+    : [];
+  const sources = needle
+    ? sourceIndex.filter((s) =>
+        (full?.get(s.id) ?? (s.title + ' ' + s.summary).toLowerCase()).includes(
+          needle,
+        ),
+      )
+    : [];
+  return (
+    <div className="wk-page">
+      <div className="wk-kicker">Wiki search</div>
+      <h1>{needle ? 'Results for “' + query + '”' : 'Search the atlas'}</h1>
+      <label className="wk-filter-query">
+        <Search size={18} />
+        <input
+          aria-label="Search local pages"
+          value={query}
+          onChange={(e) => updateQuery('q', e.target.value, true)}
+          placeholder="Search sources, lessons, places and more"
+        />
+      </label>
+      {needle && !full && <p role="status">Searching the full source text…</p>}
+      {needle && full && !sources.length && !matches.length && (
+        <p>No local pages match this search.</p>
+      )}
+      <ItemGroups matches={matches} />
+      {sources.length > 0 && (
+        <section data-type="Sources">
+          <h2>
+            Sources <small>{sources.length}</small>
+          </h2>
+          <div className="wk-card-grid">
+            {sources.map((s) => (
+              <SourceTile key={s.id} source={s} />
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  );
+}

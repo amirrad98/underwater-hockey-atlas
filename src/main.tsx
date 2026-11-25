@@ -16,16 +16,23 @@ import {
 import { articles, resources, places, type Article } from "./data";
 import { WorldMap } from "./WorldMap";
 import "./style.css";
+import { SiteSwitch, WikiBreadcrumbs, WikiSidebar } from "./wiki/Shell";
+import "./wiki/wiki.css";
 import { suppliers } from "./suppliers";
 import { equipment } from "./equipment";
 import { FormationBoard as Board, BoardPage } from "./playbook/Board";
 import { DrillsPage } from "./playbook/Drills";
-import { drills, scenarios } from "./playbook/data";
-import { ArticleContents, ArticleSections, ArticlePractice, LessonSourceNotes, Glossary, articleSearchText } from "./wiki/ArticleContent";
+
+import { ArticleContents, ArticleSections, ArticlePractice, LessonSourceNotes, Glossary } from "./wiki/ArticleContent";
 import { registerOffline } from "./offline";
 import { ClubHome, ClubJoin, ClubTeam, ClubGalleryPage, ClubAbout } from "./ClubPage";
 import { localClubAsset } from "./ClubMedia";
 import { wikiCatalog, resolveArticleId } from "./wiki/catalog";
+import type { CategoryId } from "./wiki/taxonomy";
+const Browse = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.Browse})));
+const CategoryTiles = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.CategoryTiles})));
+const WikiSearch = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.WikiSearch})));
+const SourcePage = React.lazy(()=>import("./wiki/SourcePage"));
 const link = (id: string) => `#/atlas/wiki/${id}`;
 const clubNav = [
   ["", "Home"],
@@ -72,10 +79,13 @@ function App() {
     return () => removeEventListener("keydown", closeOnEscape);
   }, [menu]);
   useEffect(() => {
+    let previousPath = currentHash().split("?")[0];
     const f = () => {
-      setHash(currentHash());
+      const nextHash = currentHash();
+      setHash(nextHash);
       setMenu(false);
-      window.scrollTo(0, 0);
+      if (nextHash.split("?")[0] !== previousPath) window.scrollTo(0, 0);
+      previousPath = nextHash.split("?")[0];
     };
     addEventListener("hashchange", f);
     return () => removeEventListener("hashchange", f);
@@ -88,6 +98,7 @@ function App() {
   const atlasPath = inAtlas ? path.slice(8) : "";
   const [section, ...rest] = atlasPath.split("/");
   const sub = rest.length ? decodeURIComponent(rest.join("/")) : undefined;
+  const hasSidebar = inAtlas && ["wiki", "glossary", "resources", "search"].includes(section);
   const focusMain = () => { setMenu(false); document.querySelector<HTMLElement>("main")?.focus(); };
   return (
     <>
@@ -98,8 +109,9 @@ function App() {
         <a className="brand" href="#/">
           <img src={localClubAsset("brand/horizontal-light.svg")} width={251} height={68} alt="UNBC TimberWhales" />
         </a>
+        <div className="mode-container"><SiteSwitch wiki={inAtlas}/></div>
         <nav id="main-navigation" aria-label="Main navigation" className={menu ? "open" : ""}>
-          {clubNav.map(([id, name]) => (
+          {(inAtlas ? [["atlas/resources", "Library"], ["atlas/glossary", "Glossary"], ["atlas/world", "World map"]] : clubNav).map(([id, name]) => (
             <a key={id} onClick={focusMain} href={`#/${id}`} aria-current={path === `#/${id}` ? "page" : undefined}>{name}</a>
           ))}
           <a onClick={focusMain} href="#/atlas" aria-current={inAtlas ? "page" : undefined}>UWH Atlas</a>
@@ -147,7 +159,10 @@ function App() {
         </form>
         </div>
       )}
+      <div className={hasSidebar ? "wk-shell" : undefined}>
+      {hasSidebar && <WikiSidebar path={path}/>}
       <main id="main" tabIndex={-1}>
+        {inAtlas && <WikiBreadcrumbs section={section} sub={sub}/>}
         {path === "#/" ? (
           <ClubHome />
         ) : path === "#/join" ? (
@@ -166,7 +181,7 @@ function App() {
         ) : !section ? (
           <Atlas />
         ) : section === "wiki" ? (
-          sub ? <ArticlePage key={path} id={sub} /> : <Wiki />
+          sub?.startsWith("source/") ? <React.Suspense fallback={<p>Loading source…</p>}><SourcePage key={path} id={sub.slice(7)} search={hash.split("?")[1] ?? ""}/></React.Suspense> : sub?.startsWith("category/") ? <React.Suspense fallback={<p>Loading category…</p>}><Browse category={sub.split("/")[1] as CategoryId} sub={sub.split("/")[2]} search={hash.split("?")[1] ?? ""}/></React.Suspense> : sub ? <ArticlePage key={path} id={sub} /> : <Wiki />
         ) : section === "board" ? (
           <BoardPage id={sub} />
         ) : section === "drills" ? (
@@ -174,15 +189,15 @@ function App() {
         ) : section === "glossary" ? (
           <Glossary id={sub} />
         ) : section === "world" && !sub ? (
-          <World />
+          <World key={hash} initialPlace={new URLSearchParams(hash.split("?")[1]).get("place")} />
         ) : section === "resources" && !sub ? (
-          <Resources />
+          <><React.Suspense fallback={<p>Loading library…</p>}><Browse search={hash.split("?")[1] ?? ""}/></React.Suspense><Resources/></>
         ) : section === "suppliers" && !sub ? (
           <Suppliers />
         ) : section === "search" && !sub ? (
-          <SearchPage
+          <React.Suspense fallback={<p>Searching…</p>}><WikiSearch
             query={new URLSearchParams(hash.split("?")[1]).get("q") || ""}
-          />
+          /></React.Suspense>
         ) : (
           <div className="page">
             <h1>Page not found</h1>
@@ -190,6 +205,7 @@ function App() {
           </div>
         )}
       </main>
+      </div>
       <footer>
         <a className="brand" href="#/">
           <img src={localClubAsset("brand/horizontal-dark.svg")} width={251} height={68} alt="UNBC TimberWhales" />
@@ -415,6 +431,7 @@ function Wiki() {
         title="Knowledge worth diving into."
         body="Move from the visual atlas into the details. Official rules, coaching perspectives, and local knowledge keep their own context."
       />
+      <React.Suspense fallback={null}><CategoryTiles/></React.Suspense>
       <div className="wiki-practice-banner"><a href="#/atlas/board">Walk through a tactical sequence <ArrowUpRight size={17} /></a><a href="#/atlas/drills">Find a drill to practise <ArrowUpRight size={17} /></a></div>
       <div className="chips" aria-label="Article categories">
         {["All", ...new Set(articles.map((a) => a.category))].map((c) => (
@@ -585,16 +602,7 @@ function Resources() {
   );
   return (
     <div className="page">
-      <PageHeading
-        tag="FOLLOW THE EVIDENCE"
-        title="A library with context."
-        body="Read the original. Every resource carries an editorial note, an access label, and a clear indication of what was checked."
-      />
-      <div className="notice">
-        A curated foundation, not an exhaustive encyclopedia. Checked, indexed,
-        historical and restricted sources retain their original review notes.
-        Inclusion does not imply every linked page was directly inspected.
-      </div>
+      <h2>Original research catalogue</h2><p>Inspect the earlier catalogue records and filter by their original editorial labels.</p>
       <div className="filters">
         <label className="resource-search">
           <Search size={18} />
@@ -646,9 +654,9 @@ function Resources() {
     </div>
   );
 }
-function World() {
+function World({initialPlace}: {initialPlace:string|null}) {
   const [view, setView] = useState("Map");
-  const [selected, setSelected] = useState<string | null>(null);
+  const [selected, setSelected] = useState<string | null>(initialPlace);
   const [q, setQ] = useState("");
   const shown = places.filter((p) =>
     (p.name + " " + p.country + " " + p.region)
@@ -842,78 +850,6 @@ function Suppliers() {
               ? "Try another category or country."
               : "The directory will open with checked supplier records. Shipping, custom orders and club terms remain unknown unless a source states them."}
           </p>
-        </div>
-      )}
-    </div>
-  );
-}
-function SearchPage({ query }: { query: string }) {
-  const needle = query.trim().toLowerCase();
-  const found = needle ? articles.filter(article => articleSearchText(article).includes(needle)) : [];
-  const drillMatches = needle ? drills.filter(drill => JSON.stringify(drill).toLowerCase().includes(needle)) : [];
-  const scenarioMatches = needle ? scenarios.filter(scenario => JSON.stringify(scenario).toLowerCase().includes(needle)) : [];
-  const refs = needle
-    ? resources.filter((r) =>
-        (r.title + " " + r.note).toLowerCase().includes(needle),
-      )
-    : [];
-  const supplierMatches = needle
-    ? suppliers.filter((s) =>
-        (s.name + " " + s.country + " " + s.categories.join(" ") + " " + s.note)
-          .toLowerCase()
-          .includes(needle),
-      )
-    : [];
-  return (
-    <div className="page">
-      <PageHeading
-        tag="EXPLORE THE CONNECTIONS"
-        title={needle ? `Results for “${query}”` : "Search the atlas"}
-        body={
-          needle
-            ? `${found.length} articles, ${drillMatches.length} drills, ${scenarioMatches.length} scenarios, ${refs.length} resources and ${supplierMatches.length} suppliers`
-            : "Enter a subject in the search field above."
-        }
-      />
-      <div className="article-grid">
-        {found.map((a) => (
-          <ArticleCard key={a.id} a={a} />
-        ))}
-      </div>
-      {drillMatches.length > 0 && <section><h2>Drill matches</h2><div className="article-grid">{drillMatches.map(drill => <a className="article-card" href={`#/atlas/drills/${drill.id}`} key={drill.id}><small>{drill.level} · Drill</small><h3>{drill.title}<ArrowUpRight size={17} /></h3><p>{drill.purpose}</p></a>)}</div></section>}
-      {scenarioMatches.length > 0 && <section><h2>Tactical scenarios</h2><div className="article-grid">{scenarioMatches.map(scenario => <a className="article-card" href={`#/atlas/board/${scenario.id}`} key={scenario.id}><small>{scenario.level} · Board</small><h3>{scenario.title}<ArrowUpRight size={17} /></h3><p>{scenario.purpose}</p></a>)}</div></section>}
-      {refs.length > 0 && (
-        <>
-          <h2>Resource matches</h2>
-          <div className="resource-grid">
-            {refs.map((r) => (
-              <Source key={r.id} r={r} />
-            ))}
-          </div>
-        </>
-      )}
-      {supplierMatches.length > 0 && (
-        <>
-          <h2>Supplier matches</h2>
-          <div className="article-grid">
-            {supplierMatches.map((s) => (
-              <a className="article-card" href="#/atlas/suppliers" key={s.id}>
-                <small>
-                  {s.country} · {s.kind}
-                </small>
-                <h3>{s.name}</h3>
-                <p>{s.note}</p>
-                <span>Open supplier directory</span>
-              </a>
-            ))}
-          </div>
-        </>
-      )}
-      {needle && !found.length && !refs.length && !supplierMatches.length && !drillMatches.length && !scenarioMatches.length && (
-        <div className="empty">
-          <h2>No results yet</h2>
-          <p>Try “equipment”, “rules”, “safety”, or “TimberWhales”.</p>
-          <a href="#/atlas/wiki">Browse all articles</a>
         </div>
       )}
     </div>

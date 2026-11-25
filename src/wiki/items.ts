@@ -1,0 +1,78 @@
+import { articles, places } from '../data';
+import { drills, scenarios } from '../playbook/data';
+import { suppliers } from '../suppliers';
+import { articleCategory, entryHref, sourceByRecord } from './navigation';
+import { wikiCatalog } from './catalog';
+import type { CategoryId } from './taxonomy';
+export interface WikiItem {
+  id: string;
+  title: string;
+  type: string;
+  category: CategoryId;
+  subcategory: string;
+  href: string;
+  text: string;
+  description: string;
+}
+export const items: WikiItem[] = [
+  ...articles.map((a) => ({
+    id: a.id,
+    title: a.title,
+    type: a.originalLesson ? 'Lessons' : 'Articles',
+    category: articleCategory(a.category),
+    subcategory: a.category,
+    href: a.id === 'timber-whales' ? '#/about' : '#/atlas/wiki/' + a.id,
+    text: JSON.stringify(a),
+    description: a.summary,
+  })),
+  ...drills.map((d) => ({
+    id: d.id,
+    title: d.title,
+    type: 'Drills',
+    category: 'skills-coaching' as const,
+    subcategory: 'Practice drills',
+    href: '#/atlas/drills/' + d.id,
+    text: JSON.stringify(d),
+    description: d.purpose,
+  })),
+  ...scenarios.map((s) => ({
+    id: s.id,
+    title: s.title,
+    type: 'Sequences',
+    category: 'skills-coaching' as const,
+    subcategory: 'Tactical sequences',
+    href: '#/atlas/board/' + s.id,
+    text: JSON.stringify(s),
+    description: s.purpose,
+  })),
+  ...places.map((p) => ({
+    id: p.id,
+    title: p.name,
+    type: 'Places',
+    category: 'world' as const,
+    subcategory: p.region,
+    href: '#/atlas/world?place=' + encodeURIComponent(p.id),
+    text: JSON.stringify(p),
+    description: p.description,
+  })),
+  ...suppliers.map((s) => ({
+    id: s.id,
+    title: s.name,
+    type: 'Suppliers',
+    category: 'equipment' as const,
+    subcategory: 'Suppliers',
+    href: entryHref(sourceByRecord.get('suppliers:suppliers:' + s.id)!.id),
+    text: JSON.stringify(s),
+    description: s.note,
+  })),
+  ...wikiCatalog.conceptGlossary.map((c) => ({
+    id: c.id,
+    title: c.title,
+    type: 'Glossary',
+    category: 'learn' as const,
+    subcategory: 'Glossary',
+    href: '#/atlas/glossary/' + c.id,
+    text: c.definition,
+    description: c.definition,
+  })),
+];

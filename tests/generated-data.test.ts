@@ -26,3 +26,8 @@ test('generated sources reproduce, and each stale output is detected without mod
     rmSync(temp, { recursive: true, force: true });
   }
 });
+
+test('reader navigation index reproduces from entries and research records', () => {
+  const result = spawnSync('python3',['scripts/build_wiki_index.py','--check'],{encoding:'utf8'});
+  assert.equal(result.status,0,result.stderr);
+});

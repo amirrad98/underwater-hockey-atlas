@@ -45,3 +45,17 @@ M3 implementation candidate. The [clean verification record](VERIFICATION.md) do
 The guardian identified two gallery citations still pointing off-site. Both now open distinct local season records. A new clean export of 3af88b0 passed all six validation commands after npm ci, including all 23 profile citation targets. It recorded 30 unit passes, 69 UI passes plus one existing skip, 10 offline passes and 278,304 initial JavaScript gzip bytes on both devices. See [gallery progress screenshots](screenshots/progress/22-club-gallery-citations).
 
 M3 completion, marking and commit gates passed at 518968d. The affected M2 requirements passed re-audit. Gate 2 for M4 also passed. The [full guardian report](evidence/guardian/06-m3-pass-start-m4.md) authorizes nine trace rows, bringing the verified count to 27 of 32. The editorial, design and final process decisions now pass to the independent rating and final review.
+
+## Rater scorecard: round 1 (Opus, 2026-11-25, candidate 283f448)
+
+Full scorecard: [opus-round-1](evidence/opus-round-1.md). **Total 89/100: FAIL (pass requires ≥ 90 and a final guardian PASS).**
+
+| D1 Coverage | D2 Accuracy | D3 Nav/search | D4 Design | D5 Technical | D6 Provenance | D7 Regressions | Total |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 19/20 | 23/25 | 12/15 | 10/12 | 8/10 | 9/10 | 8/8 | 89 |
+
+All six validation commands pass in the rater's clean run. 68 entries sampled (28 read + all 40 non-read): 59 accurate,
+9 minor issues, 0 major, no fabrication or copying found. Sent back for: F1 coverage test accepts nonsense/repetition;
+F2 research collections rendered as raw field dumps; F3 incoherent subcategories; F4 thin coverage of major
+rulebooks/manuals; F5 title-only video summaries; F6 "does not say" padding; F7 avoidable gaps (Amazon ES/FR,
+FFESSM v14 successor, faas-podiums); F8 minor accuracy notes.

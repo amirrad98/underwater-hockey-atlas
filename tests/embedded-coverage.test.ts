@@ -492,3 +492,8 @@ test('FPAS online course identifies the assessed modules and placement work', ()
   assert.match(e.sections.flatMap(s => s.paragraphs).join(' '), /placement dossier and report/);
   assert.equal(e.scale, undefined);
 });
+
+test('source titles, publishers and subjects use reader-facing names', () => {
+  for (const e of entries)
+    assert.doesNotMatch([e.title,e.subcategory,e.attribution.publisher].join(' '), /historical attribution|historical supplier name|supplier history and exclusions|(?:product|category) navigation|order listing/i, e.id);
+});

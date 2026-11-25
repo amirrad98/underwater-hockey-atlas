@@ -5,7 +5,7 @@
     "suppliers:notIncluded:excluded-2"
   ],
   "category": "equipment",
-  "subcategory": "Supplier history and exclusions",
+  "subcategory": "Former hockey suppliers",
   "tags": [
     "United States",
     "legacy trading names"
@@ -46,7 +46,7 @@
     "note": "On 25 November 2026 neither DNS lookup through the two storefront requests located the named host. The account here relies on the supplier catalog’s USA exclusion. A successor, current product availability and any relationship to the Canadian operation remain unverified. No HTTP response from https://www.bentfishusa.com/ via 2 HTTP requests."
   },
   "attribution": {
-    "publisher": "Bentfish USA (historical supplier name)",
+    "publisher": "Bentfish USA",
     "url": "https://www.bentfishusa.com/",
     "language": "English",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

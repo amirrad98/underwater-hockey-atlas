@@ -5,7 +5,7 @@
     "suppliers:notIncluded:excluded-5"
   ],
   "category": "equipment",
-  "subcategory": "Supplier history and exclusions",
+  "subcategory": "Former hockey suppliers",
   "tags": [
     "equipment listings",
     "excluded suppliers"
@@ -46,7 +46,7 @@
     "note": "The sausgear.com host could not be resolved on either attempt on 25 November 2026. This review could therefore check neither the indexed products nor a current means of ordering them. Its account of what the search catalog showed is drawn from the earlier exclusion record. No HTTP response from https://sausgear.com/ via 2 HTTP requests."
   },
   "attribution": {
-    "publisher": "SA Underwater Sports Gear (historical supplier name)",
+    "publisher": "SA Underwater Sports Gear",
     "url": "https://sausgear.com/",
     "language": "English",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

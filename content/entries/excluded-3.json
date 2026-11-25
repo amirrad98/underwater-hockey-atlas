@@ -5,7 +5,7 @@
     "suppliers:notIncluded:excluded-3"
   ],
   "category": "equipment",
-  "subcategory": "Supplier history and exclusions",
+  "subcategory": "Former hockey suppliers",
   "tags": [
     "excluded suppliers",
     "store verification"
@@ -46,7 +46,7 @@
     "note": "The response with certificate checks disabled was an unrelated hosting notice. No Hockeysub products could be read."
   },
   "attribution": {
-    "publisher": "Hockeysub (historical supplier name)",
+    "publisher": "Hockeysub",
     "url": "https://www.hockeysub.com/",
     "language": "English",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

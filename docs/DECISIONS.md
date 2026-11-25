@@ -56,7 +56,7 @@ Learn the game groups introductions, first sessions, beginner FAQs and introduct
 
 - learn — Game introductions, First sessions and courses.
 - rules-refereeing — International rulebooks and regulations, CMAS determinations and interpretations, National rules and documents, Referee education and assessment, Commentary.
-- equipment — Supplier history and exclusions, Club and pool equipment, Equipment guidance and specifications, Manufacturers, Suppliers.
+- equipment — Former hockey suppliers, Club and pool equipment, Equipment guidance and specifications, Manufacturers, Suppliers.
 - clubs — Governance and insurance, Participation and development, TimberWhales in Prince George.
 - world — Africa, Asia, Europe, North America, Oceania, South America, International directories.
 - competition — Events and results, Match broadcasts.

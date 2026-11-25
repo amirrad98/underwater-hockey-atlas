@@ -5,7 +5,7 @@
     "suppliers:notIncluded:excluded-1"
   ],
   "category": "equipment",
-  "subcategory": "Supplier history and exclusions",
+  "subcategory": "Former hockey suppliers",
   "tags": [
     "dealer directories",
     "excluded suppliers"
@@ -46,7 +46,7 @@
     "note": "The domain myoctopush.com failed DNS resolution twice on 25 November 2026. No shop body was available from which to check its relationship to the manufacturer, equipment range or service area. The earlier exclusion note is the basis for identifying this retailer lead. No HTTP response from https://myoctopush.com/ via 2 HTTP requests."
   },
   "attribution": {
-    "publisher": "My Octopush (historical supplier name)",
+    "publisher": "My Octopush",
     "url": "https://myoctopush.com/",
     "language": "English",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

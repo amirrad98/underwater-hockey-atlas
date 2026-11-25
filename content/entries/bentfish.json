@@ -6,7 +6,7 @@
     "suppliers:notIncluded:excluded-0"
   ],
   "category": "equipment",
-  "subcategory": "Supplier history and exclusions",
+  "subcategory": "Former hockey suppliers",
   "tags": [
     "legacy suppliers",
     "design ownership"
@@ -47,7 +47,7 @@
     "note": "Chromium returned a generic page after earlier certificate failures. No identifiable UK hockey shop was visible."
   },
   "attribution": {
-    "publisher": "Bentfish Design UK (historical attribution)",
+    "publisher": "Bentfish Design UK",
     "url": "https://www.bentfishdesign.com/",
     "language": "English",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

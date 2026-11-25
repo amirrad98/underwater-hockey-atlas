@@ -1,6 +1,6 @@
 {
   "id": "core-shipping",
-  "title": "Core UWH Gear: shipping page",
+  "title": "Core UWH Gear shipping",
   "inventoryIds": [
     "suppliers:sources:core-shipping"
   ],

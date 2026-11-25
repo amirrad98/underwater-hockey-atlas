@@ -33,7 +33,7 @@ export const entryHref = (id: string) => '#/atlas/wiki/source/' + id;
 export const categoryHref = (id: string, sub?: string) =>
   '#/atlas/wiki/category/' + id + (sub ? '/' + subSlug(sub) : '');
 export const subSlug = (text: string) =>
-  text
+  (text === 'Former hockey suppliers' ? 'supplier-history-and-exclusions' : text)
     .toLowerCase()
     .normalize('NFKD')
     .replace(/[^a-z0-9]+/g, '-')

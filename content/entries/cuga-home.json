@@ -10,18 +10,20 @@
     "club history",
     "places"
   ],
-  "summary": "The cuga.ca landing page presents three underwater sports in English and French. Its bilingual notice explicitly identifies the page as experimental and refers readers to cuga.org for the official association site, a material distinction when citing Canadian hockey information.",
+  "summary": "Canada’s bilingual underwater games landing page gives hockey, rugby and football separate places to start. Its banner directs players to the Canadian Underwater Games Association’s official site, where each sport has its own introduction and club directory.",
   "sections": [
     {
-      "heading": "The banner changes how the page should be used",
+      "heading": "Finding the Canadian association",
       "paragraphs": [
-        "A visitor first encounters an English and French notice identifying the site as experimental. The notice points to the separate cuga.org domain for official material. The two domains have similar names. The earlier guide attributes the page to the Canadian association. The cuga.ca page is direct evidence of how the experimental interface presents Canadian underwater games. A firm claim about an official competition requirement, registration or insurance should be checked on the operational association site or with the responsible organiser. Following the banner does not invalidate the original citation. It records which address was examined and why a reader would need another source for a particular administrative decision."
+        "The bilingual banner on cuga.ca describes the page as experimental and points visitors to cuga.org. On the official home page, a player can choose English or French, join the association or look up a particular sport. Underwater hockey, underwater rugby and underwater football each have their own navigation group. The association also provides separate routes to its documents, donations and membership information. The English and French membership links sit together on the home page.",
+        "The About page linked by the experimental site dates the Canadian association to 1984. It describes a non-profit amateur athletic association run by volunteers across Canada and identifies CMAS as its international federation. That page describes the national organisation. For a pool address or practice time, take the hockey-specific club route on the official site."
       ]
     },
     {
       "heading": "Three games and two tasks for each",
       "paragraphs": [
-        "Underwater hockey is one of three parallel sections on the landing page. The others are underwater rugby and underwater football. Each section presents a bilingual sport name and offers one route for learning how the game is played and another for finding where and when to play. That pairing distinguishes an introduction to the game from a geographical or scheduling enquiry. A reader might know that a pool hosts underwater rugby while still needing to find out whether anyone there plays hockey. The three entries on the page do not establish that all three sports share venues, practice times or membership rules. Use the hockey location page or the national club list to find a club, then ask about its current beginner sessions."
+        "On the experimental landing page, each sport has two choices. The first, labelled Comment jouer in French and How to play in English, introduces the game. The second pairs Où/Quand with Where/When for players looking for a location. All three sports use the same labels, so choose the hockey group before selecting a link.",
+        "The experimental links still use unfinished section targets. The association’s official navigation labels the corresponding hockey choices What is the sport and Where to play. Someone who already knows the rules can go directly to the second option. Membership sits in a separate section for people ready to join."
       ]
     }
   ],
@@ -42,7 +44,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Also read the bilingual landing links, https://cuga.ca/about.html and the association home at https://cuga.org.",
     "note": "Retrieved 200 https://cuga.ca/ via 1 HTTP request."
   },
   "attribution": {

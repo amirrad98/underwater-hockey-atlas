@@ -81,19 +81,11 @@ function SectionText({ section }: { section: Entry['sections'][number] }) {
   );
 }
 export function safetySource(e: Entry) {
-  const text = [
-    e.title,
-    e.subcategory,
-    ...e.tags,
-    e.summary,
-    ...e.sections.flatMap((s) => [s.heading, ...s.paragraphs]),
-  ].join(' ');
-  return (
-    e.category === 'safety-health' ||
-    /breath[- ]hold|breathholding|hyperventilat|freediv|free.diving|hypoxi|concussion|medical|apn[oœ]?ea|safeguard/i.test(
-      text,
-    )
-  );
+  const subject = [e.title, e.subcategory, ...e.tags].join(' ');
+  const healthTopic = /breath[- ]hold|breathholding|hyperventilat|freediv|free.diving|hypoxi|concussion|medical|apn[oœ]?ea|safeguard/i;
+  if (e.category === 'safety-health' || healthTopic.test(subject)) return true;
+  if (e.category !== 'skills-coaching' && e.category !== 'learn') return false;
+  return healthTopic.test([e.summary, ...e.sections.flatMap(s => s.paragraphs)].join(' '));
 }
 function SafetyNotice() {
   return (

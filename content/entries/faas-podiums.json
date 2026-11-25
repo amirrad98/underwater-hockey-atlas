@@ -10,34 +10,34 @@
     "hockey development",
     "clubs"
   ],
-  "summary": "The FAAS podiums page labels hockey alongside several other underwater disciplines. Its public interface identifies types of competition records but exposes no dated hockey ranking, team placing or score that could be transcribed reliably.",
+  "summary": "Argentina and Colombia sent clubs to the first Americas club cup in Medellín. The regional organizers give final placings for two divisions. The Argentine federation also maintains a national podiums page covering underwater sports.",
   "sections": [
     {
-      "heading": "Finding results by discipline",
+      "heading": "Argentina and Colombia at the Americas club cup",
       "paragraphs": [
-        "The Argentine federation arranges its achievements by discipline. Its sports menu includes hockey, spearfishing, underwater photography, freediving and finswimming. The results area distinguishes podium finishes from marks, records and rankings. Links for spearfishing, photography and freediving lead to their respective marks. Hockey has its own heading and graphic. The federation also publishes its calendar separately from the pages devoted to results.",
+        "The Argentine federation groups its honours by discipline and distinguishes podium finishes from marks, records and rankings. Underwater hockey is among its sports alongside freediving, finswimming, underwater photography and spearfishing.",
         "For a dated hockey competition involving Argentine entrants, CMAS Zona América reports the first Americas club cup in Medellín, Colombia, from 19 to 22 September 2024. Clubs from Argentina and Colombia took part. In the men’s division the regional organisers list Cardumen A first, Aletas second and Galápagos third. In the women’s division they list Cardumen A first, Galápagos second and Malbec third. The results are credited to the competing clubs. The regional report names FEDECAS and CMAS Zona América as organisers."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026 the FAAS page displayed the hockey heading in the browser. A dated hockey podium and the names of medal-winning teams could not be read there. The Medellín results above come from the regional organisers."
+        "As of 25 November 2026, FAAS listed underwater hockey without naming its medal winners or dating a national podium. The Medellín placings come from the regional cup organizers."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Discipline menu",
-      "fact": "Underwater hockey has its own displayed label."
+      "locator": "CMAS América, event dates",
+      "fact": "The competition ran for four days in September."
     },
     {
-      "locator": "Record heading",
-      "fact": "The landing page distinguishes podiums, marks, records and classifications."
+      "locator": "CMAS América, women’s standings",
+      "fact": "Malbec earned the bronze medal in the women’s competition."
     },
     {
-      "locator": "Linked marks pages",
-      "fact": "The visible links for other disciplines cannot verify a hockey medal."
+      "locator": "CMAS América, men’s and women’s results",
+      "fact": "Cardumen A won both divisions in Medellín."
     }
   ],
   "access": {

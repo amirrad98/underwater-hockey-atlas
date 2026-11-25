@@ -1,4 +1,24 @@
-# Verification record — 2 October 2026
+# Embedded wiki verification · 25 November 2026
+
+The application and tests at local commit `47fa398` were exported with `git archive` to an empty temporary directory. A fresh dependency installation and separate dev and preview servers exercised the exported files. The working branch is `feat/embedded-wiki`.
+
+| Command | Result |
+|---|---|
+| `npm ci` | Passed, 180 packages installed. npm reported seven moderate and one high dependency advisories. |
+| `npm run typecheck` | Passed |
+| `npm run lint` | Passed |
+| `npm test` | 30 passed, zero failed or skipped |
+| `npm run build` | Passed. All 241 entry chunks were present in the production precache. |
+| `CI=1 npm run test:ui` | 69 passed, zero failed, one pre-existing desktop skip for a mobile-only menu test |
+| `CI=1 npm run test:offline` | 10 passed, zero failed or skipped |
+
+On desktop and phone the club homepage requested one JavaScript file totalling **278,016 gzip bytes**, against the 379,203-byte limit. The measurement includes all requested JavaScript after network idle with the service worker blocked. A separate build check reconciles all entry chunks with the cache.
+
+The browser opened all 241 source pages in Reading and Evidence at 375px and 1280px and exercised all category, article, glossary, drill and sequence routes. Axe reported zero serious or critical violations across the checked pages on both devices. An offline production test started at the club homepage, disconnected, then navigated to an unvisited category, source, library and Evidence view. The video fallback remained present.
+
+All 301 inventory memberships reconcile to 241 canonical source pages. The dated reading review identified **201 read, 22 partial, 9 restricted and 9 unavailable**. Five additional early Atlas references have separate local write-ups. The [full gap register](../research/embedded-gaps.json) records each access limitation. The [audit reports](evidence/guardian) record milestone verdicts; external scoring is recorded in [STATUS](STATUS.md).
+
+## Earlier verification record · 2 October 2026
 
 This record covers the local `feat/local-wiki-tactical-playbook` implementation. It does not assert a remote CI result, merge or deployment. The previously published `main` site is unchanged by this branch.
 

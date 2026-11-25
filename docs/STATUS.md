@@ -159,3 +159,4 @@ B4's "under 200 words" rule is replaced. 200 is the coverage floor, so no read e
 The supervising rater replaced the B4 threshold with 260 section-body words and requires an evidence-only reason for each remaining short read page. PLANS and TRACEABILITY reflect the revised criterion.
 Gate 1 B4 amendment PASS at 0a0515e (report 16). Baseline 201 read, minimum 226, median 246, 180 below 260. Capture reasons for all candidate short entries, including those entering the group after editorial changes.
 B3 progress delivered: 47-public-wording, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:76346c1c-6c6d-4d0e-8fc1-e84cf901a30a.
+R3-1 WIP progress delivered: 48-major-documents, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:5f83553a-cdd6-4009-b6dc-2c16c13da233.

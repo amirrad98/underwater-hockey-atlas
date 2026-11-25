@@ -189,3 +189,4 @@ Compared expanded paragraphs with the bodies at ae0bf30 and the primary-source n
 
 With WA recovered, 203 sources are read. The new body minimum is 221, median 295, with 60 under 260 (45 under 250 and none under 200). The baseline is 201 read, 226 minimum, 246 median, 180 under 260. The shortest ten by length and then ID are club-prices 221, uwhnz-clubs 221, ckpg-2023 224, usoa-documents 226, uwhshop-contact 228, spearmaster-uwh 229, usoa-club-box 229, cuga-home 232, spearmaster-home 232 and hydro-about 233. Every one of the 60 remaining short read pages has a distinct reason.
 B4 progress delivered: 64-distinct-source-details, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:5f124ff5-3e86-46d9-9ef2-8512e8403dcf.
+B3 progress delivered: 65-early-game-history, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:0154a66f-b778-4ff6-81cd-f3ad4eedf299.

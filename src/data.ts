@@ -291,7 +291,7 @@ const starterArticles: Article[] = [
       },
       {
         heading: "Watch the team, too",
-        body: "For a first viewing, choose one simple question: where can the player with the puck go next? Look for a teammate nearby and space beyond the immediate contest. This is an editorial viewing exercise, not a rule or a prescribed team system.",
+        body: "For a first viewing, choose one simple question: where can the player with the puck go next? Look for a teammate nearby and space beyond the immediate contest.",
       },
       {
         heading: "Find your way through the atlas",
@@ -314,7 +314,7 @@ const starterArticles: Article[] = [
       },
       {
         heading: "A useful arrival checklist",
-        body: "Ask the session leader to explain the playing area, stop signal, supervision arrangements and how to ask for help. Get the equipment fitted before joining play. Tell the leader that this is your first visit and ask for a suitable introduction. This checklist is an editorial prompt for a conversation with the club, not a substitute for its induction.",
+        body: "Ask the session leader to explain the playing area, stop signal, supervision arrangements and how to ask for help. Get the equipment fitted before joining play. Tell the leader that this is your first visit and ask for a suitable introduction.",
       },
       {
         heading: "One achievable goal",
@@ -382,7 +382,7 @@ const starterArticles: Article[] = [
       },
       {
         heading: "A conceptual progression",
-        body: "Editorial learning prompt: begin by asking how to keep the puck in a useful position, then how to change direction, then how to choose a teammate. Ask your coach to demonstrate slowly and explain what they are watching. The goal of this progression is understanding, not a timed underwater challenge.",
+        body: "Begin by asking how to keep the puck in a useful position, then how to change direction, then how to choose a teammate. Ask your coach to demonstrate slowly and explain what they are watching. The goal of this progression is understanding, not a timed underwater challenge.",
       },
       {
         heading: "Notice the outcome",
@@ -474,11 +474,11 @@ const starterArticles: Article[] = [
       },
       {
         heading: "Names carry history",
-        body: "The BOA still uses Octopush alongside underwater hockey. Follow its historical accounts for the language and experiences of the early British game. These recollections are an entry point, not a complete history of every country’s participation.",
+        body: "Blake recalls discussing an eight-player team at the Willises’ kitchen table. The disc became the squid and the implement used to propel it the pusher. The group combined the planned eight players and the act of pushing to make the name Octopush. The BOA still uses it alongside underwater hockey.",
       },
       {
-        heading: "An open research trail",
-        body: "The next edition should add sourced national timelines, early clubs and competition milestones. Each dated event needs a traceable record. A club revival should be distinguished from its first founding, and an archived team listing should not be presented as evidence of current activity.",
+        heading: "The first trial and visiting clubs",
+        body: "Blake describes a two-against-two trial at Portsmouth Guildhall Baths. Willis made the disc and Lilleker shaped the pushers to fit it. Southsea went on to play at the Royal Marine Baths in Eastney, where visiting clubs from Brighton and Bournemouth joined them. Peter Small mentioned the game in the November 1954 issue of Neptune.",
       },
     ],
   },
@@ -497,7 +497,7 @@ const starterArticles: Article[] = [
       },
       {
         heading: "Read the map honestly",
-        body: "Some map markers show a city or suburb. Others show a specific venue. The directory also lists national organisations and clubs without known coordinates. The list is a small editorial selection, not a census of the sport or a statement that unlisted countries have no underwater hockey.",
+        body: "Some map markers show a city or suburb. Others show a specific venue. The directory also lists national organisations and clubs without known coordinates. Contact the club to confirm the pool entrance and the time of its next session.",
       },
       {
         heading: "Before travelling",
@@ -515,7 +515,7 @@ const starterArticles: Article[] = [
     sections: [
       {
         heading: "01 · Get oriented",
-        body: "Read the sport introduction and first-session page. Find a club, ask about a beginner visit and learn its safety arrangements. This route is an editorial reading sequence rather than a formal qualification.",
+        body: "Read the sport introduction and first-session page. Find a club, ask about a beginner visit and learn its safety arrangements.",
       },
       {
         heading: "02 · Get comfortable",
@@ -527,7 +527,7 @@ const starterArticles: Article[] = [
       },
       {
         heading: "04 · Build understanding",
-        body: "Open the versioned rules gateway, watch a match and ask about a decision you did not understand. Return to the resource library as your questions become more specific. Progress is about understanding and participation, not a breath-hold target.",
+        body: "Open the versioned rules gateway, watch a match and ask about a decision you did not understand. Return to the Source library as your questions become more specific. Progress is about understanding and participation, not a breath-hold target.",
       },
     ],
   },
@@ -553,8 +553,8 @@ const starterArticles: Article[] = [
         body: "Leadership changed in 2025, but 2026 leadership is unconfirmed. A public roster has 20 undated entries; it is not a verified current membership or officer list and names are intentionally omitted here. No identities are inferred from photographs.",
       },
       {
-        heading: "The next useful update",
-        body: "Recover the original 21-source club catalog, attach exact source URLs and verify current newcomer arrangements. Until then, this profile preserves the supplied distinctions and dates without representing its evidence as independently checked.",
+        heading: "Trying a club practice",
+        body: "The club invites first-time players to contact the team, complete its waiver and ask what equipment to bring. Its published membership information includes pool space and sticks.",
       },
     ],
   },

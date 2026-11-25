@@ -10,7 +10,7 @@ export function DrillsPage({ id }: { id?: string }) {
     const drill = drills.find(item => item.id === id);
     if (!drill) return <div className="page"><h1>Drill not found</h1><a href="#/atlas/drills">Practice drills</a></div>;
     return <div className="page article-page drill-page">
-      
+
       <div className="page-heading"><div className="eyebrow">{drill.level} · ORIGINAL PRACTICE CARD</div><h1>{drill.title}</h1><p>{drill.purpose}</p></div>
       <div className="drill-safety"><strong>Supervised practice</strong><p>{drill.people.supervision}</p><PointList items={drill.safety} /></div><PlaybookSafety />
       <div className="article-layout"><article>

@@ -1,0 +1,58 @@
+{
+  "id": "ffessm-medical",
+  "title": "Médical (CNM)",
+  "inventoryIds": [
+    "rules:resources:ffessm-medical"
+  ],
+  "category": "safety-health",
+  "subcategory": "French federation resources",
+  "tags": [
+    "France",
+    "federation"
+  ],
+  "summary": "The French hockey medical college explains the certificate and questionnaire arrangements introduced for 2023–24 licences. It also directs athletes to French anti-doping information and distinguishes monitored substances from those prohibited under the applicable list.",
+  "sections": [
+    {
+      "heading": "A certificate and an attestation serve different cases",
+      "paragraphs": [
+        "The medical college describes its purpose as helping athletes who practise underwater hockey. A licensing block specifically dates its arrangements to September 2023. In that scheme an adult player obtains a medical certificate of absence of contraindication, or CACI, at the annual licence renewal. The text says that any type of doctor may sign. For a minor without a move up in age category, the federation says that an attestation of negative answers to the health questionnaire is sufficient. Otherwise it calls for a CACI from a doctor. The page provides separate routes to the federation’s information for young people and the general certificate change. These are the requirements described for the named French licence system and season, rather than an individual clearance decision for a reader."
+      ]
+    },
+    {
+      "heading": "Anti-doping and documents from different dates",
+      "paragraphs": [
+        "The page refers athletes with questions about therapeutic-use authorisations to the French anti-doping agency and points out that these regulations change. It also distinguishes WADA’s monitoring programme from prohibition. A substance being looked for in a sample is not, by that fact alone, identified as prohibited. A separate older discussion reports a federation physician’s caution about routine use of nutritional supplements in young athletes. Its date line is April 2013; the more recent licence change has its own 2023 date. The download list includes the health questionnaire, its negative-answer attestation, anti-doping information and parental authorisation for controls. A young player’s licensing paperwork and consent for an anti-doping control are therefore separately identifiable documents even though both appear in the medical college resource list."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "2023–24 licence section",
+      "fact": "The French adult licence paragraph describes an annual CACI."
+    },
+    {
+      "locator": "Minors paragraph",
+      "fact": "The youth questionnaire route is qualified by age-category status."
+    },
+    {
+      "locator": "Anti-doping resources",
+      "fact": "The French agency is identified for current therapeutic authorisation guidance."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/medical-cnm via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM",
+    "url": "https://hockeysub.ffessm.fr/medical-cnm",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "ffessm-ie"
+  ]
+}

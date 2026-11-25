@@ -1,0 +1,58 @@
+{
+  "id": "sa-gear",
+  "title": "South Australia gear guide",
+  "inventoryIds": [
+    "coaching:sources:sa-gear"
+  ],
+  "category": "equipment",
+  "subcategory": "Suppliers and club equipment",
+  "tags": [
+    "equipment",
+    "buying guide"
+  ],
+  "summary": "South Australia’s beginner page divides equipment into ordinary swimming items, personal hockey gear and things supplied for the whole game. It also gives a rough local buying example and identifies loan gear for a first visit.",
+  "sections": [
+    {
+      "heading": "Pack for the session before buying for a season",
+      "paragraphs": [
+        "The first group includes a mask and snorkel, fins, swimwear and a towel. The personal hockey group then adds a dark and light cap, a protective glove for the player’s preferred hand, black and white sticks and a puck. The numbers on the list connect each named item to the illustrated equipment. The page says this kit is available for beginners trying the sport, which changes the decision facing a newcomer. Finding the right hand for a glove on a first visit can precede a purchase. The game equipment section separately states that goals for the two ends and a weighted puck are provided for training and games. The appearance of a puck in the personal list does not mean every visitor must bring a separate match puck."
+      ]
+    },
+    {
+      "heading": "Understanding the local price example",
+      "paragraphs": [
+        "The buying section points to True Blue as a source for specialised hockey goods and names Hydro as a New Zealand business. It estimates roughly thirty-five dollars for a pair of caps, thirty-five to seventy for a pair of sticks and seventy for a glove. Its approximate total of one hundred and forty corresponds to the lower end of the stick example, before adding other equipment. The figures describe the association’s introductory example, not a present quote from either retailer. The page also groups fin savers, socks or booties, mouthguards and mask straps under extras. Equipment obligations for an actual game depend on its applicable rules. In particular, a beginner’s shopping list is insufficient evidence that a player can omit required mouth protection from competition kit."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Basics for getting underwater",
+      "fact": "Swimwear and a towel are included with the snorkelling equipment."
+    },
+    {
+      "locator": "Specific game gear",
+      "fact": "South Australia says it provides goals and a puck for training and games."
+    },
+    {
+      "locator": "Buying your own gear",
+      "fact": "The budget example is for a pair of caps, a pair of sticks and one glove."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the South Australian association’s indexed gear article after direct HTTP refusal.",
+    "note": "Retrieved 403 https://sauwh.com.au/article-what-gear via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "South Australian Underwater Hockey",
+    "url": "https://sauwh.com.au/article-what-gear",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

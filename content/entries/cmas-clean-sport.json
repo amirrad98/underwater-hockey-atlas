@@ -1,0 +1,58 @@
+{
+  "id": "cmas-clean-sport",
+  "title": "CMAS Clean Sport / Antidoping Fight",
+  "inventoryIds": [
+    "rules:resources:cmas-clean-sport"
+  ],
+  "category": "safety-health",
+  "subcategory": "Safety evidence and guidance",
+  "tags": [
+    "health",
+    "supervision"
+  ],
+  "summary": "The CMAS clean-sport portal connects athletes and support staff to the international code, laboratory information, education and confidential reporting. Dated lists and educational materials coexist on the page, so the date and role of the selected resource matter.",
+  "sections": [
+    {
+      "heading": "From the code to the correct edition of the list",
+      "paragraphs": [
+        "The page starts with a heading for published sanctions and then groups WADA rules and information together. Within that second group, the World Anti-Doping Code, international standards, information for athletes and support personnel, and a list of accredited laboratories have separate destinations. These are different layers of the system. A reader trying to identify the prohibited status of a substance needs the applicable list and its definitions, while a reader checking an analytical laboratory needs the accreditation information. The portal includes both the 2027 list and a separate summary of major modifications with explanatory notes. A change summary helps explain differences between editions. It does not replace checking the version applicable on the date of a competition."
+      ]
+    },
+    {
+      "heading": "Education, administration and reporting",
+      "paragraphs": [
+        "The CMAS portal includes an e-learning route and an ADAMS login. An athlete accessing an administrative system is undertaking a different activity from reading general educational material. The displayed list also identifies a video tutorial and describes an athlete user guide as pending. Elsewhere on the page the federation identifies education requirements for national federations under its own rules, with the version marked 2023. A confidential reporting route through REVEAL is presented for information that may support investigation of violations or criminal behaviour. The presence of a reporting mechanism does not establish that a named athlete has committed an offence. For a hockey club, the page’s value is to distinguish the official resource for learning, checking an applicable edition, managing a record or communicating a concern."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "WADA rules and information",
+      "fact": "The accredited laboratories list and international standards are separate links."
+    },
+    {
+      "locator": "Publication list",
+      "fact": "CMAS identifies both a 2027 list and an explanation of modifications."
+    },
+    {
+      "locator": "National federation education",
+      "fact": "The identified education requirements include a version year in their label."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the publisher’s indexed print version of its anti-doping portal following direct 403 responses.",
+    "note": "Retrieved 403 https://www.cmas.org/clean-sport/antidoping-fight.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/clean-sport/antidoping-fight.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "article:first-session"
+  ]
+}

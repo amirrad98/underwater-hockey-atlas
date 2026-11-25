@@ -1,0 +1,58 @@
+{
+  "id": "boa-rules",
+  "title": "BOA Rules for Underwater Hockey (Octopush)",
+  "inventoryIds": [
+    "rules:resources:boa-rules"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "National refereeing resources",
+  "tags": [
+    "national federation",
+    "officials"
+  ],
+  "summary": "The British rules download page offers four resources. The two numbered manuals cover playing rules and tournament administration, while separate signal and time-penalty tables give officials shorter references for putting a decision into practice.",
+  "sections": [
+    {
+      "heading": "Using the four choices together",
+      "paragraphs": [
+        "The first download is the version thirteen rules of play. The page then offers a referee signals table and a referee time penalty table. The final item is version one of the tournament regulations. A new official who has just identified an infringement may need the playing rules to establish the decision, the signals table to communicate it, and the penalty table to check the relevant framework for time sanctions. A tournament director reviewing how the event is organised has a separate starting point in the fourth item. The page’s four names make that distinction explicit even though the two shorter tables are interposed between the manuals. Only the two manuals have version numbers printed in the visible list."
+      ]
+    },
+    {
+      "heading": "Citing the UK distribution page",
+      "paragraphs": [
+        "The update line credits Matt Nunn and gives 27 February 2025. That is a date for this BOA listing. It should be kept distinct from the publication or approval date printed inside an international manual. Likewise the title calls the sport both underwater hockey and Octopush, a useful search clue when trying to find the British distribution point from an older club reference. A coach can ask one learner to identify the official’s hand signal and another to look up the sanction, using two clearly named tables. The distinction also helps when sharing a rule change at a briefing. State which of the four resources contains the change and give its edition or date where shown. This landing page alone supplies no infraction-specific penalty length, tolerance or exception."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "First download",
+      "fact": "The playing rules carry the label V13."
+    },
+    {
+      "locator": "Middle download links",
+      "fact": "Signals and time penalties each have their own table."
+    },
+    {
+      "locator": "Last download and update",
+      "fact": "The tournament manual is numbered V1 and the page update is dated February 2025."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.gbuwh.co.uk/page/uwh-rules via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association",
+    "url": "https://www.gbuwh.co.uk/page/uwh-rules",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

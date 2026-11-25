@@ -1,0 +1,61 @@
+{
+  "id": "canam",
+  "title": "CanAm Underwater Hockey Gear",
+  "inventoryIds": [
+    "coaching:sources:canam",
+    "wiki:sources:canam",
+    "suppliers:sources:canam-home",
+    "suppliers:suppliers:canam"
+  ],
+  "category": "equipment",
+  "subcategory": "Suppliers and club equipment",
+  "tags": [
+    "equipment",
+    "buying guide"
+  ],
+  "summary": "The CanAm storefront separates equipment worn by an individual, equipment shared by a club and smaller replacement parts. The featured list includes complete masks, a replacement skirt service, a large-bore snorkel and the supplier’s Uni2 puck.",
+  "sections": [
+    {
+      "heading": "Read the categories as a kit list",
+      "paragraphs": [
+        "For the head and face, the navigation separates masks and straps, snorkels and mouthguards, and ear guards and polo caps. Fins appear together with fin keepers, while sticks and gloves each have their own heading. Someone replacing a failed strap can therefore look in a different place from a coach ordering caps for several players. The categories also distinguish school and club starter kits from training materials. A team building its first kit basket may have both needs, but the headings describe different kinds of purchase. Bags, swimwear, apparel and stickers occupy further categories. They show that an item appearing on this storefront need not be part of the equipment worn during a game."
+      ]
+    },
+    {
+      "heading": "What the featured products establish",
+      "paragraphs": [
+        "At the time of review the supplier displayed two 2025 Straily mask listings at a dollar amount of 115 each. Another listing offered a Straily re-skirt at 50. A re-skirt is listed as its own product and should not be counted as another complete mask when comparing how many masks a club could acquire. The CanAm Uni2 puck was listed at 80 and the large-bore snorkel at 25. A sticker pack at 7 appeared in the same featured group. These are figures printed on the landing page, before the contents of a cart, any shipping calculation or confirmation of availability. Order status, shipping, returns and contact all have separate destinations, so the storefront provides a starting point for product identification without settling the delivered price."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Featured mask listings",
+      "fact": "The artist-choice and black 2025 mask cards carry the same displayed amount."
+    },
+    {
+      "locator": "Product categories",
+      "fact": "School and club kits have a dedicated category."
+    },
+    {
+      "locator": "Featured snorkel",
+      "fact": "The initials LBS are expanded by the shop as large bore snorkel."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.canamuwhgear.com/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CanAm Underwater Hockey Gear",
+    "url": "https://www.canamuwhgear.com/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

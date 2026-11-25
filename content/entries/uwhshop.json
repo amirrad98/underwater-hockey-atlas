@@ -1,0 +1,60 @@
+{
+  "id": "uwhshop",
+  "title": "UWHSHOP / VMcoaching",
+  "inventoryIds": [
+    "coaching:sources:uwhshop",
+    "suppliers:sources:uwhshop-home",
+    "suppliers:suppliers:uwhshop"
+  ],
+  "category": "equipment",
+  "subcategory": "Suppliers and club equipment",
+  "tags": [
+    "equipment",
+    "buying guide"
+  ],
+  "summary": "The current UWHSHOP homepage places hockey within a broader water-sports business. It distinguishes shopping by sport from brand information and service or maintenance, and includes a dated Cressi feature that helps identify the version of the site reviewed.",
+  "sections": [
+    {
+      "heading": "Finding the hockey part of a multisport shop",
+      "paragraphs": [
+        "Underwater hockey has its own navigation entry as well as the general shop. The sports menu includes swimming, diving, underwater rugby and other water disciplines. A mask encountered through one of those broader categories may belong to several activities, while a hockey-specific item has a more direct route through the hockey heading. The publisher also separates events, brands and maintenance from the catalogue. This matters to a club using a supplier directory. A retailer may stock equipment, explain the history of a brand or arrange servicing, and those are three different relationships. The front page describes international distribution and specialist advice. It does not give parcel dimensions, destination-specific charges or a delivery commitment for a particular hockey order."
+      ]
+    },
+    {
+      "heading": "What dates the observed catalogue",
+      "paragraphs": [
+        "The November 2026 brand feature focuses on Cressi-Sub. The historical note starts with the Cressi brothers making masks and spearguns in Genoa in 1938 and distinguishes that beginning from formal establishment of the business in 1946. The feature identifies the Sirena mask from 1943, the Pinocchio mask from 1952 and Rondine fins from 1953. These are historical examples used in a brand story, not a statement that a club should buy those particular models for hockey. The dated feature is also a way to distinguish the storefront reached during this review from older catalog descriptions. The separate contact page identifies VM Coaching in Belgium and accepts enquiries concerning orders and equipment. A reader with a question about one item has a more specific route there."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Main navigation",
+      "fact": "Hockey and underwater rugby appear under different labels."
+    },
+    {
+      "locator": "Brand of the Month",
+      "fact": "The featured brand for November 2026 is Cressi-Sub."
+    },
+    {
+      "locator": "Service navigation",
+      "fact": "Service and maintenance has its own destination separate from the basket."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed publisher homepage after direct requests returned HTTP 403.",
+    "note": "Retrieved 403 https://www.uwhshop.com/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "UWHSHOP / VM Coaching",
+    "url": "https://www.uwhshop.com/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

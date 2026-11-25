@@ -1,0 +1,58 @@
+{
+  "id": "ffessm-vol1",
+  "title": "Règles françaises: Volume 1, terrain de jeu et matériels",
+  "inventoryIds": [
+    "rules:resources:ffessm-vol1"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "French federation resources",
+  "tags": [
+    "France",
+    "federation"
+  ],
+  "summary": "French volume one, edition 12.1, puts French and international provisions side by side. Its treatment of pool depth and side barriers illustrates how a shared clause number can refer to different requirements depending on the prefix.",
+  "sections": [
+    {
+      "heading": "Read the prefix before quoting the measurement",
+      "paragraphs": [
+        "The cover identifies a February 2025 French edition, based on international version twelve of November 2022. The preamble says that Wi identifies material applying internationally, Fr material specific to France, and an unprefixed article a provision shared by both. Article 1.1.3 gives the maximum gradient of the floor as one in twenty. The two versions of 1.1.4 then differ. The international column gives a depth range of two to 3.65 metres with a stated ten per cent tolerance subject to approval. The French provision gives 1.80 to four metres. A pool shallower than two metres has an additional suitability condition, assessed for the French provision by the national competition commissioner or delegate. Merely writing the bare number 1.1.4 would leave a reader unsure which range was meant."
+      ]
+    },
+    {
+      "heading": "The side boundary and the latest revision",
+      "paragraphs": [
+        "Article 1.1.6 allows the side to be a pool wall, a robust barrier or a continuously marked line along the floor. The international 1.1.6.1 gives a minimum barrier height of 300 millimetres. Its French counterpart instead identifies an added element as a barrier and excludes it from the playing area. The revision table specifically identifies clarification of how to regard a barrier in February 2025. Article 1.1.6.2 puts a floating boundary marker outside the playing area and describes an optimum offset of one metre from the vertical through the floor line. A facility diagram therefore needs to show the bottom boundary and the surface marker as distinct features. An assumption that one lies directly above the other would misrepresent the described arrangement."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Title and preamble",
+      "fact": "Sébastien Dotte is identified as the French rules author, with validation by CNHS."
+    },
+    {
+      "locator": "Fr.1.1.4",
+      "fact": "The French depth provision names a national competition decision-maker for shallow pools."
+    },
+    {
+      "locator": "Revision history",
+      "fact": "The February 2025 amendment concerns interpretation of a barrier."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the French PDF, including front matter, revision table and section 1 on the playing area.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/e74b8c7b6d5c0a2bb308584969a5227b6f6dd344.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM",
+    "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/e74b8c7b6d5c0a2bb308584969a5227b6f6dd344.pdf",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "ffessm-ie"
+  ]
+}

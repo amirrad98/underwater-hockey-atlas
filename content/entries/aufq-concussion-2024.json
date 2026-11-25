@@ -1,0 +1,58 @@
+{
+  "id": "aufq-concussion-2024",
+  "title": "AUF Queensland Concussion Policy",
+  "inventoryIds": [
+    "rules:resources:aufq-concussion-2024"
+  ],
+  "category": "safety-health",
+  "subcategory": "Safety evidence and guidance",
+  "tags": [
+    "health",
+    "supervision"
+  ],
+  "summary": "Queensland’s March 2024 policy covers concussion across underwater sports. It names two hockey-specific puck impacts, distinguishes the pool response from open-water arrangements and asks clubs to record events even at an introductory come-and-try session.",
+  "sections": [
+    {
+      "heading": "What to recognise and who can see it",
+      "paragraphs": [
+        "In the background section the federation describes concussion as an injury that can follow a blow elsewhere on the body if force reaches the head. Symptoms can change after the incident. The hockey-specific examples are a puck to the head from an illegal flick and a puck to the head from an illegal stop. Kicks, elbows, collisions with people and impact with the wall or floor also appear. At depth the group of potential witnesses is smaller, and help may depend initially on nearby teammates or buddies. The document gives examples of disorientation, such as being unable to recall the opponent or asking repeatedly about the score. Its response is removal and medical assessment. These descriptions are for recognising a potential injury and seeking qualified help."
+      ]
+    },
+    {
+      "heading": "Reporting and return under the 2024 policy",
+      "paragraphs": [
+        "The Queensland text says a symptomatic player should be withdrawn for at least twenty-one days and seek medical clearance before active play. It also asks a player with a concussion in the preceding month to provide clearance to the club administrator. The interval in this historical policy is not automatic permission to resume play. The reporting section covers all club and state events and expressly includes the event name or come-and-try, player details, what happened, date and time, action and responder, and outcome. The records are to be maintained centrally with privacy controls so repeat incidents and possible rules changes can be examined. The application section covers AUFQ-sanctioned events. Individual care and any actual return decision belong with the treating clinician and current local protocol."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Title and scope",
+      "fact": "The document identifies Australian Underwater Federation Queensland and March 2024."
+    },
+    {
+      "locator": "First Aid Training",
+      "fact": "The policy distinguishes a pool lifeguard from the organiser of an open-water event."
+    },
+    {
+      "locator": "Reporting",
+      "fact": "The incident fields include who took action and the outcome. "
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the six-page PDF returned at the catalogued Queensland URL; verified its title, date and issuing body in the document.",
+    "note": "Two certificate-verified requests failed because the host certificate had expired. A separate read-only retrieval without certificate validation returned the PDF. Retrieved 000 https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Australian Underwater Federation Queensland",
+    "url": "https://aufq.auf.com.au/wp-content/uploads/sites/6/2024/05/AUFQ-Concussion-Policy.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "article:first-session"
+  ]
+}

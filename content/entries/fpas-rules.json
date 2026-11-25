@@ -1,0 +1,59 @@
+{
+  "id": "fpas-rules",
+  "title": "Hóquei Subaquático: Regulamentos & Documentos",
+  "inventoryIds": [
+    "rules:resources:fpas-rules"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "National federation guides",
+  "tags": [
+    "Portugal",
+    "history",
+    "dimensions"
+  ],
+  "summary": "The Portuguese federation introduces hockey through domestic history, a simplified rule set and a description of the equipment. It provides a useful historical distinction between early experiments in Portugal, the first official club and the first national championship.",
+  "sections": [
+    {
+      "heading": "A Portuguese chronology",
+      "paragraphs": [
+        "The federation places the international origins in England in 1954 and notes that the equipment and number of players changed as Octopush developed. For Portugal it distinguishes experiments before formal organisation from establishment of the first official club in 2007. The first national championship followed in 2008. The article describes a period of growth up to 2012, then associates a restructuring of the organisation with the new national coach education programme. Those dates give different answers to three questions often collapsed into one. People could have tried hockey before there was a recognised club, an official club could exist before a national title was contested, and a later change in how coaches trained did not mark the beginning of the sport."
+      ]
+    },
+    {
+      "heading": "Read the dimensions as a simplified federation description",
+      "paragraphs": [
+        "The rules overview gives a pool length range of twenty-one to twenty-five metres and a width of twelve to fifteen. It describes an ideal constant depth of 2.20 metres and distinguishes training arrangements from formal competition requirements. The team description uses six in the water, four substitutes and unlimited substitutions. Goals are placed on the bottom at the two ends. The federation describes a rubber-coated lead puck of 1.3 kilograms and says a goal is awarded when it enters the channel completely. The equipment section explains how a mask serves vision at the bottom and protection of the face. These details belong to the federation’s introductory page. Its event-specific regulations and technical manuals remain distinct resources for a competition organiser checking a formal specification."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Domestic history",
+      "fact": "The first official Portuguese club is placed in 2007."
+    },
+    {
+      "locator": "Simplified rules",
+      "fact": "The page gives ten as the total of active players and substitutes on a side."
+    },
+    {
+      "locator": "Portuguese development",
+      "fact": "The first national championship is dated 2008 in the federation history."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "FPAS",
+    "url": "https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/",
+    "language": "Portuguese",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:history",
+    "article:rules"
+  ]
+}

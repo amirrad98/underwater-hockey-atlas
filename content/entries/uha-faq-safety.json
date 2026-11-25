@@ -1,0 +1,58 @@
+{
+  "id": "uha-faq-safety",
+  "title": "UWH Australia FAQ: Safety",
+  "inventoryIds": [
+    "rules:resources:uha-faq-safety"
+  ],
+  "category": "safety-health",
+  "subcategory": "Safety evidence and guidance",
+  "tags": [
+    "health",
+    "supervision"
+  ],
+  "summary": "The Australian federation’s FAQ explains the first session from a swimmer’s point of view. It connects breathing at the surface to team rotation, identifies ordinary goggles as unsuitable and directs readers to supervised club play and the formal breath-hold statement.",
+  "sections": [
+    {
+      "heading": "Preparing for a first session",
+      "paragraphs": [
+        "The FAQ describes a six-player side moving a weighted puck with short sticks along the pool floor. Players come to the surface to breathe while others take over below, so a first session involves learning to move with teammates as well as handling the puck. The federation asks beginners to be competent, confident swimmers comfortable in deep water. It also says that the club introduction focuses first on familiarity with the equipment and water. The kit explanation distinguishes a diving mask, which covers the nose and eyes, from swimming goggles. No breathing tank or regulator is used. It suggests asking a club about fin choices before purchasing equipment. These details help a visitor tell the organiser what they already have and which items they may need to borrow."
+      ]
+    },
+    {
+      "heading": "Contact, rotation and safe participation",
+      "paragraphs": [
+        "The page describes deliberate physical contact as against the rules and identifies the glove, mask and ear-protecting cap as protective equipment. Its safety answer explicitly warns against hyperventilating before going under because of the risk of blackout and says to play under supervision. It refers readers to the federation’s documents section for the breath-hold position statement. There is no safe duration to infer from the brief description of rotating to the surface. Avoid solo breath-hold practice and duration challenges. The FAQ also outlines a competitive pathway from social games through club and state competition to possible selection for nationals and international play. That pathway depends on selection and association arrangements; it is separate from the requirements for attending an introductory session."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Equipment FAQ",
+      "fact": "The federation explains why a mask covering the nose is needed instead of goggles."
+    },
+    {
+      "locator": "Joining FAQ",
+      "fact": "Confidence in deep water is stated as a starting condition for a beginner."
+    },
+    {
+      "locator": "Safety FAQ",
+      "fact": "The page directs readers to the formal breath-hold position statement."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://underwaterhockeyaustralia.org.au/faq via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Australia",
+    "url": "https://underwaterhockeyaustralia.org.au/faq.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "article:first-session"
+  ]
+}

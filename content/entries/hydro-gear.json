@@ -1,0 +1,60 @@
+{
+  "id": "hydro-gear",
+  "title": "Hydro Underwater Hockey",
+  "inventoryIds": [
+    "coaching:sources:hydro-gear",
+    "suppliers:sources:hydro-home",
+    "suppliers:suppliers:hydro"
+  ],
+  "category": "equipment",
+  "subcategory": "Suppliers and club equipment",
+  "tags": [
+    "equipment",
+    "buying guide"
+  ],
+  "summary": "Hydro’s New Zealand storefront gives new players, referees and coaches different starting points. A featured mask illustrates why a product name alone is insufficient to describe fit or availability, and a dispatch notice distinguishes made-to-order gear from other goods.",
+  "sections": [
+    {
+      "heading": "Start with the player or club need",
+      "paragraphs": [
+        "The landing page offers different routes for someone new to hockey, someone already playing, referees and coaches. It separately calls attention to upcoming tournaments and to starter packs. The glove listings include Ninja, T2, Skelly and a starter glove. A ten-pack of starter gloves is identified for a bulk discount. For a club, that is a different purchase from selecting one personalised glove for a player. The page also highlights coaching sessions and a section for fundraising, discounts and tournament prizes. These are part of the supplier’s service and community information. Their appearance alongside products does not establish that any one purchase qualifies a club for a discount or prize."
+      ]
+    },
+    {
+      "heading": "A mask choice has two dimensions",
+      "paragraphs": [
+        "The Straily mask card offers a black skirt or an artistic coloured skirt described as random. Each colour choice is paired with narrow, standard and wide sizing. Six combinations are visible, with a displayed price of NZ$215 in the observed page. The stock messages differ between variants, so the presence of one mask card cannot establish that all six combinations are obtainable. An order-wide banner adds another practical distinction. It says orders containing Ninjas or sticks will dispatch in 2027 and that other items can ship sooner. Someone combining a mask with a stick in the same order therefore needs to read the notice as well as the mask’s own availability. The statement describes the merchant’s notice when reviewed, with no promise of a particular delivery date."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Straily mask selector",
+      "fact": "The three skirt sizes are narrow, standard and wide."
+    },
+    {
+      "locator": "Gloves collection",
+      "fact": "A ten-pack and a single starter glove have different listings."
+    },
+    {
+      "locator": "Dispatch banner",
+      "fact": "Ninjas and sticks are explicitly named in the later dispatch notice."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hydrouwh.com/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Hydro Underwater Hockey",
+    "url": "https://hydrouwh.com/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

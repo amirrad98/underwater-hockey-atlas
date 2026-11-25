@@ -1,0 +1,58 @@
+{
+  "id": "fipsas-circular-2025-26",
+  "title": "Circolare Normativa Attività Subacquee 2025–26",
+  "inventoryIds": [
+    "rules:resources:fipsas-circular-2025-26"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "Competition and officials",
+  "tags": [
+    "Italian",
+    "competition"
+  ],
+  "summary": "The amended 2025–26 Italian underwater sports circular puts hockey in section E. Its season-specific rules identify age groups, national competitions and requirements that connect an Italian club’s federation affiliation to a player’s eligibility.",
+  "sections": [
+    {
+      "heading": "Identify the season and the hockey chapter",
+      "paragraphs": [
+        "The cover records adoption by federal council resolution 462 on 10 October 2025, amendment by resolution 73 on 30 January 2026 and a further amendment by presidential resolution 43 on 8 April. Those dates distinguish the inventoried April version from earlier releases with the same season in the title. The general contents place hockey at printed page 85 and rugby at page 90. Section E starts with categories and distinguishes children aged ten to fourteen, under-nineteens aged fifteen to eighteen, under-twenty-fours aged nineteen to twenty-three, elite from twenty-four and masters from thirty-five. The text supplies birth years for that season. These numbers should travel with the 2025–26 edition rather than being silently rolled forward to another season."
+      ]
+    },
+    {
+      "heading": "Competition type and eligibility",
+      "paragraphs": [
+        "Article two distinguishes international, national, regional and promotional activities. The national list includes both the Italian championships and the Italian cup. Promotional activities include technical gatherings as well as tournaments. The following article says that the youth championships can admit both the younger and under-nineteen categories and directs readers to the appropriate approved national competition regulation. The open championship can admit youth, elite and masters participants. Article 4.1 connects participation in the named national, regional and promotional activities to a club in good standing with FIPSAS and an athlete meeting the circular’s general requirements. Article 4.2 separately discusses athletes registered with an Italian and a foreign club and identifies an Italian-issued competition medical certificate in that situation. These are historical season rules, not confirmation of eligibility for the next championship."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Cover",
+      "fact": "Three dated decisions identify the original and amended versions."
+    },
+    {
+      "locator": "Section E, art. 2.2",
+      "fact": "The national championship and Coppa Italia are separate competition types."
+    },
+    {
+      "locator": "Section E, art. 3.3",
+      "fact": "The youth championship description includes ragazzi and under-nineteen participants."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed original April revision PDF, including its cover, contents and hockey chapter on printed pages 85–87.",
+    "note": "The direct URL now returns an error; the indexed original preserves the season-specific text. Retrieved 404 https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "FIPSAS",
+    "url": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+    "language": "Italian",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

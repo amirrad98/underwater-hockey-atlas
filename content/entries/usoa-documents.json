@@ -1,0 +1,58 @@
+{
+  "id": "usoa-documents",
+  "title": "USOA UWH Documents",
+  "inventoryIds": [
+    "rules:resources:usoa-documents"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "National refereeing resources",
+  "tags": [
+    "national federation",
+    "officials"
+  ],
+  "summary": "The US hockey document index distinguishes American rules, national team-composition policy, standardised competition rules and international CMAS publications. Its dates and volume labels matter when two documents on the same page appear to cover similar subjects.",
+  "sections": [
+    {
+      "heading": "Match the document to the competition",
+      "paragraphs": [
+        "The USOA underwater hockey rules entry is labelled version 1.1 and revised in March 2020. The US Nationals team composition policy has a February 2024 revision date. Reading a playing rule alone would therefore leave out the separately stated team-composition policy for the American national event. Under the USOA rules heading, the page also points to standardised competitive rules labelled 2023 and the hockey protest form. The short explanation says to use that form for a protest during a tournament and refers the reader back to the standardised rules for details. A tournament organiser thus has both the form for recording the protest and the document to consult for the applicable procedure. A blank form by itself does not establish a deadline or an appeal outcome."
+      ]
+    },
+    {
+      "heading": "Recognise the historical volume structure",
+      "paragraphs": [
+        "The CMAS section uses the procedures and obligations title for international competition administration. It then distinguishes volume one for the playing area from volume two for play. USOA’s separate referee home links the newer February 2025 manuals with a different structure, which is why an edition should travel with any citation taken from this index. Elsewhere the document page groups practical matters under starting a club, hosting a tournament and coaching or training. It even retains a winter 2022 quarterly newsletter. These headings make the page broader than a rulebook. A reader looking for a facility layout, a US Nationals selection policy or the paperwork for a protest can identify three distinct administrative questions before opening the relevant file."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "UWH Rules",
+      "fact": "The American rules entry explicitly gives version 1.1."
+    },
+    {
+      "locator": "USOA Rules",
+      "fact": "The 2023 standardised rules accompany the protest form."
+    },
+    {
+      "locator": "CMAS Rules",
+      "fact": "The playing area and playing rules are identified as different international volumes."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwater-society.org/page/show/4633795-documents via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Society of America",
+    "url": "https://www.underwater-society.org/page/show/4633795-documents",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

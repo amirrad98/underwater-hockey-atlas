@@ -1,0 +1,60 @@
+{
+  "id": "uha-documents",
+  "title": "UWH Australia Documents & Resources",
+  "inventoryIds": [
+    "rules:resources:uha-documents",
+    "world:sources:uha-docs"
+  ],
+  "category": "clubs",
+  "subcategory": "Governance and policies",
+  "tags": [
+    "Australia",
+    "forms",
+    "integrity education"
+  ],
+  "summary": "The Australian documents library identifies which publications govern the organisation, which regulate competition and which supply administrative forms or guidance. Its dated entries connect the 2025 rule changes to age determination, national requirements and integrity education.",
+  "sections": [
+    {
+      "heading": "Governance and competition",
+      "paragraphs": [
+        "The Australian constitution is described as covering objectives, membership, the board and voting. The supplementary by-laws cover matters including competition structures, selection, discipline and appeals. The library gives a separate place to international and domestic rules. It identifies the February 2025 CMAS playing rules as adopted for that season and lists Australian age-determination guidance ratified in October 2025. Checking a player’s age group at a national event is therefore a different enquiry from deciding whether a playing action was legal under the match rules. The AGM area also identifies 2025 committee position descriptions. A volunteer preparing for an election can go there without treating the technical rules as a description of the board."
+      ]
+    },
+    {
+      "heading": "Forms, practical guides and health-related publications",
+      "paragraphs": [
+        "The forms group includes a 2026 nationals item on Sport Integrity Australia course requirements and a separate member protection information officer update for clubs and state associations. Under guides, the federation identifies the AUF national integrity framework education plan as version 1.1 dated June 2025, in Word format. The library also lists a presentation from the South Pacific Underwater Medicine Society meeting, material on measured submersion times, a sunscreen policy for open pools and a uniform policy. Those items have different purposes. Research observations about submerged intervals do not establish safe time limits. The association points to the breath-hold position statement for safety. Any in-water training must be supervised and must avoid solo breath holds, hyperventilation or setting a maximum-duration target for a participant."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Rules and regulations",
+      "fact": "The Australian age-determination item bears an October 2025 ratification date."
+    },
+    {
+      "locator": "Forms",
+      "fact": "National course requirements and the MPIO update have distinct entries."
+    },
+    {
+      "locator": "Guides",
+      "fact": "The integrity education plan is labelled version 1.1 and distributed as a DOCX."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://underwaterhockeyaustralia.org.au/documents via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Australia",
+    "url": "https://underwaterhockeyaustralia.org.au/documents.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:safety"
+  ]
+}

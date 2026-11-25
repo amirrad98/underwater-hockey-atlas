@@ -1,0 +1,58 @@
+{
+  "id": "auf-breath-hold-statement",
+  "title": "Breath Hold Training: Position Statement",
+  "inventoryIds": [
+    "wiki:sources:ais-breathhold"
+  ],
+  "category": "safety-health",
+  "subcategory": "Safety evidence and guidance",
+  "tags": [
+    "health",
+    "supervision"
+  ],
+  "summary": "The federation-hosted copy of the AIS position statement treats breath-hold work as a programme governance issue. It distinguishes the needs of children and recreational participants from a high-performance programme with medical oversight and formal supervision.",
+  "sections": [
+    {
+      "heading": "Why hockey does not justify testing endurance underwater",
+      "paragraphs": [
+        "The statement describes a trade-off between modest potential performance gains and the risk of oxygen deprivation and blackout. It emphasises that a prior breath hold can change conditions for a subsequent one, even without a maximal attempt. The absence of a previous incident therefore cannot establish that repeating an exercise is safe. For junior and recreational athletes it points to risk, limited evidence of benefit and the difficulty a young participant may have recognising and responding to an emergency. The document explicitly mentions underwater hockey and underwater rugby as examples in which athletes necessarily spend time under the surface. It says that improving or testing breath-hold capacity should not become the focus of their training. A coach can plan passing, positioning and substitutions without making submersion duration a measure of success."
+      ]
+    },
+    {
+      "heading": "Responsibilities attached to a high-performance programme",
+      "paragraphs": [
+        "The high-performance section calls for clear protocols, medical screening and education for athletes, coaches and support staff about blackout and the possibility of permanent injury or death. It expressly requires appropriate supervision and rules out swimming alone for this activity. The document also cautions against ignoring the urge to breathe. These responsibilities extend beyond having others in the building or assuming that experience makes an athlete immune to risk. Never hyperventilate before going underwater, never practise solo breath holds and avoid targets for maximum duration. Observed averages from match research are descriptive and supply no safety limit. This copy is hosted by the Australian Underwater Federation; the underlying position statement is the same AIS work identified elsewhere in the wiki."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Junior and recreational athletes",
+      "fact": "The authors identify limited evidence of benefit for junior participants."
+    },
+    {
+      "locator": "Sport-specific paragraph",
+      "fact": "Hockey and rugby are explicitly named where time underwater is inherent in play."
+    },
+    {
+      "locator": "High-performance section, p. 3",
+      "fact": "Education and adequate supervision are named alongside medical screening."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the AUF-hosted AIS PDF, particularly the risk discussion and the recreational, junior and high-performance sections.",
+    "note": "Retrieved 200 https://auf.com.au/wp-content/uploads/2024/12/AIS-Breath-Hold-Training-Position-Statement-October-2020.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Australian Institute of Sport / Australian Underwater Federation",
+    "url": "https://auf.com.au/wp-content/uploads/2024/12/AIS-Breath-Hold-Training-Position-Statement-October-2020.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "article:first-session"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "cmas-antidoping-2026",
+  "title": "CMAS Anti-Doping Rules 2026",
+  "inventoryIds": [
+    "rules:resources:cmas-antidoping-2026"
+  ],
+  "category": "safety-health",
+  "subcategory": "Safety evidence and guidance",
+  "tags": [
+    "health",
+    "supervision"
+  ],
+  "summary": "CMAS’s 66-page 2026 anti-doping rules distinguish individual rule violations, testing, results management and consequences for teams. Article eleven is particularly relevant to underwater hockey because it distinguishes notification concerning multiple players from findings against a team’s members.",
+  "sections": [
+    {
+      "heading": "Read the trigger before the consequence",
+      "paragraphs": [
+        "Article 11.1 addresses team sports when more than one team member has been notified of a rule violation under article seven in connection with an event. The ruling body must then conduct appropriate targeted testing of the team during the event period. Article 11.2 uses a different threshold and a different evidentiary state. If more than two members are found to have committed a violation during an event period, the event body must impose an appropriate team sanction in addition to individual consequences. The listed examples include loss of points and disqualification from a competition or event. A notification triggering targeted testing is therefore distinct from a finding triggering a sanction. Keeping the article number beside the statement prevents an administrator from treating one notification as an automatic disqualification."
+      ]
+    },
+    {
+      "heading": "Follow a matter through the document",
+      "paragraphs": [
+        "Article two defines violations and includes the athlete’s personal responsibility for what enters their body. Article four covers the prohibited list and includes provisions relating to therapeutic-use exemptions. Testing and investigations sit in article five and analysis of samples in article six. The following sections distinguish initial review, notice and provisional suspension from a hearing and its decision. Later chapters separately cover appeals, confidentiality, education and the responsibilities of athletes and support personnel. A club contact looking for the process after notice should therefore consult the results-management provisions, while an athlete with a medication question needs the applicable list, professional advice and the appropriate exemption process. This entry describes the identified 2026 edition and its structure rather than offering a ruling on a particular case."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Article 11.1, p. 42",
+      "fact": "The testing threshold uses notification concerning more than one team member."
+    },
+    {
+      "locator": "Article 11.2, p. 42",
+      "fact": "Team and individual consequences can coexist under the specified conditions."
+    },
+    {
+      "locator": "Articles 7 and 8",
+      "fact": "Initial results management and a fair hearing have distinct provisions."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the 66-page 2026 PDF, focusing on contents, articles 2, 4 and 11 and the results-management structure.",
+    "note": "Retrieved 200 https://www.cmas.org/images/cmas_articles/84/CMAS-Anti-doping-Rules-2026.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/images/cmas_articles/84/CMAS-Anti-doping-Rules-2026.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "article:first-session"
+  ]
+}

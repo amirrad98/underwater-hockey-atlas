@@ -1,0 +1,58 @@
+{
+  "id": "sauwhf-refereeing",
+  "title": "SAUWHF Refereeing",
+  "inventoryIds": [
+    "rules:resources:sauwhf-refereeing"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "Competition and officials",
+  "tags": [
+    "English",
+    "competition"
+  ],
+  "summary": "South Africa’s referee page describes a four-official arrangement and two grades of national training. Its distinction between classroom completion, an online test and logged practical hours shows how an official progresses from learning the rules to receiving a certificate.",
+  "sections": [
+    {
+      "heading": "How the officials see and communicate play",
+      "paragraphs": [
+        "The three water referees rotate around the action so that one of them can observe what is happening at the bottom. They signal a goal or infringement, its reason and the side involved. The chief on deck uses a buzzer to communicate a stoppage or restart and can signal a team or referee timeout. A timekeeper handles player scoring details and time penalties while a computer system displays game time and score on screens at the pool. The separation of roles matters when several things happen close together. A water referee can see the action but may need the deck signal to reach all players. The chief, meanwhile, depends on an intelligible indication of both the decision and the team from the official who saw it."
+      ]
+    },
+    {
+      "heading": "From classroom to certificate",
+      "paragraphs": [
+        "The federation describes its first-level course as a two-hour classroom session offered according to demand, followed by an online examination requiring ninety per cent. Meeting that mark results in a database entry, with the certificate following completion of logged practical hours. Certificates are described as valid for two years. The second course requires an up-to-date first-level certificate, gives three classroom hours and also requires ninety per cent in the examination. A candidate for level two must additionally be judged competent by an international referee. The page describes that term in relation to invitation to the World Championships. The federation directs interested players to their club or province and says regional senior referees run the courses. An examination mark alone therefore does not document completion of the entire pathway."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "How can you ref underwater?",
+      "fact": "Three water referees and one deck chief are the arrangement described."
+    },
+    {
+      "locator": "Level 1",
+      "fact": "Database entry precedes issue of the certificate after practical hours."
+    },
+    {
+      "locator": "Level 2",
+      "fact": "The second grade includes a competence decision by an international referee."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://sauwhf.co.za/refereeing/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "South African Underwater Hockey Federation",
+    "url": "https://sauwhf.co.za/refereeing/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

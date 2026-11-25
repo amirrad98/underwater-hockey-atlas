@@ -1,0 +1,58 @@
+{
+  "id": "fedas-spanish-historical",
+  "title": "Reglamento Hockey Subacuático",
+  "inventoryIds": [
+    "rules:resources:fedas-spanish-historical"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "Competition and officials",
+  "tags": [
+    "Spanish",
+    "competition"
+  ],
+  "summary": "A Spanish translation preserves the tenth edition of the international playing rules as presented in July 2011. Its chief value today is historical, including the numbering used for the duties of water referees and the signals for different decisions.",
+  "sections": [
+    {
+      "heading": "Follow an official through a restart",
+      "paragraphs": [
+        "The title page identifies volume two of two as the playing rules. The companion volume covers tournament organisation and requirements for the playing area. On printed page nine, section 12.3.2 assigns several shared duties to the water referees. Before play, they inspect player and team equipment. When a goal or an infringement requires a stoppage, they communicate with the chief referee. They are also responsible for determining appropriate sanctions and for checking the puck’s position before indicating readiness to restart. Correct alignment of the goals is expressly included. This sequence is useful to readers of old match notes because the same officials have responsibilities before the buzzer, during the decision and again before the next restart."
+      ]
+    },
+    {
+      "heading": "Signals and the edition boundary",
+      "paragraphs": [
+        "The signal list numbers a goal separately from no goal or a successfully defended penalty shot. A penalty shot is distinguished from a penalty goal, and a team timeout has another numbered signal. Later entries distinguish obstruction and physical interference from illegally stopping the puck and stick infringements. Section 12.3.2.8 also addresses a stoppage following an accident or injury and assistance to the injured player at the pool edge. A Spanish-speaking reader can use this grouping to interpret older reports that refer only to a signal name or a tenth-edition clause. The original label is volume two, version 10.00. Contemporary version thirteen combines material differently, so a 2011 article number should stay attached to its edition whenever carried into a historical citation."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Title page",
+      "fact": "The Spanish translation credits Marta Pons de Molina."
+    },
+    {
+      "locator": "12.3.2.6–7",
+      "fact": "Puck placement and alignment of the goals are water-referee responsibilities."
+    },
+    {
+      "locator": "13.1.10–11",
+      "fact": "The signal for a penalty shot is separately numbered from the penalty goal."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read printed pages 1–3, 9 and the signal sections of the 48-page Spanish historical PDF.",
+    "note": "Retrieved 200 https://fedas.es/wp-content/uploads/2015/05/Hockeysub-Reglas-Internacionales-II.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FEDAS / CMAS, translation by Marta Pons de Molina",
+    "url": "https://fedas.es/wp-content/uploads/2015/05/Hockeysub-Reglas-Internacionales-II.pdf",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

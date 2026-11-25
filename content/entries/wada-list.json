@@ -1,0 +1,58 @@
+{
+  "id": "wada-list",
+  "title": "WADA Prohibited List",
+  "inventoryIds": [
+    "rules:resources:wada-list"
+  ],
+  "category": "safety-health",
+  "subcategory": "Safety evidence and guidance",
+  "tags": [
+    "health",
+    "supervision"
+  ],
+  "summary": "WADA’s searchable Prohibited List distinguishes substances from methods and the periods or sports in which prohibitions apply. Its guidance explains the annual transition and why a failed search for a particular spelling cannot establish clearance to use a product.",
+  "sections": [
+    {
+      "heading": "Choose the applicable list and category",
+      "paragraphs": [
+        "The agency says the list is updated at least annually, with the next version published in October and taking effect on 1 January. The publication date and effective date can therefore fall in different calendar years. This matters to an athlete reading a forthcoming edition while competing under the edition still in force. The official text is published in English and French. The search interface separates substances, methods and beta-blockers, and offers filters for all times, in competition and particular sports. A reader needs to identify both what is being looked up and the circumstances in which the rule applies. Two athletes searching the same word may still need to check different sport-specific or competition conditions in the actual list."
+      ]
+    },
+    {
+      "heading": "What to do with search results",
+      "paragraphs": [
+        "WADA explains that the tool groups its results by category. Similarity between names can cause a category to appear in a search, so a match in the results is a starting point for opening the complete category and reading it in context. The reverse is equally important. WADA directs people who cannot find a substance or method to verify the status with their anti-doping organisation. An empty result is insufficient evidence that an ingredient or treatment is permitted. The site provides a separate route to the official list and related international standards. For a hockey player, recording the year of the consulted list and referring specific medication questions to qualified professionals and the responsible organisation is more defensible than relying on a general description of a product."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Latest version section",
+      "fact": "October publication precedes the following January effective date described on the site."
+    },
+    {
+      "locator": "Filters",
+      "fact": "The website distinguishes all times, in-competition and sport-specific scope."
+    },
+    {
+      "locator": "Search guidance",
+      "fact": "The agency directs a reader to open the relevant category and read its full contents."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the official indexed WADA list page, including publication language, filters and search limitations.",
+    "note": "Retrieved 202 https://www.wada-ama.org/en/prohibited-list via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "World Anti-Doping Agency",
+    "url": "https://www.wada-ama.org/en/prohibited-list",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "article:first-session"
+  ]
+}

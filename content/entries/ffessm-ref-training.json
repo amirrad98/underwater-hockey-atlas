@@ -1,0 +1,58 @@
+{
+  "id": "ffessm-ref-training",
+  "title": "Formations des arbitres",
+  "inventoryIds": [
+    "rules:resources:ffessm-ref-training"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "French federation resources",
+  "tags": [
+    "France",
+    "federation"
+  ],
+  "summary": "French referee training combines licensing, first-aid preparation, classroom work and practical officiating. The federation identifies the authority for regional and national grades, minimum ages and the difference between a required qualification and recommended competitive experience.",
+  "sections": [
+    {
+      "heading": "First level in the region",
+      "paragraphs": [
+        "Candidates need federation membership, an appropriate competition licence during placements and examinations, the hockey first-aid qualification RIFAHS, and the age and experience specified for the grade. The first French level, AN1, is identified with CMAS level one and authorises club, departmental and regional competition. Regional committees organise training. One or more level-two officials provide theory using the current rules or material from the national referee body. A trainee also works in paired practical officiating with an AN2 at training or at an eligible competition. The examination can assess rules orally or in writing and also includes a physical test and practical refereeing in competition. The candidate must be sixteen on the examination date, a concrete condition distinct from the federation’s suggested competition experience."
+      ]
+    },
+    {
+      "heading": "What changes at national level",
+      "paragraphs": [
+        "AN2 adds national competition and participation in training referees at grades one and two. The national body designates the instructors. Candidates must be eighteen on the examination date and must have held AN1 for at least a year. The page separately recommends four to five years as a competitive player and two to three years of competitive refereeing. It asks for the application to be emailed to the person responsible for national training before 30 October of each season. Candidate resources include theoretical instruction on regulation and playing decisions, a sheet for evaluating officials, and physical-test scales for both twenty-five- and fifty-metre pools. The page describes three French grades altogether. A local organiser should identify the target grade before using an assessment sheet or assuming a regional course qualifies an official for national competition."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Entry conditions",
+      "fact": "RIFAHS is a prerequisite alongside an appropriate competition licence."
+    },
+    {
+      "locator": "AN1 assessment",
+      "fact": "Rules knowledge, a physical test and practical competition work are distinct components."
+    },
+    {
+      "locator": "AN2 entry",
+      "fact": "The required year holding AN1 is separate from the recommended experience."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/formations-des-arbitres via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM",
+    "url": "https://hockeysub.ffessm.fr/formations-des-arbitres",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "ffessm-ie"
+  ]
+}

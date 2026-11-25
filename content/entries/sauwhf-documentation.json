@@ -1,0 +1,59 @@
+{
+  "id": "sauwhf-documentation",
+  "title": "SAUWHF Documentation",
+  "inventoryIds": [
+    "rules:resources:sauwhf-documentation"
+  ],
+  "category": "clubs",
+  "subcategory": "Governance and policies",
+  "tags": [
+    "South Africa",
+    "provincial teams",
+    "junior nationals"
+  ],
+  "summary": "The federation’s documentation register groups its constitution with safeguarding, behaviour, provincial classification and tournament administration. Its linked junior policy explains the practical problem of admitting young players from provinces too small to field a complete team.",
+  "sections": [
+    {
+      "heading": "Find the appropriate governance document",
+      "paragraphs": [
+        "SAUWHF says its executive regularly reviews and updates the documents used to administer hockey. The register identifies the constitution separately from policies on safeguarding and managing behaviour. Another item addresses the classification of provincial teams specifically at junior nationals, while a tournament manual covers rules, regulations and guidance. A youth team manager thus has a more precise starting point than the constitution alone. A question about an athlete’s provincial team belongs first with the classification document; a question about the general running of the tournament belongs with the manual. The underlying filenames also identify a constitution dated March 2018, which helps explain why the register’s current availability is different from an edition date inside one of its documents."
+      ]
+    },
+    {
+      "heading": "What the provincial classification policy is trying to solve",
+      "paragraphs": [
+        "The linked policy starts with a tension familiar to small sports. A province may have too few players for a complete team, and playing for another province can let an otherwise excluded player attend nationals. The introduction says the practice should continue but also wants to prevent provinces taking outside players while leaving out their own. Section two identifies junior leagues, including a mixed under-ten category and separate girls’ and boys’ under-thirteen and under-sixteen entries. It allows the organising body to change the categories if there are too few team entries. This is specific evidence about the policy’s aim and the circumstances for adjusting a tournament. It does not, by itself, identify the final divisions or rosters at a particular year’s nationals."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Documentation register",
+      "fact": "The executive is identified as reviewing policies and adding new documents."
+    },
+    {
+      "locator": "Provincial classification, §1",
+      "fact": "Participation opportunities and protection of local player places are both explicit aims."
+    },
+    {
+      "locator": "Provincial classification, §2",
+      "fact": "The organising body can adjust available leagues in response to entries."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the federation register and sections 1–2 of its public provincial team classification PDF.",
+    "note": "Retrieved 200 https://sauwhf.co.za/documentation/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "South African Underwater Hockey Federation",
+    "url": "https://sauwhf.co.za/documentation/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

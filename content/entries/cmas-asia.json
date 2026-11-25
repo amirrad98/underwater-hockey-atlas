@@ -1,0 +1,58 @@
+{
+  "id": "cmas-asia",
+  "title": "CMAS national federations: Asia",
+  "inventoryIds": [
+    "world:sources:cmas-asia"
+  ],
+  "category": "world",
+  "subcategory": "International federation records",
+  "tags": [
+    "affiliation",
+    "Asia"
+  ],
+  "summary": "The Asian affiliation list identifies national and regional underwater bodies by their own names. Records for Abu Dhabi, Hong Kong China and Indonesia name hockey explicitly, while other entries from the same region identify different competitive disciplines.",
+  "sections": [
+    {
+      "heading": "Read the organisation underneath the geography",
+      "paragraphs": [
+        "Abu Dhabi Aquatics Club is listed with the sport committee. Finswimming, freediving and underwater hockey appear together in its discipline field. Hong Kong China provides an especially useful comparison because two organisations are displayed under the same geographical designation. Apnea Academy Hong Kong has freediving in its list. The Hong Kong China Underwater Association Limited includes hockey along with finswimming and visual activity, and has scientific and technical affiliations as well as sport. A visitor seeking a national introduction to hockey would have a reason to investigate the second record. The first record might still be relevant to a researcher studying freediving, but the page does not assign it the same hockey commission."
+      ]
+    },
+    {
+      "heading": "What an entry can establish about a host",
+      "paragraphs": [
+        "Indonesia’s ISSA record identifies the Indonesian Subaquatic Sport Association. Hockey is one of its named commissions, together with finswimming, freediving, sport diving and visual activity. This is evidence about the federation’s scope. Dates, host city, age categories and entry routes for an Indonesian event come from separate competition notices. The Cambodian record names its aquatics federation and lists finswimming, freediving and visual activity. Bangladesh appears under two acronyms, BFSA and USFB, and the latter names finswimming. India’s displayed association lists finswimming and target shooting. Grouping every one of these bodies into a hockey-only directory would obscure precisely the distinctions that CMAS publishes. For an atlas, preserve the displayed name, read the sport list and then look for local playing evidence."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Abu Dhabi",
+      "fact": "The aquatics club’s sport commission field includes hockey."
+    },
+    {
+      "locator": "Hong Kong China, HKCUA",
+      "fact": "The association is shown in all three committee categories."
+    },
+    {
+      "locator": "Indonesia, ISSA",
+      "fact": "The named underwater sport association explicitly lists hockey among its disciplines."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed CMAS regional directory and compared the named federation and sports-commission fields.",
+    "note": "Retrieved 403 https://www.cmas.org/national-federations/asia.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/national-federations/asia.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

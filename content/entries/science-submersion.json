@@ -1,0 +1,58 @@
+{
+  "id": "science-submersion",
+  "title": "Measured Submersion Times in Underwater Hockey",
+  "inventoryIds": [
+    "world:sources:science-submersion"
+  ],
+  "category": "safety-health",
+  "subcategory": "Safety evidence and guidance",
+  "tags": [
+    "health",
+    "supervision"
+  ],
+  "summary": "PubMed indexes the 2023 observational study by Lucky Meisenheimer Jr, John Meisenheimer and Jake A. Meisenheimer. The bibliographic record and abstract distinguish measured submersions from estimates made by people familiar with pools and with the game.",
+  "sections": [
+    {
+      "heading": "Which study the PubMed record identifies",
+      "paragraphs": [
+        "The record gives PMID 37583744, the PubMed Central identifier PMC10425162 and DOI 10.7759/cureus.41816. These identify the same July 2023 paper. A research bibliography could otherwise count its publisher-hosted article and PubMed abstract as two independent studies. The authors measured two thousand player submersions and compared the observed intervals with estimates from players and aquatics directors. The overall observed mean was eleven seconds with a standard deviation of 3.7 seconds. Aquatics directors estimated 22.7 seconds on average. The study therefore found a substantial difference between an observer’s impression of the sport and timing actual appearances during matches. It did not compare the effectiveness of two ways to train a player to stay underwater."
+      ]
+    },
+    {
+      "heading": "What the comparison can and cannot establish",
+      "paragraphs": [
+        "The abstract separates observations with puck involvement, averaging 12.1 seconds, from observations without it, averaging 9.3 seconds. The full paper explains that the reviewer had to see both ends of a submersion and excluded partial drops where a player did not enter the field of play. The unit of observation is a visible episode. Two thousand such episodes do not mean two thousand independent players attended a laboratory test. The authors discuss an extreme-apnoea classification in light of their measurements. An average, range or classification cannot establish a safe exposure for any swimmer, and the study should never be used to set duration targets. Play under appropriate supervision, never do breath-hold training alone and avoid hyperventilation. A player is free to surface whenever needed."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "PubMed citation",
+      "fact": "Cureus published the paper on 13 July 2023 as article e41816."
+    },
+    {
+      "locator": "Abstract, outcome comparison",
+      "fact": "Observed intervals with and without puck contact were reported separately."
+    },
+    {
+      "locator": "Full article, methods",
+      "fact": "Only episodes with identifiable submersion and resurfacing points were measured."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read indexed PubMed citation and abstract and cross-checked the published full-text methods.",
+    "note": "Retrieved 203 https://pubmed.ncbi.nlm.nih.gov/37583744/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "US National Library of Medicine / Cureus",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37583744/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "article:first-session"
+  ]
+}

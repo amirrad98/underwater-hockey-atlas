@@ -1,0 +1,60 @@
+{
+  "id": "nz-policies",
+  "title": "UWHNZ Policies and Reports",
+  "inventoryIds": [
+    "rules:resources:nz-policies",
+    "world:sources:uwhnz-policy"
+  ],
+  "category": "clubs",
+  "subcategory": "Governance and policies",
+  "tags": [
+    "New Zealand",
+    "membership",
+    "tournament forms"
+  ],
+  "summary": "New Zealand’s policy register separates routine membership administration, tournament requirements, financial governance and annual reporting. The index gives organisers a way to find both a policy and the separate document that puts it into use.",
+  "sections": [
+    {
+      "heading": "Membership, competitions and the club secretary",
+      "paragraphs": [
+        "UWHNZ describes the executive as responsible for reviewing and adding administrative material and invites suggestions through the secretary. The membership group contains the membership rules, code of conduct and club transfer request. A player changing clubs can therefore locate the actual request separately from the general rules of membership. The tournament group brings together concussion protocols, a dispensation request, puck policy and competitions manual. These concern different decisions, even when they arise at the same event. An organiser checking which puck to use should start with the puck policy, whereas someone seeking an exception needs to locate the request form. The public list does not say that sending a request automatically grants an exemption."
+      ]
+    },
+    {
+      "heading": "Claims, service recognition and reporting",
+      "paragraphs": [
+        "The other-documents group includes protection of children and young people, sport development and a financial policy identified specifically with reserves. For expenses it lists both a policy and a claim form. For life membership and service awards it likewise lists the policy and a nomination form. This pairing is useful when a club has already decided what it wants to submit but still needs to check the criteria for doing so. The reports section is a separate historical run. It lists annual reports from 2014 through 2026, and also lists draft minutes for the 2026 annual meeting. The word draft applies to the minutes entry. The presence of an annual report for the same year does not turn those draft minutes into a final record of meeting decisions."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Membership documents",
+      "fact": "A transfer request is listed alongside the membership rules and code of conduct."
+    },
+    {
+      "locator": "Tournament documents",
+      "fact": "The register places concussion protocols and puck policy in its tournament group."
+    },
+    {
+      "locator": "Reports",
+      "fact": "The reports list names draft 2026 minutes separately from the 2026 annual report."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockeynz.com/ABOUT-1/POLICIESREPORTS via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey New Zealand",
+    "url": "https://www.underwaterhockeynz.com/ABOUT-1/POLICIESREPORTS",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:safety"
+  ]
+}

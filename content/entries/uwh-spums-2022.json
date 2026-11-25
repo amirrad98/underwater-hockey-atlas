@@ -1,0 +1,58 @@
+{
+  "id": "uwh-spums-2022",
+  "title": "Underwater Hockey: SPUMS ASM 2022 talk",
+  "inventoryIds": [
+    "rules:resources:uwh-spums-2022"
+  ],
+  "category": "safety-health",
+  "subcategory": "Safety evidence and guidance",
+  "tags": [
+    "health",
+    "supervision"
+  ],
+  "summary": "Mike Davis’s presentation compares the available physiology literature with the questions that remain about underwater hockey. Several slides carefully distinguish observations made in other sports, a particular hockey player’s response and research proposals that had yet to produce measurements.",
+  "sections": [
+    {
+      "heading": "A curve from one player is not a team standard",
+      "paragraphs": [
+        "The slide on carbon dioxide response places a comparison curve beside the curve for an international underwater hockey player, citing work by Davis and colleagues from 1987. The lecturer specifically warns that not all breath-hold divers show that low response. Other slides distinguish hockey from underwater rugby and compare results from other breath-hold disciplines. On the respiratory, cardiovascular and metabolic response slide, the material on artistic swimming is accompanied by an explicit note about the absence of equivalent hockey data. That note is important to anyone quoting a value from the slides. A result in another sport may suggest a question, but does not become a measurement in hockey simply by appearing in a lecture about it."
+      ]
+    },
+    {
+      "heading": "Measurements the lecturer would like to see",
+      "paragraphs": [
+        "The investigation slide separates a laboratory comparison of elite athletes and matched controls from observations during a game. In play, it proposes examining the pattern of submersions, the surface interval, cumulative submerged time and possible differences by playing position. It also asks about heart rate, oxygen saturation and other physiological changes. The question mark beside differences by position is a useful indication that this is a research agenda. In the injury slides the lecturer notes that loss of consciousness can occur without a descent and that oxygen levels can change rapidly. The comparison offers no basis for targets for children or adults. Never practise breath holds alone, hyperventilate or try to match a duration from a chart. Study averages do not set safety limits for an individual."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "CO₂ response slides",
+      "fact": "The single-player curve is explicitly qualified by variation among divers."
+    },
+    {
+      "locator": "Investigating UWH and UWR",
+      "fact": "Laboratory and during-play investigations occupy separate parts of the slide."
+    },
+    {
+      "locator": "Slide dateline",
+      "fact": "The slides display 21 June 2023 although the Australian library labels the item with the 2022 meeting."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the Australian-hosted slide PDF, including the physiological comparisons, investigation proposal and injury slides.",
+    "note": "Retrieved 200 https://underwaterhockeyaustralia.org.au/assets/documents/policies/Underwater_hockey_talk_SPUMS_ASM_2022.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Australia / Mike Davis",
+    "url": "https://underwaterhockeyaustralia.org.au/assets/documents/policies/Underwater_hockey_talk_SPUMS_ASM_2022.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "article:first-session"
+  ]
+}

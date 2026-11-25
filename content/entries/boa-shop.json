@@ -1,0 +1,58 @@
+{
+  "id": "boa-shop",
+  "title": "BOA shop",
+  "inventoryIds": [
+    "coaching:sources:boa-shop"
+  ],
+  "category": "equipment",
+  "subcategory": "Suppliers and club equipment",
+  "tags": [
+    "equipment",
+    "buying guide"
+  ],
+  "summary": "The British association’s shop publishes tournament collection arrangements, member-account instructions and sample prices for hockey kit. Its event list differentiates preorder-only service from attendance and from events whose arrangements are still to be confirmed.",
+  "sections": [
+    {
+      "heading": "Collecting at a tournament",
+      "paragraphs": [
+        "The shop describes poolside delivery at selected events and tells customers to choose tournament collection at checkout. Its event list uses several different statuses. Junior regionals is marked preorder only, the student and alumni nationals entry is to be confirmed, and the women’s nationals 2026 line is marked attending. A player hoping to browse at the venue should distinguish an event where the shop has announced attendance from one where only a previously ordered item is being brought. A heading also advises customers returning after June 2020 to register a new account if they have not used the shop since then. For BOA members the page connects a standard ten per cent discount to registration using the same email address associated with the association membership login."
+      ]
+    },
+    {
+      "heading": "What the product and delivery notices tell a buyer",
+      "paragraphs": [
+        "Masks, mask straps, mouth guards and mouth pieces have separate product headings. Fins are likewise separate from fin retainers. Among the featured products the Curve Pro and Stealth Pro masks were each displayed at £18. The Koala stick appeared at £50, and the product annotation acknowledged that players can have different needs when choosing sticks. The storefront advertises free shipping on UK orders above £150 and describes support from experienced players. The threshold applies to the named UK destination and does not establish the price of international carriage. Together, the account notice, collection selector and product options explain why a club order involves more than putting together a list of catalogue prices. Both the event and the account used can affect the transaction described by the shop."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Poolside delivery notice",
+      "fact": "The checkout wording identifies tournament collection as the event option."
+    },
+    {
+      "locator": "Member account notice",
+      "fact": "The membership-linked email is the specified account identifier."
+    },
+    {
+      "locator": "Featured masks",
+      "fact": "Two featured mask models have the same displayed price and offer selectable variants."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://shop.gbuwh.co.uk/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association Shop",
+    "url": "https://shop.gbuwh.co.uk/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

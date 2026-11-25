@@ -1,0 +1,58 @@
+{
+  "id": "tuha-equipment",
+  "title": "Tasmania equipment and suppliers",
+  "inventoryIds": [
+    "coaching:sources:tuha-equipment"
+  ],
+  "category": "equipment",
+  "subcategory": "Suppliers and club equipment",
+  "tags": [
+    "equipment",
+    "buying guide"
+  ],
+  "summary": "Tasmania’s association sells equipment at the pool desk during pennant nights. Its equipment page distinguishes what players can obtain locally from specialist suppliers overseas and asks newcomers to talk with other players before buying.",
+  "sections": [
+    {
+      "heading": "What to ask for at the pool desk",
+      "paragraphs": [
+        "TUHA places the sale at the pool desk on pennant nights and says that staff can take either cash or card. The association directs questions and orders to an email contact. On the sale gallery, image file labels identify gloves, caps, masks and sticks, then smaller items including snorkel ties, snorkels, mouthguards, fin keepers and Lycra socks. Clothing has its own examples, including T-shirts, baseball caps, beanies and hoodies. This distinction can save a first-time player some confusion. A swimming cap for hockey and the baseball cap in the apparel group have very different purposes. The gallery is evidence of the range presented by the association. It does not tell a visiting player which glove hand or size will be at the desk on a particular night."
+      ]
+    },
+    {
+      "heading": "How TUHA describes the outside suppliers",
+      "paragraphs": [
+        "The association points players first to a conversation with other members before committing to a purchase. It names True Blue, Can Am, Hydro and the Underwater Hockey Shop. Its own short descriptions associate Hydro with New Zealand and the Underwater Hockey Shop with Belgium. The Tasmanian page describes Can Am as Canadian and mentions worldwide free shipping. The separate CanAm contact page in this library lists an address in Virginia in the United States. For a reader arranging an order, the distinction matters. One is a local association’s description of a supplier and the other is the supplier’s published contact information. Confirm an order’s destination, freight and availability with the seller. The association’s contact is the relevant one for the pennant-night desk."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Equipment and clothing",
+      "fact": "Both card and cash are named as payment methods at the pool desk."
+    },
+    {
+      "locator": "Sale gallery",
+      "fact": "Fin keepers and snorkel ties appear alongside full-size playing equipment."
+    },
+    {
+      "locator": "Other suppliers",
+      "fact": "Four named businesses follow the association’s local sale listing."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockey.com.au/shop.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Tasmanian Underwater Hockey Association",
+    "url": "https://www.underwaterhockey.com.au/shop.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

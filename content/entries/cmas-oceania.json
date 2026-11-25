@@ -1,0 +1,58 @@
+{
+  "id": "cmas-oceania",
+  "title": "CMAS national federations: Oceania",
+  "inventoryIds": [
+    "world:sources:cmas-oceania"
+  ],
+  "category": "world",
+  "subcategory": "International federation records",
+  "tags": [
+    "affiliation",
+    "Oceania"
+  ],
+  "summary": "The Oceania directory gives an unusually compact comparison. Australia and New Zealand both list underwater hockey, but their umbrella organisations have different committee affiliations and different sets of sports on their federation records.",
+  "sections": [
+    {
+      "heading": "Australia and New Zealand side by side",
+      "paragraphs": [
+        "CMAS identifies the Australian Underwater Federation as AUF. Its directory record includes scientific, technical and sport committees. The sports field lists finswimming, freediving, spearfishing, underwater hockey and underwater rugby. The New Zealand Underwater Association is identified as NZUA. Its entry shows technical and sport affiliation, with spearfishing and underwater hockey as the named commissions. The Australian list is broader in this comparison, but the difference is about the disciplines shown for these organisations. The page supplies neither membership totals nor numbers of registered hockey teams, so it cannot support a comparison of participation or competitiveness between the two countries. The direct evidence for hockey is the explicit sport field on each record."
+      ]
+    },
+    {
+      "heading": "From umbrella federation to the sport-specific organisation",
+      "paragraphs": [
+        "The linked national profiles supply stable identifying codes, AUS/F00 for Australia and NZL/F01 for New Zealand. The Australian profile names Docklands in Victoria in its address and the New Zealand profile gives Auckland addresses. These are federation contacts rather than verified pools or practice venues. The separate CMAS development committee table associates the Australian federation with the Australian hockey commission and names Underwater Hockey NZ under the New Zealand federation. This lets a reader follow two levels of organisation while keeping their names straight. Someone preparing for a New Zealand tournament would go on to the hockey organisation’s own rules, competition manual and event notice. Someone documenting national affiliation can cite the Oceania listing and the relevant federation code without assigning a pool to either contact address."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Australia profile",
+      "fact": "The Australian federation’s CMAS identifier is AUS/F00."
+    },
+    {
+      "locator": "New Zealand profile",
+      "fact": "NZL/F01 identifies the New Zealand Underwater Association."
+    },
+    {
+      "locator": "Oceania sport commissions",
+      "fact": "Spearfishing and hockey appear in the New Zealand discipline field."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed CMAS regional directory and compared the named federation and sports-commission fields.",
+    "note": "Retrieved 403 https://www.cmas.org/national-federations/oceania.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/national-federations/oceania.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

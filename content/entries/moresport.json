@@ -1,0 +1,59 @@
+{
+  "id": "moresport",
+  "title": "More-Sport underwater hockey",
+  "inventoryIds": [
+    "coaching:sources:moresport",
+    "wiki:sources:moresport"
+  ],
+  "category": "equipment",
+  "subcategory": "Suppliers and club equipment",
+  "tags": [
+    "equipment",
+    "buying guide"
+  ],
+  "summary": "More-Sport’s glove page specifies handedness, middle-finger measurements, upkeep and a one-use youth sponsorship scheme. These details let a coach distinguish the manufacturer’s fitting guidance from its claims about comfort and impact protection.",
+  "sections": [
+    {
+      "heading": "Choosing the hand and size",
+      "paragraphs": [
+        "The selector asks which hand will wear the glove and gives a range from a child size through XXXL. The sizing directions use the length of the middle finger with the hand open. The metric chart pairs each size with both a finger measurement and an overall glove length. For example, the medium row corresponds to an 8.2-centimetre middle finger and a 20.5-centimetre glove, while the large row gives 8.5 and 21 centimetres respectively. A buyer measuring only total hand length would be answering a different question from the one the vendor asks. The product description says the gloves are handmade and that small options can suit players aged eight to ten. Its suggested size exchange period is seven days after receiving an unsuitable glove."
+      ]
+    },
+    {
+      "heading": "Care and the youth discount code",
+      "paragraphs": [
+        "The supplier advises pushing the glove off from the wrist towards the edge of the hand rather than pulling on individual fingers. It calls for drying and storing the glove in its usual shape at ambient temperature, keeping it out of direct sun at outdoor tournaments and washing with soap and water. The vendor discourages machine washing and corrosive cleaning products. At the time of inspection the page displayed a tax-inclusive price of €35. Selecting sponsorship adds €5 to the purchaser’s order. The confirmation then supplies a single-use code which can be passed to a young player or entered on the young player’s order, reducing the displayed youth price to €28. The contribution and the recipient’s discount have different amounts and occur on different orders."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Size guide, metric chart",
+      "fact": "The child entry pairs a seven-centimetre finger with an 18.3-centimetre glove."
+    },
+    {
+      "locator": "Precautions of use",
+      "fact": "The maker warns against taking a glove off with the teeth."
+    },
+    {
+      "locator": "Sponsorship instructions",
+      "fact": "The discount is provided by a code in the order recap email."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwhstore.more-sport.com/en/articles/11-glove-for-underwater-hockey.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "More-Sport",
+    "url": "https://uwhstore.more-sport.com/en/articles/11-glove-for-underwater-hockey.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

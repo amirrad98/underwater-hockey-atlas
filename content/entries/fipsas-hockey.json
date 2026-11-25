@@ -1,0 +1,59 @@
+{
+  "id": "fipsas-hockey",
+  "title": "Hockey Subacqueo: national regulations and documents",
+  "inventoryIds": [
+    "rules:resources:fipsas-hockey",
+    "world:sources:fipsas-hockey"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "Competition and officials",
+  "tags": [
+    "Italian",
+    "competition"
+  ],
+  "summary": "The Italian federation’s introduction gives the match format, playing area and officiating crew, then links to the national regulation and championship material. A reader can distinguish the sport overview from the technical requirements and a result in the news feed.",
+  "sections": [
+    {
+      "heading": "What an Italian newcomer is told",
+      "paragraphs": [
+        "The introductory text describes two fifteen-minute periods separated by three minutes and six players in the water for each side, with four reserves available. Players move a puck towards the opponents’ goal using a small stick. The suggested pool or portion of a pool is ten to fifteen metres wide, twenty to twenty-five metres long and 1.80 to four metres deep. The introduction describes two officials in the water and one on the surface. These figures are the federation’s summary of the game and identify the setting for Italian readers. A competition organiser still needs the regulation and event arrangements to establish what applies to the specific venue and championship."
+      ]
+    },
+    {
+      "heading": "Three different kinds of federation publication",
+      "paragraphs": [
+        "The page points to a season circular, a national hockey regulation and a particular regulation for the absolute Italian championship. The national PDF reached through the page identifies approval by the federal council on 17 January 2020 under resolution 77. Its definitions separately address the court, goals, puck and stick, referring to diagrams in the annexes. Subsequent chapters turn to team composition and identification, equipment and officials. A news item dated 30 March 2026 announces Just Apnea as Italian champion, while an August 2025 item concerns the Europe/Africa intercontinental championship at Dordrecht. A news headline can document a named event or result, whereas the technical document tells a reader where to find the rules under which an event is organised. Those roles should stay distinct when citing this page."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Discipline description",
+      "fact": "A three-minute interval separates the two halves in the overview."
+    },
+    {
+      "locator": "National regulation, title page",
+      "fact": "The linked document gives resolution 77 and the January 2020 approval date."
+    },
+    {
+      "locator": "National regulation, §2",
+      "fact": "Goals, puck and stick are individually defined and associated with annexes."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the federation discipline page and the title page and contents of its linked Italian national regulation.",
+    "note": "Retrieved 200 https://fipsas.it/agonismo-subacqueo/hockey-subacqueo/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FIPSAS",
+    "url": "https://fipsas.it/agonismo-subacqueo/hockey-subacqueo/",
+    "language": "Italian",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

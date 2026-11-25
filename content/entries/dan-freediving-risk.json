@@ -1,0 +1,59 @@
+{
+  "id": "dan-freediving-risk",
+  "title": "Freediving Risk Assessments",
+  "inventoryIds": [
+    "rules:resources:dan-freediving-risk",
+    "wiki:sources:dan-freediving-risk"
+  ],
+  "category": "safety-health",
+  "subcategory": "Safety evidence and guidance",
+  "tags": [
+    "health",
+    "supervision"
+  ],
+  "summary": "This fourth-quarter 2023 article treats a freediving emergency plan as a set of decisions to make before entering the water. It covers site inspection, communication, evacuation and qualified supervision, and identifies questions that available research cannot yet answer.",
+  "sections": [
+    {
+      "heading": "Plan for the specific site",
+      "paragraphs": [
+        "The article recommends a written emergency action plan suited to the event and location. It asks the organiser to inspect the site, including access over rocks or a walkway and entry from a boat, as well as visibility, sea conditions, marine life and current. A route to the closest appropriate medical facility should be identified again even when the venue is familiar. The article distinguishes knowing the route from having someone assigned to drive the chosen means of evacuation. It likewise distinguishes possessing a phone from confirming that it can actually connect at the site. Alternative means of communicating with emergency services may be needed in remote locations. These are organisational considerations that a hockey club can recognise when writing its own pool-specific plan."
+      ]
+    },
+    {
+      "heading": "Qualified people and decisions to stop",
+      "paragraphs": [
+        "DAN emphasises in-person instruction from a qualified freediving instructor and says a checklist cannot replace that training. It identifies abandoned buddy procedures and attempts to push limits among circumstances associated with serious incidents. It also urges people to be candid about earlier blackouts or barotrauma and to decide against diving when unwell or unprepared. Never undertake solo breath-hold training or hyperventilate. The author explicitly raises open research questions about cumulative effects and comparisons between shallow recreational activity and deep organised competition with dedicated safety divers. The uncertainty is another reason to avoid turning a competition example into a duration goal. A pool hockey session and an open-water freedive involve different conditions, and a published observation cannot establish an individual safety limit."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Evacuation methods",
+      "fact": "The author asks for a designated driver as well as a preplanned route."
+    },
+    {
+      "locator": "Communication",
+      "fact": "Cellular reception at the dive site is part of the check."
+    },
+    {
+      "locator": "Issue credit",
+      "fact": "Alert Diver identifies the article with its fourth-quarter 2023 issue."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://world.dan.org/alert-diver/article/freediving-risk-assessments/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Divers Alert Network / Alert Diver",
+    "url": "https://world.dan.org/alert-diver/article/freediving-risk-assessments/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "article:first-session"
+  ]
+}

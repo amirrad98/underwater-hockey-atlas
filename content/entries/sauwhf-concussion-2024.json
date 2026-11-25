@@ -1,0 +1,59 @@
+{
+  "id": "sauwhf-concussion-2024",
+  "title": "SAUWHF Concussion Protocol",
+  "inventoryIds": [
+    "rules:resources:sauwhf-concussion-2024"
+  ],
+  "category": "safety-health",
+  "subcategory": "Concussion policies",
+  "tags": [
+    "South Africa",
+    "first aid",
+    "incident records"
+  ],
+  "summary": "The federation’s November 2024 concussion protocol gives tournament organisers explicit duties for medical clearance, a designated first responder and recording incidents. The document describes how reports move from an event to the federation’s executive.",
+  "sections": [
+    {
+      "heading": "An injury below the surface",
+      "paragraphs": [
+        "The introduction and background identify a particular difficulty in hockey. An incident can take place on the bottom where only the people in the water can see it or reach the player directly. The protocol therefore includes water referees among those who need to recognise a possible injury and know the event response. In its tournament section, a player showing concussion symptoms cannot play without medical clearance satisfactory to the tournament director. A player with a concussion in the preceding month must produce a medical certificate, with responsibility placed on schools, clubs or players. The protocol also calls for strict enforcement of the applicable dangerous-play penalties. For an individual injury, the event responder and medical professionals need to make the clinical decisions."
+      ]
+    },
+    {
+      "heading": "Two implementation dates and a reporting chain",
+      "paragraphs": [
+        "The first-aid section requires tournaments to have a dedicated responder with a current first-aid qualification from 1 October 2024. The reporting section then sets 12 November 2024 as the effective date for recording all concussions at SAUWHF tournaments. It directs the organiser to appendix two and refers to SCAT5 as an assessment tool for medical professionals. The document calls for central records protected by appropriate privacy controls, monitoring for repeat incidents and quarterly reporting to the executive governance meeting. These administrative steps address both the immediate event and what the federation can learn across events. The document’s identifier and date make it possible to distinguish the South African protocol from the older New Zealand policy, even where the subject and wording are related."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Document control, p. 1",
+      "fact": "The protocol is marked POLCONC-01, November 2024, revision zero."
+    },
+    {
+      "locator": "First Aid Training",
+      "fact": "A dedicated responder is required, with a current first aid certificate."
+    },
+    {
+      "locator": "Reporting",
+      "fact": "The policy explicitly mentions quarterly reports to the executive governance meeting."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the South African 11-page protocol, including its document control, tournament conditions, first aid and reporting sections.",
+    "note": "Retrieved 200 https://sauwhf.co.za/wp-content/uploads/2025/01/Concussion-protocol-final.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "South African Underwater Hockey Federation",
+    "url": "https://sauwhf.co.za/wp-content/uploads/2025/01/Concussion-protocol-final.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "nz-concussion-2019"
+  ]
+}

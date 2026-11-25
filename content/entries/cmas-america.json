@@ -1,0 +1,58 @@
+{
+  "id": "cmas-america",
+  "title": "CMAS national federations: America",
+  "inventoryIds": [
+    "world:sources:cmas-america"
+  ],
+  "category": "world",
+  "subcategory": "International federation records",
+  "tags": [
+    "affiliation",
+    "Americas"
+  ],
+  "summary": "CMAS lists multiple organisations for some countries in the Americas. Hockey is expressly associated with CUGA in Canada, USOA in the United States and FEDECAS in Colombia. Two Brazilian records carry materially different information.",
+  "sections": [
+    {
+      "heading": "Canadian and United States records",
+      "paragraphs": [
+        "The Canadian Underwater Games Association is listed under the sport committee with two commissions, underwater hockey and underwater rugby. Canada’s AMCQ entry instead names a Quebec instructors’ association and identifies freediving. The country label alone would lose the distinction between their responsibilities. In the United States group, the Underwater Society of America includes hockey, rugby and other disciplines in its sport portfolio. The Professional Institute of Dive Educators is identified with the scientific and technical committees, and the U.S. Freediving Federation with sport and freediving. A researcher looking up a US hockey official can therefore identify the relevant organisation using the sport field before turning to the national federation’s own referee or club directory."
+      ]
+    },
+    {
+      "heading": "When a name remains in the directory",
+      "paragraphs": [
+        "Brazil has an entry for CBES that lists hockey and rugby alongside finswimming, freediving and spearfishing. The separate CBPDS record is explicitly marked suspended. Keeping the status attached to that particular record avoids two errors. A historical CBPDS source can still be accurately identified, and its label does not transfer to another Brazilian organisation. Elsewhere, the Argentine FAAS record includes hockey among a wider set of activities, and Colombia’s FEDECAS lists both hockey and rugby. Chile’s shown federation has finswimming, freediving, spearfishing and visual activity. A missing sport in a particular organisation’s CMAS field is insufficient evidence that nobody plays it in that country. A local club, a federation affiliation and a national team entry each require their own source."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Canada, CUGA",
+      "fact": "Both hockey and rugby are named as underwater team sports."
+    },
+    {
+      "locator": "Brazil, CBPDS",
+      "fact": "Suspension is printed on the CBPDS record itself."
+    },
+    {
+      "locator": "United States, USOA",
+      "fact": "The Underwater Society of America is the named US body whose disciplines include hockey."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed CMAS regional directory and compared the named federation and sports-commission fields.",
+    "note": "Retrieved 403 https://www.cmas.org/national-federations/america.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/national-federations/america.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

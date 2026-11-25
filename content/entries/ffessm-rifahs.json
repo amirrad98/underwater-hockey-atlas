@@ -1,0 +1,58 @@
+{
+  "id": "ffessm-rifahs",
+  "title": "RIFA - Hockey Subaquatique (RIFAHS)",
+  "inventoryIds": [
+    "rules:resources:ffessm-rifahs"
+  ],
+  "category": "safety-health",
+  "subcategory": "French federation resources",
+  "tags": [
+    "France",
+    "federation"
+  ],
+  "summary": "RIFAHS is the French federation’s hockey-specific first-aid training. It prepares participants to help someone injured during hockey until emergency responders take over, and appears as an entry requirement in several otherwise different coaching and officiating pathways.",
+  "sections": [
+    {
+      "heading": "Where first aid enters a hockey qualification",
+      "paragraphs": [
+        "The federation expands the abbreviation as training in reactions and intervention when an underwater accident occurs, adapted specifically to hockey. The objective covers both knowledge and practical ability to carry out actions that preserve the injured person’s physical integrity before rescue services assume care. Its stated endpoint is therefore a handover to responders. The page does not present a medical diagnosis or a catalogue of techniques for an untrained reader to perform. It explains the purpose of formal instruction. A volunteer interested in teaching novices and one interested in officiating may arrive at this page for different reasons, but they share the need for preparation for an accident at a hockey session."
+      ]
+    },
+    {
+      "heading": "Training document and validation record",
+      "paragraphs": [
+        "The French index identifies RIFAHS as a prerequisite for initiator training, the federal coaching grades MEF1 and MEF2 and training as a referee. The downloads distinguish a document describing the training from a separate validation sheet. One is the place to look for the detailed programme and the other is the administrative instrument that records validation. Reading the short web overview supplies neither practical experience nor a validation record. That distinction also explains why the later French initiator page mentions RIFA HS when describing responsibility for safe club practice. At a club, confirming who holds the appropriate qualification and who is taking responsibility for the session are concrete organisational questions. The January 2019 article supplies the name and role of the qualification that should appear in that discussion."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Training objective",
+      "fact": "The described period of intervention ends when the rescue services take over."
+    },
+    {
+      "locator": "Prerequisites paragraph",
+      "fact": "The two federal coaching awards are identified individually as MEF1 and MEF2."
+    },
+    {
+      "locator": "Downloads",
+      "fact": "A validation form is listed separately from the RIFAHS training document."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/rifahs via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM",
+    "url": "https://hockeysub.ffessm.fr/rifahs",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "ffessm-ie"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "nz-ref-resources",
+  "title": "UWHNZ Referee Resources",
+  "inventoryIds": [
+    "rules:resources:nz-ref-resources",
+    "world:sources:uwhnz-referee"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "National refereeing resources",
+  "tags": [
+    "national federation",
+    "officials"
+  ],
+  "summary": "UWHNZ explains the adoption of version thirteen at its tournaments from 2025. The national notice dates the international approvals, describes the change from two parts to one, and distinguishes changes in playing rules from the revised tournament regulations.",
+  "sections": [
+    {
+      "heading": "What changed in the rulebook",
+      "paragraphs": [
+        "The New Zealand association traces the update to a review by the CMAS College of Referees in 2024. It records national federation approval at an October meeting followed by approval by the CMAS board in February. Among the changes it identifies the combination of the previous two parts into a single document. That change in structure matters when a referee looks up a reference written against an older volume. The notice separately names clarification of advantage and of the periods for timeouts. It also mentions spelling, grammar and changes intended to make wording consistent. It does not give the complete wording of a new advantage decision on the landing page. For an actual match decision the relevant version thirteen rule remains the appropriate text to inspect."
+      ]
+    },
+    {
+      "heading": "Which publication New Zealand adopted",
+      "paragraphs": [
+        "The operative domestic statement is specific. UWHNZ says that version thirteen will be used at all its tournaments from 2025. It links the playing rules and a separate summary of changes, allowing someone briefing experienced officials to locate both the current wording and a description of what moved. The following paragraph discusses the tournament regulations, previously known as procedures and obligations. Their update includes provisions for the new intercontinental championships. A question about that competition structure should therefore start with the tournament publication rather than the timeout clarification in the playing rules. The notice also records an intention to consider other changes during 2025. That intention is evidence of the review process, not evidence that any particular further amendment was adopted."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Rules update, national meeting",
+      "fact": "The national federation meeting is dated 26 October 2024."
+    },
+    {
+      "locator": "Rules update, board meeting",
+      "fact": "CMAS board approval is dated 8 February 2025."
+    },
+    {
+      "locator": "Tournament regulations paragraph",
+      "fact": "The update refers to provisions for intercontinental championships."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockeynz.com/REFEREE-1/REFEREE-RESOURCES via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey New Zealand",
+    "url": "https://www.underwaterhockeynz.com/REFEREE-1/REFEREE-RESOURCES",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

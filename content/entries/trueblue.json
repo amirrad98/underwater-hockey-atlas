@@ -1,0 +1,60 @@
+{
+  "id": "trueblue",
+  "title": "True Blue Underwater Hockey Supplies",
+  "inventoryIds": [
+    "coaching:sources:trueblue",
+    "suppliers:sources:trueblue-home",
+    "suppliers:suppliers:true-blue"
+  ],
+  "category": "equipment",
+  "subcategory": "Suppliers and club equipment",
+  "tags": [
+    "equipment",
+    "buying guide"
+  ],
+  "summary": "True Blue groups its range into pucks, sticks, gloves, masks and other items. Its homepage also sorts goods by popularity, sale status and best sellers, which can cause the same product to appear in more than one part of the page.",
+  "sections": [
+    {
+      "heading": "Pucks, protective kit and classroom sticks",
+      "paragraphs": [
+        "The popular-products section identifies two different pucks, a multipurpose model and a soft model, both displayed at sixty dollars when checked. The same set of cards names a Columbian Glove, a pair of caps, polyester socks and F01 fins. The store lists the glove at eighty and the fins at seventy. School sticks appear in the best sellers section at thirty-five. A club looking at the homepage can therefore distinguish a stick specifically labelled for schools from a general hockey stick category, and a single puck type from a range that also includes a softer version. The visible card titles do not specify the quantities of school sticks a complete class would need or what floor material each puck suits."
+      ]
+    },
+    {
+      "heading": "Distinguish a repeated listing from a different item",
+      "paragraphs": [
+        "Clear and black versions of the Moray mask appear as separate listings. Each shows sixty reduced by twenty to forty in the observed display. Both versions also appear under sale products. That repetition indicates a change of browsing category, not four different mask models. Likewise, the general caps listing and the sale listing for a mismatched pair carry different descriptions. Under best sellers the supplier adds a webbing mask strap, which a reader replacing a small part might miss when looking only at the popular-products row. The Delta Elite snorkel is marked down from fifteen to ten on the captured page. All of these figures describe the retailer’s own storefront snapshot. They leave sizing, shipment and actual availability for the individual product selection."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Popular products",
+      "fact": "A soft puck and a multipurpose puck are listed separately."
+    },
+    {
+      "locator": "Sale products",
+      "fact": "Both colour variants of the Moray mask carry the same displayed reduction."
+    },
+    {
+      "locator": "Best sellers",
+      "fact": "School sticks and a webbing replacement mask strap appear in this group."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://true-blue.com.au/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "True Blue Underwater Hockey Supplies",
+    "url": "https://true-blue.com.au/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "article:first-session"
+  ]
+}

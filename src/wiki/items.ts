@@ -1,3 +1,4 @@
+import topics from './topics.json';
 import { earlierReferences, earlierHref } from './earlier-references';
 import { articles, places, resources } from '../data';
 import { drills, scenarios } from '../playbook/data';
@@ -15,6 +16,19 @@ export interface WikiItem {
   text: string;
   description: string;
 }
+const subjectByArticle: Record<string,string> = {
+  'start-here':'Game introductions', 'learning-path':'First sessions and courses', 'first-session':'First sessions and courses',
+  history:'History and development','world-guide':'International directories',rules:'International rulebooks and regulations',
+  'referee-pathway':'Referee education and assessment','fouls-signals-and-interpretations':'Referee education and assessment',
+  'equipment-and-pool-compliance':'International rulebooks and regulations', safety:'Breath-hold safety',
+  'concussion-and-return-to-play':'Concussion and medical response','fitness-and-evidence':'Concussion and medical response',
+  'safeguarding-and-clean-sport':'Clean sport','timber-whales':'TimberWhales in Prince George',
+  'puck-control':'Individual technique',passing:'Individual technique','read-the-strike':'Individual technique',
+  'team-support':'Team play and analysis',formations:'Team play and analysis',transition:'Team play and analysis',
+  'small-sided-games':'Coach education and manuals','video-review':'Team play and analysis',
+  equipment:'Equipment guidance and specifications','equipment-care':'Equipment guidance and specifications',
+  'diy-boundaries':'Club and pool equipment','coaching-pathways':'Coach education and manuals','library-navigation':'Research studies',
+};
 export const items: WikiItem[] = [
   ...Object.entries(earlierReferences).map(([id, ref]) => {
     const resource = resources.find((r) => r.id === id)!;
@@ -23,7 +37,7 @@ export const items: WikiItem[] = [
       title: resource.title,
       type: 'Earlier Atlas references',
       category: ref.category,
-      subcategory: 'Earlier Atlas references',
+      subcategory: ref.category === 'equipment' ? 'Equipment guidance and specifications' : ref.category === 'competition' ? 'Events and results' : ref.category === 'world' ? 'North America' : 'Game introductions',
       href: earlierHref(id),
       text: ref.paragraphs.join(' '),
       description: resource.note,
@@ -34,7 +48,7 @@ export const items: WikiItem[] = [
     title: a.title,
     type: a.originalLesson ? 'Lessons' : 'Articles',
     category: articleCategory(a.category),
-    subcategory: a.category,
+    subcategory: subjectByArticle[a.id],
     href: a.id === 'timber-whales' ? '#/about' : '#/atlas/wiki/' + a.id,
     text: JSON.stringify(a),
     description: a.summary,
@@ -64,7 +78,7 @@ export const items: WikiItem[] = [
     title: p.name,
     type: 'Places',
     category: 'world' as const,
-    subcategory: p.region,
+    subcategory: Object.hasOwn(topics.world,p.region) ? p.region : 'International directories',
     href: '#/atlas/world?place=' + encodeURIComponent(p.id),
     text: JSON.stringify(p),
     description: p.description,

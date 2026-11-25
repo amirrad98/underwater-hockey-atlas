@@ -57,3 +57,18 @@ The static asset lookup accounts for `Vary: Origin` on production script/style r
 The supported dot CLOUD browser `downloadMedia` route recovered 41 actual files: 40 JPEGs and one PNG, totaling 10,310,768 bytes. Local display files preserve the transferred bytes without cropping, conversion or other pixel edits. The media manifest records hashes, dimensions, original image/page URLs, rights and neutral caption provenance. Project-specific authorization is retained without asserting a public reuse license. The official gallery has 27 stills and six videos; the videos are excluded. The 2024–2025 page publishes no photos, and none are fabricated. The former photo-transfer blocker is resolved.
 
 CI runs the same type, lint, content, build, UI and production-offline commands. Check the feature PR’s actual status for the current remote commit.
+
+## Round 2 reader walk
+
+Chromium loaded 18 route types at 1440 × 900 and 390 × 844. Each opened with its own heading. The walk collected the rendered main text through the last section, checked the footer and measured document width. All 36 views fit their viewport and emitted zero page exceptions.
+
+| Pages | Reader checks |
+|---|---|
+| Club home, join, about, team, gallery | Practice and membership details, dates on expanded citations, roster context and gallery credits |
+| Wiki home, skills category, library | Beginner link and search, subject counts, collection headings, local source links and filter labels |
+| CMAS rules reading, BOA rules evidence | Rule clauses and related reading, raw publisher records behind the Evidence toggle |
+| Passing lesson, rules article | Lesson goals, practice links, citation spacing and scope of national rules |
+| Control-and-exit drill, recycle sequence | Setup, safety, player roles and progression controls |
+| World, suppliers, glossary, stick search | Map precision, supplier entry destinations, definitions and grouped search results |
+
+The walk identified authority codes in filter labels, a research instruction in a place description, and unnecessary editorial copy around lesson citations. These were corrected in the renderer or source importer. The browser suite additionally flagged beginner-link contrast and two internal instructions in expanded article bodies. The offline suite’s home-page assertion still expected the retired slogan; it now checks the wiki heading and all nine category links after offline reload.

@@ -611,3 +611,11 @@ header .site-switch a[aria-current] {
 .wk-collection th, .wk-collection td { padding: .6rem; text-align: left; border-bottom: 1px solid #c5d8df; }
 .wk-record h4 { margin-bottom: .25rem; }
 .wk-home .button.dark { background: #0c2a52; color: white; }
+
+.wk-page .wk-category-list { gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.wk-page .wk-category-list a { background: #f5f9fc; border: 1px solid #d3e1ec; border-radius: 8px; padding: 1rem; color: #103755; text-decoration: none; }
+.wk-page .wk-category-list a:hover, .wk-page .wk-category-list a:focus-visible { background: #e7f2f8; border-color: #93b8ce; }
+.wk-category-list a > svg { flex-shrink: 0; margin-top: .2rem; }
+.wk-category-list small { font-weight: 600; color: #365777; }
+.wk-category-list p { color: #2c414d; line-height: 1.48; }
+.wk-page .button.dark { text-decoration: none; }

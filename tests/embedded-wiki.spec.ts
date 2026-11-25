@@ -1,3 +1,4 @@
+import topics from '../src/wiki/topics.json';
 import {collectionNotes} from '../src/wiki/collection-copy';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
@@ -368,6 +369,7 @@ test('all wiki route families have category navigation and a breadcrumb, and art
 
 test('the home page orients readers and navigation uses one name per destination', async ({page,isMobile})=>{
   await page.setViewportSize({width:isMobile?390:1440,height:isMobile?844:900});
+  for (const item of items) expect(Object.keys(topics[item.category])).toContain(item.subcategory);
   const labels=new Map<string,string>(), paths=new Map<string,string>();
   for(const route of ['join','atlas']){
     await go(page,route);

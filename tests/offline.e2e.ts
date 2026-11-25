@@ -15,7 +15,8 @@ test('first load stores all core routes and local assets for offline reload', as
   expect(scope).toBe('http://127.0.0.1:4197/underwater-hockey-atlas/');
   await context.setOffline(true);
   await page.reload();
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('depth of play');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Underwater Hockey Wiki');
+  await expect(page.locator('.wk-home .wk-category-list a')).toHaveCount(9);
   for (const route of ['atlas/wiki/passing', 'atlas/glossary/support', 'atlas/world', 'join', 'about', '', 'atlas/search?q=passing', `atlas/drills/${drills[0].id}`, `atlas/board/${scenarios[0].id}`]) {
     await page.goto(`/underwater-hockey-atlas/#/${route}`);
     await page.reload();

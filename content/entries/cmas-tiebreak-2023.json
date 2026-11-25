@@ -10,40 +10,52 @@
     "rankings",
     "tiebreaks"
   ],
-  "summary": "CMAS lists a January 2023 determination concerning teams tied on points. It belongs to the interpretation of competition standings. The earlier guide identifies the subject and edition. Access to the original download required membership.",
+  "summary": "CMAS COR 1/23 explains how round-robin standings decide playoff opponents when several teams finish level. The calculation changes once only two teams remain. Three worked examples show how a side can finish first despite conceding more goals than another contender.",
   "sections": [
     {
-      "heading": "A tied table is a competition issue",
+      "heading": "Ranking a pair (P&O 3.7.1, pp. 2–3)",
       "paragraphs": [
-        "The title refers to teams tied in a points table, rather than two teams with the same score at the end of a match. That distinction is the reason to file the determination with tournament administration. The CMAS regulations index lists it independently from both the playing rules and tournament regulations."
+        "First take the result of the direct encounter. If that game was drawn, count all the wins within the section. If the win counts are equal, the team with fewer losses takes the higher seed. The next comparison is the number of goals conceded across the section. A coin toss settles a pair still inseparable. The determination clarifies the ambiguous reference to points allowed in 3.7.1.4. It means goals conceded, and the committee recommended making that unit explicit in the next text."
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Ranking a group (P&O 3.7.2, pp. 2–3)",
       "paragraphs": [
-        "On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The public list and an earlier guide supply the publication date and subject. The order of tiebreakers and any special cases in this January determination could not be checked against its own text."
+        "Work upwards from the lowest remaining seed. A team beaten in the relevant head-to-head comparisons drops out first. If the results form a circle, compare fewest wins, then most losses, then most goals conceded, using the round robin. Eliminate the lowest side and revisit the remaining group. When the group contracts to two, return to the start of the two-team procedure. Carrying the goals-against comparison forward could give the top seed to the wrong side."
+      ]
+    },
+    {
+      "heading": "Three worked draws (pp. 4–6)",
+      "paragraphs": [
+        "In the hypothetical seven-team competition, A, B and C each won five games and lost one. C allowed eleven goals, so finished third. B allowed only four, yet A took first because it beat B 3–2. Sheffield's 2019 under-24 men produced a similar circle. Turkey beat Great Britain, New Zealand beat Turkey, and Great Britain beat New Zealand. Fourteen goals conceded placed Turkey third. Great Britain's 2–1 win over New Zealand decided first place. In the 2015 under-23 women's example, Colombia beat the Netherlands, the Netherlands beat Great Britain, and Colombia drew with Great Britain. Great Britain was eliminated and Colombia ranked first."
+      ]
+    },
+    {
+      "heading": "Calling the toss (appendix 1, p. 7)",
+      "paragraphs": [
+        "The tournament director flips. Alphabetical order decides who calls in a two-team toss. With three teams, pair the first with the second, the second with the third, then the third with the first. The first-named side in each pairing calls. Two wins give the highest seed and two losses the lowest. Repeat the full cycle if it produces no ranking."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Index, Regulations",
-      "fact": "The listed determination is dated January 2023."
+      "locator": "Example 2, p. 5",
+      "fact": "The three Sheffield contenders all earned 27 points from ten games."
     },
     {
-      "locator": "Index listing",
-      "fact": "Its heading refers specifically to teams tied on a points table."
+      "locator": "Example 3, p. 6",
+      "fact": "The Spanish tournament example starts with three teams on eleven points."
     },
     {
-      "locator": "Earlier rules guide, event applicability",
-      "fact": "Confirm which edition applies with the event organisers."
+      "locator": "Determination, p. 8",
+      "fact": "The review endorsed the operation of section 3.7 and recommended a wording change to its fourth comparison."
     }
   ],
   "access": {
-    "status": "restricted",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
-    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The date and subject above rely on the public index and the catalog. The order of tiebreakers and any special cases in this January determination could not be checked against its own text. Retrieved 403 https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html via 2 HTTP requests."
+    "method": "Read all 8 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026.",
+    "note": "The rater received HTTP 200. A separate direct request from the implementation environment returned HTTP 403. The saved PDF was extracted page by page and compared with the article."
   },
   "attribution": {
     "publisher": "CMAS",
@@ -54,5 +66,6 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "pageCount": 8
 }

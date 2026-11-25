@@ -10,40 +10,64 @@
     "course standards",
     "national programmes"
   ],
-  "summary": "The CMAS course standards are one of three distinct publications on referee development. This item concerns the organization of referee education by national programs. Its publicly listed name should be distinguished from the standards overview and the detailed referee standards.",
+  "summary": "CMAS sets out the teaching staff, prerequisites, hours and assessments for two referee courses. A federation organizing a course needs to plan for supervised game appointments as well as classroom teaching, pool work and examination time.",
   "sections": [
     {
-      "heading": "Course standards in the referee document set",
+      "heading": "Staffing a first course (Level 1 §§1–4, p. 2)",
       "paragraphs": [
-        "The regulations index gives the course standards their own entry beside the general overview and the referee standards. An earlier rules guide connects this course document with the April 2024 publication announcement. It also gives a separate June file date. A national course organiser looking up the commission material therefore has three distinct titles to request, including one expressly concerned with the structure of referee courses."
+        "An active referee holding at least Level 2 directs the course and must meet national federation requirements. Assistants also need active Level 2 status or higher. For theory the recommended group is fifteen students per instructor and the absolute limit is thirty. In practical lessons a qualified teacher may supervise up to ten students. In game sessions the ratio changes to one teacher per candidate. This last requirement affects the number of simultaneous assessment opportunities a federation can schedule even if it has taught a large theory class together."
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "What beginners study (Level 1 §5, p. 3)",
       "paragraphs": [
-        "On 25 November 2026 local download requests were blocked and the web retrieval led to the federation sign-in screen. The earlier rules guide describes the document as a course-planning resource. The public list supplies its title. The file was unavailable for confirming contact hours, assessment format or instructor qualifications."
+        "The four-hour minimum for theory assigns an hour each to the rules and to calling fouls and following the appropriate procedure. Game procedures and course review each take half an hour. General topics, the introduction, officials' responsibilities and moving with play each take a quarter of an hour. General aspects and review are national components. The timetable recommends two hours of practical training including the fitness test. A federation can combine that work with game sessions provided it still includes the test. The game-session heading states a five-hour minimum while the rows total six and a half hours. Those rows specify at least ten supervised water games and five supervised chief games. The separate theory or oral assessment allowance is one hour."
+      ]
+    },
+    {
+      "heading": "Admission, examination and sign-off (Level 1 §§6–13, pp. 4–6)",
+      "paragraphs": [
+        "Entry starts at fourteen with written parental consent. The tournament director may limit an under-sixteen official to their own grade. Candidates complete a medical history or statement before entering the water and sign the forms their federation requires. The course specifies swimming competence and equipment-based checks. Classroom learning covers administration, progression to international roles, the court, care of player and referee equipment, ethics and anti-doping as well as the application of rules. In the pool and at the bench the candidate demonstrates chief, water, scoring and timing skills. Passing the theoretical assessment and evaluation game leads to Level 1 status. Initially the referee assists in the chief and water roles, progressing to independent appointments after sign-off."
+      ]
+    },
+    {
+      "heading": "Preparing a national course (Level 2 §§1–5, pp. 7–9)",
+      "paragraphs": [
+        "The director must be an experienced active Level 3 referee. Active Level 2 referees can assist. The staffing ratios are one international referee to twelve theory students, one Level 2 or higher to six practical students, and one Level 3 per candidate in game sessions. The theory minimum rises to seven hours. Specific rules and game management receive ninety minutes each. The chief referee's role and evaluation receive an hour apiece. The remaining half-hour units cover orientation, responsibilities, the scoring bench and selected fouls. Six hours of practical training with club or national teams are recommended."
+      ]
+    },
+    {
+      "heading": "Taking responsibility at a tournament (Level 2 §5.3–5.4, pp. 8–9)",
+      "paragraphs": [
+        "The thirteen-and-a-half-hour practical schedule assigns three games to the scoring bench, five to water work and three supervised chief appointments. An additional eight-hour assignment at a tournament gives the candidate experience assisting the tournament referee. Assessment takes another four and a half hours. It includes a theory exam, four national-level games in the water, two national games under supervision as chief and a beep test against the published fitness table."
+      ]
+    },
+    {
+      "heading": "Experience and award (Level 2 §§6–13, pp. 10–12)",
+      "paragraphs": [
+        "A candidate must be eighteen and have held Level 1 for at least two years. The minimum logbook contains thirty water games and ten as chief. The recommended preparation is fifty water games and twenty chief appointments. Medical and federation forms precede participation. The second-level curriculum expects more detailed knowledge of equipment operation and maintenance and of ethics, prohibited substances and the referee's place in the community. Alongside assessment of practical game skills the candidate now demonstrates competence assisting a tournament referee. Successful candidates can work independently at the bench, in the water and as chief, including those assignments at Category B and C events. The practical curriculum also prepares them to assist the tournament referee at national events."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Public index, Referee Course Standards",
-      "fact": "The federation lists a document specifically about referee courses."
+      "locator": "Course cover, p. 1",
+      "fact": "The committee labels this training programme version 1.0/2024."
     },
     {
-      "locator": "Earlier rules guide, publication details",
-      "fact": "The earlier download check timed out."
+      "locator": "Level 1 §5.3",
+      "fact": "The federation determines how supervised games are tracked."
     },
     {
-      "locator": "Earlier rules guide, scope",
-      "fact": "An earlier rules guide connects the framework with national training programmes."
+      "locator": "Level 2 §12.1",
+      "fact": "The advanced theoretical assessment may be written or oral."
     }
   ],
   "access": {
-    "status": "restricted",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
-    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . On 25 November 2026 local download requests were blocked and the web retrieval led to the federation sign-in screen. The description of its course-planning role comes from the catalog, checked against the index title. The file was unavailable for confirming contact hours, assessment format or instructor qualifications. Retrieved 403 https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html via 2 HTTP requests."
+    "method": "Read all 12 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026.",
+    "note": "The rater received HTTP 200. A separate direct request from the implementation environment returned HTTP 403. The saved PDF was extracted page by page and compared with the article."
   },
   "attribution": {
     "publisher": "CMAS",
@@ -54,5 +78,7 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "pageCount": 12,
+  "scale": "major"
 }

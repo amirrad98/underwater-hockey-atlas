@@ -11,40 +11,59 @@
     "residency",
     "eligibility"
   ],
-  "summary": "CMAS lists its March 2025 determination under player eligibility, citizenship and residency. It gives the Atlas a dated reference for that subject. The published heading alone does not establish a residence period or the evidence needed from a player.",
+  "summary": "The 2025 eligibility determination addresses players who can represent two countries through citizenship or residence. Seven examples show how an election carries forward between Category A championships and when a federation should seek an individual ruling.",
   "sections": [
     {
-      "heading": "What can be attributed to March 2025",
+      "heading": "The decision for 2025 (pp. 2–3, 8–9)",
       "paragraphs": [
-        "The federation’s public list puts the month and year in the determination’s title. That makes it possible to identify the narrow reference even when another document in the same list is called simply a player eligibility determination. CMAS lists the two documents under separate titles. A person compiling an event bibliography can cite the more specific one without implying that every eligibility question is covered by it."
+        "In preparing for three intercontinental tournaments scheduled for August, federations had to reconcile the version 1 tournament regulations with the eligibility terms of their tournament contracts. The national federations had approved the regulations in October 2024 and the CMAS board approved them on 8 February 2025. The commission placed the start of the eligibility rules at 1 January 2025. Its decision concerns an athlete who is eligible in more than one country and intends to compete in Category A. The election takes place in the year the player wants to compete. An athlete making that election in 2025 represents the chosen federation through 2027 and can next change on 1 January 2028. The election covers championships across regions. A move from one intercontinental competition to another does not open a new choice."
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Citizenship and residence at registration (rule 1.4.1.4, p. 6)",
       "paragraphs": [
-        "On 25 November 2026 both direct requests to this download were denied and a second retrieval service could not return the file. An earlier access check encountered a member sign-in. No eligibility definition, appeal route or exception from this particular document was available to check."
+        "A player qualifying as a citizen shows a passport at registration. A player qualifying by residence has to establish that they were resident in the country for the twelve months before the competition. A rental agreement, a utility bill or confirmation from an educational institution can support that claim. The commission encourages a federation to submit evidence ahead of the tournament for approval. The two routes matter in different ways to the squad. A citizen resident overseas might qualify for two sides while counting as a non-citizen only if selected by the country of residence."
+      ]
+    },
+    {
+      "heading": "How previous appearances affect the choice (appendix 1, p. 10)",
+      "paragraphs": [
+        "Consider a citizen of country A living in country B. In one example the player represented A in 2023 and B in 2024. In another the only previous appearance was for B in 2024. In a third the player has never represented either federation. Each can elect A or B in the first year of the new arrangement. The fourth example changes the basis of eligibility from residence to dual citizenship. Earlier appearances for both teams again leave the player the choice at the start of the 2025 cycle. These examples distinguish the date a player becomes eligible for a federation from the period of commitment that begins with the election."
+      ]
+    },
+    {
+      "heading": "Changes after selection (appendix 1, p. 11)",
+      "paragraphs": [
+        "Example five concerns a player who represented A in 2025 and subsequently acquired citizenship of B. Keeping the first citizenship gives the player a second route to eligibility, but it does not release the player for B's 2027 team. The next election described in the example starts in 2028 and runs until the opportunity to change in 2031. Example six changes one fact. To acquire the new citizenship this player had to renounce citizenship of A. The example does not assume the player can simply switch in 2027. The commission directs the case to an individual determination under the relevant tournament contract. The last player qualified for B by residence, then moved back to A and ceased to meet B's residence test. Their proposed appearance for A also requires a specific determination. For formal advice the appendix directs players to submit their circumstances to the underwater hockey events director."
+      ]
+    },
+    {
+      "heading": "Which squad can register (rules 1.4.1.1–3 and 1.4.1.6, pp. 4–7)",
+      "paragraphs": [
+        "Selection also depends on the federation being registered with CMAS and paying the underwater hockey fees. The limit of thirty per cent non-citizens applies to the whole squad registered at the tournament. Each athlete needs a current-year CMAS sports licence for underwater hockey. At the intercontinental tournaments, coaches, managers and referees who need pool-deck access also need sports licences. Beyond those checks the Sport Committee may impose additional restrictions on athletes changing nationality. The underwater hockey commission advises national federations when CMAS notifies it of changes to the contracts or their interpretation.",
+        "For example, on a registered squad of twelve, three non-citizens account for one quarter of the squad. Selecting a fourth would make the fraction one third, beyond the limit even if all four had already documented residence."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "CMAS index, determination title",
-      "fact": "Citizenship and residency are both named in the heading."
+      "locator": "Cover",
+      "fact": "The decision carries the reference COE 1/25."
     },
     {
-      "locator": "Date in title",
-      "fact": "The specific determination is identified as March 2025."
+      "locator": "Scope, p. 2",
+      "fact": "The world championships include elite, masters and age-group events."
     },
     {
-      "locator": "Earlier source description, region",
-      "fact": "The earlier description identifies CMAS as the international publisher."
+      "locator": "Application, p. 9",
+      "fact": "The three 2025 intercontinental competitions covered Asia–Oceania, Europe–Africa and the Americas."
     }
   ],
   "access": {
-    "status": "restricted",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
-    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . On 25 November 2026 both direct requests to this download were denied and a second retrieval service could not return the file. The rules catalog attributes the earlier failure to a login gate. No eligibility definition, appeal route or exception from this particular document was available to check. Retrieved 403 https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html via 2 HTTP requests."
+    "method": "Read all 11 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026.",
+    "note": "The rater received HTTP 200. A separate direct request from the implementation environment returned HTTP 403. The saved PDF was extracted page by page and compared with the article."
   },
   "attribution": {
     "publisher": "CMAS",
@@ -55,5 +74,7 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "pageCount": 11,
+  "scale": "major"
 }

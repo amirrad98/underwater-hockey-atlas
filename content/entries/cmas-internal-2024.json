@@ -10,40 +10,64 @@
     "commission",
     "internal regulations"
   ],
-  "summary": "The CMAS hockey index includes a document identified as its internal regulations for 2024/01. An earlier guide groups this document with the commission’s governance and procedures. It is a separate item in the index from the sporting rules that players use during a match.",
+  "summary": "Who can propose a change to underwater hockey, who gets to vote on it and who gives final approval? The January 2024 commission regulations distribute those powers between technical committees, national representatives and the CMAS board.",
   "sections": [
     {
-      "heading": "A governance reference from 2024",
+      "heading": "Appointments and representation (articles 1–2, pp. 2–3)",
       "paragraphs": [
-        "The international regulations index groups this document with the hockey commission’s regulations. Its identifier includes 2024/01. This provides a way to distinguish the governance document in an event bibliography from the later February 2025 playing rules and tournament regulations. The latter two cover different decisions: the playing rules govern incidents in the water, while the tournament regulations describe matters such as host responsibilities and the handling of protests."
+        "The underwater hockey commission reports to the chair of the CMAS Sport Committee. That chair proposes a commission director for appointment by the CMAS board. The director in turn submits the membership through the chair for board approval. Within underwater hockey the director chairs a board comprising a secretary general, a rules director and directors and deputies for events, refereeing, coaching and development. The four permanent technical committees each have a director and deputy. Both the events and referee committees include the rules director and deputy. A national federation can nominate one member for events, refereeing and development, and several coaches to the coaching college. Additional technical committees can be proposed to the commission director."
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Strategy and administration (articles 3–4, pp. 3–5)",
       "paragraphs": [
-        "Two local requests were denied on 25 November 2026 and a separate retrieval of the download failed. An earlier attempt required a member login. The public listing identifies the governance document. Its voting procedures, appointment rules and subsequent amendments remain unavailable."
+        "The director represents underwater hockey when the Sport Committee convenes and ensures the committees work together. Responsibilities range from the strategic development plan to championship organization, sponsorship, media and the technical evaluation of bids. The director also sets guidelines for coach and referee careers, certification and staff training. The secretary general maintains the official calendar, correspondence, minutes and documents. This office organizes three national federation meetings each year and quarterly commission meetings, tells federations when the colleges meet, maintains CMAS website material and prepares the annual report for the Sport Committee. Measuring performance against targets and using stakeholder feedback to improve events are explicit duties."
+      ]
+    },
+    {
+      "heading": "Events and the rules director (article 5, pp. 5–7)",
+      "paragraphs": [
+        "The events college elects its director and deputy for submission along the CMAS approval chain. Its remit includes bids for championships, international cups, club leagues, exhibitions and development events. An evaluation subcommittee prepares a reasoned report on the application of a federation or its designated local organizer. The events committee recommends a technical delegate. The director works with that delegate and the local organizing committee to deliver the event according to CMAS procedures and underwater hockey requirements. The rules director keeps the event procedures, minutes and change history. These organizational requirements sit alongside the playing rules that the same director maintains through the referee committee."
+      ]
+    },
+    {
+      "heading": "Referees, coaches and developing federations (articles 6–8, pp. 7–10)",
+      "paragraphs": [
+        "The referee college elects the rules director and deputy as well as its own director and deputy. Membership depends on satisfying the referee committee's requirements. Its director defines referee qualifications, develops long-term education and organizes international courses and seminars. Coaching has its own elected leadership, certification criteria and international education programme. Development helps emerging national federations establish championships, arranges education with the coaches and referees and supports national and international promotion. Each committee sends its proposals through the commission director for inclusion on the national representative meeting agenda. The coaching and development secretaries support their directors with meetings, records, legal obligations and official correspondence."
+      ]
+    },
+    {
+      "heading": "Federation participation (articles 9–10, pp. 10–11)",
+      "paragraphs": [
+        "Each federation can receive technical papers and send one appointed member to the national representative meeting. Voting depends on having fielded a team at a CMAS event during the previous two years. The affiliated federation signs an appointment form and can replace its representative using the same process. Meetings may be held remotely or in person. With no ballot planned, representatives need thirty days' notice. A meeting that will vote requires sixty days' notice with the proposals attached. The commission director and the four committees can all originate proposals. Decisions and documents then go to the CMAS board for approval."
+      ]
+    },
+    {
+      "heading": "Conduct of the ballot (article 11, pp. 11–13)",
+      "paragraphs": [
+        "The quorum is one quarter of eligible national representatives, including formal written abstentions. Abstentions cannot supply more than half of the majority. Each federation member has one vote and cannot vote by proxy or correspondence. A conscientious objector leaves during the ballot. A member with a legal conflict stays out of the discussion as well. A show of hands, a secret ballot, an agreed roll call or a digital meeting platform can record votes. Secrecy protects individuals where discretionary judgements are involved. The director or secretary closes and counts the ballot and announces the result. In an ordinary tie the relevant director has a casting vote. A tied secret ballot is repeated immediately, then deferred if still tied. A continuing tie at the next meeting goes to a nominal vote before a casting vote. The printed clause 6.4 also mentions a duel between opposing federations without specifying any procedure."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Regulations index",
-      "fact": "The entry is headed as internal regulations of UWH."
+      "locator": "Cover, p. 1",
+      "fact": "The board reference is BOD228 resolution 692/2023."
     },
     {
-      "locator": "Earlier guide, edition",
-      "fact": "The recorded designation is 2024/01."
+      "locator": "Article 2.4",
+      "fact": "The commission director may call additional meetings between quarterly sessions."
     },
     {
-      "locator": "Earlier guide, document description",
-      "fact": "The research places its subject within commission procedures."
+      "locator": "Article 11.1",
+      "fact": "The voting article names the national representative, referee, coaching and development meetings."
     }
   ],
   "access": {
-    "status": "restricted",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
-    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . Two local requests were denied on 25 November 2026 and a separate retrieval of the download failed. The catalog documents an earlier login requirement. The public listing and research record support the document’s identity but do not support stating a voting procedure, a committee appointment rule or a later amendment. Retrieved 403 https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html via 2 HTTP requests."
+    "method": "Read all 14 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026.",
+    "note": "The rater received HTTP 200. A separate direct request from the implementation environment returned HTTP 403. The saved PDF was extracted page by page and compared with the article."
   },
   "attribution": {
     "publisher": "CMAS",
@@ -54,5 +78,7 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "pageCount": 14,
+  "scale": "major"
 }

@@ -10,40 +10,59 @@
     "eligibility",
     "international participation"
   ],
-  "summary": "The international hockey commission lists a general player eligibility determination alongside another document specifically named for citizenship and residency. The two addresses remain separate so readers can identify which determination a particular competition cites.",
+  "summary": "CMAS COE 1/25 explains how to register a Category A squad under section 1.4.1 of the tournament regulations. A team must establish its federation’s standing, each player’s licence and eligibility, and the number of non-citizens on its tournament roster.",
   "sections": [
     {
-      "heading": "Two entries in the international regulations index",
+      "heading": "Why a clarification was needed (issue, p. 3)",
       "paragraphs": [
-        "CMAS lists a general player eligibility determination alongside a separate determination on citizenship and residency dated March 2025. CMAS lists the general document under eligibility. The second can be identified by its narrower subject and date. Both sit with commission interpretations, separate from the Rules of Play and the tournament regulations. A federation preparing a roster can use those distinct titles when requesting the governing documents."
+        "Federations preparing for the 2025 intercontinental championships faced two texts. The new underwater hockey tournament regulations had been adopted by federations the previous October and approved by the CMAS board in February. The championships also had contracts with eligibility provisions. Teams asked which rules would govern selection for the August tournaments. The commission answered by setting a common effective date, explaining the application of each clause and publishing examples for athletes whose eligibility changed between events. Both the eligibility download and the separately listed citizenship and residency determination carry the same decision number and text."
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Federation and team checks (clauses 1.4.1.1–3, pp. 4–5)",
       "paragraphs": [
-        "When checked on 25 November 2026, the public web retrieval of the general download reached a username and password form after local requests were refused. The federation lists the determination alongside its other eligibility documents. Eligibility of a particular player, which documents must be submitted and who approves an application all remain unverified here."
+        "The nation enters through a national federation properly registered with CMAS. Its underwater hockey fees must have been paid. An athlete needs a valid CMAS sports licence for underwater hockey for the year of competition. At an intercontinental championship the pool-deck requirement also catches members of the delegation who will never enter the water as players. The guidance specifically names coaches, managers and referees. For the foreign-player limit, count the players registered for the tournament as a squad. Non-citizens can make up at most thirty per cent of that group. A six-player unit selected for a particular passage of play is a different group from the tournament roster used in this calculation.",
+        "For a team registering ten athletes, three non-citizens exactly meet the permitted proportion. If a citizen then withdraws before registration and the squad falls to nine, the same three would exceed the limit. The roster size as well as each player’s status affects the calculation."
+      ]
+    },
+    {
+      "heading": "Evidence for an individual (clauses 1.4.1.4–6, pp. 6–7)",
+      "paragraphs": [
+        "For the citizenship route, registration staff confirm nationality from the passport. An athlete relying on residence must document at least the twelve months immediately preceding the tournament. Housing records, household bills and confirmation from a school or other educational institution are examples of acceptable supporting material. Federations are encouraged to send that documentation for a decision in advance so that a registration question can be resolved before the team arrives. A change of nationality can also bring restrictions imposed by the CMAS Sport Committee. When the underwater hockey commission receives notice of a contractual change or interpretation it communicates it to the federations."
+      ]
+    },
+    {
+      "heading": "Duration and scope of an election (pp. 2, 8–9)",
+      "paragraphs": [
+        "The rules took effect on the first day of 2025. Players who have dual citizenship or qualify for another nation through residence choose the federation in the year they intend to play. They remain committed for three years. The commitment applies to Category A participation, including world championships for elite, masters and age-group sides, continental and intercontinental championships and the multisport events specified in the determination. For the inaugural election the calendar runs through the end of 2027. An athlete deciding whether to accept selection therefore has to consider competitions beyond the one for which registration is currently open."
+      ]
+    },
+    {
+      "heading": "Selection questions in practice (appendix 1, pp. 10–11)",
+      "paragraphs": [
+        "The appendix works through both first-time entrants and returning players. A citizen resident in another eligible country had a fresh election in 2025 whether they had previously played for both sides, just the country of residence, or neither. The same starting choice applied to a dual citizen who had represented different countries in the two preceding seasons. After the election, acquiring a second citizenship while retaining the first does not by itself make the athlete available for the other side in 2027. In that example a new choice in 2028 commits the athlete through 2030. Two other cases are left for a contract-specific decision. One athlete had to surrender their original citizenship to obtain the new one. Another left the country they had represented as a resident and wished to represent their country of citizenship instead. In both circumstances the events director is the point of contact for an individual ruling before a federation relies on that athlete for selection."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Regulations, general determination",
-      "fact": "A separate link names player eligibility as its subject."
+      "locator": "Issue, p. 3",
+      "fact": "The board approved version 1 of the tournament regulations on 8 February 2025."
     },
     {
-      "locator": "Regulations, March 2025 entry",
-      "fact": "A second title expressly mentions citizenship and residency."
+      "locator": "Rule review, p. 5",
+      "fact": "The squad cap and sports licence are identified as continuing requirements."
     },
     {
-      "locator": "Earlier description, date or version",
-      "fact": "No date is asserted for the general listing."
+      "locator": "Application, p. 9",
+      "fact": "The 2025 championship guidance names three regional tournaments."
     }
   ],
   "access": {
-    "status": "restricted",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
-    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . When checked on 25 November 2026, the public web retrieval of the general download reached a username and password form after local requests were refused. The federation lists the determination alongside its other eligibility documents. Eligibility of a particular player, which documents must be submitted and who approves an application all remain unverified here. Retrieved 403 https://www.cmas.org/document/rule-determination-player-eligibility/download.html via 2 HTTP requests."
+    "method": "Read all 11 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026.",
+    "note": "The rater received HTTP 200. A separate direct request from the implementation environment returned HTTP 403. The saved PDF was extracted page by page and compared with the article."
   },
   "attribution": {
     "publisher": "CMAS",
@@ -54,5 +73,7 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "pageCount": 11,
+  "scale": "major"
 }

@@ -1,9 +1,9 @@
 {
   "canonicalSources": 241,
   "accessCounts": {
-    "read": 203,
-    "partial": 23,
-    "restricted": 9,
+    "read": 212,
+    "partial": 22,
+    "restricted": 1,
     "unavailable": 6
   },
   "representedRecords": 301,
@@ -42,84 +42,12 @@
       "reason": "On 25 November 2026 Google Maps identified this as a limited public view. It showed the facility and its address; arrangements for hockey practice need confirmation from the club."
     },
     {
-      "entry": "cmas-citizenship-2025",
-      "title": "Rules Determination: Player Eligibility, Citizenship, Residency",
-      "url": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
-      "status": "restricted",
-      "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 both direct requests to this download were denied and a second retrieval service could not return the file. An earlier access check encountered a member sign-in. No eligibility definition, appeal route or exception from this particular document was available to check."
-    },
-    {
-      "entry": "cmas-corner",
-      "title": "Rules Determination: Delay of Game (The Corner Rule)",
-      "url": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
-      "status": "restricted",
-      "checkedOn": "2026-11-25",
-      "reason": "The CMAS listing displayed the title on 25 November 2026. Repeated download requests were refused and another attempt timed out. An earlier attempt reached a member sign-in screen. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception."
-    },
-    {
-      "entry": "cmas-eligibility",
-      "title": "Rule Determination: Player Eligibility",
-      "url": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
-      "status": "restricted",
-      "checkedOn": "2026-11-25",
-      "reason": "When checked on 25 November 2026, the public web retrieval of the general download reached a username and password form after local requests were refused. The federation lists the determination alongside its other eligibility documents. Eligibility of a particular player, which documents must be submitted and who approves an application all remain unverified here."
-    },
-    {
       "entry": "cmas-footage-2026",
       "title": "2026 Asian Championship, Day 4 Court 2",
       "url": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
       "status": "partial",
       "checkedOn": "2026-11-25",
       "reason": "On 25 November 2026 the public listing included a link to the CMAS player. Direct access to the event page and the separate raw player did not expose a verified YouTube or Vimeo video identifier. The federation’s title and calendar support the description above. Without a playable recording or transcript it would be misleading to describe a goal, identify individual players or supply a timestamp. The official watch page remains the source for anyone seeking the actual broadcast."
-    },
-    {
-      "entry": "cmas-internal-2024",
-      "title": "CMAS Internal Regulations of UWH",
-      "url": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
-      "status": "restricted",
-      "checkedOn": "2026-11-25",
-      "reason": "Two local requests were denied on 25 November 2026 and a separate retrieval of the download failed. An earlier attempt required a member login. The public listing identifies the governance document. Its voting procedures, appointment rules and subsequent amendments remain unavailable."
-    },
-    {
-      "entry": "cmas-ref-code-2025",
-      "title": "CMAS UWH 2025 Worlds Referee Code of Conduct",
-      "url": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
-      "status": "partial",
-      "checkedOn": "2026-11-25",
-      "reason": "Direct requests to the Worlds download failed on 25 November 2026. The separately circulated code has a placeholder in its board approval line. Neither its February date nor the reference to Worlds in its revision history establishes that it is identical to the event-specific file. The event and document type here rely on the CMAS index; the clause numbers refer only to the committee’s long version."
-    },
-    {
-      "entry": "cmas-ref-course",
-      "title": "CMAS UWH Referee Course Standards",
-      "url": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
-      "status": "restricted",
-      "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 local download requests were blocked and the web retrieval led to the federation sign-in screen. The earlier rules guide describes the document as a course-planning resource. The public list supplies its title. The file was unavailable for confirming contact hours, assessment format or instructor qualifications."
-    },
-    {
-      "entry": "cmas-ref-overview",
-      "title": "CMAS UWH Referee Standards Overview",
-      "url": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
-      "status": "restricted",
-      "checkedOn": "2026-11-25",
-      "reason": "The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. The public list and the earlier referee guide give different titles to the overview and the detailed requirements. Requirements for renewal, progression or retaining an appointment could not be verified."
-    },
-    {
-      "entry": "cmas-ref-standards",
-      "title": "CMAS UWH Referee Standards",
-      "url": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
-      "status": "restricted",
-      "checkedOn": "2026-11-25",
-      "reason": "During the 25 November 2026 check, direct access failed twice and the secondary retrieval reached an account login. The earlier referee guide supplies the subject description. A practical test, a fitness threshold, a scoring scale or an international promotion requirement cannot be attributed to these detailed standards on that basis."
-    },
-    {
-      "entry": "cmas-tiebreak-2023",
-      "title": "Rules Determination: Teams Tied on Points Table",
-      "url": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
-      "status": "restricted",
-      "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The public list and an earlier guide supply the publication date and subject. The order of tiebreakers and any special cases in this January determination could not be checked against its own text."
     },
     {
       "entry": "cmas-tv",

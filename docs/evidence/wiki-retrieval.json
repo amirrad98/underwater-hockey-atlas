@@ -776,7 +776,19 @@
           "title": "403: Access Forbidden",
           "method": "Playwright Chromium, rendered page"
         }
-      ]
+      ],
+      "round4Inspection": {
+        "date": "2026-11-25",
+        "requestedUrl": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+        "localHttpStatus": 403,
+        "raterHttpStatus": 200,
+        "artifact": "Independent rater download from attribution URL",
+        "sha256": "8dc17b024111560063f6657a89b2cdaa3dddcab9d451a4a2546c4edfb86ef3a1",
+        "inspectedPages": [
+          1,
+          8
+        ]
+      }
     },
     {
       "canonicalKey": "https://cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
@@ -801,7 +813,19 @@
           "title": "403: Access Forbidden",
           "method": "Playwright Chromium, rendered page"
         }
-      ]
+      ],
+      "round4Inspection": {
+        "date": "2026-11-25",
+        "requestedUrl": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+        "localHttpStatus": 403,
+        "raterHttpStatus": 200,
+        "artifact": "Independent rater download from attribution URL",
+        "sha256": "d751ba5e86d0fae6839ef6053ffdbf459801deef48d066c7420cd7e87371791b",
+        "inspectedPages": [
+          1,
+          14
+        ]
+      }
     },
     {
       "canonicalKey": "https://cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
@@ -826,7 +850,19 @@
           "title": "403: Access Forbidden",
           "method": "Playwright Chromium, rendered page"
         }
-      ]
+      ],
+      "round4Inspection": {
+        "date": "2026-11-25",
+        "requestedUrl": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+        "localHttpStatus": 403,
+        "raterHttpStatus": 200,
+        "artifact": "Independent rater download from attribution URL",
+        "sha256": "36dfb70c0d0e905dfc8d49b7886dd09daae183727e16ca762a9dbd18115e7054",
+        "inspectedPages": [
+          1,
+          5
+        ]
+      }
     },
     {
       "canonicalKey": "https://cmas.org/document/rule-determination-player-eligibility/download.html",
@@ -851,7 +887,19 @@
           "title": "403: Access Forbidden",
           "method": "Playwright Chromium, rendered page"
         }
-      ]
+      ],
+      "round4Inspection": {
+        "date": "2026-11-25",
+        "requestedUrl": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
+        "localHttpStatus": 403,
+        "raterHttpStatus": 200,
+        "artifact": "Independent rater download from attribution URL",
+        "sha256": "3ebb6195735bba011f2fa2bcd7675d8aecb1656c9b6c3e7dcdb83d70ff7809e7",
+        "inspectedPages": [
+          1,
+          11
+        ]
+      }
     },
     {
       "canonicalKey": "https://cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
@@ -876,7 +924,19 @@
           "title": "403: Access Forbidden",
           "method": "Playwright Chromium, rendered page"
         }
-      ]
+      ],
+      "round4Inspection": {
+        "date": "2026-11-25",
+        "requestedUrl": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+        "localHttpStatus": 403,
+        "raterHttpStatus": 200,
+        "artifact": "Independent rater download from attribution URL",
+        "sha256": "3ebb6195735bba011f2fa2bcd7675d8aecb1656c9b6c3e7dcdb83d70ff7809e7",
+        "inspectedPages": [
+          1,
+          11
+        ]
+      }
     },
     {
       "canonicalKey": "https://cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
@@ -901,7 +961,19 @@
           "title": "403: Access Forbidden",
           "method": "Playwright Chromium, rendered page"
         }
-      ]
+      ],
+      "round4Inspection": {
+        "date": "2026-11-25",
+        "requestedUrl": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+        "localHttpStatus": 403,
+        "raterHttpStatus": 200,
+        "artifact": "Independent rater download from attribution URL",
+        "sha256": "30df96fa963f3a0f696a250b8b83e0340bb07a6bca30a53e9b6859d22bd0055e",
+        "inspectedPages": [
+          1,
+          4
+        ]
+      }
     },
     {
       "canonicalKey": "https://cmas.org/document/cmas-uwh-referee-course-standards/download.html",
@@ -926,7 +998,19 @@
           "title": "403: Access Forbidden",
           "method": "Playwright Chromium, rendered page"
         }
-      ]
+      ],
+      "round4Inspection": {
+        "date": "2026-11-25",
+        "requestedUrl": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+        "localHttpStatus": 403,
+        "raterHttpStatus": 200,
+        "artifact": "Independent rater download from attribution URL",
+        "sha256": "7d2963cb6af9274fd7c13b9dc8083194f38640660f78782874988cd8ccf3e41a",
+        "inspectedPages": [
+          1,
+          12
+        ]
+      }
     },
     {
       "canonicalKey": "https://cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
@@ -951,7 +1035,19 @@
           "title": "403: Access Forbidden",
           "method": "Playwright Chromium, rendered page"
         }
-      ]
+      ],
+      "round4Inspection": {
+        "date": "2026-11-25",
+        "requestedUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+        "localHttpStatus": 403,
+        "raterHttpStatus": 200,
+        "artifact": "Independent rater download from attribution URL",
+        "sha256": "8f5e8474ade84540c6137fd30362201bdaacc6096f98e3041a7bb5ef809fdf51",
+        "inspectedPages": [
+          1,
+          6
+        ]
+      }
     },
     {
       "canonicalKey": "https://cmas.org/document/cmas-uwh-referee-standards/download.html",
@@ -976,7 +1072,19 @@
           "title": "403: Access Forbidden",
           "method": "Playwright Chromium, rendered page"
         }
-      ]
+      ],
+      "round4Inspection": {
+        "date": "2026-11-25",
+        "requestedUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
+        "localHttpStatus": 403,
+        "raterHttpStatus": 200,
+        "artifact": "Independent rater download from attribution URL",
+        "sha256": "a440961c062aaa1356e8effd034eaad316ead79e334ce611150fb5ce8624ef70",
+        "inspectedPages": [
+          1,
+          5
+        ]
+      }
     },
     {
       "canonicalKey": "https://cmas.org/document/cmas-uwh-concussion-policy/download.html",

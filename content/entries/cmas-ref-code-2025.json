@@ -11,61 +11,47 @@
     "ethics",
     "discipline"
   ],
-  "summary": "The CMAS index names a code for referees at the 2025 Worlds. A referee committee copy of the longer February 2025 ethical code supplies related text on reporting and sanctions, while the exact event file remains unconfirmed.",
+  "summary": "International referees sign a conduct agreement and disclose interests that might affect their judgement. The 2025 tournament document explains how the officiating team handles appointments, complaints, public communication and conflicts when referees also participate as coaches, players or spectators.",
   "sections": [
     {
-      "heading": "What the longer committee document covers",
+      "heading": "Fair appointments and officiating (standards 1–12, p. 1)",
       "paragraphs": [
-        "The committee’s seventeen-page code has a revision history identifying a July 2023 draft used at the World Championships and version one dated February 2025. Its application paragraph covers officials at CMAS-sanctioned tournaments and encourages national federations to adapt the relevant sections for their own codes. In section 2.2, complaints go to the tournament referee, and possible measures include a warning, withdrawal of game credit in the logbook, training and reassignment. Section 3.2.3 asks that conduct issues be entered in the referee logbook whether resolved or unresolved."
+        "Officials owe every participant equal treatment and respect for human rights. They apply the rules impartially to both teams and avoid decisions where a personal interest could affect the outcome. Normally a referee does not take a game involving their own country. If no alternative exists the tournament referee may authorize the appointment only after notifying both sides and obtaining their agreement before play.",
+        "Colleagues work as a team. Threats, public criticism and misuse of authority undermine that relationship. Referees improve through rules study, discussion of game management and constructive feedback. They must act against discrimination and report unethical behaviour to the tournament referee. If illness or injury prevents attendance, the tournament referee or technical delegate needs early notice. Officials cannot speculate on matches over which they have responsibility or influence, or use or distribute prohibited substances."
       ]
     },
     {
-      "heading": "Impartial assignments and public comment (§2.1)",
+      "heading": "Conduct around competition (standards 13–17, p. 2)",
       "paragraphs": [
-        "The longer code starts from a practical problem for tournament organisers. A referee’s connection to a team can affect an assignment before either side has entered the water. An official should avoid decisions in which a conflict could influence the result. Normally they may not officiate for their own country or the country they represent. If no other option exists, the tournament referee can permit the assignment only after both teams have been told and have agreed before the game.",
-        "The same section expects officials to attend their appointments and report emergencies such as illness to the tournament referee as early as possible. It calls for constructive feedback between referees, study of the rules and cooperation with the rest of the officiating team. The code extends to an official who is watching, coaching or playing during the tournament. Its social media examples include commenting publicly on another referee’s decisions and announcing management decisions before the tournament has released them."
+        "Harassment includes online abuse, intimidating gestures, belittling others and reprisals against someone who reports or investigates a complaint. Sexual harassment includes unwanted advances, intrusive questions and sexually offensive displays. Online posts must respect others and the legality of sharing the material. Keep unofficial assignments and management information private during competition. Public debate over another referee's calls or publication of misleading information about players can call impartiality into question. These standards continue to apply when an official attends a qualifier in another role."
       ]
     },
     {
-      "heading": "Alternate officials and the sanctions table (§2.2)",
+      "heading": "Agreement and declaration (pp. 3–4)",
       "paragraphs": [
-        "The code recommends scheduling alternates who are actually at the pool. Alongside covering an absent referee, they can attend meetings, watch the behaviour of players and officials, give feedback or accompany an injured person to a medical examination. This gives the tournament referee someone to turn to if a scheduled official cannot continue.",
-        "The table distinguishes a first report from a further report. For lateness, its example moves from a warning to loss of credit for the game. Absence from an assigned game can already cost that game’s credit on a first report. A further absence can also lead to reassignment. For poor mentoring or a failure to work with other referees, the table includes compliance training among the possible responses on a further report. Its columns separately identify who should receive the report. The table presents these as possible measures and leaves the tournament referee responsible for handling a complaint at the event."
-      ]
-    },
-    {
-      "heading": "Investigation, notification and appeal (§§3.1–3.3)",
-      "paragraphs": [
-        "The code distinguishes an event organiser’s immediate responsibility to run a safe and fair competition from an ethics investigation that can continue after play ends. The tournament referee may escalate a case. For a level three referee, the procedures also provide for the violation and sanction to be reported to the relevant body. The ethics committee has two months after receiving a complaint to finish its investigation. The official can be suspended from appointments while that investigation proceeds.",
-        "The committee’s written decision covers its factual findings, relevant mitigating or aggravating circumstances and the outcome. The federation concerned is responsible for enforcing disciplinary action. Organisers need to know when a suspended referee is ineligible for an appointment. A referee challenging the original decision must give written notice within one week. The arbitration panel consists of three referee committee members with no conflicting interest who did not sit on the ethics committee for the case. The appeal may concern either the finding that a breach occurred or the sanction that followed."
-      ]
-    },
-    {
-      "heading": "What we could not verify",
-      "paragraphs": [
-        "Direct requests to the Worlds download failed on 25 November 2026. The separately circulated code has a placeholder in its board approval line. Neither its February date nor the reference to Worlds in its revision history establishes that it is identical to the event-specific file. The event and document type here rely on the CMAS index; the clause numbers refer only to the committee’s long version."
+        "The signed agreement asks referees to review their own work after competitive sessions, hear a captain's or vice-captain's request for clarification calmly and intervene when participants use abusive language. The separate declaration lets the official report a particular team, person or country and explain the connection. Residence is already known from nomination. Disclose another country of citizenship or birth even if organizers may already know about it. The technical delegate and tournament referee hold disclosures in confidence and use them to manage assignments and protect tournament integrity. Failure to disclose can lead to discipline if a complaint brings the conflict to light."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "CMAS index, last regulation",
-      "fact": "The listing explicitly identifies the 2025 Worlds."
+      "locator": "Introduction, p. 1",
+      "fact": "The standards are drawn from section 2 of the code approved by the CMAS board in December 2023."
     },
     {
-      "locator": "Committee copy, p. 2",
-      "fact": "The revision block distinguishes the 2023 draft from February 2025."
+      "locator": "Agreement, p. 3",
+      "fact": "The referee identifies the tournament and enters a name or cap number, signature and date."
     },
     {
-      "locator": "Committee copy, §3.2.3",
-      "fact": "The longer code calls for recording conduct issues in the logbook."
+      "locator": "Declaration, p. 4",
+      "fact": "The form offers a positive declaration for a referee who has no conflicts."
     }
   ],
   "access": {
-    "status": "partial",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried original, read CMAS document listing and inspected the committee-hosted long code. Rechecked in Chromium on 25 November 2026. Re-read the 17-page committee edition, particularly §§2.1–3.3, for the expanded comparison.",
-    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . Separate document: Referee Code of Conduct (CMAS Long Version), https://drive.google.com/file/d/1w90JZ3UK3V0mGn1Dw69N79gRggfaA1lu/view . Inspected PDF of 17 pages, including its revision history, §§2.1–3.3 and sanctions table. The committee links this separately from the tournament signature form. Could not establish textual identity between the Worlds-specific item and the longer public document. Retrieved 403 https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html via 2 HTTP requests."
+    "method": "Read all 4 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026.",
+    "note": "The rater received HTTP 200. A separate direct request from the implementation environment returned HTTP 403. The saved PDF was extracted page by page and compared with the article."
   },
   "attribution": {
     "publisher": "CMAS",
@@ -77,6 +63,5 @@
     "article:rules",
     "uwhreferees-hub"
   ],
-  "scale": "major",
-  "pageCount": 17
+  "pageCount": 4
 }

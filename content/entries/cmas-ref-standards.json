@@ -10,40 +10,52 @@
     "competencies",
     "officials"
   ],
-  "summary": "The federation’s detailed referee standards have an individual download address in the hockey regulations collection. An earlier referee guide identifies competency as the subject. It gives a June 2024 file date but leaves the revision of the PDF unresolved.",
+  "summary": "The 2024 referee standard describes what an assessor should see in the water, on deck and at the scoring bench. Its two role profiles distinguish supervised club officiating from independent work and the responsibilities available to a national referee.",
   "sections": [
     {
-      "heading": "Tracking a competency reference",
+      "heading": "Level 1 performance (p. 2)",
       "paragraphs": [
-        "This item is the detailed standards reference in the three-part collection identified by the researchers. Its title contains neither the course qualifier nor the overview qualifier. Retaining the distinction helps when a national training page cites a standard for an official and separately directs instructors to a course framework."
+        "A beginning water referee needs to recognize basic infringements, intervene efficiently, place the puck correctly and give signals the other officials can understand. The fitness judgement concerns the ability to follow play and observe from the bottom when needed. On deck, a chief referee must keep control of time penalties and communicate clearly. At the bench, a correct score and accurate clock depend on keeping in touch with the chief referee."
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Moving beyond assistance (p. 3)",
       "paragraphs": [
-        "During the 25 November 2026 check, direct access failed twice and the secondary retrieval reached an account login. The earlier referee guide supplies the subject description. A practical test, a fitness threshold, a scoring scale or an international promotion requirement cannot be attributed to these detailed standards on that basis."
+        "Rules Course 1 is a prerequisite. Playing experience and familiarity with the game are recommended. A candidate completes the referee course, its written or oral examination, and the current Level 1 fitness criteria. A provisional official can score and keep time, or assist the chief or water referees under the guidance of a Level 2 or higher official. Full Level 1 requires ten water assignments and five as chief in club games or their equivalent, with Level 2 sign-off. The federation or tournament organizer sets the qualification required for a particular competition."
+      ]
+    },
+    {
+      "heading": "Level 2 performance (p. 4)",
+      "paragraphs": [
+        "The national referee interprets more complex situations, catches most infringements, takes an effective position and gets restarts under way promptly. The chief referee's game management extends to interactions before and after play. Understanding the national competition process, CMAS event procedures, protests and appeals forms part of the role. Assessors expect the official to keep pace throughout the game."
+      ]
+    },
+    {
+      "heading": "National qualifications and assignments (p. 5)",
+      "paragraphs": [
+        "After Level 1 qualification, the logbook must contain at least thirty water games and ten chief assignments. Fifty and twenty respectively are recommended before the course. Admission depends on assessment and approval by the national referee director or delegate. Candidates attend the rules course, pass the federation's written examination and meet Level 2 fitness criteria. Oral questions or theoretical discussion can supplement the exam. National federation assignments extend to tournament referee. At Category B and C events the listed posts are chief, water and scoring or timekeeping."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Regulations, referee standards",
-      "fact": "CMAS lists the detailed standard as a standalone document."
+      "locator": "Cover, p. 1",
+      "fact": "The document is version 1.0, dated 2024."
     },
     {
-      "locator": "Earlier guide, file date",
-      "fact": "The June metadata date is distinguished from a verified PDF revision."
+      "locator": "Level one standard, p. 2",
+      "fact": "The committee points assessors to its separate standard matrix for detailed descriptions."
     },
     {
-      "locator": "Earlier guide, document description",
-      "fact": "The source is identified as a competency standards document."
+      "locator": "Level one overview, p. 3",
+      "fact": "Club and school competitions are examples of federation-level events."
     }
   ],
   "access": {
-    "status": "restricted",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
-    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . During the 25 November 2026 check, direct access failed twice and the secondary retrieval reached an account login. The catalog supplies the description of the document’s subject. A practical test, a fitness threshold, a scoring scale or an international promotion requirement cannot be attributed to these detailed standards on that basis. Retrieved 403 https://www.cmas.org/document/cmas-uwh-referee-standards/download.html via 2 HTTP requests."
+    "method": "Read all 5 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026.",
+    "note": "The rater received HTTP 200. A separate direct request from the implementation environment returned HTTP 403. The saved PDF was extracted page by page and compared with the article."
   },
   "attribution": {
     "publisher": "CMAS",
@@ -54,5 +66,6 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "pageCount": 5
 }

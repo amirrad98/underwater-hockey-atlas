@@ -10,40 +10,46 @@
     "corner play",
     "delay of game"
   ],
-  "summary": "The federation’s list of hockey rulings names a determination concerning delay of game in a corner. The commission lists a ruling on corner play. Its full decision was unavailable for review.",
+  "summary": "Two teammates reach a puck trapped against the end wall in succession. When should the referee stop play? CMAS determination COR 1/24 settles a disagreement about which player must try to move the puck and explains when the sequence ends.",
   "sections": [
     {
-      "heading": "The corner in the rules index",
+      "heading": "Where the corner begins (appendix 1, p. 5)",
       "paragraphs": [
-        "CMAS lists a separate determination dealing with play in the corner. The international playing rules provide a useful starting point for identifying the situation. In edition 13, rule 16.2.2 discusses two teammates in succession holding the puck in a corner. Rule 16.2.1.1 includes the marked arc in that area. For the commission’s interpretation of corner play, request the determination listed separately under that title."
+        "Each end of the court has two corners. In each one, the end boundary and side boundary enclose a quarter-circle of one metre radius. The centre of that circle lies where the two boundaries meet, or where their projections would meet in a pool with a curved wall. The marked arc itself counts. As soon as the puck touches the arc, it is within the area to which the delay rule can apply. The identity of the defending team makes no difference."
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Following possession (pp. 2–4)",
       "paragraphs": [
-        "The CMAS listing displayed the title on 25 November 2026. Repeated download requests were refused and another attempt timed out. An earlier attempt reached a member sign-in screen. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception."
+        "National referees preparing for the age-group world championships had been calling the same play differently. Some expected the first player on the puck to try to get it out. The committee read the sequence as a whole. One player holding the puck alone cannot commit this particular infringement. If the first teammate holds it there without trying to move it out, the next teammate still has an opportunity to play it. That player must visibly try to get the puck clear while in possession, before leaving it. There is no specified countdown. An opponent taking possession breaks the sequence."
+      ]
+    },
+    {
+      "heading": "Award and escalation (rule 16.2.2.1, p. 2)",
+      "paragraphs": [
+        "When neither teammate makes the required effort, stop play and award the other side an advantage puck. On the team's first such offence the consequence is a caution. On a later infringement by that team, identify the second of the two players who held the puck. That individual serves the one-minute penalty."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "CMAS Regulations",
-      "fact": "The determination links delay of game with the corner rule."
+      "locator": "Determination, p. 4",
+      "fact": "The clarification applies immediately under version 12."
     },
     {
-      "locator": "Earlier rules guide, edition",
-      "fact": "The listing provides no publication date."
+      "locator": "Determination, p. 4",
+      "fact": "National federations had proposed amendments for the 2024 rules review."
     },
     {
-      "locator": "Earlier access check",
-      "fact": "The earlier access check encountered a member sign-in at the download."
+      "locator": "Issue, p. 2",
+      "fact": "Preparation for the age-group championships prompted the request for a common interpretation."
     }
   ],
   "access": {
-    "status": "restricted",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026. For separately attributed context, read https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf (International Rules for Underwater Hockey: Rules of Play).",
-    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. The earlier catalog identifies a login gate. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception. Retrieved 403 https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html via 2 HTTP requests."
+    "method": "Read all 5 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026.",
+    "note": "The rater received HTTP 200. A separate direct request from the implementation environment returned HTTP 403. The saved PDF was extracted page by page and compared with the article."
   },
   "attribution": {
     "publisher": "CMAS",
@@ -54,5 +60,6 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "pageCount": 5
 }

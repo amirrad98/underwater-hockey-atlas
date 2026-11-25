@@ -10,40 +10,53 @@
     "referee levels",
     "status"
   ],
-  "summary": "CMAS lists an overview alongside its detailed referee standards. An earlier referee guide describes the overview as an introduction to levels, expectations and the requirements for retaining referee status. The public material identifies its role in the set without exposing the conditions attached to a particular level.",
+  "summary": "The CMAS committee compares three refereeing qualifications by the appointments they permit, the experience needed to enter training and the work required to stay active. The pathway leads from club games to international championship appointments.",
   "sections": [
     {
-      "heading": "Where the overview fits",
+      "heading": "Appointments and qualifications (p. 3)",
       "paragraphs": [
-        "The CMAS referee document set distinguishes a general overview from two companion publications. One companion covers referee standards, and the other is explicitly titled for courses. The earlier source review associates the overview with the April 2024 launch of these materials. The federation lists separate documents for course design and for referee standards. A national programme can cite the overview to orient a candidate and point to a course document for the instructor organising training."
+        "At Level 1 an official may score, keep time or take chief and water appointments at club or regional competitions. At other federation events the overview lists assistant chief, assistant water and bench roles. Level 2 adds national tournament management and independent chief, water and bench duties in international Category B or C competition. Both levels lead to certificates. Level 3 is an international title. It adds tournament referee and assistant tournament referee appointments at B and C events and opens the full range of referee and bench appointments at Category A events."
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Entering and assessing the three levels (p. 4)",
       "paragraphs": [
-        "The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. The public list and the earlier referee guide give different titles to the overview and the detailed requirements. Requirements for renewal, progression or retaining an appointment could not be verified."
+        "First-level candidates should know the game from playing. Two years in competition and a careful reading of the rules are recommended. They study rules and refereeing, take a written or oral examination and work under a Level 2 or higher supervisor before practical assessment. At the second level the logbook must show thirty water and ten chief games after Level 1, with fifty and twenty recommended. Admission needs national approval. Candidates attend rules theory, sit a national written exam and demonstrate their work at a federation event.",
+        "The international pathway requires one hundred water assignments at federation level after obtaining Level 2. The recommended experience doubles that number and adds ten supervised Category B games across water, chief and bench roles. An oral examination or discussion tests theory. Level 3 officials supervise at national championships or Category B tournaments. An experienced approved assessor and the national referee director or CMAS delegate both participate in practical approval."
+      ]
+    },
+    {
+      "heading": "Keeping a qualification active (p. 5)",
+      "paragraphs": [
+        "Over a four-year cycle the recommended first-level log contains thirty water games, ten as chief and fifteen at the bench. The corresponding second-level figures are fifty, fifteen and fifteen. Either level can include one year away, subject to the fitness check during the cycle and national approval. Inactivity leaves the certificate intact but restricts independent assignments. A refresher includes supervised games and discussion of changes to the rules. An international referee keeps Level 2 active, documents high-level games within the cycle and meets the fitness standard in the current season. An inactive international referee can remain active nationally."
+      ]
+    },
+    {
+      "heading": "Competition categories (appendix A, p. 6)",
+      "paragraphs": [
+        "World and zone championships illustrate Category A. World Cups and sanctioned regional cup events illustrate B, while international club events and promotion tournaments illustrate C. School, interclub and state championships appear among the federation examples."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Regulations, referee publications",
-      "fact": "The overview and the detailed standards have separate listings."
+      "locator": "Cover, p. 1",
+      "fact": "The committee issued overview version 1.0 in 2024."
     },
     {
-      "locator": "Earlier guide, version",
-      "fact": "The earlier guide dates the launch to 26 April 2024."
+      "locator": "Active status notes, p. 5",
+      "fact": "The cycle follows the world championship cycle and allows a personal or medical interruption."
     },
     {
-      "locator": "Earlier guide, description",
-      "fact": "Maintaining referee status is among the topics assigned to the overview."
+      "locator": "Appendix A, p. 6",
+      "fact": "The regional examples include the SEA Games and, subject to sanction, the Trans-Tasman competition."
     }
   ],
   "access": {
-    "status": "restricted",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
-    "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. This entry uses the catalog’s description and the public index to distinguish the files. Requirements for renewal, progression or retaining an appointment could not be verified. Retrieved 403 https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html via 2 HTTP requests."
+    "method": "Read all 6 pages of the original PDF saved by the independent rater from the attribution URL on 25 November 2026.",
+    "note": "The rater received HTTP 200. A separate direct request from the implementation environment returned HTTP 403. The saved PDF was extracted page by page and compared with the article."
   },
   "attribution": {
     "publisher": "CMAS",
@@ -54,5 +67,6 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "pageCount": 6
 }

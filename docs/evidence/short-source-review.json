@@ -1090,5 +1090,10 @@
     "decision": "expanded",
     "detail": "Re-read and expanded Recognising the act before signalling (obstruction and goal examples), Penalty shot or penalty goal (slides headed Penalty Goal Process).",
     "baselineBodyWords": 258
+  },
+  "cmas-corner": {
+    "url": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+    "decision": "retained",
+    "detail": "The five-slide ruling treats one corner sequence, its geographic boundary and its penalty. The application and restart are covered without repeating the quoted rule."
   }
 }

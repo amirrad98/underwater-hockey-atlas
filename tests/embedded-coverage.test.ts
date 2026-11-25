@@ -374,7 +374,7 @@ test('entry reading fields and attributions avoid internal source terminology', 
 
 test('major documents contain located, sustained coverage in section prose', () => {
   const required = ['ffessm-vol1','ffessm-vol2','ffessm-guide','atlantis','wuha-l1-standard','tssf-coaching','wuha-manual','italian-manual','atlantis-level2','usoa-training','fipsas-hockey','nob-regulations','fpas-rules','ffessm-rules','boa-rules','czech-library'];
-  const additional = ["wa-junior-coaches", "ais-breathhold", "atlantis-132", "auf-breath-hold-statement", "aufq-concussion-2024", "berlin-technique", "brazil-acre-study", "chicago-drills", "cmas-antidoping-2026", "cmas-clean-education", "cmas-ref-code-2025", "cmas-rules-v13", "cmas-tournament-v1", "fedas-spanish-historical", "ffessm-ie", "ffessm-ref-training", "ffessm-rifahs", "ffessm-vol0", "fipsas-circular-2025-26", "fpas-course", "nz-concussion-2019", "quebec-instructors", "sauwhf-concussion-2024", "science-hemoptysis", "science-submersion", "sfuwh-formations", "singapore-constitution", "tuha-beginners", "tuha-training", "uwh-injury-study-2024", "uwh-spums-2022", "uwh-submersion-study-2023", "uwhref-l3-assessment", "wada-list", "wuha-l1-course", "wuha-l1-quickref", "wuha-signals-course"];
+  const additional = ["wa-junior-coaches", "ais-breathhold", "atlantis-132", "auf-breath-hold-statement", "aufq-concussion-2024", "berlin-technique", "brazil-acre-study", "chicago-drills", "cmas-antidoping-2026", "cmas-clean-education", "cmas-ref-course", "cmas-citizenship-2025", "cmas-eligibility", "cmas-internal-2024", "cmas-rules-v13", "cmas-tournament-v1", "fedas-spanish-historical", "ffessm-ie", "ffessm-ref-training", "ffessm-rifahs", "ffessm-vol0", "fipsas-circular-2025-26", "fpas-course", "nz-concussion-2019", "quebec-instructors", "sauwhf-concussion-2024", "science-hemoptysis", "science-submersion", "sfuwh-formations", "singapore-constitution", "tuha-beginners", "tuha-training", "uwh-injury-study-2024", "uwh-spums-2022", "uwh-submersion-study-2023", "uwhref-l3-assessment", "wada-list", "wuha-l1-course", "wuha-l1-quickref", "wuha-signals-course"];
   for (const id of [...required, ...additional]) assert.equal(entries.find(e => e.id === id)?.scale, 'major', id);
   for (const entry of entries.filter(e => e.scale === 'major')) {
     const size = words(entry.sections.flatMap(s => [...s.paragraphs,...s.bullets ?? []]).join(' ')).length;
@@ -464,5 +464,18 @@ test('B4 expansions add verifiable material beyond the former summaries', () => 
     const e = entries.find(entry => entry.id === id)!;
     const paragraphs = e.sections.flatMap(section => section.paragraphs).join(' ');
     for (const detail of details) assert.match(paragraphs, detail, id);
+  }
+});
+
+test('round-four CMAS downloads document the inspected artifact and its extent', () => {
+  const ledger = read('docs/evidence/wiki-retrieval.json').observations;
+  const expected = {'cmas-corner':5,'cmas-tiebreak-2023':8,'cmas-ref-standards':5,'cmas-ref-course':12,'cmas-ref-overview':6,'cmas-ref-code-2025':4,'cmas-internal-2024':14,'cmas-citizenship-2025':11,'cmas-eligibility':11};
+  for (const [id, pages] of Object.entries(expected)) {
+    const e = entries.find(entry => entry.id === id)!;
+    assert.equal(e.access.status,'read',id);
+    assert.equal(e.pageCount,pages,id);
+    const evidence = ledger.find((row: {round4Inspection?: {requestedUrl:string}}) => row.round4Inspection?.requestedUrl === e.attribution.url)?.round4Inspection;
+    assert.deepEqual(evidence.inspectedPages,[1,pages]);
+    assert.match(evidence.sha256,/^[0-9a-f]{64}$/);
   }
 });

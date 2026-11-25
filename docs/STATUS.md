@@ -296,3 +296,5 @@ E1 gates 3–6 PASS in [40-e1-rulebook-pass](evidence/guardian/40-e1-rulebook-pa
 E2 gates 3–6 PASS in [42-e2-wiki-name-pass](evidence/guardian/42-e2-wiki-name-pass.md). Use UWH Wiki throughout reader-facing navigation and text. Screenshot pair 90 delivered.
 
 E3 gates 3–6 PASS in [43-e3-researcher-wording-pass](evidence/guardian/43-e3-researcher-wording-pass.md). Describe the South African shop and Philippine federation directly. Screenshot pair 91 delivered.
+
+E4 gates 3–6 PASS in [44-e4-club-name-pass](evidence/guardian/44-e4-club-name-pass.md). Use TimberWhales in articles and directory listings. Screenshot pair 92 delivered.

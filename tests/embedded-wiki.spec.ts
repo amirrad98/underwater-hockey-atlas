@@ -661,3 +661,11 @@ test('reading surfaces use the wiki name across categories, search and the foote
     expect(await page.locator('body').innerText()).not.toMatch(/\batlas\b/i);
   }
 });
+
+test('the Articles list and World directory use the club name TimberWhales', async ({page}) => {
+  await go(page, 'atlas/wiki');
+  await expect(page.locator('main .article-card h3').filter({hasText:'UNBC TimberWhales'})).toHaveCount(1);
+  await go(page, 'atlas/world?place=timber-whales');
+  await expect(page.locator('main')).toContainText('UNBC TimberWhales');
+  await expect(page.locator('main')).not.toContainText(/Timber Whales/i);
+});

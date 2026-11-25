@@ -10355,7 +10355,7 @@ export const importedArticles: Article[] = [
   },
   {
     "id": "timber-whales",
-    "title": "UNBC Timber Whales",
+    "title": "UNBC TimberWhales",
     "category": "Clubs",
     "summary": "The UNBC TimberWhales are an active underwater-hockey club in Prince George, British Columbia, recognized by NUGSS. For fall 2026, the club announces Sunday 5:45–6:45 pm and Wednesday 9–10 pm practices at Canfor Leisure Pool, with new and returning players welcome.",
     "sections": [
@@ -12267,7 +12267,7 @@ export const importedPlaces: Place[] = [
   },
   {
     "id": "timber-whales",
-    "name": "UNBC Timber Whales",
+    "name": "UNBC TimberWhales",
     "country": "Canada",
     "region": "North America",
     "lat": 53.9144691,

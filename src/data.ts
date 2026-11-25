@@ -261,7 +261,7 @@ const starterResources: Resource[] = [
   },
   {
     id: "timber-notes",
-    title: "Timber Whales · supplied research notes",
+    title: "TimberWhales · supplied research notes",
     url: "#/",
     publisher: "Project research handoff",
     topic: "Clubs",
@@ -501,7 +501,7 @@ const starterArticles: Article[] = [
       },
       {
         heading: "Before travelling",
-        body: "Confirm dates, local time, pool address, eligibility and whether visitors are welcome. Old directories can outlive pool bookings. The Timber Whales profile demonstrates why dated club updates and historical listings need different labels.",
+        body: "Confirm dates, local time, pool address, eligibility and whether visitors are welcome. Old directories can outlive pool bookings. The TimberWhales profile demonstrates why dated club updates and historical listings need different labels.",
       },
     ],
   },
@@ -533,7 +533,7 @@ const starterArticles: Article[] = [
   },
   {
     id: "timber-whales",
-    title: "UNBC Timber Whales",
+    title: "UNBC TimberWhales",
     category: "Clubs",
     summary:
       "A Prince George club story: a revival, a pool community and a new chapter.",

@@ -1,8 +1,8 @@
 {
   "canonicalSources": 241,
   "accessCounts": {
-    "read": 201,
-    "partial": 25,
+    "read": 202,
+    "partial": 24,
     "restricted": 9,
     "unavailable": 6
   },
@@ -192,14 +192,6 @@
       "status": "partial",
       "checkedOn": "2026-11-25",
       "reason": "The September 2025 PDF was missing on 25 November 2026. The comparison uses the successor’s revision history on pages 2 and 46–47; a line-by-line comparison with the older file was unavailable."
-    },
-    {
-      "entry": "ffessm-vol2",
-      "title": "Règles françaises: Volume 2, Règles du jeu",
-      "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
-      "status": "partial",
-      "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the inventoried direct file returned a missing-page response on two attempts. An earlier cached copy supplied the cover, preamble and contents, but a further retrieval for the detailed clauses returned 404. The edition information above comes from that preview. It cannot establish which replacement document the federation currently applies at an individual French competition."
     },
     {
       "entry": "flick-research",

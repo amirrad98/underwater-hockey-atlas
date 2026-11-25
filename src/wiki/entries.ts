@@ -3,6 +3,8 @@ import type { CategoryId } from './taxonomy';
 export interface Entry {
   id: string;
   title: string;
+  scale?: 'major';
+  pageCount?: number;
   inventoryIds: string[];
   category: CategoryId;
   subcategory?: string;

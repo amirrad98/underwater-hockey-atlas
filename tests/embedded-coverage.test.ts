@@ -371,3 +371,13 @@ test('entry reading fields and attributions avoid internal source terminology', 
     assert.doesNotMatch(strings(reading).join(' '), /\bcatalog(?:ue)?(?:s|d|ued)?\b|research record|\bindexed\b|geocod\w*|unpinned|crowd.map|version conflict|\bthe record\b|\bthis entry\b/i, entry.id);
   }
 });
+
+test('major documents contain located, sustained coverage in section prose', () => {
+  const required = ['ffessm-vol1','ffessm-vol2','ffessm-guide','atlantis','wuha-l1-standard','tssf-coaching','wuha-manual','italian-manual','atlantis-level2','usoa-training','fipsas-hockey','nob-regulations','fpas-rules','ffessm-rules','boa-rules','czech-library'];
+  for (const id of required) assert.equal(entries.find(e => e.id === id)?.scale, 'major', id);
+  for (const entry of entries.filter(e => e.scale === 'major')) {
+    const size = words(entry.sections.flatMap(s => [...s.paragraphs,...s.bullets ?? []]).join(' ')).length;
+    assert.ok(size >= 600, entry.id + ' has ' + size + ' section-body words');
+    if (entry.pageCount !== undefined) assert.ok(Number.isInteger(entry.pageCount) && entry.pageCount > 0);
+  }
+});

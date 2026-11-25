@@ -30,6 +30,19 @@
       "paragraphs": [
         "The positional chapter gives a central defender a choice when an opponent attacks through the middle. An attempted steal must have a strong prospect of working. Slowing the attack is also a useful intervention, and the player has responsibilities on both walls as well as through the centre. Close support of the outside defenders is singled out. The later team-play sections address involving teammates, attacking and defending as a group of six, and making primary and secondary substitutions. Elsewhere the book separates the text of its rules from a chapter interpreting situations such as substitutions, equal pucks and hand contact. Its rules and conditioning discussion belong to this 2015 edition. Follow current competition rules and supervised safety guidance for play today. Avoid solo breath holds, hyperventilation and attempts to reach a submersion time."
       ]
+    },
+    {
+      "heading": "From choosing kit to handling a moving puck (chapters 5–7)",
+      "paragraphs": [
+        "The equipment chapter separates basic playing gear, safety equipment and a section on making a hockey glove. It comes before the training chapter, which lays out a season plan and explains exercises by the demand they put on the player. Endurance and speed have separate subsections. In the gym section the authors distinguish a progression for general work from exercises directed at the shot and exercises for the legs. Nutrition is treated in relation to a day’s activity: eating before training, eating before a match, a break during competition and a meal or snack away from home each have their own place. These are recommendations in a historical coaching book. The chapter’s underwater conditioning examples must be read with the safety guidance above.",
+        "Chapter 7 breaks down the routes by which a player can move the puck around the body. It presents the figure eight and the S before the tic-tac and the V, then gives a movement from one armpit towards the other. It distinguishes an inside flick used in defensive recovery from the shot or pass and concludes with the player’s position on the bottom. A coach working on a change of direction can return to the associated puck path; a coach working on where a player should be relative to the rest of the team needs the following chapter on strategy."
+      ]
+    },
+    {
+      "heading": "Changing players while a move develops (§8.4)",
+      "paragraphs": [
+        "The book treats a substitution as a tactical decision as well as an exchange of players. A forward leaving during an attack takes a passing option out of the move. A defender leaving while the opponent controls or contests the puck in the defending zone can create a gap before the replacement arrives. The examples in section 8.4.4 ask players to recognise those situations before heading for the change area. The authors also discuss a winger breaking through along the wall: changing the supporting attacker at the wrong time leaves the break without its next option. Section 8.4.5 encourages the team to practise changes and to use stoppages, particularly when attacking, to reduce confusion while the puck is live."
+      ]
     }
   ],
   "keyFacts": [
@@ -49,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the 2015 Italian PDF, including the historical account, almanac, contents and positional material. Reviewed sections 7.3–7.6, PDF pp. 65–66.",
+    "method": "Read the 2015 Italian PDF, including the historical account, almanac, contents and positional material. Reviewed sections 7.3–7.6, PDF pp. 65–66. Read the manual’s chapter structure and the handling, training and substitution chapters (§§5–8) in the linked Italian PDF.",
     "note": "Retrieved 200 https://www.circoloinzani.it/wp/wp-content/uploads/2020/02/LEONE-TAROZZI-UWH-FOR-DUMMIES.pdf via 1 HTTP request."
   },
   "attribution": {
@@ -61,5 +74,7 @@
   "related": [
     "article:history",
     "article:formations"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 84
 }

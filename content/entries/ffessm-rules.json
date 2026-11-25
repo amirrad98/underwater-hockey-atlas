@@ -29,6 +29,20 @@
       "paragraphs": [
         "After the descriptions of the main texts, the federation identifies explanatory sheets on selected rules and their interpretation. Advantage is the named example. A referee can use such a sheet to investigate what an official is trying to allow when deciding whether to interrupt play, while retaining the manual as the source of the formal rule. The article itself does not give a numbered test for an advantage or a penalty duration. The surrounding news cards include a later update on hockey regulation and a competition calendar. Those cards have their own dates. They should not be read as a change to every provision described in the March article. For a citation, match the question to the volume and use the version appearing in the document actually consulted."
       ]
+    },
+    {
+      "heading": "Signals and the sequence at the goal (v13, §§13 and 15)",
+      "paragraphs": [
+        "The October 2026 book brings the area, equipment and playing rules into one numbered text. In the signals chapter a referee announcing a temporary exclusion identifies the offending player and the penalty area with one hand. The other hand shows the duration above the water. The signal for a goal also involves more than one official. The signal tells the deck the decision; the scoring test itself appears in section 15.4. The whole puck has to enter the scoring volume from the stick and touch the back or bottom of the trough. A puck resting beside the frame or passing over the trough without the required contact does not satisfy that test. The figures accompanying the article give the official a view of the space within which that contact must occur.",
+        "The regular starting formation puts players in the water at their own end line, with one hand touching the line where an official can see it. The starting signal releases them to challenge for first possession. That is a different situation from restarting after an infringement, when the officials may have to place the puck, direct one side back and wait for their colleagues to indicate readiness. Identifying which restart applies precedes choosing the hand signal."
+      ]
+    },
+    {
+      "heading": "The corner and the consequences of a foul (§§16–17)",
+      "paragraphs": [
+        "In section 16.2, delaying the game requires both intent and an actual delaying effect. The corner arc forms part of the corner; the rule applies when the puck touches the arc. The French-specific text gives a further instruction for blocking the puck at the actual intersection of the side and end lines. Clause Fr.16.2.2.2 directs the referee to stop the game, award the opponents a free puck and give the offending player a two-minute exclusion. The paragraph says that this blocking decision has no waiting period. The location of the puck matters as much as the general description of the move.",
+        "Section 17 deals separately with a scoring chance denied near the goal. For a likely goal prevented by a foul within the three-metre area, the water referee indicates a penalty shot and the match clock stops. The referee can also sanction the player who committed the infringement. The award to the attacking side therefore need not exhaust the consequences of the offence. The penalty goal is set out in its own article after the penalty shot."
+      ]
     }
   ],
   "keyFacts": [
@@ -48,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Reviewed linked Règle du jeu, pp. 5–6 in https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/5edbdf846b9693b7381e88a9ac8d101c9b7af387.pdf.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed linked Règle du jeu, pp. 5–6 in https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/5edbdf846b9693b7381e88a9ac8d101c9b7af387.pdf. Re-read the federation index and the linked October 2026 v13 French rulebook, §§1–4 and 13–17, including domestic corner provisions.",
     "note": "Retrieved 200 https://hockeysub.ffessm.fr/regle-du-jeu via 1 HTTP request."
   },
   "attribution": {
@@ -60,5 +74,6 @@
   "related": [
     "article:rules",
     "ffessm-ie"
-  ]
+  ],
+  "scale": "major"
 }

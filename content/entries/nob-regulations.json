@@ -31,6 +31,19 @@
       "paragraphs": [
         "Alongside the Dutch volumes are a match form and a separate competition regulation labelled version 6.0 for the 2017–2018 season. The form, seasonal regulation and international volumes have different jobs. A referee seeking a sheet to record a match needs a different item from a reader investigating the origin of a rule. The index supports identifying those items by their visible labels. It does not by itself show that the association reissued the linked texts for the current season."
       ]
+    },
+    {
+      "heading": "How the season reaches a final order (2017–18, arts. 27–29)",
+      "paragraphs": [
+        "A Dutch league win earns three points. A draw earns one for each side, and a defeat adds nothing. In the ordinary competition the opponents meet twice, once at home and once away. The alternative format adds a third meeting between each pair. At the end of the season the first comparison is the points total across that competition, not the result of the most recent meeting. Article 27 then asks what is at stake for teams on the same points. A tie which does not affect the championship, promotion or relegation can be decided from the results between the tied teams. For a tie for second or next-to-last place the rules likewise use the head-to-head result without a deciding competition between them.",
+        "If those results leave the sides level, the rule compares goals conceded in the relevant matches and then goals conceded in the competition as a whole. A tie that survives both comparisons goes to the hockey committee for a decision. By contrast, article 28 provides for a full deciding match where two teams are tied for the top or bottom place. Normal extra time can be followed by play until the first valid goal. With three or more tied teams, article 28 provides for a further group in which they play one another."
+      ]
+    },
+    {
+      "heading": "Eligibility and match administration in the same edition",
+      "paragraphs": [
+        "The season regulations place registration and the match result in separate parts of the procedure. Articles 11–13 deal with the conditions for entering the competition, new teams or affiliated clubs and the player list. Articles 15–17 then take up appearing for more than one team, withdrawing a side and transferring players. A correctly completed match sheet cannot by itself settle whether a player was entitled to take part. The competition has a distinct article for an ineligible appearance. The match officials also have assigned roles in this document: articles 30–32 cover referees, their presence and authority, and article 33 turns to the secretary and timekeeper. These season provisions sit alongside the editions of the playing rules on the federation page."
+      ]
     }
   ],
   "keyFacts": [
@@ -50,7 +63,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Reviewed 2017–18 wedstrijdreglement, article 24, PDF p. 15 in https://onderwaterhockey.nl/wp-content/uploads/2018/03/competitie-2017-2018-wedstrijdreglement-v6.0.pdf.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed 2017–18 wedstrijdreglement, article 24, PDF p. 15 in https://onderwaterhockey.nl/wp-content/uploads/2018/03/competitie-2017-2018-wedstrijdreglement-v6.0.pdf. Read the 2017–18 Dutch competition regulations, arts. 9–18 and 23–33, with the English and Dutch edition listings.",
     "note": "Retrieved 200 https://onderwaterhockey.nl/competitie/reglement/ via 1 HTTP request."
   },
   "attribution": {
@@ -62,5 +75,6 @@
   "related": [
     "cmas-rules-v13",
     "article:rules"
-  ]
+  ],
+  "scale": "major"
 }

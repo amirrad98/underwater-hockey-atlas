@@ -24,6 +24,19 @@
       "paragraphs": [
         "The teaching and study section preserves individually attributed projects. Hnilicová’s 2022 work is identified with choosing a suitable pool. Richta’s 2021 title concerns puck handling and individual skills, while Tylová’s concerns fin swimming in hockey. Macek’s 2022 item takes up recording hockey, and Barnaš’s 2022 work is identified as a Czech translation of the rules. The equipment study carries the name Václav and the year 2021. These records tell a reader who examined a topic and when. They should be cited differently from a federation rule or the recently listed Czech rule text. Media references have their own dates, including a Pilsen Squids television report on 4 December 2023 and a Prague Narwhals interview on 21 November of that year."
       ]
+    },
+    {
+      "heading": "Choosing a playing rule, equipment sheet or competition document",
+      "paragraphs": [
+        "The first group offers both the Czech-language rules identified as the second 2025 version and the CMAS rules of play identified as version 13, February 2025. The tournament regulations beside them have their own version number, version 1. The older competition document is labelled 2019. These are separate downloads serving different purposes. For example, the playing rules describe the physical conditions for scoring in clause 15.4. The puck needs to enter the scoring space completely and make contact with the bottom or back of the trough after being propelled from the stick. For an event question, the tournament regulations have their own place on the same shelf.",
+        "The short equipment download is a visual companion for sorting kit before a competition. The sheet has red-bordered examples on the restricted side and green-bordered examples on the approved side. Between the glove examples and the list of pucks it distinguishes a glove suitable with a white stick from one suitable with a black stick. A close-up of a palm alone can be misleading because the guide also illustrates hidden palm colour. The puck column labels four models for 2024. The guide itself bears the date June 2024. The Czech library groups it with the rules used in 2025, a distinction worth retaining when a club passes on the document."
+      ]
+    },
+    {
+      "heading": "From a question about a pool to a specific study",
+      "paragraphs": [
+        "The teaching and study section identifies six works by author, year and subject. For venue choice the library lists Hnilicová’s 2022 work on pool selection and a database. For individual practice it lists Richta’s 2021 work on handling the puck and developing skills. Tylová’s work from the same year concerns fin swimming in hockey. A coach wanting to record play has a different starting point in Macek’s 2022 study of filming the game. Barnaš’s translation work dates to 2022, while Václav’s equipment study dates to 2021. The club and organisation list leads to Serrasalmus in České Budějovice, Pilsen Squids and the Prague club. The media group includes a radio discussion from České Budějovice on 26 September 2023 and a television feature with Pilsen Squids dated 4 December that year. For older coverage the same list points to page two of the January 2016 eNEMO bulletin and a May 2016 report from České Budějovice."
+      ]
     }
   ],
   "keyFacts": [
@@ -43,7 +56,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Inspected all sections of Dokumenty a odkazy, the equipment guide (one page), international rules v13 (§§3.3, 15.4), and national/club listings. Equipment guide https://www.uwh.cz/wp-content/uploads/2026/07/CMAS-UWH-Equipment-Guide.pdf; v13 https://www.uwh.cz/wp-content/uploads/2026/07/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf.",
     "note": "Retrieved 200 https://www.uwh.cz/dokumenty-a-odkazy/ via 1 HTTP request."
   },
   "attribution": {
@@ -71,5 +84,6 @@
       "watchUrl": "https://vimeo.com/141181443",
       "embedUrl": "https://player.vimeo.com/video/141181443"
     }
-  ]
+  ],
+  "scale": "major"
 }

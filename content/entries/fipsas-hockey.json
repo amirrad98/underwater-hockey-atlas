@@ -30,6 +30,19 @@
       "paragraphs": [
         "The page points to a season circular, a national hockey regulation and a particular regulation for the absolute Italian championship. The national PDF reached through the page identifies approval by the federal council on 17 January 2020 under resolution 77. Its definitions separately address the court, goals, puck and stick, referring to diagrams in the annexes. Subsequent chapters turn to team composition and identification, equipment and officials. A news item dated 30 March 2026 announces Just Apnea as Italian champion, while an August 2025 item concerns the Europe/Africa intercontinental championship at Dordrecht. A news headline can document a named event or result, whereas the technical document tells a reader where to find the rules under which an event is organised. Those roles should stay distinct when citing this page."
       ]
+    },
+    {
+      "heading": "Puck, stick and team identity (national regulation, §§2–3)",
+      "paragraphs": [
+        "FIPSAS places dimensions in the definitions near the front of the national rulebook. Under section 2.3, the nominal puck is 80 millimetres across and 30 millimetres thick. The diameter can vary by four millimetres either way. The thickness can be four above or two below its nominal value. The edge must be rounded, with a radius between three and ten millimetres. The stated weight is 1.3 kilograms with a tolerance of 0.2. The regulation prefers a highly visible pink or orange so players and officials can follow the puck in the water.",
+        "Section 2.4 treats stick shape as well as material. A wooden, plastic or other suitable stick must fit horizontally inside a 100 by 350 by 50 millimetre box. It cannot surround the hand, hold the puck fast or enclose more than half of it. The text also limits how far it may project past the hand and requires the stick to be structurally sound. Section 3.2 connects that equipment to identification. Players on one team use the same stick colour, with corresponding light or dark numbered caps. Each player on a team needs a distinct number. The document gives match officials a way to identify a team at a distance and then a particular player within it."
+      ]
+    },
+    {
+      "heading": "Following the water referees at a restart (§§4–5)",
+      "paragraphs": [
+        "The officiating section names the people who observe the game, manage time and keep score. The signals section then describes how the water referees communicate a decision to the deck. A straight arm held up with an open hand indicates readiness. For a stop the arm moves rapidly, a difference that matters to a chief referee deciding whether to start the clock or interrupt play. An equal puck uses crossed arms overhead with both hands closed. For an advantage puck the referee first directs the offending team back, then indicates the line that side must respect. Once the defenders are positioned the official raises an open hand. When both water referees are ready, the chief can restart play. The rulebook also distinguishes the signal ending a period from the separate request for a timeout."
+      ]
     }
   ],
   "keyFacts": [
@@ -49,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the federation discipline page and the title page and contents of its linked Italian national regulation. Reviewed national hockey regulation, PDF p. 4, sections 2 and 2.1 in https://fipsas.it/wp-content/uploads/2026/02/Regolamento_Nazionale_Hockey_Subacqueo.pdf.",
+    "method": "Read the federation discipline page and the title page and contents of its linked Italian national regulation. Reviewed national hockey regulation, PDF p. 4, sections 2 and 2.1 in https://fipsas.it/wp-content/uploads/2026/02/Regolamento_Nazionale_Hockey_Subacqueo.pdf. Read linked 24-page Regolamento Nazionale, resolution 77 of 17 January 2020, sections 2–5 and the rules of play.",
     "note": "Additional document inspected: Regolamento Nazionale HOCKEY SUBACQUEO, https://fipsas.it/wp-content/uploads/2026/02/Regolamento_Nazionale_Hockey_Subacqueo.pdf . See the sections identified in the reading method. Retrieved 200 https://fipsas.it/agonismo-subacqueo/hockey-subacqueo/ via 1 HTTP request."
   },
   "attribution": {
@@ -61,5 +74,6 @@
   "related": [
     "article:rules",
     "cmas-rules-v13"
-  ]
+  ],
+  "scale": "major"
 }

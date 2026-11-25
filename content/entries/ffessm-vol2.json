@@ -21,9 +21,23 @@
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Reading a decision from the surface (§§13–14)",
       "paragraphs": [
-        "On 25 November 2026 the inventoried direct file returned a missing-page response on two attempts. An earlier cached copy supplied the cover, preamble and contents, but a further retrieval for the detailed clauses returned 404. The edition information above comes from that preview. It cannot establish which replacement document the federation currently applies at an individual French competition."
+        "The signal sequence tells the players what will happen after a stoppage. An equal puck is shown with crossed arms and closed fists above the head. For an advantage puck the official uses an extended arm to move the offending side back. A goal starts with the stop signal followed by both arms overhead. The diagrams in section 13 give the referee a way to compare gestures which might look similar from the far side of a pool. A stoppage does not by itself identify which side will receive the puck or whether a goal will count. The following signal supplies that information.",
+        "Section 14 separates playing with the puck from keeping match time. The international and French versions of clause 14.2.1 both specify two periods of fifteen minutes with a three-minute interval. The duration stated for that arrangement is thirty-three minutes including the interval. At the end of the second period the team with more goals leads the score. These are the figures attached to this dated edition and its standard periods."
+      ]
+    },
+    {
+      "heading": "Restarting, substituting and scoring (§15)",
+      "paragraphs": [
+        "At the beginning of a match, after half-time, following a goal or after a penalty shot, the players take position in the water along their own end line. Each must have at least one hand in contact with that line, visible to the officials. The substitution provisions follow in section 15.2, with illustrations of the change areas. The rules for a stoppage are then set out in 15.3. When the stoppage follows a possible goal, 15.4 gives the deciding test. All of the puck must enter the scoring volume. It must touch the back or the bottom there, having been pushed or flicked from a stick. If it enters propelled by something else, the goal is refused and the infringement is dealt with. Figures 15D and 15E show where to apply that test."
+      ]
+    },
+    {
+      "heading": "Continuing play or awarding a penalty (§§16–17)",
+      "paragraphs": [
+        "A referee can see an infringement against the team with possession and still allow play to continue. Clause 16.1.1 makes the effect on that team’s advantage the issue. If the advantage is unaffected, the referee lets the move run. Section 16 then deals separately with slowing the game and lists infringements. The next section separates a warning, temporary exclusion and dismissal from the way play will restart. A player sanction and the decision about possession answer two different questions.",
+        "Clause 17.8.1 describes a likely scoring chance stopped by an infringement in the three-metre goal area. The water referee signals the chief referee to stop play, indicates a penalty shot and the match clock stops. The referee can also sanction the offending player. Section 17.9 gives the separate penalty-goal procedure. A referee following the sequence in this book therefore needs the position of the offence, the nature of the scoring opportunity and any personal sanction, as well as the signal for stopping play. The table of contents also distinguishes the equal puck in section 17.5 from the free puck in section 17.6 and provides separate diagrams for their setup."
       ]
     }
   ],
@@ -42,10 +56,10 @@
     }
   ],
   "access": {
-    "status": "partial",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read cached PDF cover, preamble and contents, pp. 1–3, after direct HTTP 404. Rechecked in Chromium on 25 November 2026.",
-    "note": "The indexed 55-page file was unavailable on follow-up. Retrieved 404 https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf via 2 HTTP requests."
+    "method": "Read the complete matching edition from the alternate federation address. Checked sections 13–17 and the edition history. Rechecked signals and decisions against numbered clauses in the 55-page edition.",
+    "note": "Original path returned 404. The federation also hosts a complete copy bearing the same French 12.1 and international 12.0 cover, February 2025, at https://hockeysub.ffessm.fr/uploads/media/docs/0001/12/9f9bb8a7699c9ae42fac24dd39bef94b9b1d8dc0.pdf"
   },
   "attribution": {
     "publisher": "FFESSM, Commission Nationale de Hockey Subaquatique",
@@ -56,5 +70,7 @@
   "related": [
     "ffessm-advantage",
     "article:rules"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 55
 }

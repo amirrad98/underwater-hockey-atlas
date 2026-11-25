@@ -30,6 +30,19 @@
       "paragraphs": [
         "The rules overview gives a pool length range of twenty-one to twenty-five metres and a width of twelve to fifteen. It describes an ideal constant depth of 2.20 metres and distinguishes training arrangements from formal competition requirements. The team description uses six in the water, four substitutes and unlimited substitutions. Goals are placed on the bottom at the two ends. The federation describes a rubber-coated lead puck of 1.3 kilograms and says a goal is awarded when it enters the channel completely. The equipment section explains how a mask serves vision at the bottom and protection of the face. These details belong to the federation’s introductory page. Its event-specific regulations and technical manuals remain distinct resources for a competition organiser checking a formal specification."
       ]
+    },
+    {
+      "heading": "Who organises the Open and who pays (Open Nacional, arts. 1–4)",
+      "paragraphs": [
+        "The Open is a category C event for players from organisations affiliated with FPAS. The regulation supplements the general hockey event rules. FPAS pays its technical delegate’s travel expenses directly, outside the event budget. The organising body takes responsibility for the cost of the referee teams under the event application and programme contract. Those expenses therefore follow different routes even though both sets of officials are required at the same competition. Article 3 separates appointments in the same way. The FPAS board names the technical delegate, the organiser names the event director and the director for prevention, safety and emergencies, and the federation’s refereeing council appoints the chief referee.",
+        "The event notice brings those decisions together. Affiliated organisations are to receive it by the fifth day before the Open. It names the officers, gives meeting times and locations, identifies the competition areas and includes the safety and emergency plan. It also tells clubs which channel to use for entries, when entries close, the fee and any conditions particular to this event. The standing regulation sets the procedure; the notice supplies the information for the edition a club wants to enter."
+      ]
+    },
+    {
+      "heading": "From club entry to the medal places (arts. 5, 9 and 12)",
+      "paragraphs": [
+        "The club or other affiliated organisation enters its players through its restricted area on the FPAS platform. The dates come from the event notice, with a final deadline of the third day before the event. FPAS specifies a receipt for the payment within seven working days. Article 9 lists the officials for a game: one principal referee, two water referees and a table assistant. A club working out how many people will be on deck must distinguish that match crew from the officers named for the organisation of the whole event. The final classification determines the medals. Article 12 requires medals for the players on the teams finishing first, second and third. If the event is cancelled, the cancellation provisions direct any registration-fee refunds to the registered organisations."
+      ]
     }
   ],
   "keyFacts": [
@@ -49,7 +62,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML. Reviewed 2026 Open regulations, PDF p. 6, articles 7–8 in https://fpas.pt/wp-content/uploads/2026/11/Regulamento_Open_Nacional_Hoquei_Subaquatico_2026.pdf.",
+    "method": "Read the article body in the publisher’s HTML. Reviewed 2026 Open regulations, PDF p. 6, articles 7–8 in https://fpas.pt/wp-content/uploads/2026/11/Regulamento_Open_Nacional_Hoquei_Subaquatico_2026.pdf. Read the federation index and linked Open Nacional regulation, articles 1–12, including registration, staffing, cancellation and medals.",
     "note": "Retrieved 200 https://fpas.pt/modalidades-desportivas/hoquei-subaquatico/ via 2 HTTP requests."
   },
   "attribution": {
@@ -61,5 +74,6 @@
   "related": [
     "article:history",
     "article:rules"
-  ]
+  ],
+  "scale": "major"
 }

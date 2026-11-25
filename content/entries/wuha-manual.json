@@ -32,6 +32,19 @@
         "Chapter six turns to basic water skills. Its opening argument is that an experienced player can forget how many tasks a beginner faces before any hockey is possible. The equipment subsection gives concrete examples: a borrowed fin may pinch, a mask may leak, or a snorkel attachment may compromise the seal. The coach is asked to resolve discomfort so the player can concentrate on learning.",
         "Read those two parts of the manual together and a useful distinction emerges. A player who repeatedly stops may need help with a borrowed mask rather than encouragement to try harder. At a supervised practice, addressing fit first gives both coach and player a clearer view of the skill they are trying to learn. The manual is a historical coaching source, so equipment standards and safety procedures for a current school program need their own dated references."
       ]
+    },
+    {
+      "heading": "Building a session from the demands of play (chapters 3–7)",
+      "paragraphs": [
+        "The stretching and physiology chapters lead into a question for the session planner. What does a hockey player actually do between one possession and the next? Chapter 5 points out that players change direction repeatedly. Straight lengths alone do little to rehearse that change. It asks the coach to consider speed, recovery and the involvement of the upper body when designing work that resembles the game. Relays give the group a common task and a way to compare successive attempts. The manual also describes historical breath-hold training methods. For present practice, keep supervision in place, allow players to surface freely and avoid hyperventilation, solo breath holds and underwater duration targets.",
+        "Chapter 6 introduces water movement before chapter 7 turns to stick skills. In the flick progression the coach first asks the player to make the puck spin on the floor. The next step adds forward travel while keeping the puck low. Only after that combination is working does the coach introduce the upward twist in the follow-through. A puck that travels without lifting can therefore be a successful intermediate attempt. Adding every part at once makes it harder to identify which movement the learner has already acquired."
+      ]
+    },
+    {
+      "heading": "From one player to six (chapters 8–13)",
+      "paragraphs": [
+        "The manual separates an individual player’s decision from the shape of the team. Chapters 8 and 9 move from choices about the puck to how teammates support an attack or share defensive coverage. Chapter 10 returns to the pool with exercises and relay examples. The progression lets the coach isolate one movement and then ask what happens when the player has to coordinate that movement with someone else. The closing material changes perspective again. A nutrition chapter treats recovery as part of preparing for the next session and gives examples of familiar foods and drinks. A performance checklist and accounts from players follow. A coach reviewing a game can use the checklist alongside what the players themselves recall about the same passage of play."
+      ]
     }
   ],
   "keyFacts": [
@@ -51,7 +64,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the cover, contents and sections 2 and 6 of the 51-page school coaching PDF. Reviewed pp. 37–38, sections 9.1.2–9.3.4.",
+    "method": "Read the cover, contents and sections 2 and 6 of the 51-page school coaching PDF. Reviewed pp. 37–38, sections 9.1.2–9.3.4. Re-read the manual Introduction and chapters 2–13, including the session objectives, flick progression, team tactics, nutrition and checklist.",
     "note": "Retrieved 200 https://www.wuha.org.nz/uploads/6/1/4/5/6145499/word_wuha_manual_6.pdf via 1 HTTP request."
   },
   "attribution": {
@@ -63,5 +76,7 @@
   "related": [
     "atlantis-beginners",
     "article:first-session"
-  ]
+  ],
+  "scale": "major",
+  "pageCount": 51
 }

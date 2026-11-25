@@ -1312,6 +1312,13 @@
           "httpStatus": 404,
           "title": "FFESSM",
           "method": "Playwright Chromium, rendered page"
+        },
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/12/9f9bb8a7699c9ae42fac24dd39bef94b9b1d8dc0.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/12/9f9bb8a7699c9ae42fac24dd39bef94b9b1d8dc0.pdf",
+          "checkedAt": "2026-11-25T10:25:40-07:00",
+          "httpStatus": 200,
+          "reviewed": "Matching 55-page v12.1 PDF, cover, revision history and chapters 13–17."
         }
       ]
     },

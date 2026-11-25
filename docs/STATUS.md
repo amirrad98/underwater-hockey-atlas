@@ -214,3 +214,22 @@ Round 4 findings R4-1..R4-5 are in the scorecard.
 ## Round four
 Gate 1/2 FAIL (report 20). PG-R4-01 required a complete rating message and fresh walk and progress evidence. Added R4-handoff and R4-walk/progress to PLANS and TRACEABILITY for re-audit.
 Gate 1/2 re-audit PASS (report 21). PG-R4-01 closed.
+
+## Supervising audit of the round 3 rating (received 2026-11-25)
+
+The agent that started the rater audited the round 3 rating at 88/100 (rounds 1–2: 80, 88). The FAIL verdict, both caps, the self-restatement finding, the size-based major rule and the CMAS re-check were confirmed. Findings the round 3 scorecard missed, confirmed on 3cff9fe and sent to the round 4 builder as binding:
+
+- C1 Search and library/category filters fail on ordinary multi-word queries ("CMAS results" → 0, though "CMAS" → 36 and "results" → 8). They must match all words in any order across title, summary and body, with a helpful empty state.
+- C2 23 of 38 "What we could not verify" notes use retrieval language in the Reading view (DNS, certificate checks, Chromium, secondary retrieval). They must be plain reader statements, with the technical detail in Evidence.
+- C3 Researcher vocabulary in labels: the subcategory "Supplier history and exclusions"; publisher lines "(historical attribution)" and "(historical supplier name)"; titles describing page layout ("… about and category navigation", "… manufacturer and product navigation", "… multi-puck order listing").
+- C4 Pages that describe the source page instead of its content: spearmaster-home (steering only), cmas-results (no results), ffessm-video key facts about icons. All index, directory, shop-front, archive and broadcast entries need a pass.
+- C5 faas-podiums shows the breath-hold safety box on a results page, and its gap note refers to "results above" before any appear. The safety box should appear only on training, skills and safety content.
+- C6 "Open 1 supporting source notes"; an external-link icon on the internal "Source library" link; coaching-diagram text about 9 px at 390 px; wa-junior-coaches mixes version 2.3 and the August 2025 version 3.1 without naming its edition.
+
+Rater changes for round 4:
+- D3 cannot be full marks while C1 stands, and D4 reader judgement accounts for C2–C6 until each is confirmed fixed.
+- Blanket claims are backed by what was actually read; the gap notes on all 38 non-read pages will be read.
+- The D2 sample includes at least 8 index/directory/shop/archive entries, with steering-only pages graded m or lower.
+- Major-entry length is reported again, checked for clustering at 600/900, and at least five of the largest documents are sampled for main content.
+- The handoff now runs final guardian gates 7–8 in the same round when the provisional score is ≥ 90, so the guardian cap is decided on evidence.
+- Disk: the builder clears its own build/test artefacts and keeps progress screenshots to at most four per checkpoint.

@@ -1,0 +1,58 @@
+{
+  "id": "club-contact",
+  "title": "Official contact page",
+  "inventoryIds": [
+    "club:sources:club_contact"
+  ],
+  "category": "clubs",
+  "subcategory": "TimberWhales club archive",
+  "tags": [
+    "Prince George",
+    "TimberWhales"
+  ],
+  "summary": "The TimberWhales publish a direct university email and a form for questions about the team. This is the club’s own contact route for resolving a practice date, an invitation or a discrepancy in an older event listing.",
+  "sections": [
+    {
+      "heading": "Contacting the team",
+      "paragraphs": [
+        "The form asks for first name, last name, an email address and a message. Beside it the club publishes timberwhales@unbc.ca, so a person who wants a copy in their own sent mail can address the team directly. The page welcomes questions and concerns. Its text includes a standard submission acknowledgement, but the presence of that text in a website does not mean a message has been sent or received. There is no named team officer assigned to a particular day or position in this contact block. A prospective player can identify the session or event they have in mind, say whether they are new to the sport and ask who is expecting them at the facility. These are practical uses of the contact, not additional requirements in the club’s form."
+      ]
+    },
+    {
+      "heading": "Which questions belong with this contact",
+      "paragraphs": [
+        "The home page introduces practices and events in a calendar, while the roster contains students’ accounts of earlier seasons. Neither a past player biography nor an undated monthly calendar cell is confirmation that training will run at a particular time. The team contact is therefore the appropriate route for a present-tense question about joining. The municipality is a separate organisation operating pools and publishing facility closures, admissions and public swim hours. It can confirm an open building without confirming a team’s booking. Likewise, the UNBC domain on the published email identifies the address the TimberWhales use; it does not turn a message about underwater hockey into a registration for a university course. Keeping those roles straight helps someone reach the right people on a first visit."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Contact form",
+      "fact": "The team asks for the sender’s name in separate first and last fields."
+    },
+    {
+      "locator": "Direct email",
+      "fact": "The club provides an institutional email address alongside the form."
+    },
+    {
+      "locator": "Invitation above form",
+      "fact": "The team welcomes concerns as well as general questions."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://timberwhales.wixsite.com/unbc-timberwhales/contact via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/contact",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

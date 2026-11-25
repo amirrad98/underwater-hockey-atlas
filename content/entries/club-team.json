@@ -1,0 +1,58 @@
+{
+  "id": "club-team",
+  "title": "Public team page",
+  "inventoryIds": [
+    "club:sources:club_team"
+  ],
+  "category": "clubs",
+  "subcategory": "TimberWhales club archive",
+  "tags": [
+    "Prince George",
+    "TimberWhales"
+  ],
+  "summary": "The TimberWhales roster pairs playing positions with the volunteer roles that supported the young club. The first-person profiles record how students found the sport, their experiences at the 2024 nationals and the coach’s longer playing history.",
+  "sections": [
+    {
+      "heading": "Building a team from different backgrounds",
+      "paragraphs": [
+        "Naomi C. is introduced as co-captain and describes herself as a co-president. She says that before attending UNBC she had not heard of the sport and connects her enjoyment of being back in the water with a swimming background. Ella S. appears as co-captain and forward, and likewise describes coming to an early meeting and using her swimming experience. The roster credits Taryn A. as treasurer with both forward and defensive roles. Her account links a September 2023 biochemistry barbecue with discovering underwater hockey and names attending the 2024 nationals as a university highlight. These are individual accounts attributed by the club. They preserve the difference between a person’s title on the roster, the way they describe their work, and what they recall about an event."
+      ]
+    },
+    {
+      "heading": "Continuity on deck and in the water",
+      "paragraphs": [
+        "The coach is listed as Professor Puck, also called Rader, playing defence. He dates his start in Urbana-Champaign to 1979, reports extensive time with the San Francisco Sea Lions and a year with Montpellier. His statement about Berlin is an intention, not a record that he actually played there. Tate F., a senior executive and forward, places joining the TimberWhales in December 2023. Benjamin I. combines social media responsibilities with playing forward and describes learning about hockey from friends. Phoenix C. is identified as a junior executive and forward and describes a lifeguarding background. The page gives a snapshot of roles at the time the profiles were written. Students’ stated years in their programmes and roster titles should not be advanced automatically each season."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Co-captain profiles",
+      "fact": "The page combines team positions with first-person descriptions of co-presidency."
+    },
+    {
+      "locator": "Treasurer profile",
+      "fact": "Taryn’s biography specifically identifies the 2024 nationals."
+    },
+    {
+      "locator": "Coach profile",
+      "fact": "The coach distinguishes past playing experience from a future hope concerning Berlin."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://timberwhales.wixsite.com/unbc-timberwhales/team via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

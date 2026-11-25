@@ -1,0 +1,58 @@
+{
+  "id": "ubc-facility",
+  "title": "UBC Aquatic Centre contact and directions",
+  "inventoryIds": [
+    "world:sources:ubc-facility"
+  ],
+  "category": "world",
+  "subcategory": "Clubs and facilities",
+  "tags": [
+    "local evidence",
+    "place"
+  ],
+  "summary": "The university’s aquatic contact page gives the operator’s address and direct enquiries for the venue used by NOVA Vancouver. It describes arrival landmarks and distinguishes facility opening information from the dates of individual activities.",
+  "sections": [
+    {
+      "heading": "Contact the venue about the venue",
+      "paragraphs": [
+        "UBC Recreation identifies the building as the UBC Aquatic Centre at 6080 Student Union Boulevard, Vancouver, British Columbia, postal code V6T 1Z1. It publishes 604 822 4501 and the aquatic.centre address at ubc.ca for facility enquiries. The contact block directs visitors to the centre schedule for availability of specific pools, programmes and amenities before travelling. That is a more precise instruction than simply checking that the building is open. A public swim, lesson or private booking may use a particular part of a facility at a different time. NOVA’s own club page supplies the hockey connection at this address and asks players to contact the team for exact practice times. The two publishers thus answer different parts of the same visit."
+      ]
+    },
+    {
+      "heading": "Arriving on campus",
+      "paragraphs": [
+        "The directions put the aquatic centre next to the Student Recreation Centre and War Memorial Gym. The university identifies walking, cycling and public transit as the quickest ways to arrive and offers a printable map. A drop-off and parking section warns about construction-related diversions in the North Parkade and Student Union Boulevard area and mentions overflow parking at Thunderbird. A notice framed around summer construction should be checked for the date of travel. The virtual facility tour provides a way to become familiar with the layout, and an online comment card offers a feedback route separate from the enquiries contact. For a first-time hockey visitor the exact building and neighbouring landmarks are firmer evidence than a guessed meeting point inside the centre."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Contact Aquatics",
+      "fact": "The contact block gives postal code V6T 1Z1."
+    },
+    {
+      "locator": "Getting here",
+      "fact": "War Memorial Gym and the Student Recreation Centre are the named neighbours."
+    },
+    {
+      "locator": "Before visiting",
+      "fact": "The operator refers readers to the aquatic schedule for individual amenities and programmes."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://recreation.ubc.ca/aquatics/contact/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UBC Recreation",
+    "url": "https://recreation.ubc.ca/aquatics/contact/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

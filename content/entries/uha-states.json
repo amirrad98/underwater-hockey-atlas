@@ -1,0 +1,58 @@
+{
+  "id": "uha-states",
+  "title": "Underwater Hockey Australia state branches",
+  "inventoryIds": [
+    "world:sources:uha-states"
+  ],
+  "category": "world",
+  "subcategory": "National and club records",
+  "tags": [
+    "club history",
+    "places"
+  ],
+  "summary": "The Australian federation’s club finder puts training details beside state and territory, venue and club links. Its reviewed snapshot lists 29 clubs, including ten in Queensland and one each under the ACT, South Australia and Tasmania.",
+  "sections": [
+    {
+      "heading": "Read both the state filter and the training row",
+      "paragraphs": [
+        "The displayed totals are one in the ACT, three in New South Wales, two in the Northern Territory, ten in Queensland, one in South Australia, one in Tasmania, five in Victoria and six in Western Australia. Those figures sum to the all-clubs count of twenty-nine. They concern listings under each geographic filter rather than all possible pools in Australia. The ACT example names Canberra and gives a Thursday evening session at Tuggeranong Pool, with Lakeside Leisure Centre supplied in parentheses. The New South Wales example at Mudgee names Mudgee Pool and a Wednesday late-afternoon session. These records distinguish the club or locality name, the venue and the listed training period, three pieces a traveller needs before asking about attending."
+      ]
+    },
+    {
+      "heading": "How to deal with a change",
+      "paragraphs": [
+        "The federation includes a club map and a prompt about a club missing from the list or having out-of-date information. The existence of that correction route matters in a directory whose venues and training times can change. The finder also distinguishes membership, how to join and what it costs in other sections. A local practice time by itself cannot establish a national fee or a visitor’s insurance status. Named club links can include a dedicated website and social profiles; the Canberra row, for example, has a website and Facebook entry, while Mudgee has Facebook and Instagram. A visitor should use the local contact to confirm the current session and any first-visit arrangements, keeping the national directory as the source for discovery and affiliation."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "State filters",
+      "fact": "Queensland has ten listed clubs in the reviewed snapshot."
+    },
+    {
+      "locator": "Canberra row",
+      "fact": "Tuggeranong Pool and Lakeside Leisure Centre identify the same listed venue."
+    },
+    {
+      "locator": "Mudgee row",
+      "fact": "The training row identifies Mudgee Pool and a Wednesday session."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://underwaterhockeyaustralia.org.au/clubs via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Australia",
+    "url": "https://underwaterhockeyaustralia.org.au/about-uha/state-branches/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

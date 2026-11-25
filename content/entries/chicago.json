@@ -1,0 +1,58 @@
+{
+  "id": "chicago",
+  "title": "Chicago Underwater Hockey",
+  "inventoryIds": [
+    "world:sources:chicago"
+  ],
+  "category": "world",
+  "subcategory": "People, programmes and competitions",
+  "tags": [
+    "hockey development",
+    "clubs"
+  ],
+  "summary": "Chicago introduces its club through the movement that makes underwater hockey different from swimming laps. Its homepage welcomes beginners, promises instruction and loan equipment, and directs newcomers to the separate schedule, rules and drill resources.",
+  "sections": [
+    {
+      "heading": "What the club expects of a first-time visitor",
+      "paragraphs": [
+        "Chicago describes play as movement forwards and backwards, sideways and vertically. A player’s view from above the action can therefore change as teammates go down and come back up. The page uses that movement to explain why teamwork matters and why the club enjoys hockey as an alternative to lap swimming. Its invitation says practices are open to beginners and that the club will provide equipment and teach the game. It asks prospective players to review the other pages before their first attendance. The contact and find-a-practice options are useful here. The homepage’s general welcome is not a particular confirmed pool booking. A new visitor still needs the current venue, day and any instructions from the organiser."
+      ]
+    },
+    {
+      "heading": "Use the resource that matches the question",
+      "paragraphs": [
+        "The schedule section leads to upcoming practices. Equipment explains both the kit and possible purchasing routes. Drills are identified with developing puck handling, while the rules material concerns fouls and how to avoid them. A further video section is described as including recent practices and tournaments, separate from the instructional drill page. These distinctions matter when a learner wants to practise a particular stick movement rather than watch a whole game. The club uses an approximate underwater interval to describe the rhythm of play. That observation has no standing as a training goal or safety limit. Always surface when needed, play in a supervised session, never train breath holds alone and avoid hyperventilation. The welcome also emphasises that different ages, shapes and sizes are represented in beginner participation."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Beginner invitation",
+      "fact": "The club says it will provide gear and teach new players."
+    },
+    {
+      "locator": "Drills section",
+      "fact": "The named purpose is improving puck handling."
+    },
+    {
+      "locator": "Video section",
+      "fact": "Practice and tournament recordings are distinguished from written rules and drills."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.chicagounderwaterhockey.us/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Chicago Underwater Hockey",
+    "url": "https://www.chicagounderwaterhockey.us/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

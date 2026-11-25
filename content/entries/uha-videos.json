@@ -1,0 +1,58 @@
+{
+  "id": "uha-videos",
+  "title": "Underwater Hockey Australia videos",
+  "inventoryIds": [
+    "world:sources:uha-videos"
+  ],
+  "category": "learn",
+  "subcategory": "National and club records",
+  "tags": [
+    "club history",
+    "places"
+  ],
+  "summary": "An older Australian videos URL now resolves to the federation’s About page. The current destination contains an illustrated game introduction, equipment and participation guidance and an organisational directory, with an official channel link but no identified standalone recording at the historic address.",
+  "sections": [
+    {
+      "heading": "What the old address currently delivers",
+      "paragraphs": [
+        "The catalogue retains a path labelled as videos of underwater hockey. On review the web server delivered the federation’s About page. It starts with teaching cards for common game ideas, including six players in the water, the start from the walls, the cycle of surfacing, the flick, fair play and scoring in the tray. The six-a-side panel gives six active players and four substitutes, with changes made from a marked area. The starting panel describes the puck in the middle and both teams at their ends until the official signals. The passing panel distinguishes pushing the puck along the floor from lifting it with a flick. The cards are text evidence at the current destination rather than descriptions of footage seen in an archived video."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 the original path redirected to /about. The page pointed to the federation’s YouTube channel, but no individual recording could be established as the original target of this inventory record. The rendered content also gives steps for getting gear, finding a club and competing, and lists administrative roles including chief referee and sports integrity officer. Those features document the replacement. They do not establish what appeared in the historical video collection. Treat a match’s observed submersions as descriptions, never training targets or safety limits. All in-water practice needs appropriate supervision, without solo breath holds or hyperventilation."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "HTTP destination",
+      "fact": "The legacy videos path now resolves to /about on the Australian federation domain."
+    },
+    {
+      "locator": "How to Play cards",
+      "fact": "The start and scoring in a goal tray are presented as separate topics."
+    },
+    {
+      "locator": "Official channel link",
+      "fact": "The HTML points to a channel rather than an identifiable historic video."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Followed the original redirect and read the complete current About page and its video links.",
+    "note": "Could not match an individual historical recording to the former videos URL. Retrieved 200 https://underwaterhockeyaustralia.org.au/about via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Australia",
+    "url": "https://underwaterhockeyaustralia.org.au/playing/videos-of-underwater-hockey/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

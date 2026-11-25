@@ -1,0 +1,74 @@
+{
+  "id": "nova-club",
+  "title": "NOVA Vancouver club page",
+  "inventoryIds": [
+    "world:sources:nova-club"
+  ],
+  "category": "world",
+  "subcategory": "Clubs and facilities",
+  "tags": [
+    "local evidence",
+    "place"
+  ],
+  "summary": "NOVA Vancouver identifies UBC Aquatic Centre as its practice venue and publishes separate steps for rookie registration and the national waiver. The club describes its connection with Auckland and recounts hosting Canadian nationals in 2024.",
+  "sections": [
+    {
+      "heading": "Joining a practice at UBC",
+      "paragraphs": [
+        "NOVA lists Tuesday and Thursday evenings and Sunday mornings at the UBC Aquatic Centre. The address is 6080 Student Union Boulevard in Vancouver. Its instruction to contact the club for specific times matters because a day and part of the day are less precise than a confirmed booking. The rookie section directs a newcomer to complete two items, a UBC rookie practice Google form for Team NOVA and a CUGA waiver. The general contact form also asks when a visitor would like to attend. A message asking about a date and completing a required waiver serve different purposes. Someone interested in a first session can use the same page to locate both steps without treating the public university pool schedule as permission to join a private club practice."
+      ]
+    },
+    {
+      "heading": "Vancouver in the NOVA name",
+      "paragraphs": [
+        "The club expands NOVA as Ninjas of Vancouver and Auckland and identifies Vancouver as the V. It credits the younger Hocking brother with starting the group before leaving to coach at Tahoe. The team describes a shared emphasis on skill development and enjoyment, while also documenting competitive involvement. It reports hosting the 2024 Canadian nationals, a bronze at the 2024 Northwest inter-club regionals and a bronze at the 2024 PCCs. It also distinguishes club results from individual representation, including five of twelve Canadian women’s elite players at the 2023 Worlds. A result for a club, the composition of a regional side and hosting a national event are distinct achievements. Two introductory videos accompany the invitation for people unfamiliar with the game."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Rookie practice",
+      "fact": "The registration form and national waiver are separately listed."
+    },
+    {
+      "locator": "UBC Aquatic Centre block",
+      "fact": "Exact practice times are available from the club."
+    },
+    {
+      "locator": "Club achievements",
+      "fact": "Hosting 2024 Canadian nationals is listed separately from two bronze finishes."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.novauwh.com/vancouver.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "NOVA Underwater Hockey",
+    "url": "https://www.novauwh.com/vancouver.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "It’s Hockey, But Underwater",
+      "summary": "The publisher title describes an introduction comparing hockey with its underwater form. NOVA offers it to first-time visitors; summary based on metadata.",
+      "watchUrl": "https://www.youtube.com/watch?v=SAukrpTEvZA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SAukrpTEvZA"
+    },
+    {
+      "provider": "youtube",
+      "title": "This is underwater hockey!",
+      "summary": "NOVA includes this general introduction for prospective players. Its public video title identifies the subject, without identifying particular athletes or matches.",
+      "watchUrl": "https://www.youtube.com/watch?v=JoiUTu4emcE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/JoiUTu4emcE"
+    }
+  ]
+}

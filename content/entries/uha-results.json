@@ -1,0 +1,58 @@
+{
+  "id": "uha-results",
+  "title": "Australian Nationals results archive",
+  "inventoryIds": [
+    "world:sources:uha-results"
+  ],
+  "category": "competition",
+  "subcategory": "National and club records",
+  "tags": [
+    "club history",
+    "places"
+  ],
+  "summary": "The Australian records archive preserves international results across several decades while expressly acknowledging missing years. The July 2026 tables distinguish age and sex divisions and show why a medal claim needs its precise category.",
+  "sections": [
+    {
+      "heading": "Read the complete division heading",
+      "paragraphs": [
+        "In the July 2026 Turkey section, the under-24 men’s table places New Zealand first, South Africa second and Australia third. Colombia is fourth, Argentina fifth and France sixth, followed by Great Britain, Turkey, the Netherlands and the United States. The under-24 women’s table begins differently after first place. New Zealand is first there as well, followed by Turkey and Colombia, with France fourth and Argentina fifth. A statement that South Africa finished second at the event would therefore be incomplete without the men’s category. The tables give final places for named teams, not a match score, a date for a particular final or evidence of the route each team took through the draw."
+      ]
+    },
+    {
+      "heading": "What the archive says about its own coverage",
+      "paragraphs": [
+        "The opening note says some years are missing and asks people with additional results to email the UHA records officer. The navigation mixes recent individual years with earlier decades. Older headings identify world championship locations such as Quebec in 2018, Stellenbosch in 2016, Eger in 2013, Durban in 2008 and Sheffield in 2006. In 2011 the archive has entries for both Coimbra and Dordrecht. A search keyed solely to the year could therefore conflate material from different places. Keep the host and division with the year, and distinguish a missing result from a documented absence of a team. The archive’s request for corrections recognises that a published history can be expanded as contemporary records emerge."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "July 2026, under-24 men",
+      "fact": "Australia occupies third place behind New Zealand and South Africa."
+    },
+    {
+      "locator": "July 2026, under-24 women",
+      "fact": "Turkey is listed second and Colombia third."
+    },
+    {
+      "locator": "Records introduction",
+      "fact": "The federation invites missing results via its records officer."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://underwaterhockeyaustralia.org.au/records via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Australia",
+    "url": "https://underwaterhockeyaustralia.org.au/records/nationals-results/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

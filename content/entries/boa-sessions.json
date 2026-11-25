@@ -1,0 +1,58 @@
+{
+  "id": "boa-sessions",
+  "title": "BOA session and event finder",
+  "inventoryIds": [
+    "world:sources:boa-sessions"
+  ],
+  "category": "world",
+  "subcategory": "National and club records",
+  "tags": [
+    "club history",
+    "places"
+  ],
+  "summary": "The BOA location finder searches regular sessions and events separately. It combines travel distance, day, session age and event type, so a visitor can distinguish a club that exists nearby from a suitable activity they can actually attend.",
+  "sections": [
+    {
+      "heading": "Begin with travel and audience",
+      "paragraphs": [
+        "The location finder asks where to search and how far the visitor would travel. Its distance options run from five, ten and twenty-five miles through fifty and one hundred, with an unrestricted choice as well. A target control offers the visitor’s current location. The session audience can be all, adult, junior or student. All seven days appear as individual weekday options. A student looking for an evening near university and a parent looking for weekend junior hockey therefore have different ways to narrow the same geographical search. The public form states the criteria and options; a distance radius alone cannot establish that a pool has beginner space or that a club welcomes a visitor on a particular date."
+      ]
+    },
+    {
+      "heading": "A recurring session and a dated event",
+      "paragraphs": [
+        "The main controls separate clubs and sessions from events. In the event-type list, competition and competition with team registration appear separately. Other choices include come-and-try, coaching course, referee course, training session, meeting, social and miscellaneous. The distinction is useful when a prospective player sees an activity at a convenient venue. A referee course is an opportunity to learn officiating, not an invitation to join a team practice. At the bottom the page provides alternative routes to the upcoming event list and the registered-clubs list. The latter describes organisations, while the former helps identify something to watch or attend. A reader who does not yet know their travel radius can start with the region-based club list, then use the location finder’s days and age choices to check which activities suit them."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Search distance",
+      "fact": "The distance selector uses miles and includes an unrestricted option."
+    },
+    {
+      "locator": "Session age",
+      "fact": "Student is a separately named option alongside adult and junior."
+    },
+    {
+      "locator": "Event types",
+      "fact": "Come-and-try and referee course are different selections."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.gbuwh.co.uk/sessions-and-events?clubid=33 via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association",
+    "url": "https://www.gbuwh.co.uk/sessions-and-events?clubid=33",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

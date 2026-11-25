@@ -1,0 +1,58 @@
+{
+  "id": "uwh-map-all",
+  "title": "UWH Map all clubs",
+  "inventoryIds": [
+    "world:sources:uwh-map-all"
+  ],
+  "category": "world",
+  "subcategory": "Directories and national organisations",
+  "tags": [
+    "directory",
+    "federation"
+  ],
+  "summary": "The all-clubs table exposes the geographic groups and status labels behind the map. On the reviewed date its headline counted 417 records in 46 countries. Those records include uncertain listings and should not be treated as 417 confirmed weekly sessions.",
+  "sections": [
+    {
+      "heading": "How the regional totals are presented",
+      "paragraphs": [
+        "The public header displays 417 clubs, 46 countries and six continents. The jump list separately gives Europe 187, North America 76, Oceania 55, Asia 51, Africa 25, South America 22 and Central America one. The seven displayed regional subtotals add to 417. Reporting those values faithfully means retaining the difference between the site’s headline continent count and its additional Central America browsing group. Collapsing the latter into another region without saying so would change the reader’s ability to reproduce the numbers. These are counts of records present in a particular version of a community directory, not an official count of affiliated teams or a survey of active players in each country."
+      ]
+    },
+    {
+      "heading": "What a table row can support",
+      "paragraphs": [
+        "Within Europe the Belgian section is headed with ten clubs and uses columns for name, status, address, country and a link to club details. Examples include the Brussels listing at Neptunium in Schaerbeek, CVD Antwerpen at Wezenberg, EPO at Piscines de Blocry and Koraalduikers at Sportcentrum Genk. The rows identify a venue more precisely than country alone, and label their activity status. Elsewhere in the full table unknown statuses appear alongside active ones. An atlas editor can therefore preserve the venue wording and status, then seek a club source and a current training time. A pool appearing in several rows would not create several different buildings. A club appearing once here can still use more than one pool. The underlying records and the physical locations answer different counting questions."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Header",
+      "fact": "The snapshot states 46 countries."
+    },
+    {
+      "locator": "Region navigation",
+      "fact": "One record is assigned to the Central America group."
+    },
+    {
+      "locator": "Belgium",
+      "fact": "The country heading gives ten club listings."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.uwhmap.com/clubs/all via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Map",
+    "url": "https://www.uwhmap.com/clubs/all",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

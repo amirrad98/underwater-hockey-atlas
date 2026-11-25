@@ -1,0 +1,58 @@
+{
+  "id": "france-hockey",
+  "title": "FFESSM hockey subaquatique",
+  "inventoryIds": [
+    "world:sources:france-hockey"
+  ],
+  "category": "world",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "The French hockey commission’s homepage brings together training pathways, national regulation changes, the federation’s school label and competition dates. Its news dates help distinguish a prominent resource from a newly adopted rule or award.",
+  "sections": [
+    {
+      "heading": "Training materials and recognition",
+      "paragraphs": [
+        "The featured area promotes a pathway of hockey levels and separately points to the federation’s coach guide. Those are different resources. A coach can use the guide to plan player development, while the levels pathway identifies a structured progression. A third feature announces the first French hockey school labels and specifies five recognised clubs. The number is attached to that announcement. It is not a census of all hockey clubs in France or evidence that only five teach young people. The page also highlights a change to procedures and obligations, identifying version thirteen in the teaser. That version belongs to the featured update. A reader preparing a current event needs to check later versions at the national document page rather than treating a prominent story as definitive edition control."
+      ]
+    },
+    {
+      "heading": "Use the date on the individual item",
+      "paragraphs": [
+        "The news feed dates the levels item to 20 February 2026, the regulation update to 4 October 2025 and the 2025–26 calendar item to 8 September 2025. It also lists a January 2025 tribute. The same featured story can appear again in the news list without becoming another distinct regulation or programme. The footer broadens to the parent federation, with routes to find clubs, learn about licences and discover other underwater activities. A user who wants hockey-specific training documentation should follow the commission’s featured subjects, while a person checking general licensing should use the federation route. Separating those audiences also prevents the federation-wide federation footer from being reported as a list of disciplines or clubs represented by the hockey commission alone."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Featured schools announcement",
+      "fact": "The first-label item names five clubs as recognised."
+    },
+    {
+      "locator": "News list",
+      "fact": "The federation calendar entry identifies the 2025–26 season."
+    },
+    {
+      "locator": "Featured regulation notice",
+      "fact": "The teaser describes changes to procedures and obligations version thirteen."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM hockey commission",
+    "url": "https://hockeysub.ffessm.fr/",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

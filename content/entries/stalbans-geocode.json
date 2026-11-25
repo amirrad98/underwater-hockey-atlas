@@ -1,0 +1,58 @@
+{
+  "id": "stalbans-geocode",
+  "title": "Westminster Lodge OSM-derived location",
+  "inventoryIds": [
+    "world:sources:stalbans-geocode"
+  ],
+  "category": "world",
+  "subcategory": "Clubs and facilities",
+  "tags": [
+    "local evidence",
+    "place"
+  ],
+  "summary": "The Westminster Lodge Leisure Centre record places the St Albans facility on Holywell Hill and supplies a feature identifier and nearby railway landmark. It is evidence for the mapped venue, separate from evidence for a club’s programme.",
+  "sections": [
+    {
+      "heading": "Identify the correct Westminster Lodge",
+      "paragraphs": [
+        "The place record locates the centre in the City and District of St Albans, Hertfordshire, England. It gives Holywell Hill and postcode AL1 2DL and identifies the Everyone Active brand. Its map reference is latitude 51.74562 north, longitude 0.34422 west. The corresponding decimal longitude is −0.34422, a small number that would move the marker to the opposite side of the Greenwich meridian if its sign were lost during entry. The location code 9C3XPMW4+68 and OpenStreetMap way 165421069 provide two more identifiers for matching records. They are useful when a club calls its pool simply Westminster Lodge and other sources give the fuller leisure centre name. The displayed point represents the sports-centre feature, without distinguishing individual pool entrances."
+      ]
+    },
+    {
+      "heading": "What a map visitor can infer",
+      "paragraphs": [
+        "The record places St Albans Abbey railway station about 160 metres southeast of the centre and names the Abbey Theatre nearby. The station distance is a relationship between mapped features, not a promised walking distance or accessible route. Opening hours on the listing distinguish weekdays from weekends, with an earlier opening on weekdays and the same stated evening close. Those are whole-facility hours from a map listing. They cannot be converted into a hockey schedule, booking confirmation or permission to use a pool during those hours. For a directory, the street, postcode, operator brand, map feature and nearby railway station together provide strong clues for identifying the location. Current opening arrangements belong with the operator and a club evening belongs with the organiser."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Key facts",
+      "fact": "The OpenStreetMap record is a way, numbered 165421069."
+    },
+    {
+      "locator": "Address",
+      "fact": "The postcode associated with Holywell Hill is AL1 2DL."
+    },
+    {
+      "locator": "Nearby places",
+      "fact": "The listing distinguishes the leisure centre from St Albans Abbey railway station."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://mapcarta.com/W165421069 via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Mapcarta / OpenStreetMap contributors",
+    "url": "https://mapcarta.com/W165421069",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

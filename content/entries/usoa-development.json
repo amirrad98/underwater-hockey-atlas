@@ -1,0 +1,58 @@
+{
+  "id": "usoa-development",
+  "title": "USOA UWH committee",
+  "inventoryIds": [
+    "world:sources:usoa-development"
+  ],
+  "category": "clubs",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "The US hockey committee combines a public meeting record with a development-funds programme and an officer directory. Its funding description names both teams and players as potential applicants and identifies several different uses for assistance.",
+  "sections": [
+    {
+      "heading": "What a development request can cover",
+      "paragraphs": [
+        "The committee describes its fund as supporting new and growing teams. Equipment purchases are one example, but the list also includes facility rental, outreach and other development expenses. That matters for a club which already owns sticks and caps but lacks access to pool time. The page invites applications by teams or players and asks for details explaining the applicant’s needs and goals so the reviewing committee can understand the proposal. It links an application form. These statements identify eligible kinds of requests and the route to submit one. They do not identify an automatic award, a fixed payment per player or a guarantee that a particular rental will be reimbursed."
+      ]
+    },
+    {
+      "heading": "Meetings, officers and appointed roles",
+      "paragraphs": [
+        "The notice provides a dated example of a meeting on 16 August 2026 at seven Central time and points readers to agendas and minutes. That date remains a historical reference once the event passes. The committee list distinguishes officers, members at large and appointed directors. It names Beven McWilliams as chair, Aaron Schwartz-Duval as financial secretary, Jacqui West as vice chair and Molly Banks as secretary in the reviewed page. Rules director and referee director are separate appointments, and the development director position appears as vacant. A vacancy in that role does not erase the published development fund or identify who personally will decide an application. Retaining the committee and programme names makes the description usable even as the volunteers holding office change."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Requesting Funds",
+      "fact": "Facility rental and outreach are both examples of development expenses."
+    },
+    {
+      "locator": "Meeting section",
+      "fact": "The committee provides a route to agendas and minutes."
+    },
+    {
+      "locator": "Appointed directors",
+      "fact": "Rules, refereeing and youth development are separately listed responsibilities."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwater-society.org/page/show/4567140-usoa-uwh-committee via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "USOA Underwater Hockey Committee",
+    "url": "https://www.underwater-society.org/page/show/4567140-usoa-uwh-committee",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

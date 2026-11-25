@@ -1,0 +1,58 @@
+{
+  "id": "cuga-home",
+  "title": "Canadian Underwater Games Association",
+  "inventoryIds": [
+    "world:sources:cuga-home"
+  ],
+  "category": "world",
+  "subcategory": "National and club records",
+  "tags": [
+    "club history",
+    "places"
+  ],
+  "summary": "The cuga.ca landing page presents three underwater sports in English and French. Its bilingual notice explicitly identifies the page as experimental and refers readers to cuga.org for the official association site, a material distinction when citing Canadian hockey information.",
+  "sections": [
+    {
+      "heading": "The banner changes how the page should be used",
+      "paragraphs": [
+        "A visitor first encounters an English and French notice identifying the site as experimental. The notice points to the separate cuga.org domain for official material. That distinction matters because the catalogue identifies the publisher by the Canadian association’s name and both domains look plausible. The cuga.ca page is direct evidence of how the experimental interface presents Canadian underwater games. A firm claim about an official competition requirement, registration or insurance should be checked on the operational association site or with the responsible organiser. Following the banner does not invalidate the original citation. It records which address was examined and why a reader would need another source for a particular administrative decision."
+      ]
+    },
+    {
+      "heading": "Three games and two tasks for each",
+      "paragraphs": [
+        "Underwater hockey is one of three parallel sections on the landing page. The others are underwater rugby and underwater football. Each section presents a bilingual sport name and offers one route for learning how the game is played and another for finding where and when to play. That pairing distinguishes an introduction to the game from a geographical or scheduling enquiry. A reader might know that a pool hosts underwater rugby while still needing to find out whether anyone there plays hockey. The three entries on the page do not establish that all three sports share venues, practice times or membership rules. For a hockey-specific directory record, follow the hockey location route or use the separately indexed national club list, then confirm a current beginner invitation with the club."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Opening notice",
+      "fact": "The page explicitly identifies cuga.org as the official site."
+    },
+    {
+      "locator": "Sport panels",
+      "fact": "Hockey, rugby and football each appear as a distinct underwater game."
+    },
+    {
+      "locator": "Hockey panel",
+      "fact": "A how-to-play link is separate from the where-and-when route."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://cuga.ca/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Canadian Underwater Games Association experimental site",
+    "url": "https://cuga.ca/",
+    "language": "French and English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

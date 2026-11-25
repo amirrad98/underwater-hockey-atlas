@@ -1,0 +1,58 @@
+{
+  "id": "cmas-tv",
+  "title": "CMAS TV",
+  "inventoryIds": [
+    "world:sources:cmas-tv"
+  ],
+  "category": "competition",
+  "subcategory": "International events and media",
+  "tags": [
+    "CMAS",
+    "competitions"
+  ],
+  "summary": "The CMAS television service opens as a JavaScript application powered by Sportall. Its public interface exposes sport navigation, help and account actions, but the anonymous session did not establish a hockey-specific schedule or identify a playable hockey recording.",
+  "sections": [
+    {
+      "heading": "What the public application displayed",
+      "paragraphs": [
+        "An ordinary text fetch returned only a request to enable JavaScript. Loading the published site in Chromium brought up a home link, freediving and finswimming sections, and account actions for login and sign-up. The footer identified Sportall and linked its help centre, privacy policy and terms. This distinguishes the general television platform from a single hockey broadcast for a named court. The separate CMAS hockey media pages identify their specific events and are a better source for the title of a known piece of coverage."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The anonymous interface checked on 25 November 2026 did not identify a particular hockey programme, replay, access price or distribution territory. The catalogue’s classification as a federation television source and the visible Sportall interface establish the kind of service. They do not establish that every hockey event is available there or that a visitor can watch one without an account. No game description or external video identifier was recoverable from this landing view."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Rendered navigation",
+      "fact": "Freediving and finswimming were explicitly named."
+    },
+    {
+      "locator": "Account controls",
+      "fact": "The rendered page displayed both login and sign-up."
+    },
+    {
+      "locator": "Service footer",
+      "fact": "The television interface credits Sportall."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Fetched the static application twice, checked the indexed page and rendered the anonymous application in Chromium.",
+    "note": "No verifiable hockey player or specific hockey schedule in the observed public view. Retrieved 200 https://tv.cmas.org/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://tv.cmas.org/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:rules"
+  ]
+}

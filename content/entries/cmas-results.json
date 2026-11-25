@@ -1,0 +1,58 @@
+{
+  "id": "cmas-results",
+  "title": "CMAS UWH results",
+  "inventoryIds": [
+    "world:sources:cmas-results"
+  ],
+  "category": "competition",
+  "subcategory": "International events and media",
+  "tags": [
+    "CMAS",
+    "competitions"
+  ],
+  "summary": "The CMAS results archive distinguishes a final ranking from daily scores, daily standings and the published schedule. Its 2026 age-group world championship series gives a reader several ways to reconstruct an event without confusing what was planned with what happened.",
+  "sections": [
+    {
+      "heading": "Choose the document for the point in time",
+      "paragraphs": [
+        "Under world championships, the 2026 age-group series leads with a final ranking and lists results for days one through eight. It also lists schedules for days seven and eight separately from results on those days. A schedule can establish an intended fixture or court allocation; it cannot establish that a team won or even that the game ran as planned. The final ranking is the appropriate starting point for a final position. A daily results file can help trace how a team got there, provided that the category and date of the individual game match. The listing itself is evidence of the documents’ existence and order. It does not print a score or medal list in the document titles."
+      ]
+    },
+    {
+      "heading": "Distinguish editions and stages in the archive",
+      "paragraphs": [
+        "Another group is identified as the sixth age-group world championships. The archive names final placings and day-eight results, but it also distinguishes day-six standings from day-six results and does the same for day five. Standings may aggregate several games, whereas a result belongs to a particular fixture. The tournament identity is especially important when two entries both say day eight. The 2026 Asian and Asian age-group championships also have a separate results record on the federation site. It should not be merged into the world age-group series merely because the year and the words age group coincide. For a reproducible citation include the competition, category where given, document type and day or final status. This preserves enough information to retrieve the same record after the archive grows."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "World championships, 2026",
+      "fact": "The final ranking has its own listing above the daily files."
+    },
+    {
+      "locator": "Days seven and eight",
+      "fact": "Schedule and results are separately named on each of these days."
+    },
+    {
+      "locator": "Sixth age-group championship",
+      "fact": "Day five has separately identified standings and results."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed official results catalogue and compared document labels and editions.",
+    "note": "Retrieved 403 https://www.cmas.org/hockey/results.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/hockey/results.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:rules"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "netherlands-clubs",
+  "title": "Onderwaterhockey.nl verenigingen",
+  "inventoryIds": [
+    "world:sources:netherlands-clubs"
+  ],
+  "category": "world",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "The Dutch association finder uses puck-shaped map links to take visitors to individual clubs. The underlying map distinguishes several clubs in the same city, while an address and radius search supports a visitor starting from a place rather than a club name.",
+  "sections": [
+    {
+      "heading": "What a puck on the map represents",
+      "paragraphs": [
+        "The Dutch introduction explains that selecting a puck leads to the club’s own website. In the published image map, Manta is identified with Amsterdam and OSCD with Dordrecht. Other labels pair LOV Calypso with Leiden, O.S.V. Quintus with Venlo, De Aquanauten with Den Helder and Pontos with Wijchen. Two separate areas identify RBT 98 and TRB-RES with Tilburg. That pair is an important example for a directory editor. A city can legitimately have more than one club entry, and the correct way to distinguish them is the club name and destination. The numeric coordinates embedded in the image’s clickable areas locate spots on the illustration. They are not geographical latitude and longitude and should not be imported as pool coordinates."
+      ]
+    },
+    {
+      "heading": "Search by distance and report an omission",
+      "paragraphs": [
+        "The location finder accepts a postcode or address and offers distances in kilometres, from one kilometre through five, ten, twenty-five, fifty, seventy-five and one hundred to larger radii up to three hundred. The page includes a message for a search that returns no results. A blank radius result describes the search state, not the absence of underwater hockey throughout the Netherlands. The publisher also asks associations missing from the map to use its form. This offers two routes when a club appears to be absent: change the search radius to look farther afield, and use the published correction route if the organisation itself is missing. The local websites remain the appropriate sources for which pool, practice day and age groups a club currently serves."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Map areas, Tilburg",
+      "fact": "The map distinguishes RBT 98 from TRB-RES in the same city."
+    },
+    {
+      "locator": "Search radius",
+      "fact": "The radius options are expressed in kilometres."
+    },
+    {
+      "locator": "Missing association prompt",
+      "fact": "The publisher provides a form for reporting a missing club."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the Dutch location page and the club names and destinations of its HTML image-map areas.",
+    "note": "Retrieved 200 https://onderwaterhockey.nl/owh/verenigingen/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Onderwaterhockey.nl",
+    "url": "https://onderwaterhockey.nl/owh/verenigingen/",
+    "language": "Dutch",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

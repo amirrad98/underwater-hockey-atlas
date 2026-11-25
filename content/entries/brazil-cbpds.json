@@ -1,0 +1,58 @@
+{
+  "id": "brazil-cbpds",
+  "title": "CBPDS hockey page",
+  "inventoryIds": [
+    "world:sources:brazil-cbpds"
+  ],
+  "category": "learn",
+  "subcategory": "National and regional activity",
+  "tags": [
+    "organisations",
+    "participation"
+  ],
+  "summary": "A Brazilian introduction describes six players moving a coated puck towards a goal on the pool bottom. It includes a rough equipment guide, a short history and a brief discussion of where the game has been played in Brazil.",
+  "sections": [
+    {
+      "heading": "How the introduction describes play",
+      "paragraphs": [
+        "The opening corrects a misspelling of the sport’s name before introducing hockey in Portuguese. The equipment section distinguishes the mask for seeing, the snorkel for recovery at the surface, fins for moving, and a short stick for directing the puck. It describes a glove and protective cap as part of the kit. In the rules section six players from each team are in the water, with up to four replacements. The reader is invited to think in three dimensions. A teammate at the surface and a teammate at the puck can be near one another when viewed from above but are in different positions to receive a pass. The introduction gives typical dimensions and durations as a broad picture of play. Technical decisions for a competition require the applicable rule edition."
+      ]
+    },
+    {
+      "heading": "Local leads and the limits of a general description",
+      "paragraphs": [
+        "Under Brazil the article mentions São Paulo, Rio de Janeiro and Florianópolis as places associated with clubs. A city name does not identify a specific pool or establish that a club is taking new members this week. The history section attributes the game’s origins to Alan Blake in England in 1954 and names CMAS in connection with world championships. These are separate parts of the introduction, one giving a local lead and one putting the sport in an international setting. The techniques passage mentions submersion intervals. An interval in an introductory article is neither a personal target nor a safety limit. Keep all underwater activity supervised, avoid hyperventilation and never undertake breath-hold training alone."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Main characteristics, equipment",
+      "fact": "The snorkel is used at the surface between dives."
+    },
+    {
+      "locator": "Basic rules",
+      "fact": "The introduction allows up to four replacement players."
+    },
+    {
+      "locator": "No Brasil",
+      "fact": "The local overview names Rio de Janeiro among the cities."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://cbpds.org.br/hockey-subaquatico/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Confederação Brasileira de Pesca e Desportos Subaquáticos",
+    "url": "https://cbpds.org.br/hockey-subaquatico/",
+    "language": "Portuguese",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

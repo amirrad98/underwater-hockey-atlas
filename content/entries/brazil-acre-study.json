@@ -1,0 +1,58 @@
+{
+  "id": "brazil-acre-study",
+  "title": "Hóquei subaquático no Acre: um relato de experiência",
+  "inventoryIds": [
+    "world:sources:brazil-acre-study"
+  ],
+  "category": "history-science",
+  "subcategory": "National and regional activity",
+  "tags": [
+    "organisations",
+    "participation"
+  ],
+  "summary": "A university extension report documents the introduction of hockey in Acre through participant observation and project records. Its account supplies a school, staffing pattern and weekday schedule, while two passages disagree about the start date of the reporting period.",
+  "sections": [
+    {
+      "heading": "Who worked where and when",
+      "paragraphs": [
+        "The methods section places the programme in the pool at Escola Jornalista Armando Nogueira. It identifies Monday through Thursday evenings, from seven until nine, as training times. Two monitors had responsibility each day. These specifics describe an extension project in Acre during 2017. They should not be copied into a current directory as an open invitation to appear at the school. The abstract begins the reported period on 1 October. In contrast, the methods section starts on 1 August. Both end on 28 December 2017. A reader reconstructing programme length should keep both passages visible rather than selecting a starting date without explaining the discrepancy. The school, monitors and evening sessions are stronger identifiers of this particular project than a general assertion that hockey reached Brazil."
+      ]
+    },
+    {
+      "heading": "How the project records were assembled",
+      "paragraphs": [
+        "The authors describe a qualitative account combining bibliographical and documentary research with fieldwork. The latter took the form of participant observation. That approach allows an insider to explain who organised training and how the project developed. It does not supply a controlled comparison proving that this form of instruction has better outcomes than another. The project history identifies the 2017 university call and distinguishes scholarship recipients among the monitors from volunteers. The listed participants include students of medicine and physical education. In an account of club development that matters because the initiative drew on a university extension structure and several kinds of labour. The full article occupies pages 874 to 883 of volume six, issue two, which is a more durable citation than its older test-domain link."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Methods, section 3",
+      "fact": "Two monitors were responsible each day at the school pool."
+    },
+    {
+      "locator": "Abstract and methods",
+      "fact": "The two accounts agree on the December end date but disagree on the start month."
+    },
+    {
+      "locator": "Project history, section 4.2",
+      "fact": "The account identifies both scholarship and volunteer monitors."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the journal record and full ten-page original PDF, pp. 874–883.",
+    "note": "Verified on the journal’s current URL https://periodicos.ufac.br/index.php/SAJEBTT/article/view/2419 after the test hostname failed. Retrieved 000 https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419 via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "South American Journal of Basic Education, Technical and Technological / UFAC",
+    "url": "https://teste-periodicos.ufac.br/index.php/SAJEBTT/article/view/2419",
+    "language": "Portuguese",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

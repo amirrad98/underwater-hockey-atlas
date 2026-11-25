@@ -1,0 +1,58 @@
+{
+  "id": "blake-evolution",
+  "title": "The evolution of underwater hockey",
+  "inventoryIds": [
+    "world:sources:blake-evolution"
+  ],
+  "category": "history-science",
+  "subcategory": "National and club records",
+  "tags": [
+    "club history",
+    "places"
+  ],
+  "summary": "Alan Blake’s first-person history traces Octopush from a diving club’s winter problem to an equipment trial in Portsmouth. He names participants and pools and explains why he rejected a later story about using snorkels to hit a diving weight.",
+  "sections": [
+    {
+      "heading": "Keeping a diving branch together through winter",
+      "paragraphs": [
+        "Blake recalls starting diving in 1949 and describes the absence of readily available recreational gear and instruction. After meeting British Sub-Aqua Club founders he agreed to form a branch. By the summer of 1954 Southsea had grown, but the prospect of months spent swimming lengths threatened the attraction of evening club activity. His account also identifies a financial pressure. Surplus from hiring pool time supported the club while subscriptions went to the wider organisation. A competitive game could give people a reason to keep coming to the water. Blake describes discussing the idea with companions after a pool session. That background explains why the origin story concerns the practical life of a diving club as much as inventing the physical equipment."
+      ]
+    },
+    {
+      "heading": "A two-against-two test and the snorkel story",
+      "paragraphs": [
+        "The first trial described here took place at the old Portsmouth Guildhall Baths. John Ventham joined Blake, Jack and Frank for a two-against-two test using pushers and the object they called the squid. Other people in the pool soon joined in. The club then played regularly at the Royal Marine Baths at Eastney, including games against visitors from Bournemouth and Brighton. Blake directly challenges the claim that knocking a weight around with a snorkel was the beginning. He describes the delicate metal tubes and unreliable rubber mouthpieces used at the time and points out that players relied on those snorkels to breathe. The statement is evidence of the inventor’s own recollection and reasoning. It should be attributed to him instead of presented as anonymous folklore."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "First-game heading",
+      "fact": "The trial is located at the old Portsmouth Guildhall Baths."
+    },
+    {
+      "locator": "Regular play",
+      "fact": "Blake names Eastney as the venue used after the trial."
+    },
+    {
+      "locator": "Closing discussion",
+      "fact": "He expressly disputes the diving-weight and snorkel origin story."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.gbuwh.co.uk/page/evolution-of-underwater-hockey via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association / Alan Blake",
+    "url": "https://www.gbuwh.co.uk/page/evolution-of-underwater-hockey",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

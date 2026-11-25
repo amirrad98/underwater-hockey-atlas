@@ -1,0 +1,58 @@
+{
+  "id": "vdst-league",
+  "title": "VDST 2024–2025 hockey league report",
+  "inventoryIds": [
+    "world:sources:vdst-league"
+  ],
+  "category": "competition",
+  "subcategory": "People, programmes and competitions",
+  "tags": [
+    "hockey development",
+    "clubs"
+  ],
+  "summary": "The first round of Germany’s 2024–25 hockey league brought nine teams to Berlin for a complete round robin. The federation report records individual scores and the provisional table, not a final championship award for the season.",
+  "sections": [
+    {
+      "heading": "Nine teams, thirty-six games",
+      "paragraphs": [
+        "The report dates play to Saturday 2 and Sunday 3 November 2024 and publication to 15 December. It calls this the eighth edition of the league and the first with nine teams. Three teams came from Munich, two from Unterwasserhockey München and another from DJK Sportbund München. Each team faced eight opponents in twelve-minute games. Counting pairs once gives thirty-six matches, in agreement with the report. That structure helps interpret the table after the round. A single drawn game could have an effect across all nine sides, and the weekend standings concern everyone in the same field rather than winners of separate pools. Several sides arrived short of their usual numbers, a detail the report specifically notes."
+      ]
+    },
+    {
+      "heading": "Results that shaped the first-round table",
+      "paragraphs": [
+        "The Black Marlins and TCO alecto drew nil-nil. The writer mentions frequent referee interruptions as one possible influence on the flow, not an established explanation for the result. Berlin beat Munich seven-nil and TCO four-nil. Cologne’s TSG Frechen beat the Black Marlins three-one and moved into third, while the Puck Ducks improved from seventh in their participation two years earlier to fifth. New side STB2 finished at the bottom of this first-round table. The report still notes that every team earned points. Reigning champions STB1 led, followed by TCO Weinheim. The image captions distinguish white STB1 defending an advantage close to its goal from blue STB2 playing against the wall. Keeping those suffixes avoids attributing the new Berlin team’s place to the leaders."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Format paragraph",
+      "fact": "Each of the nine teams played the other eight once."
+    },
+    {
+      "locator": "Match report",
+      "fact": "The Black Marlins and TCO alecto did not score in their meeting."
+    },
+    {
+      "locator": "First-round standings",
+      "fact": "STB1 led the table and TCO Weinheim followed."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.vdst.de/2024/12/15/hinrunde-unterwasser-hockey-liga-2024-2025/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Verband Deutscher Sporttaucher / Selina Miehle",
+    "url": "https://www.vdst.de/2024/12/15/hinrunde-unterwasser-hockey-liga-2024-2025/",
+    "language": "German",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

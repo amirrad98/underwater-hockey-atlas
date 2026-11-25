@@ -1,0 +1,58 @@
+{
+  "id": "boa-clubs",
+  "title": "British Octopush Association club directory",
+  "inventoryIds": [
+    "world:sources:boa-clubs"
+  ],
+  "category": "world",
+  "subcategory": "National and club records",
+  "tags": [
+    "club history",
+    "places"
+  ],
+  "summary": "The British association lists teams registered with it as active and groups them by region. Individual cards distinguish people registered with the club, coaches, referees and session locations, helping readers interpret membership figures without mistaking them for attendance.",
+  "sections": [
+    {
+      "heading": "A region count and a club count measure different things",
+      "paragraphs": [
+        "The North filter showed nineteen clubs and 443 members when reviewed. London showed nine and 300, the Midlands nine and 145, and Scotland seven and 131. The interface also includes a non-UK grouping and a British Isles grouping. The figures are the association’s registration snapshot. A region with fewer clubs can still have a larger membership than another region, and a reported member count does not specify how many people attended a particular practice. The region selector appears in more than one part of the page for navigation. Adding the same figures from both presentations would double the numbers. The association directs visitors to each club’s mini-site for more information."
+      ]
+    },
+    {
+      "heading": "How to read a club card",
+      "paragraphs": [
+        "York Octopush is listed in the North with forty-four members, thirteen referees, seven coaches and two session locations in the reviewed display. Xarifa in East Manchester has three locations and is shown with sixty members, thirty-two referees and seven coaches. Worcester is assigned to the Midlands with fourteen members and a single session location. These counts should remain in their own fields. A member who is also qualified as a coach or referee does not become a separate team by appearing in a different role count. Neither a count of locations nor the club’s registered status identifies a suitable junior, student or adult session at a particular hour. The separate BOA location finder and club contacts are designed to take the visitor from a registered organisation to a specific activity."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Region filter",
+      "fact": "London and Midlands both show nine clubs but different membership counts."
+    },
+    {
+      "locator": "York card",
+      "fact": "The card identifies two session locations for one registered club."
+    },
+    {
+      "locator": "Worcester card",
+      "fact": "Worcester appears under the Midlands group."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.gbuwh.co.uk/clubs via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association",
+    "url": "https://www.gbuwh.co.uk/clubs",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

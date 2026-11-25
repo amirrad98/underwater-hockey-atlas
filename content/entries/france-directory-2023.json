@@ -1,0 +1,58 @@
+{
+  "id": "france-directory-2023",
+  "title": "Annuaire CNHS 2022–2023",
+  "inventoryIds": [
+    "world:sources:france-directory-2023"
+  ],
+  "category": "world",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "The 2022–23 French national hockey directory is a historical table of regional commissions, clubs, pool addresses, responsible people and training times. Its remarks column can qualify what looks like a regular weekly listing.",
+  "sections": [
+    {
+      "heading": "Belleville illustrates why the remarks matter",
+      "paragraphs": [
+        "The Auvergne Rhône-Alpes row for Aqua Bulles Beaujolaises identifies the club with the abbreviation ABB and locates it at the intercommunal pool in Belleville, on Avenue de Verdun. The table places training on Friday from 20:30 to 22:00 and a Saturday youth slot from 16:00 to 17:30. Its remarks then identify the hockey activity as recreational and very irregular. Quoting only the two time fields would therefore give a stronger impression of guaranteed access than the source itself supports. The notes also distinguish formation of the club in June 2002 from the beginning of hockey in 2018, linked to Maxime Dooms. A multi-activity club can have a history that predates its hockey programme by many years."
+      ]
+    },
+    {
+      "heading": "How to use the other columns",
+      "paragraphs": [
+        "The directory provides separate columns for a hockey contact and additional responsible people. Clermont Hockey Sub, abbreviated CHS, appears in the same region and is associated with Stade Nautique Pierre de Coubertin. A youth responsibility is explicitly identified on that row. A coach researching a historical programme can use the club abbreviation and the regional commission to distinguish it from a similarly named pool elsewhere. For a contemporary visit the academic-season label at the top matters more than the fact that the PDF can still be downloaded. Contacts can change roles, facilities can change operating arrangements and a named youth session may no longer run. Preserve the original season as part of the citation and confirm present arrangements through the club or current federation contact."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Directory heading",
+      "fact": "The table is explicitly labelled CNHS 2022–2023."
+    },
+    {
+      "locator": "ABB remarks",
+      "fact": "The club foundation and the start of its hockey activity have different dates."
+    },
+    {
+      "locator": "Clermont row",
+      "fact": "The table uses the abbreviation CHS and separately labels a youth contact."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the French national PDF directory, including the column headings and detailed Auvergne Rhône-Alpes entries.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/9a458d31c19a64c2fff8d6735eeaa529ce5de92c.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM / Commission nationale de hockey subaquatique",
+    "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/9a458d31c19a64c2fff8d6735eeaa529ce5de92c.pdf",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

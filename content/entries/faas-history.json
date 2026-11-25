@@ -1,0 +1,58 @@
+{
+  "id": "faas-history",
+  "title": "FAAS history",
+  "inventoryIds": [
+    "world:sources:faas-history"
+  ],
+  "category": "history-science",
+  "subcategory": "People, programmes and competitions",
+  "tags": [
+    "hockey development",
+    "clubs"
+  ],
+  "summary": "FAAS traces organised Argentine underwater sport from early clubs to a constituent assembly at Puerto Madryn. The account identifies notable dates in diving and spearfishing history, which should be distinguished from the separate history of Argentine hockey.",
+  "sections": [
+    {
+      "heading": "A federation created by several organisations",
+      "paragraphs": [
+        "The history credits Jules Rossi with early underwater sport in Argentina and describes his French spearfishing championships in 1946 and 1947. It dates his Argentine championship in that discipline to 26 January 1957. The first club it identifies is the Club Argentino de Actividades Subacuáticas, founded by Rossi in 1954. Other early bodies included ASES and the Club Náutico Atlántico Sud. Fourteen organisations met in the latter club’s rooms in Puerto Madryn on 2 February 1962 at a constituent assembly that created FAAS. These dates refer respectively to a club, a competition achievement and the formation of the federation. None of them is identified here as the date of the first Argentine hockey match."
+      ]
+    },
+    {
+      "heading": "From a specialised beginning to a wider role",
+      "paragraphs": [
+        "The account explains that regulating Argentine spearfishing championships was an important initial aim. The organisation now describes itself as a national nongovernmental federation bringing together underwater activities and says it includes more than two hundred schools of diving and sporting activities. It identifies recognition by the Prefectura Naval Argentina, the national sports secretariat and the Argentine Olympic Committee, and gives its international affiliation as CMAS. Its objectives include education, environmental protection, organising events and developing regulations based on national and international standards. The figure for schools and activities belongs to the whole federation. It would be inaccurate to present it as a count of hockey clubs. For hockey-specific evidence, the federation’s discipline material and actual competition results provide a closer source than this institutional history."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Early clubs",
+      "fact": "The account gives 1954 for the Club Argentino de Actividades Subacuáticas."
+    },
+    {
+      "locator": "Constituent assembly",
+      "fact": "Fourteen entities met in Puerto Madryn in February 1962."
+    },
+    {
+      "locator": "Institutional description",
+      "fact": "The membership figure covers more than two hundred schools and activities across underwater sport."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.faas.org.ar/historia via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Federación Argentina de Actividades Subacuáticas",
+    "url": "https://www.faas.org.ar/historia",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

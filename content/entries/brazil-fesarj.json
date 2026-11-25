@@ -1,0 +1,58 @@
+{
+  "id": "brazil-fesarj",
+  "title": "FESARJ",
+  "inventoryIds": [
+    "world:sources:brazil-fesarj"
+  ],
+  "category": "clubs",
+  "subcategory": "National and regional activity",
+  "tags": [
+    "organisations",
+    "participation"
+  ],
+  "summary": "Rio de Janeiro’s federation gives athletes and clubs a three-stage route to affiliation. Its discipline directory invites underwater hockey initiatives, while the athlete registration instructions explain which documents are needed and who approves the digital card.",
+  "sections": [
+    {
+      "heading": "From an account to a membership card",
+      "paragraphs": [
+        "The first step asks the applicant to choose an individual athlete or club account. The second requires a photograph and the diploma from an antidoping course. The stated period of validity for the course credential is two years. The third places approval with the club or group and makes the digital card available following approval. For a volunteer helping a player join, the steps identify two different people’s tasks. The athlete can prepare the photograph and course evidence but creation of a login does not in itself establish that the club has validated the record. The federation provides separate athlete and club areas, alongside access to regulations, competitions and the event calendar."
+      ]
+    },
+    {
+      "heading": "Where hockey appears among the disciplines",
+      "paragraphs": [
+        "The modalities section presents underwater hockey as an activity around which clubs and athletes in Rio can organise and explicitly invites initiatives. This is narrower evidence than an announcement of a particular fixture. Finswimming, underwater rugby and freediving appear as separate disciplines. The homepage highlights records with events, age groups and measured times. Those records should be associated with their actual discipline and event rather than treated as hockey results simply because hockey appears in the site navigation. The useful links include the Brazilian organisation CBES, CMAS and the WADA learning platform. A person assembling an affiliation application can therefore distinguish the course credential from the federation’s own approval and use the named registration process without guessing which document serves which purpose."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Como se filiar, step 1",
+      "fact": "Registration distinguishes the individual athlete and club."
+    },
+    {
+      "locator": "Step 2",
+      "fact": "The antidoping diploma has a stated two-year validity."
+    },
+    {
+      "locator": "Modalidades, UWH",
+      "fact": "The federation invites hockey initiatives in Rio."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.fesarj.org.br/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Federação de Esportes SubAquáticos do Rio de Janeiro",
+    "url": "https://www.fesarj.org.br/",
+    "language": "Portuguese",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

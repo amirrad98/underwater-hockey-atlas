@@ -1,0 +1,58 @@
+{
+  "id": "usoa-insurance",
+  "title": "USOA insurance",
+  "inventoryIds": [
+    "world:sources:usoa-insurance"
+  ],
+  "category": "clubs",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "USOA explains how a member club can request evidence of its general liability policy for a venue. Its published process distinguishes the first pool, additional venues and short tournaments and makes annual club and individual membership consequential.",
+  "sections": [
+    {
+      "heading": "The policy year and the quoted amounts",
+      "paragraphs": [
+        "The USOA page describes a policy year beginning on 1 September and ending on 31 August. Its observed schedule gives $600 for the first venue for the year, or $300 when fewer than six months remain in that policy year. Each additional venue is listed at $125, as is a specific tournament lasting no more than a week. The page says costs can change each year and invites new clubs to ask their sport director about possible subsidies. These amounts are published examples of how USOA structures the programme, not a quotation for an unexamined rental agreement. It identifies hockey, underwater rugby and finswimming as covered disciplines under the described general liability arrangement."
+      ]
+    },
+    {
+      "heading": "What a club must establish before the certificate",
+      "paragraphs": [
+        "The first practical step is to ask the pool whether the coverage meets the terms of its rental agreement. USOA supplies a sample certificate for that conversation and instructs the club to obtain the venue’s preferred wording for the certificate-holder box. Club registration must be renewed each year for a certificate to be valid. The page directs representatives who have not received the registration link to contact the national organisation. It also requires all members of a club using the insurance to be USOA members and points to the liability waiver and safety guidelines in individual registration. Thus an individual national membership, an annual club registration, a sample certificate and a certificate issued for the correct venue are four distinct things. A manager should check the actual current policy with the provider."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Policy year",
+      "fact": "The annual period crosses calendar years from September through August."
+    },
+    {
+      "locator": "Rate schedule",
+      "fact": "Short tournament events have a separately stated charge."
+    },
+    {
+      "locator": "Process",
+      "fact": "USOA asks the venue to confirm the certificate-holder details."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwater-society.org/page/show/8358677-insurance via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Society of America",
+    "url": "https://www.underwater-society.org/page/show/8358677-insurance",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

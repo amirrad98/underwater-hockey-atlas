@@ -1,0 +1,58 @@
+{
+  "id": "usoa-club-box",
+  "title": "USOA club-development resources",
+  "inventoryIds": [
+    "world:sources:usoa-club-box"
+  ],
+  "category": "clubs",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "USOA’s club-starting material separates work inside a new club from the discussions needed to secure a pool. It combines an application, junior recruitment material and example letters with a peer-reviewed study that organisers can use in context.",
+  "sections": [
+    {
+      "heading": "Getting the club itself started",
+      "paragraphs": [
+        "The first group offers the club-in-a-box application and guidelines, then items about recruiting junior players, what to expect, and strength and finesse. These headings address different stages of starting a programme. A founder may need equipment or administrative support before being ready to bring newcomers to the water. A recruitment resource aimed at juniors also requires a different conversation from a discussion of technique with experienced players. The page presents the materials as things that may help a club grow. A link to the application does not establish that every club qualifies or that a specific quantity of equipment will be supplied. Those details belong to the programme guidelines and the club’s own application."
+      ]
+    },
+    {
+      "heading": "Making a case to a pool operator",
+      "paragraphs": [
+        "The second group is aimed at developing a relationship with a local facility. USOA highlights the paper measuring actual submersion intervals in hockey and offers examples of letters of support from Florida, Illinois, Massachusetts and Ohio. The page suggests that a recognised member of the local community who supports a new club might find the examples useful. The letters are precedents for explaining a proposal; they do not authorise a different facility or prove insurance cover. The paper is observational and its intervals are not safety limits. A club’s proposal should describe its actual supervision and venue arrangements. Never prescribe a duration challenge, practise breath holding alone or hyperventilate. The association’s insurance page addresses the separate question of what a pool may require in a certificate."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Start-up column",
+      "fact": "Junior recruitment is distinct from the club-in-a-box application."
+    },
+    {
+      "locator": "Facility column",
+      "fact": "The research paper is offered for discussion with a pool operator."
+    },
+    {
+      "locator": "Support letters",
+      "fact": "The examples are identified with four different US states."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwater-society.org/layout_container/show_layout_tab?layout_container_id=110521051&page_node_id=4633795&tab_element_id=318754 via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Society of America",
+    "url": "https://www.underwater-society.org/layout_container/show_layout_tab?layout_container_id=110521051&page_node_id=4633795&tab_element_id=318754",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

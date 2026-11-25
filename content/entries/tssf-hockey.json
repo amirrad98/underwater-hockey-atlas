@@ -1,0 +1,58 @@
+{
+  "id": "tssf-hockey",
+  "title": "TSSF sualtı hokeyi",
+  "inventoryIds": [
+    "world:sources:tssf-hockey"
+  ],
+  "category": "world",
+  "subcategory": "People, programmes and competitions",
+  "tags": [
+    "hockey development",
+    "clubs"
+  ],
+  "summary": "The Turkish federation relates local international participation to national selection and distinguishes player results from the development of international referees. Its short playing guide describes how teams move a rubber-coated puck along the pool floor.",
+  "sections": [
+    {
+      "heading": "A national team and an international referee",
+      "paragraphs": [
+        "The history starts with Alan Blake and the Southsea club in England in 1954 and describes a game developed for the months when divers could not go out. The federation then turns to Türkiye. It identifies a national team chosen at the 2000 Turkish championship and says its first overseas competition took place in Australia. Later in the narrative it describes the Underwater Games World Championship at Bari, where the Turkish women’s and men’s teams are reported as taking second place. The same event has a separate significance for officiating. The federation identifies Oğuz Aydın as the first Turkish international referee in its account. These are specific historical claims made by the national body, distinct from a current ranking or an appointment for a future tournament."
+      ]
+    },
+    {
+      "heading": "The game and the official routes below it",
+      "paragraphs": [
+        "The explanation places two sides of six on the bottom of a swimming pool, wearing fins, masks, snorkels and gloves. It describes moving and passing a lead puck covered with rubber using a short underwater hockey stick, with the opposing goal as the destination. Below the introduction the federation identifies tournament regulations and the playing area separately from the hockey rules and CMAS page. It also supplies a YouTube channel link rather than a specific match recording in this resource. A visitor seeking a result from Bari should follow dated championship evidence, while a referee planning an event needs the appropriate regulations. The presence of a news heading or a channel does not identify a match score, a particular uploaded clip or an individual scorer."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "History, national debut",
+      "fact": "The team selected in 2000 is associated with an overseas appearance in Australia."
+    },
+    {
+      "locator": "History, Bari",
+      "fact": "The account discusses Turkish men’s and women’s placings separately from refereeing."
+    },
+    {
+      "locator": "How the game is played",
+      "fact": "The puck is described as rubber-coated lead and moved with a stick."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.tssf.gov.tr/sualti-hokeyi/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Türkiye Sualtı Sporları Federasyonu",
+    "url": "https://www.tssf.gov.tr/sualti-hokeyi/",
+    "language": "Turkish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

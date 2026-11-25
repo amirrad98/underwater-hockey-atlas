@@ -1,0 +1,58 @@
+{
+  "id": "cmas-hockey",
+  "title": "CMAS Underwater Hockey",
+  "inventoryIds": [
+    "world:sources:cmas-hockey"
+  ],
+  "category": "competition",
+  "subcategory": "International events and media",
+  "tags": [
+    "CMAS",
+    "competitions"
+  ],
+  "summary": "CMAS’s hockey landing page brings together competition notices, newsletters, regulations and media. In the reviewed edition, the calendar entry for the next elite world championship sits alongside Asian championship court feeds and dated age-group photo collections.",
+  "sections": [
+    {
+      "heading": "What is happening, and what has already been recorded",
+      "paragraphs": [
+        "The upcoming event block names the 2027 elite world championship and gives 14 to 24 April at Stade Nautique Pierre-de-Coubertin. Latest videos, on the other hand, are identified by championship, day and court. The 2026 Asian event has entries for both courts on day four and for court two on day three. A listed broadcast is therefore narrower than an event listing. It may cover one pool on one day of a multi-court championship. The gallery also contains entries for individual competition days. At the time of inspection the day-four Asian gallery was listed with ten images and the day-three gallery with nineteen. Neither the quantity of photos nor a video view count provides a match score."
+      ]
+    },
+    {
+      "heading": "How to cite the federation’s different publications",
+      "paragraphs": [
+        "The navigation distinguishes regulations, the commission, the calendar, results and the gallery. A claim about a technical rule belongs with the relevant edition under regulations. A final placing belongs with the results sheet, while a photograph or recording is better identified by the named day or court. The news list includes a newsletter labelled December 2025 but displayed with a publication date of 2 February 2026. Another labelled March 2025 carries a March publication date. The difference is useful to a club archivist trying to sort material by season. Preserve the issue label as well as the website date. The landing page is a federation index to these different forms of evidence, each of which answers a different question about the sport."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Latest videos",
+      "fact": "Two entries distinguish courts one and two on the fourth Asian championship day."
+    },
+    {
+      "locator": "Upcoming events",
+      "fact": "The elite world championship listing names the Stade Nautique Pierre-de-Coubertin."
+    },
+    {
+      "locator": "News",
+      "fact": "Volume two, number two carries a December 2025 issue label."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed CMAS hockey landing page after two direct HTTP failures.",
+    "note": "Retrieved 403 https://www.cmas.org/hockey/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/hockey/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:rules"
+  ]
+}

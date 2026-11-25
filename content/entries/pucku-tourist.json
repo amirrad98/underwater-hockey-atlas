@@ -1,0 +1,58 @@
+{
+  "id": "pucku-tourist",
+  "title": "Underwater Hockey Tourist",
+  "inventoryIds": [
+    "world:sources:pucku-tourist"
+  ],
+  "category": "world",
+  "subcategory": "Directories and national organisations",
+  "tags": [
+    "directory",
+    "federation"
+  ],
+  "summary": "The tourist directory distinguishes towns, clubs and pools, sometimes naming several in a single place. Its hierarchy is useful for discovering historical hockey locations but leaves the exact club-to-pool relationship and current session to be confirmed locally.",
+  "sections": [
+    {
+      "heading": "A city can contain several organisations and venues",
+      "paragraphs": [
+        "The Argentina section places Buenos Aires and Capital Federal above club and pool fields. It names ASES Hockeysub and M.F. Dragones and lists Martin Fierro Club as a pool. In New South Wales the Newcastle entry names NUHU and The Forum Aquatics Centre, while Ryde names Sydney Starfish and Ryde Aquatic Centre. Under Queensland, Cairns is associated with Cairns Underwater Association and Tobruk Memorial pool, and the Chandler entry links Brisbane Barracudas with Sleeman Sports Centre. These examples illustrate the directory’s nesting. A state heading, a town, an organisation and a venue are distinct things even when the local club and pool happen to have similar names."
+      ]
+    },
+    {
+      "heading": "A British Columbia example of the dating problem",
+      "paragraphs": [
+        "For Prince George the directory names UNBC Underwater Hockey and the Prince George Aquatic Center. Vancouver has two club names as well as UBC Aquatic Centre and Vancouver Aquatic Centre in the pool field. That Vancouver grouping is not an explicit assignment of each team to each pool. NOVA supplies its own UBC venue and contact information separately. The City of Prince George likewise identifies a 2026 renovation closure at the Aquatic Centre. It would therefore be misleading to take the tourist directory entry alone as an invitation to train there now. The list also includes place headings without a club or pool detail and indications that comments require attention. Those editorial traces make the directory useful for following up leads, with uncertainty retained where particulars are absent."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Argentina, Capital Federal",
+      "fact": "The entry lists two club names and a separately labelled pool."
+    },
+    {
+      "locator": "Australia, New South Wales",
+      "fact": "The Newcastle and Ryde listings identify different clubs and venues."
+    },
+    {
+      "locator": "Canada, Prince George",
+      "fact": "The directory uses the UNBC club name and a municipal aquatic centre."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://pucku.org/tourist/list via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Tourist",
+    "url": "https://pucku.org/tourist/list",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

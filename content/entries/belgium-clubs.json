@@ -1,0 +1,58 @@
+{
+  "id": "belgium-clubs",
+  "title": "Belgium UWH clubs",
+  "inventoryIds": [
+    "world:sources:belgium-clubs"
+  ],
+  "category": "world",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "The Belgian listing gives contact routes, sessions and pool addresses club by club. Its entries show why a directory should attach each day to the correct facility, especially when one team trains at two different pools.",
+  "sections": [
+    {
+      "heading": "Match the weekday with the pool",
+      "paragraphs": [
+        "Zuunse Karpers lists Tuesday and Thursday evenings at Sportoase Halle, Nederhem 35 in Halle. Saturday is at the Wildersportcomplex on Sportlaan 11 in Sint-Pieters-Leeuw and has a different finishing time. Copying the first pool against every listed day would send a visitor to the wrong town on Saturday. CVD Antwerpen lists Monday and Wednesday sessions from 21:15 to 23:00 at De Wezenberg on Desguinlei. BUWH in Brussels gives a Monday evening session at Neptunium, Rue de Jérusalem 56 in Schaerbeek. The club and venue names allow a traveller to match these rows with local facility maps, while the contact addresses provide a way to check a possible change before travelling."
+      ]
+    },
+    {
+      "heading": "Separate neighbouring groups and successive slots",
+      "paragraphs": [
+        "Holy Squid names Zwembad De Kimpel on Eikenlaan in Bilzen and gives two consecutive one-hour periods on Wednesday evening as well as successive Saturday periods. The source does not label each interval by skill level in those lines, so a beginner should ask which one to attend. Koraal names SportinGenk on Emiel Van Dorenlaan in Genk and a Tuesday slot from 21:00 to 22:00. The Mantis entry gives both a Monday evening and a Saturday daytime time. Together these examples show the value of the listing’s own spellings, time ranges and local contacts. They also explain why the presence of the same pool in a world map cannot establish that a particular hour is correct for every group using it."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Zuunse Karpers",
+      "fact": "The listed Saturday venue differs from the Tuesday and Thursday venue."
+    },
+    {
+      "locator": "CVD Antwerpen",
+      "fact": "The same evening window is printed for Monday and Wednesday."
+    },
+    {
+      "locator": "Holy Squid",
+      "fact": "The Bilzen listing contains consecutive time slots rather than a single start time."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.belgiumuwh.be/clubs-in-belgium/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Belgian Underwater Hockey",
+    "url": "https://www.belgiumuwh.be/clubs-in-belgium/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

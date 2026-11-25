@@ -1,0 +1,58 @@
+{
+  "id": "cmas-america-2024",
+  "title": "CMAS América club cup results 2024",
+  "inventoryIds": [
+    "world:sources:cmas-america-2024"
+  ],
+  "category": "competition",
+  "subcategory": "People, programmes and competitions",
+  "tags": [
+    "hockey development",
+    "clubs"
+  ],
+  "summary": "The regional federation reports final placings from the first CMAS Americas club hockey cup in Medellín. Its short result list distinguishes men’s and women’s club competitions and identifies the two countries from which participating teams came.",
+  "sections": [
+    {
+      "heading": "The competition and the two podiums",
+      "paragraphs": [
+        "CMAS Zona América identifies itself and FEDECAS as the organisers. It places the first cup for clubs in Medellín, Colombia, from 19 to 22 September 2024, with entries from Colombia and Argentina. Under the men’s final positions the names appear in the order Cardumen A, Aletas and Galápagos. The women’s order begins with Cardumen A as well, then Galápagos and Malbec. Cardumen A therefore heads both lists. Galápagos appears in both but with a different placing. These are finishes credited to clubs. Turning them into medals for particular national teams would change the competition the source reports. The text names the participating countries but does not explicitly assign a nationality to every named entry in the podium block."
+      ]
+    },
+    {
+      "heading": "How to reuse the result without adding a fixture",
+      "paragraphs": [
+        "The result post distinguishes the final positions, further result imagery and an official invitation hosted by FEDECAS. The invitation and results have different evidentiary roles. An invitation can establish what was planned, while the federation’s retrospective text says the event actually took place. A podium, in turn, gives the ordering at the end but is insufficient evidence for a final-game score, a goal scorer or the route a team took through the draw. The neighbouring post navigation includes a rugby club cup in Cali. The words club cup and Colombia are common to both, so preserving the sport and city is important when archiving either event. For this hockey result the identifying combination is Medellín, September 2024, first regional club cup and the sex division."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Organisers paragraph",
+      "fact": "The text places the event in Medellín on 19–22 September."
+    },
+    {
+      "locator": "Men’s final positions",
+      "fact": "Aletas is listed between Cardumen A and Galápagos."
+    },
+    {
+      "locator": "Women’s final positions",
+      "fact": "Malbec appears third in the women’s list."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the indexed original CMAS América result post and its named podiums; the live application returned no article body.",
+    "note": "Retrieved 503 https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS Zona América / FEDECAS",
+    "url": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "club-home",
+  "title": "UNBC TimberWhales official home",
+  "inventoryIds": [
+    "club:sources:club_home"
+  ],
+  "category": "clubs",
+  "subcategory": "TimberWhales club archive",
+  "tags": [
+    "Prince George",
+    "TimberWhales"
+  ],
+  "summary": "The TimberWhales’ own homepage dates the UNBC team to fall 2023 and identifies both the university and Prince George as its community. The page links the team roster, a practice-and-events calendar, highlights and a direct contact.",
+  "sections": [
+    {
+      "heading": "The club’s account of its beginnings",
+      "paragraphs": [
+        "The team describes its formation in fall 2023 and its intention to establish hockey in the UNBC and Prince George communities. The roster adds a more personal account of players coming together, including a player who heard about the sport at a September biochemistry gathering. Those two accounts support a description of the current university team’s formation. They do not establish the first date anyone ever played underwater hockey in the city. The home page uses the team name and the Swim As One phrase, then provides a route to meet the team. For someone recording club history, the organisation’s own dating and the separately attributed player recollections are useful at different levels of detail."
+      ]
+    },
+    {
+      "heading": "Calendar, highlights and contact",
+      "paragraphs": [
+        "The events area displayed a November 2026 month grid during review. The extracted month contains dates without named sessions or confirmed pool bookings. Counting calendar cells as scheduled practices would invent information the club did not provide. The neighbouring featured-highlights section presents a video player and sharing controls. A highlight is evidence of how the club presents itself, not a dated programme of upcoming activities. The homepage also offers updates, a contact invitation and the public team email at UNBC. Prospective players can use that route to ask about a specific session. For pool access, the City’s own aquatics page distinguishes its leisure pool and the renovation closure of the Prince George Aquatic Centre. Neither source by itself establishes a recurring TimberWhales booking during the closure."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "About our team",
+      "fact": "The team names both the university community and the city of Prince George."
+    },
+    {
+      "locator": "Upcoming practices and events",
+      "fact": "The displayed calendar month at inspection was November 2026."
+    },
+    {
+      "locator": "Contact invitation",
+      "fact": "The public team address uses the unbc.ca domain."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://timberwhales.wixsite.com/unbc-timberwhales via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "fedas-hockey",
+  "title": "FEDAS hockey",
+  "inventoryIds": [
+    "world:sources:fedas-hockey"
+  ],
+  "category": "world",
+  "subcategory": "People, programmes and competitions",
+  "tags": [
+    "hockey development",
+    "clubs"
+  ],
+  "summary": "The short FEDAS hockey URL resolves to a gallery item published in October 2015. Its navigation identifies a separate technical committee page, a hockey news category and season-labelled Spanish championship results, each with a different evidentiary role.",
+  "sections": [
+    {
+      "heading": "Identify which part of FEDAS you reached",
+      "paragraphs": [
+        "The page’s visible title is Hockey and its publication line identifies FEDAS and 2 October 2015. The underlying gallery route and the image description identify underwater hockey. Navigation separately offers the sport committee page and a route to the hockey news category. The category count in the reviewed view is twenty, while underwater rugby has its own category. That number counts items under a classification in the website. It does not tell a reader that there are twenty affiliated clubs or twenty active competitions in Spain. A comment form and a sitewide search also appear on the gallery page. Neither provides a technical regulation or a match report simply because the current page is titled Hockey."
+      ]
+    },
+    {
+      "heading": "Where competition evidence appears",
+      "paragraphs": [
+        "The page’s links identify Spanish championship results files by year, including 2023 and 2025. A reader researching an event finish should preserve the championship and year and consult the results document, not infer a placing from the gallery image. The presence of later result links on a page with a 2015 publication line illustrates why website navigational material must be dated separately from the individual item. The route to the hockey committee, similarly, is the appropriate place to pursue current governance or organisational questions. The archive link specifically named Hockey ’15 belongs to the gallery context. For a useful citation record both the short address supplied by the catalogue and the more specific gallery destination, and distinguish the gallery item’s own sparse content from all these related destinations."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Publication byline",
+      "fact": "The date displayed on the gallery item is 2 October 2015."
+    },
+    {
+      "locator": "Hockey navigation",
+      "fact": "The technical committee and news category have distinct paths."
+    },
+    {
+      "locator": "Linked championship documents",
+      "fact": "The result links identify individual years, including 2023 and 2025."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the rendered gallery item and inspected its metadata and official links.",
+    "note": "Retrieved 200 https://fedas.es/hockey/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Federación Española de Actividades Subacuáticas",
+    "url": "https://fedas.es/hockey/",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

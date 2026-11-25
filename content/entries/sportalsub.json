@@ -1,0 +1,58 @@
+{
+  "id": "sportalsub",
+  "title": "Sportalsub underwater hockey coverage",
+  "inventoryIds": [
+    "world:sources:sportalsub"
+  ],
+  "category": "competition",
+  "subcategory": "National and regional activity",
+  "tags": [
+    "organisations",
+    "participation"
+  ],
+  "summary": "Sportalsub’s Spanish-language hockey archive interleaves equipment features, courses and competition coverage from several countries. Its headlines are a way to find stories by subject and date, with different evidentiary weight for a commercial feature and a result report.",
+  "sections": [
+    {
+      "heading": "Equipment stories and learning material",
+      "paragraphs": [
+        "The November 2026 feature on Murena rubber fins identifies Hungarian finswimmer Dénes Kanyó in connection with their design. It appears under hockey and several other activities including finswimming, underwater rugby and lifesaving. The item names both Sportalsub and the fin brand in the feature credit. A reader comparing hockey equipment should keep that commercial context and the multi-sport scope with the claim, rather than treating its placement under hockey as an independent performance test. The category also points to online learning material. A course link identifies a learning opportunity but does not by itself provide a complete syllabus, establish that a credential is recognised by every federation or show that a reader has attended the course."
+      ]
+    },
+    {
+      "heading": "Reading a competition archive across borders",
+      "paragraphs": [
+        "Other headings identify Argentina’s under-twenty-four finish in a world competition in Türkiye and coverage of the Asian event at Cisarua in Indonesia. The youth division and the overseas host are both important when following the Argentine story. It concerns neither an Argentine domestic club league nor necessarily the senior national side. Venezuelan meeting reports distinguish a first and a second encounter. A separate item looks ahead to Clermont-Ferrand in 2027. The chronological archive therefore mixes results, reports of local development and notices about future events. The publication date beside a headline dates the article, which need not equal the first day of the competition. Use the division, place and tense of each headline before adding an event to a historical timeline."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "6 November 2026 feature",
+      "fact": "The Murena item concerns Hungarian-designed rubber fins."
+    },
+    {
+      "locator": "Argentina coverage",
+      "fact": "The headline identifies the under-24 division and Türkiye."
+    },
+    {
+      "locator": "French event notice",
+      "fact": "Clermont-Ferrand appears in connection with 2027."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.sportalsub.net/blog/category/modalidades/hockey-subacuatico/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Sportalsub.net",
+    "url": "https://www.sportalsub.net/blog/category/modalidades/hockey-subacuatico/",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "usoa-home",
+  "title": "Underwater Society of America",
+  "inventoryIds": [
+    "world:sources:usoa-home"
+  ],
+  "category": "world",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "USOA identifies itself as the United States governing organisation for several underwater sports and a charter member of CMAS. Its home page connects competition sanctioning with SafeSport training, background screening and the association’s charitable status.",
+  "sections": [
+    {
+      "heading": "Where underwater hockey fits",
+      "paragraphs": [
+        "The organisation places hockey alongside underwater rugby, finswimming, spearfishing and visual competition. It describes sanctioning local, regional and national underwater championships each year as part of its relationship with CMAS. This is evidence for USOA’s role across disciplines, not a list of games at a particular pool. A visitor looking for a US hockey referee programme, a loan of tournament equipment or an insurance certificate needs the more specific national resource for that subject. The federation homepage establishes who stands behind the separate sport and administrative pages. Its description as a charter member of the world federation is also different from evidence that a particular US club or tournament is currently sanctioned."
+      ]
+    },
+    {
+      "heading": "Training, donations and other routes",
+      "paragraphs": [
+        "The home page gives SafeSport training its own notice. It tells the reader to complete training through the training portal and pay for a background check, and provides links carrying both the training and background-screen wording. A single action on a merchandise or donation page cannot fulfil either of those steps. The organisation also identifies itself as a nonprofit charitable corporation under section 501(c)(3) and provides information for donations. A separate announcement describes an official merchandise store initially offering a small range. These administrative blocks show that the site serves members and volunteers as well as people learning the sport. The role of this page in a hockey directory is to identify the national organisation and direct a particular question to its relevant published programme, keeping a local practice invitation separate from national governance."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Opening description",
+      "fact": "The national body describes itself as a charter member of CMAS."
+    },
+    {
+      "locator": "Championship activities",
+      "fact": "Hockey and underwater rugby are individually named among sanctioned disciplines."
+    },
+    {
+      "locator": "SafeSport notice",
+      "fact": "The stated process includes training and a paid background screen."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwater-society.org/home via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Society of America",
+    "url": "https://www.underwater-society.org/home",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

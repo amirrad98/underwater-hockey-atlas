@@ -1,0 +1,58 @@
+{
+  "id": "usoa-faq",
+  "title": "USOA FAQ",
+  "inventoryIds": [
+    "world:sources:usoa-faq"
+  ],
+  "category": "clubs",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "USOA’s FAQ links national registration, help starting a club, venue insurance and competition resources. It gives two specific conditions for tournament use of the national underwater sound system, information particularly relevant to a new event organiser.",
+  "sections": [
+    {
+      "heading": "Individual membership and starting a club",
+      "paragraphs": [
+        "The FAQ sends new members to the registration tab to complete an online form. It lists several reasons to join, including eligibility for national tournaments and clinics, support for clubs across the country, maintenance of the insurance programme and support for US teams attending world competition. Those purposes explain how a national organisation relates to a local player. They do not by themselves indicate that a particular pool has accepted a club’s insurance. When someone wants to establish a team in hockey, underwater rugby, finswimming or spearfishing, the FAQ directs them to the director for that sport through the contact area. A separate answer points to the insurance tab for details of the general liability policy available to member clubs."
+      ]
+    },
+    {
+      "heading": "An event needs more than a rulebook",
+      "paragraphs": [
+        "The sound-system section says that a tournament within the contiguous United States which is sanctioned by USOA is entitled to use the national underwater sound system. Both the location and sanctioning conditions appear in the sentence. It would overstate the offer to extend it to any informal game simply because a USOA member attends. The page also distinguishes the USOA bylaws from standardised competitive rules for underwater sports and from international hockey rules. Its international rules label uses the historical volume-one terminology for tournament regulations and playing-area requirements. A new organiser can use this page to identify the administration, sound and rules questions, then use the current rule and insurance pages to obtain the particular edition or certificate needed for the event."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Registration answer",
+      "fact": "Individual membership begins with the online registration form."
+    },
+    {
+      "locator": "Starting a club",
+      "fact": "The FAQ names the relevant sport director as the contact."
+    },
+    {
+      "locator": "Sound System Rental",
+      "fact": "The stated entitlement is restricted by USOA sanction and the contiguous United States."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwater-society.org/page/show/4633834-frequently-asked-questions via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Society of America",
+    "url": "https://www.underwater-society.org/page/show/4633834-frequently-asked-questions",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

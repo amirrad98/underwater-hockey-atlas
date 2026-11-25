@@ -1,0 +1,58 @@
+{
+  "id": "fedecas",
+  "title": "FEDECAS",
+  "inventoryIds": [
+    "world:sources:fedecas"
+  ],
+  "category": "world",
+  "subcategory": "People, programmes and competitions",
+  "tags": [
+    "hockey development",
+    "clubs"
+  ],
+  "summary": "Colombia’s national federation combines competition registration, licensing and education with discipline-specific news. A July 2026 hockey report documents results from four Colombian national selections, distinct from the club results published by CMAS Zona América.",
+  "sections": [
+    {
+      "heading": "Hockey in the federation’s news feed",
+      "paragraphs": [
+        "The article preview dated 25 July 2026 identifies a world hockey championship in Türkiye. FEDECAS says all four participating Colombian selections finished in the first four positions of their respective categories. It reports one championship, one silver medal and one bronze. The statement concerns four teams across categories, not four medals for a single team. The homepage also leads with four Colombian medals at a different world championship in Egypt. That headline and summary concern open-water finswimming. An atlas collecting search hits for Colombia, championships and medals must keep the discipline attached to each result or it could transfer a completely different achievement to the hockey programme. Neither headline supplies individual hockey scores."
+      ]
+    },
+    {
+      "heading": "The administrative routes",
+      "paragraphs": [
+        "The site distinguishes Oceano event registration, the FEDECAS academy, a federation licence and the CMAS portal. Those four links are useful to different readers: an event entrant, a learner, someone dealing with national registration and someone needing an international system. The navigation separates disciplines, results, calendar and gallery. The footer gives a Bogotá office in Barrio San Miguel and a public federation contact. It also presents FURI as a channel for reporting violence or risk to the equity and diversity commission. This reporting route has a different purpose from ordinary sporting enquiries. A federation address can identify the institution that published a result without establishing the pool where a visitor can practise hockey. Local clubs and event announcements provide that more precise evidence."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Hockey news, 25 July 2026",
+      "fact": "The federation reports four teams in the top four and three medals among them."
+    },
+    {
+      "locator": "Opening service links",
+      "fact": "Event registration and federation licensing have separate destinations."
+    },
+    {
+      "locator": "Footer",
+      "fact": "FURI is identified as a protection reporting channel."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Rendered the JavaScript federation homepage in Chromium and waited for the discipline news and service links.",
+    "note": "Retrieved 200 https://www.fedecas.org/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "FEDECAS",
+    "url": "https://www.fedecas.org/",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

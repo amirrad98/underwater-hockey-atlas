@@ -1,0 +1,58 @@
+{
+  "id": "tasmania",
+  "title": "Tasmanian Underwater Hockey Association",
+  "inventoryIds": [
+    "world:sources:tasmania"
+  ],
+  "category": "clubs",
+  "subcategory": "National and club records",
+  "tags": [
+    "club history",
+    "places"
+  ],
+  "summary": "Tasmania’s home page documents a particular pennant season through final-round notices, a presentation night and referee training information. It also publishes the association’s timing-system sounds, an example of operational material a club may need before attending a competition.",
+  "sections": [
+    {
+      "heading": "Finals and presentation at the end of Pennant 2",
+      "paragraphs": [
+        "The front page announces a presentation night at The Waggon on Wednesday 25 November and places it beside a roster for Pennant 2 grand finals on the same day. It separately identifies results from the preliminary finals. Those three notices serve different purposes. The roster helps identify arrangements for the deciding round, preliminary results refer to an earlier stage and the social invitation is for the association’s end-of-pennant celebration. The invitation mentions finger food, the availability of bar meals and a draw using two vouchers donated by Tom and Klaa. None of that is evidence of which team won the final. The date and competition name should accompany any recollection drawn from this page."
+      ]
+    },
+    {
+      "heading": "Operational information beyond the noticeboard",
+      "paragraphs": [
+        "The association links a Google form for a level zero-to-one referee course and provides a downloadable recording of new timing-system buzzer sounds for each grade. Its filename identifies April 2026 and the display identifies the file as an MP4. That is a locally distributed aid to recognising the competition signals. It should not be confused with a rules revision or with the separately credited promotional video by Angus Ashton. The site navigation also separates junior hockey, membership, training, equipment, the accident claim form and concussion policy. A player searching for loan or sale equipment needs a different page from an official learning the timing tones. Together the notices describe how a local competition operates, while specific bookings and results still require the corresponding event record."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Presentation notice",
+      "fact": "The announced venue is The Waggon and the invitation names two donated vouchers."
+    },
+    {
+      "locator": "Pennant 2",
+      "fact": "Preliminary results and the grand-final roster have separate labels."
+    },
+    {
+      "locator": "Timing system",
+      "fact": "The locally published recording is described as a guide to signals for different grades."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockey.com.au/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Tasmanian Underwater Hockey Association",
+    "url": "https://www.underwaterhockey.com.au/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

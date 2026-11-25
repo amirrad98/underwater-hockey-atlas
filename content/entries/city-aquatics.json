@@ -1,0 +1,58 @@
+{
+  "id": "city-aquatics",
+  "title": "City of Prince George aquatics",
+  "inventoryIds": [
+    "club:sources:city_aquatics"
+  ],
+  "category": "world",
+  "subcategory": "Clubs and facilities",
+  "tags": [
+    "local evidence",
+    "place"
+  ],
+  "summary": "The City’s aquatics page distinguishes Canfor Leisure Pool on Quebec Street from the Prince George Aquatic Centre. Its dated closure and seasonal schedules are facility evidence that must be checked separately from any team’s announcement of a practice.",
+  "sections": [
+    {
+      "heading": "Two facilities with different operating information",
+      "paragraphs": [
+        "The municipal entry for Canfor Leisure Pool gives 670 Quebec Street and a phone number of 250-561-7636. It describes accessible amenities including a water elevator, together with a waterslide, leisure pool, hot tub, sauna and steam room. A separate heading farther down the page identifies the Prince George Aquatic Centre as closed for renovation effective 1 January 2026 and directs readers to the project page. The facilities have different names and operating information. A researcher who sees a historical TimberWhales reference to the Aquatic Centre cannot move that booking to Canfor simply because the City publishes an open pool schedule there. Confirming the public facility and confirming a team booking are different steps."
+      ]
+    },
+    {
+      "heading": "Reading a public schedule for a possible visit",
+      "paragraphs": [
+        "The Canfor schedule shown on review covers 8 September to 18 December 2026 and distinguishes public swimming from lessons, clubs and adults. There are also activity-specific rows, including sensory-friendly swim, waterslide and NinjaCross. Separate holiday notices list closures on 25 and 26 December and a shortened day on 24 December. These are examples of why a regular weekday pattern should not be extended automatically over a holiday. For someone organising a visit beyond the public programme, the page provides routes for rentals and group bookings, parking, fees and the Leisure Access Program. It distinguishes applications by an individual participant from a referral agency’s application. None of those links names a particular hockey group as occupying a lane at the time of the public swim."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Canfor Leisure Pool",
+      "fact": "The City identifies the Quebec Street facility as accessible and equipped with a water elevator."
+    },
+    {
+      "locator": "Holiday schedule",
+      "fact": "The displayed holiday hours vary by date rather than following one weekday template."
+    },
+    {
+      "locator": "Prince George Aquatic Centre",
+      "fact": "The renovation notice specifies 1 January 2026 as the effective closure date."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.princegeorge.ca/parks-recreation/aquatics via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "City of Prince George",
+    "url": "https://www.princegeorge.ca/parks-recreation/aquatics",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

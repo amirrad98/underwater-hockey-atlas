@@ -1,0 +1,58 @@
+{
+  "id": "club-gear",
+  "title": "Sport and equipment explanation",
+  "inventoryIds": [
+    "club:sources:club_gear"
+  ],
+  "category": "clubs",
+  "subcategory": "TimberWhales club archive",
+  "tags": [
+    "Prince George",
+    "TimberWhales"
+  ],
+  "summary": "The club’s introduction starts with the familiar idea of pushing a puck toward goal, then explains how a pool changes the game. A six-player side has to coordinate movement above and below opponents and rotate between the floor and the surface.",
+  "sections": [
+    {
+      "heading": "Why moving on the bottom changes the game",
+      "paragraphs": [
+        "The TimberWhales explain hockey by beginning with something familiar to many Canadians. A team wants to move a puck across a surface and into a goal. Here the surface is the pool floor and each side has six players in action. The club draws attention to a third dimension. A player can travel above, below or around another player instead of sharing a single plane with everyone else. The team must also account for players coming to the surface while others are available at the bottom. That leaves a practical question for a beginner following the puck from above. Where can a teammate receive a pass when the carrier needs to come up? Nothing in this description requires a player to delay surfacing for a target time."
+      ]
+    },
+    {
+      "heading": "Equipment and the May 2024 example",
+      "paragraphs": [
+        "The gear section names a short hockey stick, snorkel, long fins, mask, protective cap and glove. The mask and fins support movement and vision, while the stick and glove work together on the playing hand near the floor. The page introduces a clip as one TimberWhales player scoring at nationals in May 2024. It supplies a club account of the setting and the outcome of that play. It does not identify the opponent, match score, scorer or particular movement from that caption, so those details should not be added to a historical account. For anyone coming to their first pool session, arrangements for loan equipment and supervision should be confirmed with the club. Avoid solo breath-hold practice and hyperventilation; a teammate’s observed interval underwater is never a personal safety limit."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Introductory paragraph",
+      "fact": "The club describes teams of six in the water."
+    },
+    {
+      "locator": "May 2024 caption",
+      "fact": "The team identifies the setting as nationals and the play as a goal."
+    },
+    {
+      "locator": "Gear paragraph",
+      "fact": "The personal equipment list includes a protective cap and a glove."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://timberwhales.wixsite.com/unbc-timberwhales/underwater-hockey via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UNBC TimberWhales",
+    "url": "https://timberwhales.wixsite.com/unbc-timberwhales/underwater-hockey",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:timber-whales",
+    "article:first-session"
+  ]
+}

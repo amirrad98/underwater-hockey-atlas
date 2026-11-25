@@ -1,0 +1,58 @@
+{
+  "id": "fpas",
+  "title": "FPAS",
+  "inventoryIds": [
+    "world:sources:fpas"
+  ],
+  "category": "world",
+  "subcategory": "People, programmes and competitions",
+  "tags": [
+    "hockey development",
+    "clubs"
+  ],
+  "summary": "Portugal’s national federation places hockey among its underwater disciplines and publishes a calendar where courses and competitions appear together. Two consecutive Porto de Mós entries in November 2026 illustrate the distinction especially clearly.",
+  "sections": [
+    {
+      "heading": "Two hockey events at the same place",
+      "paragraphs": [
+        "The homepage’s upcoming events list identifies 28 November 2026 at Porto de Mós as a course for hockey officials. The following date, 29 November, is also at Porto de Mós, but this time the event is the national open hockey competition. Both carry a confirmed label in the observed list. Joining the first activity would not by itself enter a team in the second. The place and the sport coincide, but the audience and purpose differ. A club member arranging travel might choose to enquire about both, while a directory recording national competitions should not count the referee course as an additional open tournament. This distinction is visible from the federation’s own event names and dates."
+      ]
+    },
+    {
+      "heading": "How the federation organises learning and competition",
+      "paragraphs": [
+        "The same calendar lists a first-grade course for coaches of underwater activities in Lisbon on 8 December, identified with the 2026–27 intake. Its broader title is consistent with the national coach education information that introduces several aquatic disciplines at the first grade. The home navigation includes both hockey and underwater rugby and the site also publishes results for other sports, including spearfishing. A national federation calendar is therefore a multi-discipline source. Keep the discipline as well as the type of event attached to each entry. The calendar’s confirmed status is a publication claim at the time of inspection. It does not give training attendance, competition results or a general practice time for a club in either Porto de Mós or Lisbon."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Upcoming events, 28 November",
+      "fact": "The Porto de Mós item is a referee course."
+    },
+    {
+      "locator": "Upcoming events, 29 November",
+      "fact": "The national open is separately listed at the same location."
+    },
+    {
+      "locator": "Upcoming events, 8 December",
+      "fact": "The Lisbon course concerns first-grade underwater activities coaching."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Rendered the live federation homepage and read its sport navigation and event calendar.",
+    "note": "Retrieved 200 https://fpas.pt/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Federação Portuguesa de Actividades Subaquáticas",
+    "url": "https://fpas.pt/",
+    "language": "Portuguese",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

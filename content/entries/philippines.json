@@ -1,0 +1,58 @@
+{
+  "id": "philippines",
+  "title": "Pilipinas Underwater Hockey",
+  "inventoryIds": [
+    "world:sources:philippines"
+  ],
+  "category": "world",
+  "subcategory": "National and regional activity",
+  "tags": [
+    "organisations",
+    "participation"
+  ],
+  "summary": "The catalogued Philippine address returned a page mixing a hockey news teaser with unfinished shipping and warehousing content. It gives a lead for researching the confederation while leaving essential participation details unconfirmed.",
+  "sections": [
+    {
+      "heading": "What the address actually displayed",
+      "paragraphs": [
+        "A hockey-related news heading mentions the Philippine Underwater Hockey Confederation. The surrounding homepage describes ground shipping, air freight and warehousing. Several boxes contain placeholder text, and the purported testimonials use generic names and repeat design-template copy. A rate request and a logistics workflow occupy space where someone visiting a national sports organisation might expect a club directory or programme calendar. The existence of a hockey headline is worth recording, but the surrounding information makes the homepage unsuitable as evidence for a particular training session or tournament."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 the page could be opened, yet its logistics template gave no dependable basis for confirming the hockey organisation’s present operations. The national association identification comes from the inventory and the hockey reference in the news teaser. The shipping hotline, testimonial names and placeholder service descriptions should not be republished as confederation contacts or officials. No practice venue, hours or membership fee can be verified from this material."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Our Services",
+      "fact": "The homepage presented ground shipping, air freight and warehousing."
+    },
+    {
+      "locator": "Latest News",
+      "fact": "A headline mentions the Philippine Underwater Hockey Confederation."
+    },
+    {
+      "locator": "Request Rate Online",
+      "fact": "The contact prompt belongs to the logistics template."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "The returned template and its brief news teaser do not verify current hockey activity. Retrieved 200 https://pilipinasuwh.com/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Philippine Underwater Hockey Confederation website as catalogued",
+    "url": "https://pilipinasuwh.com/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

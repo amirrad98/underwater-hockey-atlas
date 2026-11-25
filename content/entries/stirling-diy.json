@@ -1,0 +1,59 @@
+{
+  "id": "stirling-diy",
+  "title": "Stirling UWH equipment FAQ",
+  "inventoryIds": [
+    "coaching:sources:stirling-diy",
+    "wiki:sources:stirling-diy"
+  ],
+  "category": "learn",
+  "subcategory": "National and regional activity",
+  "tags": [
+    "organisations",
+    "participation"
+  ],
+  "summary": "Singapore’s Stirling club answers the questions a first-time player might ask before a pool session. It explains the order of practice, the gear that protects players, how its hockey school works and who to contact about a trial.",
+  "sections": [
+    {
+      "heading": "From swimming to playing",
+      "paragraphs": [
+        "Stirling starts its usual session with ordinary swimming. That gives players a chance to warm up and work on their stroke before adding equipment. Swimming in gear comes next so that a player learns how to move, steer and adjust position with fins and mask. Only then does the group practise skills with a puck, moving from individual work to the problems a team has to solve together. The FAQ asks prospective participants to be comfortable in water and able to swim fifty metres. It presents those as local starting conditions for the club. It offers a separate route for someone who misses the hockey school, inviting that person to message the club about arranging a free trial."
+      ]
+    },
+    {
+      "heading": "What to bring to a Stirling practice",
+      "paragraphs": [
+        "The ear protection on a cap matters even in a practice because fins can strike a player near the head. For competition the club describes a light and a dark set so that players can be identified with either team. Its mouth protection requirement applies to its sessions and allows an internal or external guard. A glove cushions the stick hand where the knuckles pass over the floor and where an opponent reaching for the puck might accidentally make contact. The page discusses both purpose-made hockey gloves and a local approach using a gardening glove and silicone. Ask the organisers about loan equipment and fit before buying a set for a first visit. Supervised pool play allows participants to surface whenever they need air. Never practise breath holds alone or hyperventilate before submerging."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Practice sessions",
+      "fact": "The club introduces puck work after swimming both without and with equipment."
+    },
+    {
+      "locator": "Mouth guards",
+      "fact": "An internal or external guard is required at Stirling sessions."
+    },
+    {
+      "locator": "Missed hockey school",
+      "fact": "A prospective player can contact the club to arrange a trial."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://suhc.wordpress.com/stirling-underwater-hockey-club-faq/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Stirling Underwater Hockey Club",
+    "url": "https://suhc.wordpress.com/stirling-underwater-hockey-club-faq/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "boa-history",
+  "title": "BOA history collection",
+  "inventoryIds": [
+    "world:sources:boa-history"
+  ],
+  "category": "history-science",
+  "subcategory": "National and club records",
+  "tags": [
+    "club history",
+    "places"
+  ],
+  "summary": "The BOA history index preserves three historical narratives with different authors and scopes. Two tell Alan Blake’s account of developing the game; Cliff Underwood’s contribution instead explains how clubs that learned of it came to need an association.",
+  "sections": [
+    {
+      "heading": "Two accounts of invention",
+      "paragraphs": [
+        "The first item introduces Alan Blake’s account of the evolution of underwater hockey by going back to his earliest diving experience in 1949. The second is also attributed to Blake but identifies him with Southsea, the ninth branch of the British Sub-Aqua Club. Its excerpt begins at the close of summer 1954, with evening diving becoming difficult and the prospect of a winter restricted to pool sessions. The different openings suggest two useful reading paths. Someone investigating the equipment and diving culture out of which the sport emerged can begin with the longer evolution account. Someone asking specifically why the Southsea branch wanted a competitive game can begin with the more closely focused invention narrative. These are two accounts from the same author, not independent witnesses to every detail."
+      ]
+    },
+    {
+      "heading": "How organisation enters the story",
+      "paragraphs": [
+        "The third item credits Cliff Underwood. Its introductory passage describes interest spreading by word of mouth, particularly among diving clubs along the south coast. The historical question changes from devising something to play at one pool to connecting clubs interested in playing it. Readers can follow that account when researching the formation of BOA rather than attributing everything on the page to Blake. The index records an update by Phil Thompson on 16 March 2020. That date belongs to the published web page, not the first game, Blake’s first dive or a foundation date for the association. A careful club history should record the author of the individual narrative, the period it recalls and the separate date of the web edition."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "The evolution of UWH",
+      "fact": "The excerpt starts with Blake’s diving in 1949."
+    },
+    {
+      "locator": "An English Invention",
+      "fact": "The credit identifies Blake’s Southsea branch affiliation."
+    },
+    {
+      "locator": "How the BOA was formed",
+      "fact": "Cliff Underwood is credited for the association account."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.gbuwh.co.uk/page/history-uwh-boa via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "British Octopush Association",
+    "url": "https://www.gbuwh.co.uk/page/history-uwh-boa",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "singapore",
+  "title": "Underwater Hockey Singapore",
+  "inventoryIds": [
+    "world:sources:singapore"
+  ],
+  "category": "world",
+  "subcategory": "National and regional activity",
+  "tags": [
+    "organisations",
+    "participation"
+  ],
+  "summary": "The national association’s landing page pairs an invitation to try the sport with an appeal to prospective partners. Its three headline claims summarise how the organisation presents its history and its place in Asian competition.",
+  "sections": [
+    {
+      "heading": "Three different kinds of claim",
+      "paragraphs": [
+        "The Singapore page dates its community back to 2004. That is the reference point for the claim of more than twenty years of activity. It describes a sweep of four gold medals at the 2019 Southeast Asian Games. The number four counts medals in the association’s account of that Games performance. It does not identify four separate editions of the Games. A third panel places Singapore first in Asia and describes a period of regional success stretching over a decade. This is the association’s description of its position. The landing page supplies neither the ranking calculation nor a dated table of all competing nations, so the wording should remain attached to its publisher. A result for a particular division would need more specific evidence."
+      ]
+    },
+    {
+      "heading": "Where players and partners enter",
+      "paragraphs": [
+        "A newcomer can follow the trial invitation. The partnership appeal, on the other hand, directs enquiries to the association presidency and describes an ambition to take Singaporean performance to the world stage. Someone looking for their first game therefore has a more direct starting point than the partnership contact. The three panels speak to that second audience as much as to the first. They introduce a history, a medal performance and a regional claim in a small space. None gives an upcoming trial time, team selection criteria, a pool address or a fee. To use the page as a participation lead, open the trial information and confirm the arrangements there before travelling. The stated aspiration stresses accessibility alongside competitive success."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "SEA Games panel",
+      "fact": "The four gold medals are attributed to the 2019 Games."
+    },
+    {
+      "locator": "Community history panel",
+      "fact": "The site identifies 2004 as its starting year."
+    },
+    {
+      "locator": "Partnership invitation",
+      "fact": "The association supplies a presidential enquiry contact separately from the trial link."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockey.sg/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Singapore",
+    "url": "https://www.underwaterhockey.sg/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

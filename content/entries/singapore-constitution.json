@@ -1,0 +1,58 @@
+{
+  "id": "singapore-constitution",
+  "title": "UWH Singapore constitution",
+  "inventoryIds": [
+    "world:sources:singapore-constitution"
+  ],
+  "category": "clubs",
+  "subcategory": "National and regional activity",
+  "tags": [
+    "organisations",
+    "participation"
+  ],
+  "summary": "Singapore’s constitution separates taking part, becoming a member and voting in the association. It also assigns responsibility for setting subscriptions, admitting applicants and calling the members together for a general meeting.",
+  "sections": [
+    {
+      "heading": "Who can join and who decides",
+      "paragraphs": [
+        "Clause 3.1 states the purpose of promoting and developing the sport in Singapore. Clause 4 opens membership to people interested in either playing or developing hockey. Those are separate grounds, so an organiser need not be described as an active player to be interested in membership. The text requires prior written parental or guardian consent for someone below eighteen. It uses the wording above eighteen for the rights to vote and hold office. Readers should preserve that distinction when reporting the clause rather than silently resolving its treatment of a person exactly eighteen. An applicant submits the prescribed particulars to the Secretary. Under section 5 it is the Committee that decides whether to admit the applicant, and the constitution is to be made available online."
+      ]
+    },
+    {
+      "heading": "Money and member oversight",
+      "paragraphs": [
+        "The general meeting sets entry fees and subscriptions following a committee recommendation. Section 6 specifies advance payment in the first month of the year. When dues fall behind, it assigns notification to the Treasurer, distinguishes the two-week stage from arrears lasting beyond three months, and provides for loss of membership in the latter case. Extra funds for special purposes need the general meeting’s consent. Section 7 gives members a way to request an extraordinary general meeting. The threshold compares a quarter of the voting membership with five voting members and takes the smaller number. The meeting is to be called within two months under the specified procedure. That safeguard matters particularly in a small association where five signatures might otherwise represent a large proportion of the voting roll."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Sections 4.2–4.3",
+      "fact": "Written consent and the age condition for holding office appear in distinct clauses."
+    },
+    {
+      "locator": "Section 5.2",
+      "fact": "The committee decides applications."
+    },
+    {
+      "locator": "Section 6.1",
+      "fact": "The general meeting determines dues on the committee’s recommendation."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockey.sg/about-us/constitution via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Association Singapore",
+    "url": "https://www.underwaterhockey.sg/about-us/constitution",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "atlantis-admin",
+  "title": "Atlantis Sports administration projects",
+  "inventoryIds": [
+    "world:sources:atlantis-admin"
+  ],
+  "category": "clubs",
+  "subcategory": "People, programmes and competitions",
+  "tags": [
+    "hockey development",
+    "clubs"
+  ],
+  "summary": "Atlantis describes proposed administrative services for starting clubs, reaching young players, working with facilities and hosting tournaments. The project wording matters because an intended video or support service is not necessarily a finished resource available to every organiser.",
+  "sections": [
+    {
+      "heading": "From the first club to a youth programme",
+      "paragraphs": [
+        "Under general start-up tools Atlantis describes compiling videos explaining equipment, simple drills, formations and the practical details of starting a club. It also describes a training programme involving video and explanatory documents for individual and collective moves, club organisation tools, and help identifying and approaching facilities. These are different problems for a new organiser. A good description of a stick skill does not obtain a pool booking, and access to a pool does not establish the club’s teaching programme. The youth-specific project proposes a blueprint for work across the United States. Its examples include contact with school districts, practices, drills, clinics and tournaments. The introductory wording calls these administration projects and invites further suggestions, rather than presenting every item as a completed downloadable kit."
+      ]
+    },
+    {
+      "heading": "Promotion, pool design and event operations",
+      "paragraphs": [
+        "Under awareness the group describes advertising suited to an existing local programme and a proposed promotional video that would combine gameplay with a simple description of rules and strategy. It separately describes sharing design requirements for future pool construction. That last project addresses the physical setting before a group has a team to advertise. The US tournament services section identifies scheduling assistance, video, timing and scoring systems and underwater sound systems. International planning is framed around friendly clinics and competitions for both established and developing participants or countries. For a volunteer writing a club plan, this page provides a division of labour among operating a local session, raising awareness, working with a facility and staging an event. A proposed planning service is not evidence that a particular tournament is on the calendar."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Youth start-up tools",
+      "fact": "The proposed blueprint expressly mentions school districts."
+    },
+    {
+      "locator": "Awareness projects",
+      "fact": "Pool design criteria and a public introductory video are separate projects."
+    },
+    {
+      "locator": "USA tournament services",
+      "fact": "Timing, scoring and sound systems are named alongside scheduling help."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.atlantissports.org/projects/administration via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Atlantis Sports",
+    "url": "https://www.atlantissports.org/projects/administration",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:history"
+  ]
+}

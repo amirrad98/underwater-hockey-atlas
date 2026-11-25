@@ -1,0 +1,58 @@
+{
+  "id": "sauwh-clubs",
+  "title": "South African UWH Federation clubs",
+  "inventoryIds": [
+    "world:sources:sauwh-clubs"
+  ],
+  "category": "world",
+  "subcategory": "Club and federation resources",
+  "tags": [
+    "club administration",
+    "directory"
+  ],
+  "summary": "South Africa’s federation directory organises hockey by province or district and separates a regional representative from individual clubs and venues. Some contacts have no venue listed, which the page marks explicitly.",
+  "sections": [
+    {
+      "heading": "From regional heading to local pool",
+      "paragraphs": [
+        "The navigation includes Boland, Eastern Cape or Border, Free State, Gauteng, Gauteng North, KwaZulu-Natal and several further areas. North West Rustenburg and North West Potch are separate destinations. South West or Eden, West Coast and Western Cape likewise appear as different groups. A visitor searching only Western Cape could therefore miss a named group listed under a neighbouring district heading. Within Boland, the page first gives a provincial representative and then distinct records for Bredasdorp, Winelands and Worcester. The representative is a regional contact. Their details should not automatically be assigned as the coach or local contact at every venue in that province."
+      ]
+    },
+    {
+      "heading": "Which rows have usable venue evidence?",
+      "paragraphs": [
+        "The Bredasdorp entry supplies a named contact but explicitly marks its venue address unavailable. Winelands has a contact and an address on High Street in Paarl. Elsewhere the site names the Van Riebeeck Park Swimming Pool and identifies Cape Town Underwater Club with Long Street Swimming Pool. These establish different levels of precision. A named pool and city can support a location search, whereas a regional contact with no venue should remain a location lead. The latter is still useful because a visitor can ask where and when the group trains. It should not become a pin on a street guessed from the province name. The directory’s regional structure also makes it possible to seek a representative when a named local club’s contact or venue has changed since publication."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Boland header",
+      "fact": "The provincial representative is shown before the individual clubs."
+    },
+    {
+      "locator": "Bredasdorp",
+      "fact": "The record explicitly marks venue address unavailable."
+    },
+    {
+      "locator": "Winelands",
+      "fact": "The pool address field names High Street in Paarl."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://sauwhf.co.za/local-clubs/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "South African Underwater Hockey Federation",
+    "url": "https://sauwhf.co.za/local-clubs/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:first-session"
+  ]
+}

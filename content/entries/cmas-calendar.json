@@ -1,0 +1,58 @@
+{
+  "id": "cmas-calendar",
+  "title": "CMAS UWH calendar",
+  "inventoryIds": [
+    "world:sources:cmas-calendar"
+  ],
+  "category": "competition",
+  "subcategory": "International events and media",
+  "tags": [
+    "CMAS",
+    "competitions"
+  ],
+  "summary": "The CMAS calendar records dates, venues and event status for international hockey. Its entries separate age-group and elite world championships, intercontinental competitions and annual club tournaments. One 2025 listing explicitly records a cancellation.",
+  "sections": [
+    {
+      "heading": "Read the competition name together with the dates",
+      "paragraphs": [
+        "The forthcoming elite world championship is listed for 14–24 April 2027 at Stade Nautique Pierre-de-Coubertin. In the recent-events block the July 2026 age-group world championship is located in Gebze/Kocaeli, Türkiye, running from 16 to 25 July. The championship for Asia appears separately in Bogor Regency, Indonesia, from 5 to 8 August of the same year. Those records identify different age categories, organisers and places. Referring simply to a 2026 hockey championship would not distinguish them. The Argonauta tournament in Breda is listed with De Wisselaar as venue on 19 September 2026, while a 2025 entry for the same tournament name appears on 20 September. A recurring event should keep its year as part of its identity."
+      ]
+    },
+    {
+      "heading": "A listing can record a cancellation",
+      "paragraphs": [
+        "The 2025 Pan American event at Ibagué is expressly labelled cancelled. Its presence in a calendar is evidence that the event was listed and cancelled, not that teams played or received medals. By contrast, the federation lists the Europe–Africa intercontinental event at Dordrecht from 17 to 23 August 2025 and the Asia–Oceania intercontinental event at Kuala Lumpur from 3 to 9 August. The two names include pairs of regions, which should not be shortened to simple host-country championships. To trace actual matches, pair an event listing with a results source or a recording labelled with the same season and competition. A calendar answers when and where an event was scheduled, while allowing a status label to qualify that expectation."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Upcoming elite championship",
+      "fact": "The displayed April 2027 date range spans eleven calendar dates."
+    },
+    {
+      "locator": "Recent events, Türkiye",
+      "fact": "The July 2026 world event is explicitly an age-group championship."
+    },
+    {
+      "locator": "Recent events, Ibagué",
+      "fact": "The Pan American listing carries a cancellation label."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the federation’s indexed hockey calendar, including event status and recent events.",
+    "note": "Retrieved 403 https://www.cmas.org/hockey/calendar.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/hockey/calendar.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:rules"
+  ]
+}

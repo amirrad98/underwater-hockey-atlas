@@ -180,3 +180,4 @@ Gate 1 and pre-start PASS on revision 10, report 18 at 744958a. All four correct
 R3-2 progress delivered: 59-broadcast-programmes, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:fba4df98-1a11-4a6f-a1ef-13734c8f5a24.
 R3-1 progress delivered: 60-western-australia-coaching, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:10d1413e-0e28-49a3-8f41-ba8fc9776b68.
 R3-9 progress delivered: 61-source-card-language, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:6433bb0d-5e8b-4e13-a129-681033e45a87.
+R3-5 progress delivered: 62-reader-evidence-commentary, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:2edb6e60-ac6d-4191-8857-c7d3f001a137.

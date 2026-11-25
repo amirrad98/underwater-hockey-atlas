@@ -149,3 +149,10 @@ R3-8 progress delivered: 43-collection-navigation, 4 images; receipt message:mcp
 R3-2 progress delivered: 44-video-instruction, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:7109edbe-3b35-4d7a-a82f-e08d591c0109.
 R3-3 progress delivered: 45-destination-names, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:0122b864-cf33-4c64-b66b-22b9f996a947.
 R3-9 progress delivered: 46-reader-language, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:dcc56e4f-57b5-41bb-b7f4-42548c4138a8.
+
+### Correction to B4 (supervising audit, 2026-11-25)
+
+B4's "under 200 words" rule is replaced. 200 is the coverage floor, so no read entry is under it. Read entries cluster just above it instead: median 246 words, and 137 of 201 between 200 and 250. The new B4:
+1. Review every `read` entry under 260 body words against its source. Expand it with source substance where the source holds clearly more (multi-page document, several sections, product range, programme, results table). Leave genuinely short sources (contact page, single announcement, single listing) unpadded; R3-5 still applies.
+2. Record a one-line reason, in evidence data (not the Reading view), for each read entry left under 260 words, with a test.
+3. The rater reports read-entry minimum, median and count under 260, before and after. The 10 shortest read entries left unexpanded go into the D2 sample, each judged on whether its source justifies the length. If more than a handful have substantially fuller sources, the thin-filler cap (≤ 89) applies.

@@ -14,21 +14,21 @@
   "summary": "The federation’s November 2024 concussion protocol gives tournament organisers explicit duties for medical clearance, a designated first responder and recording incidents. The document describes how reports move from an event to the federation’s executive.",
   "sections": [
     {
-      "heading": "An injury below the surface",
+      "heading": "Why a pool incident can be missed (pp. 1–2)",
       "paragraphs": [
-        "The introduction and background identify a particular difficulty in hockey. An incident can take place on the bottom where only the people in the water can see it or reach the player directly. The protocol therefore includes water referees among those who need to recognise a possible injury and know the event response. In its tournament section, a player showing concussion symptoms cannot play without medical clearance satisfactory to the tournament director. A player with a concussion in the preceding month must produce a medical certificate, with responsibility placed on schools, clubs or players. The protocol also calls for strict enforcement of the applicable dangerous-play penalties. For an individual injury, the event responder and medical professionals need to make the clinical decisions."
+        "The South African federation wrote its protocol after observing more concussions among hockey players over several years. On land, a coach on the sideline can often see the collision. In hockey the people close enough to witness it may all be underwater, while the player who needs attention still has to reach the surface. The federation therefore includes water referees, teammates and coaches among the people who need to recognise a possible injury. It identifies a further difficulty for those supervising a schools tournament: a substantial part of the South African playing population is under eighteen. The document distinguishes adult and youth recovery provisions and says that an adult may need the more cautious approach depending on the individual injury."
       ]
     },
     {
       "heading": "Two implementation dates and a reporting chain",
       "paragraphs": [
-        "The first-aid section requires tournaments to have a dedicated responder with a current first-aid qualification from 1 October 2024. The reporting section then sets 12 November 2024 as the effective date for recording all concussions at SAUWHF tournaments. It directs the organiser to appendix two and refers to SCAT5 as an assessment tool for medical professionals. The document calls for central records protected by appropriate privacy controls, monitoring for repeat incidents and quarterly reporting to the executive governance meeting. These administrative steps address both the immediate event and what the federation can learn across events. The document’s identifier and date make it possible to distinguish the South African protocol from the older New Zealand policy, even where the subject and wording are related."
+        "The first-aid section requires tournaments to have a dedicated responder with a current first-aid qualification from 1 October 2024. The reporting section then sets 12 November 2024 as the effective date for recording all concussions at SAUWHF tournaments. It directs the organiser to appendix two and refers to SCAT5 as an assessment tool for medical professionals. The document calls for central records protected by appropriate privacy controls, monitoring for repeat incidents and quarterly reporting to the executive governance meeting."
       ]
     },
     {
       "heading": "Who makes the tournament decision (policy, pp. 2–4)",
       "paragraphs": [
-        "The South African protocol gives a tournament director responsibility for checking that a symptomatic player has full medical clearance before continuing in the tournament. A player with a concussion during the previous month also needs a medical certificate to play. It is for the school, club or player to supply it. The water referees, teammates and coaches are among those who may have seen an incident under water. The director can receive these observations without treating a spectator's impression from the surface as a diagnosis.",
+        "At a SAUWHF tournament a symptomatic player needs full medical clearance satisfactory to the tournament director before taking part. A different condition applies at entry: if a player had a concussion in the previous month, the school, club or player must supply a medical certificate to play. The policy calls for signed acceptance before play at adult tournaments. The match officials also have a preventive responsibility under the existing rules. They must enforce the time penalties for dangerous play even if the incident has caused no apparent injury.",
         "The federation's arrangements for adult competitions include signed acceptance before participation. Its prevention measures also concern ordinary officiating. The match officials are to enforce the existing dangerous-play penalties, even where a particular incident has not produced a confirmed injury. The protocol calls attention to the large school-age playing population and distinguishes the needs of under-eighteens from those of adults. A young player's wish to rejoin a match cannot settle the medical question."
       ]
     },
@@ -42,7 +42,14 @@
     {
       "heading": "From recognition to competition (management guidelines and Appendix 1)",
       "paragraphs": [
-        "The management chapter proceeds from identifying signs to getting the player out of the pool and referred for further attention. Rest, recovery and a graded return follow. Performance can change during a match in ways that another player notices first. Confusion, an altered response or difficulty moving normally all need attention, even if the person has stayed conscious. The document puts normal everyday activity before competition and requires clearance from a medical doctor for the return to sport. Its progression appendix belongs to that medically supervised process."
+        "The management chapter describes six stages. Signs may emerge late: someone who appeared to stay conscious in the water can lose consciousness after leaving the pool. A teammate may first notice unusually slow play or a player making mistakes. The protocol calls for the game to stop immediately and for trained pool or medical staff to assist. Supporting the player above water takes priority. Concern about a neck injury is a reason to summon the pool staff immediately. Suspected concussion requires assessment by a doctor.",
+        "The initial rest period and the subsequent recovery period have separate purposes in the policy. As symptoms settle the player gradually resumes normal daily activities such as attending school, studying or returning to work. The guidelines exclude contact sport during this phase and call for medical review if symptoms recur. Competition requires both symptom-free everyday activity and freedom from medication for concussion symptoms."
+      ]
+    },
+    {
+      "heading": "Progression back to hockey (Appendix 1, p. 8)",
+      "paragraphs": [
+        "In the November 2024 protocol, the progression table starts exercise with light cardiovascular work such as swimming or stationary cycling. Individual swimming drills introduce sport skills without contact or weight training. More complex non-contact hockey drills come later, when light resistance work may also begin. The table uses different intervals before advancing for adults and for players aged eighteen or younger. Recurrence of symptoms calls for rest and a return to an earlier stage. The table requires a medical certificate before the player advances to full training. The coach receives that clearance, and the player, coach and parent are asked to report symptoms to the doctor. If symptoms appear during full training the doctor reviews the player before any further sport."
       ]
     }
   ],
@@ -63,7 +70,7 @@
   "access": {
     "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Read the South African 11-page protocol, including its document control, tournament conditions, first aid and reporting sections.",
+    "method": "Read the South African 11-page protocol, including its document control, tournament conditions, first aid and reporting sections. Rechecked the progression table in the original Appendix 1 and the response and reporting provisions on pp. 3–7 and 9.",
     "note": "Retrieved 200 https://sauwhf.co.za/wp-content/uploads/2025/01/Concussion-protocol-final.pdf via 1 HTTP request."
   },
   "attribution": {

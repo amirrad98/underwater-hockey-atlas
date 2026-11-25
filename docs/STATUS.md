@@ -210,3 +210,7 @@ Partly fixed:
 New since round 2: all nine CMAS documents marked restricted/partial now download publicly.
 Read-entry length: median 280 → 331; under 300: 183 → 64.
 Round 4 findings R4-1..R4-5 are in the scorecard.
+
+## Round four
+Gate 1/2 FAIL (report 20). PG-R4-01 required a complete rating message and fresh walk and progress evidence. Added R4-handoff and R4-walk/progress to PLANS and TRACEABILITY for re-audit.
+Gate 1/2 re-audit PASS (report 21). PG-R4-01 closed.

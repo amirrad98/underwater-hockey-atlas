@@ -16,13 +16,14 @@
     {
       "heading": "Reading the meeting notice",
       "paragraphs": [
-        "The post went up on 14 March, inviting readers to room 5-175 at 6:30 in the evening on 25 March. The club mentions snacks and encourages people to attend, combining an administrative announcement with a social invitation. It specifically says that executive positions will be available for discussion. That detail helps explain why someone interested in helping run the club might attend, even though the caption never identifies a candidate or sets out a formal ballot."
+        "The post went up on 14 March, inviting readers to room 5-175 at 6:30 in the evening on 25 March. The club mentions snacks and encourages people to attend, combining an administrative announcement with a social invitation. It specifically says that executive positions will be available for discussion. That detail helps explain why someone interested in helping run the club might attend, even though the caption never identifies a candidate or sets out a formal ballot.",
+        "The meeting invitation gives prospective volunteers a purpose for coming along: executive positions would be available for discussion. The eleven days between publication and the meeting gave members time to plan a visit to the named room."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "Metadata retrieved on 25 November 2026 preserved the invitation but exposed no minutes, attendance record or account of a decision. The meeting time above is the advertised starting time. The text supplies no evidence of when proceedings began, who took a position or whether every advertised discussion happened. The 2025 handover remains a separate, earlier event."
+        "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
       ]
     }
   ],
@@ -43,8 +44,8 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
-    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/ via 2 HTTP requests."
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description. Rechecked in Chromium on 25 November 2026.",
+    "note": "Read the rendered public caption or profile in Chromium. The complete visual post or feed was not assessed."
   },
   "attribution": {
     "publisher": "UNBC TimberWhales",

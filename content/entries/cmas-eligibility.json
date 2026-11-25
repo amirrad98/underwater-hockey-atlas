@@ -42,7 +42,7 @@
   "access": {
     "status": "restricted",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
     "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . When checked on 25 November 2026, the public web retrieval of the general download reached a username and password form after local requests were refused. This account uses the index and the earlier rules inventory. Eligibility of a particular player, which documents must be submitted and who approves an application all remain unverified here. Retrieved 403 https://www.cmas.org/document/rule-determination-player-eligibility/download.html via 2 HTTP requests."
   },
   "attribution": {

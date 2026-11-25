@@ -42,7 +42,7 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Rechecked in Chromium on 25 November 2026.",
     "note": "The returned template and its brief news teaser do not verify current hockey activity. Retrieved 200 https://pilipinasuwh.com/ via 1 HTTP request."
   },
   "attribution": {

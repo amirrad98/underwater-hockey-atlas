@@ -15,13 +15,14 @@
     {
       "heading": "One gathering after practice",
       "paragraphs": [
-        "The caption places the outing immediately after a practice and speaks about only some of the team going along. That wording supports a small piece of club history: in the fall semester, at least one team activity continued beyond the pool. A person reading the club profile can distinguish the place mentioned in the social post from the swimming venue announced earlier in September. The gathering was described retrospectively as a chance to spend time together."
+        "The caption places the outing immediately after a practice and speaks about only some of the team going along. That wording supports a small piece of club history: in the fall semester, at least one team activity continued beyond the pool. A person reading the club profile can distinguish the place mentioned in the social post from the swimming venue announced earlier in September. The gathering was described retrospectively as a chance to spend time together.",
+        "The edited post is tagged in Prince George, British Columbia, and dated September 27. The team gives bonding as the reason for the visit to the Dudley, placing its account of the outing alongside its pool activities that month."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026 Instagram returned the published caption in the page metadata. The underlying images and any fuller event description were unavailable in the text inspected. The post gives no roster of attendees, price, booking arrangements or invitation for the following week. It documents this particular outing and supplies no standing social schedule for newcomers."
+        "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
       ]
     }
   ],
@@ -42,8 +43,8 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
-    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/p/Dd0TIBNAOkB/ via 2 HTTP requests."
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description. Rechecked in Chromium on 25 November 2026.",
+    "note": "Read the rendered public caption or profile in Chromium. The complete visual post or feed was not assessed."
   },
   "attribution": {
     "publisher": "UNBC TimberWhales",

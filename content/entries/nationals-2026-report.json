@@ -16,13 +16,14 @@
     {
       "heading": "What the players reported",
       "paragraphs": [
-        "The club calls this its second appearance at nationals. Returning and newer players had worked on their skills since the earlier visit, and the writers felt that the group grew stronger as the weekend progressed. They mention taking penalties and briefly holding the lead in one game. The statement that the team scored in every game comes from the team’s own account. It is a different claim from winning a game or reaching a particular place in the standings. The writers also describe conversations with other teams as part of what they took away from the event."
+        "The club calls this its second appearance at nationals. Returning and newer players had worked on their skills since the earlier visit, and the writers felt that the group grew stronger as the weekend progressed. They mention taking penalties and briefly holding the lead in one game. The statement that the team scored in every game comes from the team’s own account. It is a different claim from winning a game or reaching a particular place in the standings. The writers also describe conversations with other teams as part of what they took away from the event.",
+        "The writers thank NOVA for hosting, recall collecting some penalties and hope to return to the next nationals."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "The reel page’s social caption was readable on 25 November 2026, but no match sequence in the video was reviewed. The account does not identify the game in which the team led, give its final score or name the opponents. It expresses hope of returning to nationals, which leaves future attendance open."
+        "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
       ]
     }
   ],
@@ -43,8 +44,8 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
-    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/ via 2 HTTP requests."
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description. Rechecked in Chromium on 25 November 2026.",
+    "note": "Read the rendered public caption or profile in Chromium. The complete visual post or feed was not assessed."
   },
   "attribution": {
     "publisher": "UNBC TimberWhales",

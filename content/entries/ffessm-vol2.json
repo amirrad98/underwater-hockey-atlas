@@ -44,7 +44,7 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Read cached PDF cover, preamble and contents, pp. 1–3, after direct HTTP 404.",
+    "method": "Read cached PDF cover, preamble and contents, pp. 1–3, after direct HTTP 404. Rechecked in Chromium on 25 November 2026.",
     "note": "The indexed 55-page file was unavailable on follow-up. Retrieved 404 https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf via 2 HTTP requests."
   },
   "attribution": {

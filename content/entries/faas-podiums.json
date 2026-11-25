@@ -42,7 +42,7 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Inspected the published HTML, image descriptions, outbound links and the rendered page in Chromium.",
+    "method": "Inspected the published HTML, image descriptions, outbound links and the rendered page in Chromium. Rechecked in Chromium on 25 November 2026.",
     "note": "No dated hockey placing could be read in the public podiums view. Retrieved 200 https://www.faas.org.ar/podios via 1 HTTP request."
   },
   "attribution": {

@@ -42,7 +42,7 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Followed the original redirect and read the complete current About page and its video links.",
+    "method": "Followed the original redirect and read the complete current About page and its video links. Rechecked in Chromium on 25 November 2026.",
     "note": "Could not match an individual historical recording to the former videos URL. Retrieved 200 https://underwaterhockeyaustralia.org.au/about via 1 HTTP request."
   },
   "attribution": {

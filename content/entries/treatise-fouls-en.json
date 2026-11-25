@@ -1,6 +1,6 @@
 {
   "id": "treatise-fouls-en",
-  "title": "Treatise of Underwater Hockey Fouls",
+  "title": "Treatise of Underwater Hockey Fouls (English edition)",
   "inventoryIds": [
     "rules:resources:treatise-fouls-en"
   ],
@@ -43,7 +43,7 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Rechecked in Chromium on 25 November 2026.",
     "note": "Only the retail page, bibliography and public description were read. Retrieved 200 https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T via 2 HTTP requests."
   },
   "attribution": {

@@ -1,0 +1,2 @@
+# Gate 1 re-audit and remediation start — PASS
+Independent plan_guardian inspected revision 5 on 6b55836 with the uncommitted planning documents. PG-R2-01/02 resolved. All 32 historical requirements and all 18 reopened or added criteria traced; all nine fields populated. Required five rules groups and all-entry check present. Delivery, viewport walk and independent rating order match the brief. git diff --check passed; no SPEC changes. No blocking or non-blocking findings. Implementation and final gates were outside this audit.

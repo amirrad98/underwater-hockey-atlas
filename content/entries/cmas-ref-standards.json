@@ -42,7 +42,7 @@
   "access": {
     "status": "restricted",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
     "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . During the 25 November 2026 check, direct access failed twice and the secondary retrieval reached an account login. The catalog supplies the description of the document’s subject. A practical test, a fitness threshold, a scoring scale or an international promotion requirement cannot be attributed to these detailed standards on that basis. Retrieved 403 https://www.cmas.org/document/cmas-uwh-referee-standards/download.html via 2 HTTP requests."
   },
   "attribution": {

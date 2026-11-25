@@ -42,7 +42,7 @@
   "access": {
     "status": "restricted",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
     "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . The indexed CMAS title could be read on 25 November 2026, but repeated direct requests were refused and another download attempt timed out. The earlier catalog identifies a login gate. The material available here cannot establish the circumstances that trigger the determination, its prescribed restart or any exception. Retrieved 403 https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html via 2 HTTP requests."
   },
   "attribution": {

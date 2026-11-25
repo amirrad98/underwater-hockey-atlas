@@ -42,7 +42,7 @@
   "access": {
     "status": "restricted",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
     "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . The address checked on 25 November 2026 could not be read through local requests. A separate retrieval displayed a CMAS login prompt. This entry uses the catalog’s description and the public index to distinguish the files. Requirements for renewal, progression or retaining an appointment could not be verified. Retrieved 403 https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html via 2 HTTP requests."
   },
   "attribution": {

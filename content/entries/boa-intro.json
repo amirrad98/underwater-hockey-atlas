@@ -43,7 +43,7 @@
   "access": {
     "status": "restricted",
     "checkedOn": "2026-11-25",
-    "method": "Read the article body in the publisher’s HTML.",
+    "method": "Read the article body in the publisher’s HTML. Rechecked in Chromium on 25 November 2026.",
     "note": "The public page requires member sign-in to continue. Retrieved 200 https://www.gbuwh.co.uk/login?ref=%2Fpage%2Fintroductory-training-course via 2 HTTP requests."
   },
   "attribution": {

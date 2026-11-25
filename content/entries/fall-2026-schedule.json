@@ -16,13 +16,14 @@
     {
       "heading": "The fall invitation",
       "paragraphs": [
-        "Both weekly slots in the caption belong to the same venue in Prince George. Sunday practice was announced for 5:45 to 6:45 in the evening, with Wednesday practice running from 9 to 10 in the evening. In a 24-hour listing those start times are 17:45 and 21:00 local time. The first practice named by the team was Sunday 13 September, the day after the announcement. The invitation covers both new and returning TimberWhales, so the caption is useful for identifying the audience as well as the schedule."
+        "Both weekly slots in the caption belong to the same venue in Prince George. Sunday practice was announced for 5:45 to 6:45 in the evening, with Wednesday practice running from 9 to 10 in the evening. In a 24-hour listing those start times are 17:45 and 21:00 local time. The first practice named by the team was Sunday 13 September, the day after the announcement. The invitation covers both new and returning TimberWhales, so the caption is useful for identifying the audience as well as the schedule.",
+        "The invitation explicitly includes returning teammates as well as newcomers and asks anyone with questions to send the team a direct message."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "The caption was visible in social-preview metadata on 25 November 2026. The page body did not expose the media or a discussion of any changes. The team describes the fall semester without giving its last practice date. Holiday closures, cancellations and whether a particular session went ahead need separate confirmation. The club directs people with questions to message the account."
+        "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
       ]
     }
   ],
@@ -43,8 +44,8 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
-    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/p/DdNdRpuRzGU/ via 2 HTTP requests."
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description. Rechecked in Chromium on 25 November 2026.",
+    "note": "Read the rendered public caption or profile in Chromium. The complete visual post or feed was not assessed."
   },
   "attribution": {
     "publisher": "UNBC TimberWhales",

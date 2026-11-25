@@ -42,7 +42,7 @@
   "access": {
     "status": "restricted",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
+    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval. Rechecked in Chromium on 25 November 2026.",
     "note": "Reviewed CMAS document index: https://www.cmas.org/hockey/how-to-regulations.html . On 25 November 2026 the download failed locally and a separate fetch led to the CMAS sign-in form. The date and subject above rely on the public index and the catalog. The order of tiebreakers and any special cases in this January determination could not be checked against its own text. Retrieved 403 https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html via 2 HTTP requests."
   },
   "attribution": {

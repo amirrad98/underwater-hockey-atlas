@@ -42,7 +42,7 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026.",
     "note": "The domain myoctopush.com failed DNS resolution twice on 25 November 2026. No shop body was available from which to check its relationship to the manufacturer, equipment range or service area. The earlier exclusion note is the basis for identifying this retailer lead. No HTTP response from https://myoctopush.com/ via 2 HTTP requests."
   },
   "attribution": {

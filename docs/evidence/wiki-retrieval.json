@@ -247,6 +247,14 @@
           "checkedAt": "2026-11-25T01:50:53-07:00",
           "httpStatus": null,
           "error": "curl: (6) Could not resolve host: www.waunderwaterhockey.com"
+        },
+        {
+          "url": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+          "effectiveUrl": "chrome-error://chromewebdata/",
+          "checkedAt": "2026-11-25T11:36:07.318Z",
+          "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+          "title": "",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -275,6 +283,14 @@
           "effectiveUrl": "https://www.gbuwh.co.uk/login",
           "checkedAt": "2026-11-25T01:58:09-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.gbuwh.co.uk/page/introductory-training-course",
+          "effectiveUrl": "https://www.gbuwh.co.uk/login",
+          "checkedAt": "2026-11-25T11:35:46.821Z",
+          "httpStatus": 200,
+          "title": "Login | The British Octopush Association",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -308,6 +324,14 @@
           "effectiveUrl": "https://formacao.fpas.pt/courses/grau-i-atividades-subaquaticas/",
           "checkedAt": "2026-11-25T01:50:55-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://formacao.fpas.pt/courses/grau-i-atividades-subaquaticas/",
+          "effectiveUrl": "https://formacao.fpas.pt/courses/grau-i-atividades-subaquaticas/",
+          "checkedAt": "2026-11-25T11:35:58.689Z",
+          "httpStatus": 200,
+          "title": "Grau I – Atividades Subaquáticas – Formação FPAS",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -396,6 +420,14 @@
           "effectiveUrl": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
           "checkedAt": "2026-11-25T01:50:56-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
+          "effectiveUrl": "https://hydrouwh.com/collections/resources/products/foundation-coaching-for-schools-pdf-download",
+          "checkedAt": "2026-11-25T11:35:58.839Z",
+          "httpStatus": 200,
+          "title": "Foundation Coaching for Schools - PDF download",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -452,6 +484,14 @@
           "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
           "checkedAt": "2026-11-25T01:50:57-07:00",
           "httpStatus": 203
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
+          "checkedAt": "2026-11-25T11:35:58.408Z",
+          "httpStatus": 403,
+          "title": "403",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -612,6 +652,14 @@
           "checkedAt": "2026-11-25T03:40:51-07:00",
           "httpStatus": null,
           "note": "Read-only TLS diagnostic with certificate verification disabled. Connection timed out."
+        },
+        {
+          "url": "https://www.bentfishdesign.com/",
+          "effectiveUrl": "https://cf.metrodash.site/middle.html",
+          "checkedAt": "2026-11-25T11:35:46.820Z",
+          "httpStatus": 200,
+          "title": "",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -711,6 +759,14 @@
           "effectiveUrl": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
           "checkedAt": "2026-11-25T01:51:02-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rules-determination-teams-tied-on-points-table-jan-2023/download.html",
+          "checkedAt": "2026-11-25T11:35:53.068Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -728,6 +784,14 @@
           "effectiveUrl": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
           "checkedAt": "2026-11-25T01:51:02-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-internal-regulations-of-uwh-2024-01/download.html",
+          "checkedAt": "2026-11-25T11:35:49.787Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -745,6 +809,14 @@
           "effectiveUrl": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
           "checkedAt": "2026-11-25T01:51:02-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rules-determination-delay-of-game-the-corner-rule/download.html",
+          "checkedAt": "2026-11-25T11:35:49.332Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -762,6 +834,14 @@
           "effectiveUrl": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
           "checkedAt": "2026-11-25T01:51:03-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rule-determination-player-eligibility/download.html",
+          "checkedAt": "2026-11-25T11:35:49.348Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -779,6 +859,14 @@
           "effectiveUrl": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
           "checkedAt": "2026-11-25T01:51:04-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/rules-determination-player-eligibility-citizenship-residency-march-2025/download.html",
+          "checkedAt": "2026-11-25T11:35:46.820Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -796,6 +884,14 @@
           "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
           "checkedAt": "2026-11-25T01:51:04-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+          "checkedAt": "2026-11-25T11:35:51.531Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -813,6 +909,14 @@
           "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
           "checkedAt": "2026-11-25T01:51:04-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-course-standards/download.html",
+          "checkedAt": "2026-11-25T11:35:52.352Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -830,6 +934,14 @@
           "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
           "checkedAt": "2026-11-25T01:51:04-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards-overview/download.html",
+          "checkedAt": "2026-11-25T11:35:52.352Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -847,6 +959,14 @@
           "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
           "checkedAt": "2026-11-25T01:51:04-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
+          "effectiveUrl": "https://www.cmas.org/document/cmas-uwh-referee-standards/download.html",
+          "checkedAt": "2026-11-25T11:35:52.948Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -920,6 +1040,14 @@
           "effectiveUrl": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
           "checkedAt": "2026-11-25T01:51:04-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
+          "effectiveUrl": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
+          "checkedAt": "2026-11-25T11:36:05.157Z",
+          "httpStatus": 200,
+          "title": "Amazon.com",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -937,6 +1065,19 @@
           "effectiveUrl": "https://www.amazon.com/dp/B096TTTYPH",
           "checkedAt": "2026-11-25T01:51:04-07:00",
           "httpStatus": 500
+        },
+        {
+          "url": "https://www.amazon.com/dp/B096TTTYPH",
+          "effectiveUrl": "https://www.amazon.com/dp/B096TTTYPH",
+          "checkedAt": "2026-11-25T11:36:06.170Z",
+          "httpStatus": 200,
+          "title": "Amazon.com",
+          "method": "Playwright Chromium, rendered page",
+          "subsequentVisit": {
+            "url": "https://www.amazon.com/dp/B096TTTYPH?language=en_US",
+            "effectiveUrl": "https://www.amazon.com/dp/B096TTTYPH",
+            "reviewed": "Product description, byline, publication date, language and print length"
+          }
         }
       ]
     },
@@ -954,6 +1095,19 @@
           "effectiveUrl": "https://www.amazon.com/dp/B09NR5R2MP",
           "checkedAt": "2026-11-25T01:51:04-07:00",
           "httpStatus": 503
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09NR5R2MP",
+          "effectiveUrl": "https://www.amazon.com/dp/B09NR5R2MP",
+          "checkedAt": "2026-11-25T11:36:05.669Z",
+          "httpStatus": 200,
+          "title": "Amazon.com",
+          "method": "Playwright Chromium, rendered page",
+          "subsequentVisit": {
+            "url": "https://www.amazon.com/dp/B09NR5R2MP?language=en_US",
+            "effectiveUrl": "https://www.amazon.com/dp/B09NR5R2MP",
+            "reviewed": "Product description, byline, publication date, language and print length"
+          }
         }
       ]
     },
@@ -1114,6 +1268,14 @@
           "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
           "checkedAt": "2026-11-25T01:51:08-07:00",
           "httpStatus": 404
+        },
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+          "checkedAt": "2026-11-25T11:35:56.241Z",
+          "httpStatus": 404,
+          "title": "FFESSM",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -1142,6 +1304,14 @@
           "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
           "checkedAt": "2026-11-25T01:51:08-07:00",
           "httpStatus": 404
+        },
+        {
+          "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
+          "effectiveUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
+          "checkedAt": "2026-11-25T11:35:57.915Z",
+          "httpStatus": 404,
+          "title": "FFESSM",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -1539,6 +1709,14 @@
           "effectiveUrl": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
           "checkedAt": "2026-11-25T01:51:13-07:00",
           "httpStatus": 403
+        },
+        {
+          "url": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
+          "effectiveUrl": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html",
+          "checkedAt": "2026-11-25T11:35:49.723Z",
+          "httpStatus": 403,
+          "title": "403: Access Forbidden",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -1556,6 +1734,14 @@
           "effectiveUrl": "https://tv.cmas.org/",
           "checkedAt": "2026-11-25T01:51:12-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://tv.cmas.org/",
+          "effectiveUrl": "https://tv.cmas.org/page/65cde876f3f5bc66902d8a5d",
+          "checkedAt": "2026-11-25T11:35:54.527Z",
+          "httpStatus": 200,
+          "title": "CMAS TV",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -1818,6 +2004,14 @@
           "effectiveUrl": "https://underwaterhockeyaustralia.org.au/about",
           "checkedAt": "2026-11-25T01:51:16-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://underwaterhockeyaustralia.org.au/playing/videos-of-underwater-hockey/",
+          "effectiveUrl": "https://underwaterhockeyaustralia.org.au/about",
+          "checkedAt": "2026-11-25T11:36:06.649Z",
+          "httpStatus": 200,
+          "title": "About Us | Underwater Hockey Australia",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2094,6 +2288,15 @@
           "effectiveUrl": "https://www.faas.org.ar/podios",
           "checkedAt": "2026-11-25T01:51:18-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.faas.org.ar/podios",
+          "effectiveUrl": "https://www.faas.org.ar/podios",
+          "checkedAt": "2026-11-25T11:35:56.075Z",
+          "httpStatus": 200,
+          "title": "PODIOS | faas.org.ar",
+          "method": "Playwright Chromium, rendered page",
+          "reviewed": "Hockey discipline heading and graphic; marks links for spearfishing, photography and apnea. No hockey rankings or medal table visible."
         }
       ]
     },
@@ -2188,6 +2391,14 @@
           "effectiveUrl": "https://pilipinasuwh.com/",
           "checkedAt": "2026-11-25T01:51:20-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://pilipinasuwh.com/",
+          "effectiveUrl": "https://pilipinasuwh.com/",
+          "checkedAt": "2026-11-25T11:36:03.359Z",
+          "httpStatus": 200,
+          "title": "Pilipinas Underwater Hockey – Hold Your Breath",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2291,6 +2502,14 @@
           "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
           "checkedAt": "2026-11-25T01:51:21-07:00",
           "httpStatus": 203
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
+          "checkedAt": "2026-11-25T11:36:03.369Z",
+          "httpStatus": 403,
+          "title": "403",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2308,6 +2527,14 @@
           "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
           "checkedAt": "2026-11-25T01:51:21-07:00",
           "httpStatus": 203
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
+          "effectiveUrl": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
+          "checkedAt": "2026-11-25T11:36:03.889Z",
+          "httpStatus": 403,
+          "title": "403",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2497,6 +2724,14 @@
           "effectiveUrl": "https://www.instagram.com/unbctimberwhales/",
           "checkedAt": "2026-11-25T01:51:23-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/",
+          "checkedAt": "2026-11-25T11:36:00.622Z",
+          "httpStatus": 200,
+          "title": "UNBC Underwater Hockey Team (@unbctimberwhales) • Instagram photos and videos",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2514,6 +2749,14 @@
           "effectiveUrl": "https://www.instagram.com/p/DdNdRpuRzGU/",
           "checkedAt": "2026-11-25T01:51:23-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/p/DdNdRpuRzGU/",
+          "effectiveUrl": "https://www.instagram.com/p/DdNdRpuRzGU/",
+          "checkedAt": "2026-11-25T11:35:56.086Z",
+          "httpStatus": 200,
+          "title": "Instagram",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2531,6 +2774,14 @@
           "effectiveUrl": "https://www.instagram.com/p/Dd0TIBNAOkB/",
           "checkedAt": "2026-11-25T01:51:23-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/p/Dd0TIBNAOkB/",
+          "effectiveUrl": "https://www.instagram.com/p/Dd0TIBNAOkB/",
+          "checkedAt": "2026-11-25T11:36:00.805Z",
+          "httpStatus": 200,
+          "title": "Instagram",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2548,6 +2799,14 @@
           "effectiveUrl": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
           "checkedAt": "2026-11-25T01:51:23-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
+          "checkedAt": "2026-11-25T11:36:02.555Z",
+          "httpStatus": 200,
+          "title": "Instagram",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2565,6 +2824,14 @@
           "effectiveUrl": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
           "checkedAt": "2026-11-25T01:51:24-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
+          "effectiveUrl": "https://www.instagram.com/p/DIANciESja3/",
+          "checkedAt": "2026-11-25T11:36:01.429Z",
+          "httpStatus": 200,
+          "title": "Instagram",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2582,6 +2849,14 @@
           "effectiveUrl": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
           "checkedAt": "2026-11-25T01:51:24-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
+          "checkedAt": "2026-11-25T11:35:46.822Z",
+          "httpStatus": 200,
+          "title": "Instagram",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2599,6 +2874,14 @@
           "effectiveUrl": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
           "checkedAt": "2026-11-25T01:51:24-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
+          "effectiveUrl": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
+          "checkedAt": "2026-11-25T11:36:04.114Z",
+          "httpStatus": 200,
+          "title": "Instagram",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2638,6 +2921,14 @@
           "effectiveUrl": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
           "checkedAt": "2026-11-25T01:51:24-07:00",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
+          "effectiveUrl": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
+          "checkedAt": "2026-11-25T11:35:46.822Z",
+          "httpStatus": 200,
+          "title": "Canfor Leisure Pool - Google Maps",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -2986,6 +3277,14 @@
           "effectiveUrl": "https://coreuwhgear.com/product/6x-underwater-hockey-puck/",
           "checkedAt": "2026-11-25T01:51:32-07:00",
           "httpStatus": 404
+        },
+        {
+          "url": "https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
+          "effectiveUrl": "https://coreuwhgear.com/product/6x-underwater-hockey-puck/",
+          "checkedAt": "2026-11-25T11:35:55.376Z",
+          "httpStatus": 404,
+          "title": "Page not found – Core UWH Gear",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -3094,6 +3393,14 @@
           "checkedAt": "2026-11-25T01:51:30-07:00",
           "httpStatus": null,
           "error": "curl: (6) Could not resolve host: myoctopush.com"
+        },
+        {
+          "url": "https://myoctopush.com/",
+          "effectiveUrl": "chrome-error://chromewebdata/",
+          "checkedAt": "2026-11-25T11:35:55.382Z",
+          "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://myoctopush.com/",
+          "title": "",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -3113,6 +3420,14 @@
           "checkedAt": "2026-11-25T01:51:30-07:00",
           "httpStatus": null,
           "error": "curl: (6) Could not resolve host: www.bentfishusa.com"
+        },
+        {
+          "url": "https://www.bentfishusa.com/",
+          "effectiveUrl": "chrome-error://chromewebdata/",
+          "checkedAt": "2026-11-25T11:35:55.461Z",
+          "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.bentfishusa.com/",
+          "title": "",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -3139,6 +3454,14 @@
           "checkedAt": "2026-11-25T03:40:51-07:00",
           "httpStatus": 200,
           "note": "Read-only TLS diagnostic with certificate verification disabled. Default hosting page."
+        },
+        {
+          "url": "https://www.hockeysub.com/",
+          "effectiveUrl": "chrome-error://chromewebdata/",
+          "checkedAt": "2026-11-25T11:35:55.540Z",
+          "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.hockeysub.com/",
+          "title": "",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },
@@ -3175,6 +3498,14 @@
           "checkedAt": "2026-11-25T01:51:30-07:00",
           "httpStatus": null,
           "error": "curl: (6) Could not resolve host: sausgear.com"
+        },
+        {
+          "url": "https://sausgear.com/",
+          "effectiveUrl": "chrome-error://chromewebdata/",
+          "checkedAt": "2026-11-25T11:35:56.006Z",
+          "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://sausgear.com/",
+          "title": "",
+          "method": "Playwright Chromium, rendered page"
         }
       ]
     },

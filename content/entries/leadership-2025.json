@@ -16,13 +16,14 @@
     {
       "heading": "A dated handover",
       "paragraphs": [
-        "The event the writers chose for the transition was the closing practice. That gives the report a season boundary as well as a publication date. The caption specifically names two incoming co-presidents. It speaks more generally about several new executives who would help run the club. For a history of the revived team, those details establish how the participants described the transition and when they announced it. They do not assign portfolios to the other executives or identify a person in a photograph."
+        "The event the writers chose for the transition was the closing practice. That gives the report a season boundary as well as a publication date. The caption specifically names two incoming co-presidents. It speaks more generally about several new executives who would help run the club. For a history of the revived team, those details establish how the participants described the transition and when they announced it. They do not assign portfolios to the other executives or identify a person in a photograph.",
+        "Ella is the outgoing leader named in the handover. The post pairs Keegan and Phoenix as co-presidents and describes other new executives working alongside them in the following season."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "During the 25 November 2026 check only the social-preview title and caption were available for inspection. They give no term length and no later election result. The photographed ceremony itself was not reviewed. The club profile can cite this post when discussing April 2025, but a visitor seeking a current officer needs evidence dated to that later period."
+        "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
       ]
     }
   ],
@@ -43,8 +44,8 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
-    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/p/DIANciESja3/?img_index=1 via 2 HTTP requests."
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description. Rechecked in Chromium on 25 November 2026.",
+    "note": "Read the rendered public caption or profile in Chromium. The complete visual post or feed was not assessed."
   },
   "attribution": {
     "publisher": "UNBC TimberWhales",

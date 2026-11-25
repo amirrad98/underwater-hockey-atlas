@@ -15,13 +15,14 @@
     {
       "heading": "Finding the right team account",
       "paragraphs": [
-        "The handle shown by Instagram is unbctimberwhales. On the review date its description counted 81 posts, 365 followers and 87 accounts followed. These are three different measures. The first counts publishing activity, the second an audience for the account and the third accounts the club chose to follow. None supplies a count of active players. Searching for the handle alongside the university team name is a way of distinguishing this source from similarly named university sports pages."
+        "The handle shown by Instagram is unbctimberwhales. On the review date its description counted 81 posts, 365 followers and 87 accounts followed. These are three different measures. The first counts publishing activity, the second an audience for the account and the third accounts the club chose to follow. None supplies a count of active players. Searching for the handle alongside the university team name is a way of distinguishing this source from similarly named university sports pages.",
+        "The later rendered profile displayed 368 followers and 85 accounts followed. Its bio lists Sunday and Wednesday practice times and links to the team website. Highlight labels include the 2026 nationals and several seasons of team posts."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "The profile delivered metadata on 25 November 2026 without a readable feed body in the fetched HTML. The counts above come from its social-preview description. It was impossible to establish from that response which post a visitor would see first or whether the profile featured a newer practice announcement. Dated posts in the club collection retain their own identifiers and evidence."
+        "The public profile was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
       ]
     }
   ],
@@ -42,8 +43,8 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
-    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/unbctimberwhales/ via 2 HTTP requests."
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description. Rechecked in Chromium on 25 November 2026.",
+    "note": "Read the rendered public caption or profile in Chromium. The complete visual post or feed was not assessed."
   },
   "attribution": {
     "publisher": "UNBC TimberWhales",

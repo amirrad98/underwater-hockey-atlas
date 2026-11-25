@@ -16,13 +16,14 @@
     {
       "heading": "How the team identifies the event",
       "paragraphs": [
-        "The club uses three pieces of information to identify the competition: its three-against-three format, its place at the end of the academic semester and its description as a third annual event. Together they distinguish it from a university team travelling to Canadian nationals. The caption addresses the teams collectively. Someone assembling a history of local club activities can use the post to document this edition without having to infer a winner or reconstruct the matches from images."
+        "The club uses three pieces of information to identify the competition: its three-against-three format, its place at the end of the academic semester and its description as a third annual event. Together they distinguish it from a university team travelling to Canadian nationals. The caption addresses the teams collectively. Someone assembling a history of local club activities can use the post to document this edition without having to infer a winner or reconstruct the matches from images.",
+        "The March 30 post closes with congratulations to all the teams and a promise of a later highlights reel. That makes this item the club’s immediate end-of-semester announcement in the series."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "At the 25 November 2026 review, the post caption was available through the public preview fields, while the media itself was unexamined. The team invites readers to look out for a highlight reel, which establishes an intention to share more footage. This particular caption contains no fixture list, individual results, venue or release date for a reel."
+        "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
       ]
     }
   ],
@@ -43,8 +44,8 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description.",
-    "note": "Caption or profile metadata available; visual media and comments were not reviewed. Retrieved 200 https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/ via 2 HTTP requests."
+    "method": "Fetched the Instagram HTML twice and read its public Open Graph title and description. Rechecked in Chromium on 25 November 2026.",
+    "note": "Read the rendered public caption or profile in Chromium. The complete visual post or feed was not assessed."
   },
   "attribution": {
     "publisher": "UNBC TimberWhales",

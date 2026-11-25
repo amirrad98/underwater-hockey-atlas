@@ -23,7 +23,7 @@
     {
       "heading": "First visits and payment instructions",
       "paragraphs": [
-        "The most prominent invitation says the first two practices are free. The page directs people paying team fees to use e-transfer to the team email or give cash to an executive member. The pricing page does not supply a dated invoice, a current registration period or an individualized payment amount. For a visitor planning a first trip, the trial invitation and the requirement to complete a waiver answer different questions. A free initial practice can still require registration.",
+        "The most prominent invitation says the first two practices are free. The page directs people paying team fees to use e-transfer to the team email or give cash to an executive member. The team publishes its first-practice waiver separately on its schedule page. That form asks for a signature before play, including when the visitor is using the two-practice introductory offer.",
         "A third card refers to sponsorship membership and twelve months of validity. It supplies too little context here to characterize a sponsor’s benefits or derive an ordinary player fee from that card."
       ]
     }
@@ -46,7 +46,7 @@
     "status": "read",
     "checkedOn": "2026-11-25",
     "method": "Read the article body in the publisher’s HTML.",
-    "note": "Retrieved 200 https://timberwhales.wixsite.com/unbc-timberwhales/plans-pricing via 1 HTTP request."
+    "note": "Retrieved 200 https://timberwhales.wixsite.com/unbc-timberwhales/plans-pricing via 1 HTTP request. For the signature requirement, see the opening waiver text at https://timberwhales.wixsite.com/unbc-timberwhales/schedule."
   },
   "attribution": {
     "publisher": "UNBC TimberWhales",
@@ -56,6 +56,6 @@
   },
   "related": [
     "article:first-session",
-    "fall-2026-schedule"
+    "club-schedule"
   ]
 }

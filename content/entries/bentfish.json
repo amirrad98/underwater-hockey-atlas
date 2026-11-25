@@ -22,7 +22,7 @@
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026 certificate verification failed on both requests to the UK address; a separate web fetch also failed. The two catalog records explain why the name appears. Neither provides a checked current inventory, price or order route at this address."
+        "On 25 November 2026 the initial certificate checks failed. Chromium later showed a sparse page with contacts and news navigation. It supplied no identifiable Bentfish hockey products or UK ordering information."
       ]
     }
   ],
@@ -43,8 +43,8 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
-    "note": "On 25 November 2026 certificate verification failed on both requests to the UK address; a separate web fetch also failed. The two catalog records explain why the name appears. Neither provides a checked current inventory, price or order route at this address. No HTTP response from https://www.bentfishdesign.com/ via 2 HTTP requests."
+    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations. Rechecked in Chromium on 25 November 2026.",
+    "note": "Chromium returned a generic page after earlier certificate failures. No identifiable UK hockey shop was visible."
   },
   "attribution": {
     "publisher": "Bentfish Design UK (catalog attribution)",

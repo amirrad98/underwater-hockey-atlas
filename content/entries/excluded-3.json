@@ -42,7 +42,7 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Retried the original URL and separately inspected its generic host landing page without certificate verification.",
+    "method": "Retried the original URL and separately inspected its generic host landing page without certificate verification. Rechecked in Chromium on 25 November 2026.",
     "note": "The response with certificate checks disabled was an unrelated hosting notice. No Hockeysub products could be read."
   },
   "attribution": {

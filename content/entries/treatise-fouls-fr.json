@@ -1,6 +1,6 @@
 {
   "id": "treatise-fouls-fr",
-  "title": "Treatise of Underwater Hockey Fouls",
+  "title": "Treatise of Underwater Hockey Fouls (French edition)",
   "inventoryIds": [
     "rules:resources:treatise-fouls-fr"
   ],
@@ -11,43 +11,49 @@
     "commercial book",
     "foul interpretation"
   ],
-  "summary": "The rules catalog identifies this retail address as the French version of a supplementary book on referees’ reasoning about fouls. A public link from the English edition and the referee resource index corroborate the language-specific reference.",
+  "summary": "The French paperback is a translated guide to fouls for players, officials and coaches. The retail description explains the approach to interpreting decisions and avoiding infringements. The listing credits Hélène Soleille as translator and dates this edition to 9 June 2021.",
   "sections": [
     {
-      "heading": "Identifying the French reference",
+      "heading": "How the guide approaches a decision",
       "paragraphs": [
-        "The English product description supplies the identifier B096TTTYPH for the French version. The referee committee’s public resource list also offers a French-language treatise separately from the English and Spanish listings. The catalog credits Don Mathews and treats the work as explanatory commentary. A referee using a translation would still need the applicable playing rules for the binding decision."
+        "The French description presents the guide as a way to understand why referees make particular calls. It brings examples together with interpretations, references to rules and advice on avoiding fouls. The publisher addresses both newcomers and experienced players, along with managers, referees and coaches. A coach seeking a French-language discussion of an official’s reasoning can use the byline and publication details to identify this translation."
+      ]
+    },
+    {
+      "heading": "Identifying the paperback",
+      "paragraphs": [
+        "The byline credits Hélène Soleille with the translation. The listing names both Don Mathews III and John Kulsa as authors. The book appears in the hockey section of the retailer’s sports listings. The print edition listed on 9 June 2021 runs to 88 pages."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026 the French retailer address returned server errors after repeated requests. A second fetch did not produce the product page. The description here relies on the rules catalog and the link from the English listing. The French edition’s page count, translation credits, price and publication date could not be verified."
+        "On 25 November 2026 the retailer provided the description and bibliographic details of the French edition. Checking the French treatment of an individual foul would require consulting the relevant page in the complete book."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Catalog, language",
-      "fact": "The source is catalogued in French."
+      "locator": "Print length",
+      "fact": "The French edition has 88 pages."
     },
     {
-      "locator": "English retailer description",
-      "fact": "The French link uses the identifier B096TTTYPH."
+      "locator": "Byline",
+      "fact": "The translator is Hélène Soleille."
     },
     {
-      "locator": "Referee resource index",
-      "fact": "French commentary appears alongside separate English and Spanish references."
+      "locator": "Paperback details",
+      "fact": "The publication date shown is 9 June 2021."
     }
   ],
   "access": {
-    "status": "unavailable",
+    "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Retried the French store page; read cross-references on the committee site and the accessible English listing.",
-    "note": "Secondary references: https://uwhreferees.org/ and the public English retail listing https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T . Retrieved 500 https://www.amazon.com/dp/B096TTTYPH via 2 HTTP requests."
+    "method": "Read the rendered retailer description and paperback details in Chromium.",
+    "note": "The public product listing opened after the shopping prompt. The complete paid book was unavailable for inspection."
   },
   "attribution": {
-    "publisher": "Don Mathews (catalog attribution)",
+    "publisher": "Don Mathews III; Amazon paperback listing",
     "url": "https://www.amazon.com/dp/B096TTTYPH",
     "language": "French",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

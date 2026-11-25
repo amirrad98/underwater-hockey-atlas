@@ -20,9 +20,15 @@
       ]
     },
     {
+      "heading": "The pool listing",
+      "paragraphs": [
+        "The place panel names Canfor Leisure Pool and lists 670 Quebec Street in Prince George, British Columbia. It offers a directions control, the city website and a phone contact alongside the address. These details identify the facility to a visitor following the club’s city link."
+      ]
+    },
+    {
       "heading": "What we could not verify",
       "paragraphs": [
-        "The maps URL returned a basic Google Maps shell on 25 November 2026. A second direct request likewise exposed no readable place body; a web retrieval also failed. The encoded destination and the city-link provenance are the evidence available. No practice time, door location or current pool access arrangement could be established from that shell."
+        "On 25 November 2026 Google Maps identified this as a limited public view. It showed the facility and its address; arrangements for hockey practice need confirmation from the club."
       ]
     }
   ],
@@ -43,8 +49,8 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Inspected the linked place URL and the returned map shell on two requests.",
-    "note": "Only the address structure was available in the response. Retrieved 200 https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262 via 2 HTTP requests."
+    "method": "Inspected the linked place URL and the returned map shell on two requests. Rechecked in Chromium on 25 November 2026.",
+    "note": "The city-linked place panel rendered with the street address and a limited-view notice."
   },
   "attribution": {
     "publisher": "City of Prince George link to Google Maps",

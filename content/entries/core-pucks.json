@@ -43,7 +43,7 @@
   "access": {
     "status": "unavailable",
     "checkedOn": "2026-11-25",
-    "method": "Fetched original URL twice and followed both redirects; secondary retrieval failed.",
+    "method": "Fetched original URL twice and followed both redirects; secondary retrieval failed. Rechecked in Chromium on 25 November 2026.",
     "note": "Retrieved 404 https://coreuwhgear.com/product/6x-underwater-hockey-puck/ via 2 HTTP requests."
   },
   "attribution": {

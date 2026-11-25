@@ -16,7 +16,7 @@ On desktop and phone the club homepage requested one JavaScript file totalling *
 
 The browser opened all 241 source pages in Reading and Evidence at 375px and 1280px and exercised all category, article, glossary, drill and sequence routes. Axe reported zero serious or critical violations across the checked pages on both devices. An offline production test started at the club homepage, disconnected, then navigated to an unvisited category, source, library and Evidence view. The video fallback remained present.
 
-All 301 inventory memberships reconcile to 241 canonical source pages. The dated reading review identified **201 read, 22 partial, 9 restricted and 9 unavailable**. Five additional early Atlas references have separate local write-ups. The [full gap register](../research/embedded-gaps.json) records each access limitation. The [audit reports](evidence/guardian) record milestone verdicts; external scoring is recorded in [STATUS](STATUS.md).
+All 301 inventory memberships reconcile to 241 canonical source pages. The dated reading review identified **201 read, 25 partial, 9 restricted and 6 unavailable**. Five additional early Atlas references have separate local write-ups. The [full gap register](../research/embedded-gaps.json) records each access limitation. The [audit reports](evidence/guardian) record milestone verdicts; external scoring is recorded in [STATUS](STATUS.md).
 
 ## Earlier verification record · 2 October 2026
 

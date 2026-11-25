@@ -11,25 +11,31 @@
     "competition procedures",
     "version history"
   ],
-  "summary": "The research identified a French version 13 procedures volume dated September 2025. Its original file is no longer available at the inventoried address. The French federation’s rules page now links a version 14 document dated October 2026.",
+  "summary": "FFESSM’s procedures volume governs the organisation of French competitions. The available October 2026 successor explains which documents clubs submit, identifies who may officiate and sets eligibility conditions. Its own amendment tables distinguish the September 2025 edition from the new rules.",
   "sections": [
     {
-      "heading": "Which French volume the catalog means",
+      "heading": "Entering a French competition",
       "paragraphs": [
-        "The archive describes forty-six pages of national competition procedures, including age categories, eligibility and championship organization. These are French administrative rules. The shared number thirteen in two different document titles would be a poor basis for identifying this as a translation of the international Rules of Play. The current federation index still describes the procedures volume as specific to organizing hockey competitions in France."
+        "Version 14 separates sporting eligibility from the administration of an event. Section 2.3 covers the documentation needed to compete. Section 2.4 deals with competition officials and referees. Section 2.8 describes registration, including digital document checks before competition. For a club preparing an entry, the age category and the qualification of the staff accompanying the team are separate decisions."
+      ]
+    },
+    {
+      "heading": "What changed after version 13",
+      "paragraphs": [
+        "The September 2026 changes on pages 46–47 make individual accident insurance optional for both practice and competition under section 2.3.1. The revision also clarifies the restriction on a coach refereeing at the same event, with a note on derogation (§2.4.2.5). The new subsections 2.6.7.1 and 2.6.7.2 distinguish foreign players from residents. A foreign player can establish habitual residence in France and regular play for a French club over a reference period of at least 24 months. The text gives examples of supporting residence documents, including a lease and rent receipts."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "The old PDF returned a missing-page response on both attempts on 25 November 2026. The live federation index led to a replacement whose cover identifies version 14, October 2026. That cover confirms a later title and edition but cannot verify clauses in the missing September 2025 document. The older page count, date and scope here therefore come from the rules research record."
+        "The September 2025 PDF was missing on 25 November 2026. The comparison uses the successor’s revision history on pages 2 and 46–47; a line-by-line comparison with the older file was unavailable."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Rules catalog, edition",
-      "fact": "The inventoried French document is identified as version 13."
+      "locator": "Version 14, p. 2",
+      "fact": "The September 2025 update concerned sporting age, medical certificates and registration."
     },
     {
       "locator": "Federation index, Procédures et obligations",
@@ -41,10 +47,10 @@
     }
   ],
   "access": {
-    "status": "unavailable",
+    "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Retried historical PDF; read FFESSM rules index and the cover of its replacement.",
-    "note": "Replacement: https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf . Retrieved 404 https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf via 2 HTTP requests."
+    "method": "Historical URL returned 404 in Chromium. Read the French successor, particularly §§2.3–2.8 and amendment tables on pp. 46–47.",
+    "note": "Successor PDF, 47 pages: https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf"
   },
   "attribution": {
     "publisher": "FFESSM, Commission Nationale de Hockey Subaquatique",

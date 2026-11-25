@@ -42,7 +42,7 @@
   "access": {
     "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Read the public course syllabus and enrolment panel.",
+    "method": "Read the public course syllabus and enrolment panel. Rechecked in Chromium on 25 November 2026.",
     "note": "Lessons and quiz contents require an enrolled account. Retrieved 200 https://formacao.fpas.pt/courses/grau-i-atividades-subaquaticas/ via 1 HTTP request."
   },
   "attribution": {

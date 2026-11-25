@@ -2,9 +2,9 @@
   "canonicalSources": 241,
   "accessCounts": {
     "read": 201,
-    "partial": 22,
+    "partial": 25,
     "restricted": 9,
-    "unavailable": 9
+    "unavailable": 6
   },
   "representedRecords": 301,
   "missingCanonicalKeys": [],
@@ -15,7 +15,7 @@
       "url": "https://www.instagram.com/unbctimberwhales/p/DV4sXZrjzX6/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "Metadata retrieved on 25 November 2026 preserved the invitation but exposed no minutes, attendance record or account of a decision. The meeting time above is the advertised starting time. The text supplies no evidence of when proceedings began, who took a position or whether every advertised discussion happened. The 2025 handover remains a separate, earlier event."
+      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
     },
     {
       "entry": "bentfish",
@@ -23,7 +23,7 @@
       "url": "https://www.bentfishdesign.com/",
       "status": "unavailable",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 certificate verification failed on both requests to the UK address; a separate web fetch also failed. The two catalog records explain why the name appears. Neither provides a checked current inventory, price or order route at this address."
+      "reason": "On 25 November 2026 the initial certificate checks failed. Chromium later showed a sparse page with contacts and news navigation. It supplied no identifiable Bentfish hockey products or UK ordering information."
     },
     {
       "entry": "boa-intro",
@@ -39,7 +39,7 @@
       "url": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The maps URL returned a basic Google Maps shell on 25 November 2026. A second direct request likewise exposed no readable place body; a web retrieval also failed. The encoded destination and the city-link provenance are the evidence available. No practice time, door location or current pool access arrangement could be established from that shell."
+      "reason": "On 25 November 2026 Google Maps identified this as a limited public view. It showed the facility and its address; arrangements for hockey practice need confirmation from the club."
     },
     {
       "entry": "cmas-citizenship-2025",
@@ -127,7 +127,7 @@
       "url": "https://tv.cmas.org/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The anonymous interface checked on 25 November 2026 did not identify a particular hockey programme, replay, access price or distribution territory. The catalogue’s classification as a federation television source and the visible Sportall interface establish the kind of service. They do not establish that every hockey event is available there or that a visitor can watch one without an account. No game description or external video identifier was recoverable from this landing view."
+      "reason": "On 25 November 2026 the public listings showed the hockey tutorial title. A hockey match schedule, a playable match recording and its access conditions could not be established from that view."
     },
     {
       "entry": "core-pucks",
@@ -183,15 +183,15 @@
       "url": "https://www.instagram.com/p/DdNdRpuRzGU/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The caption was visible in social-preview metadata on 25 November 2026. The page body did not expose the media or a discussion of any changes. The team describes the fall semester without giving its last practice date. Holiday closures, cancellations and whether a particular session went ahead need separate confirmation. The club directs people with questions to message the account."
+      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
     },
     {
       "entry": "ffessm-vol0",
       "title": "Règles françaises: Procédures et obligations",
       "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
-      "status": "unavailable",
+      "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The old PDF returned a missing-page response on both attempts on 25 November 2026. The live federation index led to a replacement whose cover identifies version 14, October 2026. That cover confirms a later title and edition but cannot verify clauses in the missing September 2025 document. The older page count, date and scope here therefore come from the rules research record."
+      "reason": "The September 2025 PDF was missing on 25 November 2026. The comparison uses the successor’s revision history on pages 2 and 46–47; a line-by-line comparison with the older file was unavailable."
     },
     {
       "entry": "ffessm-vol2",
@@ -231,7 +231,7 @@
       "url": "https://www.instagram.com/unbctimberwhales/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The profile delivered metadata on 25 November 2026 without a readable feed body in the fetched HTML. The counts above come from its social-preview description. It was impossible to establish from that response which post a visitor would see first or whether the profile featured a newer practice announcement. Dated posts in the club collection retain their own identifiers and evidence."
+      "reason": "The public profile was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
     },
     {
       "entry": "latest-social",
@@ -239,7 +239,7 @@
       "url": "https://www.instagram.com/p/Dd0TIBNAOkB/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 Instagram returned the published caption in the page metadata. The underlying images and any fuller event description were unavailable in the text inspected. The post gives no roster of attendees, price, booking arrangements or invitation for the following week. It documents this particular outing and supplies no standing social schedule for newcomers."
+      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
     },
     {
       "entry": "leadership-2025",
@@ -247,7 +247,7 @@
       "url": "https://www.instagram.com/p/DIANciESja3/?img_index=1",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "During the 25 November 2026 check only the social-preview title and caption were available for inspection. They give no term length and no later election result. The photographed ceremony itself was not reviewed. The club profile can cite this post when discussing April 2025, but a visitor seeking a current officer needs evidence dated to that later period."
+      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
     },
     {
       "entry": "nationals-2026-report",
@@ -255,7 +255,7 @@
       "url": "https://www.instagram.com/unbctimberwhales/reel/DYgBTDwp0S-/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "The reel page’s social caption was readable on 25 November 2026, but no match sequence in the video was reviewed. The account does not identify the game in which the team led, give its final score or name the opponents. It expresses hope of returning to nationals, which leaves future attendance open."
+      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
     },
     {
       "entry": "philippines",
@@ -287,11 +287,11 @@
       "url": "https://www.instagram.com/unbctimberwhales/p/DWhHJkUiaZ0/",
       "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "At the 25 November 2026 review, the post caption was available through the public preview fields, while the media itself was unexamined. The team invites readers to look out for a highlight reel, which establishes an intention to share more footage. This particular caption contains no fixture list, individual results, venue or release date for a reel."
+      "reason": "The public caption was readable in Chromium on 25 November 2026. The photos, video and full account archive were not independently reviewed."
     },
     {
       "entry": "treatise-fouls-en",
-      "title": "Treatise of Underwater Hockey Fouls",
+      "title": "Treatise of Underwater Hockey Fouls (English edition)",
       "url": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
       "status": "partial",
       "checkedOn": "2026-11-25",
@@ -299,19 +299,19 @@
     },
     {
       "entry": "treatise-fouls-es",
-      "title": "Treatise of Underwater Hockey Fouls",
+      "title": "Treatise of Underwater Hockey Fouls (Spanish edition)",
       "url": "https://www.amazon.com/dp/B09NR5R2MP",
-      "status": "unavailable",
+      "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "At the check on 25 November 2026 the Spanish storefront returned service errors on both attempts, and an independent retrieval also failed. Its subject and author attribution are retained from the rules catalog. There was no accessible basis for identifying the translator, checking a particular Spanish example against a rule or confirming which edition of the rules its examples use."
+      "reason": "On 25 November 2026 the retailer provided the description and bibliographic details of the Spanish edition. The complete examples and their cited rule editions remain behind the book purchase."
     },
     {
       "entry": "treatise-fouls-fr",
-      "title": "Treatise of Underwater Hockey Fouls",
+      "title": "Treatise of Underwater Hockey Fouls (French edition)",
       "url": "https://www.amazon.com/dp/B096TTTYPH",
-      "status": "unavailable",
+      "status": "partial",
       "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026 the French retailer address returned server errors after repeated requests. A second fetch did not produce the product page. The description here relies on the rules catalog and the link from the English listing. The French edition’s page count, translation credits, price and publication date could not be verified."
+      "reason": "On 25 November 2026 the retailer provided the description and bibliographic details of the French edition. Checking the French treatment of an individual foul would require consulting the relevant page in the complete book."
     },
     {
       "entry": "uha-videos",

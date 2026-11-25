@@ -82,3 +82,6 @@ Scoring corrections the rater applies from round 2 on:
 - S5 Reader-visible defects of the A1–A4 kind are incompatible with a score of 90.
 
 Corrected view of round 1 under S1–S3: D3 loses the navigation point (A5); the thin-filler cap applied (≤ 89), and the round should have been scored lower than 89. Acceptance criteria AC-R2-A1, -A2, -A5 and -A6 were added to docs/PLANS.md (revision 4).
+
+Gate 1 round two FAIL (report 07). PG-R2-01: historical matrix omitted new criteria, named rule groups and explicit checks. PG-R2-02: progress delivery workflow untraced. Both corrected in revision 5 for re-audit.
+Gate 1 re-audit PASS (report 08); implementation authorized, all remediation rows open.

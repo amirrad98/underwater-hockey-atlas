@@ -59,6 +59,29 @@ function checkSentences(id: string, blocks: string[], seen: Map<string, string>)
     }
   }
 }
+// The lowest observed share in a 25-word prose paragraph was 0.23.
+// Check paragraphs separately so verified facts cannot disguise a word salad.
+const functionWords = new Set('a an the with for from on at of in as to and or is are that can by it its they this those these has have be but which was were their not before after than between when if one both into under through over while who where'.split(' '));
+function checkEntryProse(blocks: string[]) {
+  const seen = new Set<string>();
+  for (const block of blocks) {
+    const unlabelled = block.replace(/^\s*(?:(?:point|section|item|paragraph|note|step|example)\s+)?(?:\d+|[a-z]|[ivxlcdm]+)[.):–—-]\s*/i, '');
+    for (const sentence of unlabelled.split(/[.!?。！？]+[”’"'»)]*(?:\s|$)/u)) {
+      const normalized = words(sentence.replace(/^.{1,36}?:\s+/, ''));
+      if (normalized.length < 8) continue;
+      const key = normalized.join(' ');
+      assert.ok(!seen.has(key), 'duplicate sentence within entry');
+      seen.add(key);
+    }
+  }
+  for (const block of blocks) {
+    const tokens = words(block);
+    if (tokens.length >= 25) {
+      const count = tokens.filter(word => functionWords.has(word)).length;
+      assert.ok(count / tokens.length >= 0.13, 'paragraph lacks English sentence structure');
+    }
+  }
+}
 function validate(e: Entry, seen: Map<string, string>) {
   assert.match(e.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
   nonblank(e.title);
@@ -112,6 +135,7 @@ function validate(e: Entry, seen: Map<string, string>) {
       assert.fail('attributed quotations belong in the structured quotes field');
     }
   }
+  checkEntryProse(blocks);
   let quoted = 0;
   for (const q of e.quotes ?? []) {
     nonblank(q.text); nonblank(q.locator);
@@ -171,6 +195,22 @@ for (const fixture of read('tests/fixtures/invalid-entries.json')) {
         assert.throws(() => validate(second, seen), /repeated sentence/); return;
       }
       case 'long-quote': e.quotes = [{text: 'word '.repeat(31), locator: 'Opening'}]; break;
+      case 'numbered-repetition':
+      case 'random-hockey-words': {
+        const bad = structuredClone(entries.find(item => item.id === 'boa-rules')!);
+        const vocabulary = 'puck stick goal glove pool hockey referee swim tackle player fin mask snorkel penalty water flick pass wall shot lane formation forward'.split(' ');
+        let seed = 37;
+        function word() {
+          seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+          return vocabulary[seed % vocabulary.length];
+        }
+        const repeated = fixture.mutation === 'numbered-repetition';
+        const paragraphs = Array.from({ length: repeated ? 10 : 8 }, (_, n) => repeated
+          ? 'Point ' + n + ': Underwater hockey is a fun team sport played at the bottom of a swimming pool by two teams of players.'
+          : Array.from({length: 44}, word).join(' '));
+        bad.sections = [{heading: 'Part one', paragraphs: paragraphs.slice(0, 4)}, {heading: 'Part two', paragraphs: paragraphs.slice(4)}, ...bad.sections.filter(section => section.heading === 'What we could not verify')];
+        assert.throws(() => validate(bad, seen), new RegExp(fixture.message)); return;
+      }
       default: assert.fail('unknown fixture');
     }
     assert.throws(() => validate(e, seen), new RegExp(fixture.message));
@@ -230,4 +270,9 @@ test('README and provenance state the same complete access totals as the live co
   const counts = Object.fromEntries(['read','partial','restricted','unavailable'].map(status=>[status,entries.filter(e=>e.access.status===status).length]));
   const line = counts.read+' read, '+counts.partial+' partial, '+counts.restricted+' restricted and '+counts.unavailable+' unavailable';
   for(const name of ['README.md','docs/PROVENANCE.md']) assert.ok(readFileSync(resolve(root,name),'utf8').includes(line),name);
+});
+
+test('each source has a distinct title in search and the library', () => {
+  const titles = entries.map(entry => entry.title.normalize('NFKC').toLowerCase().trim());
+  assert.equal(new Set(titles).size, entries.length);
 });

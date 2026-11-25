@@ -15,7 +15,7 @@
     {
       "heading": "How the regional totals are presented",
       "paragraphs": [
-        "The public header displays 417 clubs, 46 countries and six continents. The jump list separately gives Europe 187, North America 76, Oceania 55, Asia 51, Africa 25, South America 22 and Central America one. The seven displayed regional subtotals add to 417. Reporting those values faithfully means retaining the difference between the site’s headline continent count and its additional Central America browsing group. Collapsing the latter into another region without saying so would change the reader’s ability to reproduce the numbers. These are counts of records present in a particular version of a community directory, not an official count of affiliated teams or a survey of active players in each country."
+        "The public header displays 417 clubs, 46 countries and six continents. The jump list separately gives Europe 187, North America 76, Oceania 55, Asia 51, Africa 25, South America 22 and Central America one. The seven displayed regional subtotals add to 417. Reporting those values faithfully means retaining the difference between the site’s headline continent count and its additional Central America browsing group. The table keeps this group separate when it totals the clubs by region. These are counts of records present in a particular version of a community directory, not an official count of affiliated teams or a survey of active players in each country."
       ]
     },
     {

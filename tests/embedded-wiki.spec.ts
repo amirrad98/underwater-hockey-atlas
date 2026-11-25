@@ -638,3 +638,14 @@ test('directory cards and expanded articles give the actual venues, services and
     await expect(article).not.toContainText(/a researcher who|an atlas collecting|in an atlas|spatial matching|the navigation mixes/i);
   }
 });
+
+test('category lists give each destination its title without a repeated subject suffix', async ({page}) => {
+  for (const path of ['equipment', 'equipment/suppliers']) {
+    await go(page, 'atlas/wiki/category/' + path);
+    const list = page.locator('#wk-local-guides [data-type="Suppliers"]');
+    const suppliers = items.filter(item => item.type === 'Suppliers');
+    await expect(list.locator('li')).toHaveText(suppliers.map(item => item.title));
+    await expect(list.locator('li a')).toHaveText(suppliers.map(item => item.title));
+    await expect(list.getByRole('heading')).toHaveCount(1);
+  }
+});

@@ -37,29 +37,29 @@ function SourceTile({ source }: { source: SourceCard }) {
     </a>
   );
 }
-function ItemGroups({ matches }: { matches: WikiItem[] }) {
-  return (
-    <>
-      {[...new Set(matches.map((i) => i.type))].map((type) => (
-        <section key={type} data-type={type}>
-          <h2>
-            {type}{' '}
-            <small>{matches.filter((i) => i.type === type).length}</small>
-          </h2>
-          <ul className="wk-item-list">
-            {matches
-              .filter((i) => i.type === type)
-              .map((item) => (
+function ItemGroups({ matches, category, scoped }: { matches: WikiItem[]; category?: CategoryId; scoped?: boolean }) {
+  return [...new Set(matches.map(item => item.type))].map(type => {
+    const typed = matches.filter(item => item.type === type);
+    const groups = category ? [...new Set(typed.map(item => item.subcategory))] : [''];
+    return (
+      <section key={type} data-type={type}>
+        <h2>{type} <small>{typed.length}</small></h2>
+        {groups.map(group => (
+          <div key={group}>
+            {group && !scoped && group !== type && <h3>{group}</h3>}
+            <ul className="wk-item-list">
+              {typed.filter(item => !group || item.subcategory === group).map(item => (
                 <li key={item.id}>
-                  <a href={item.href}>{item.title}</a>{' '}
-                  <small>{item.subcategory}</small>
+                  <a href={item.href}>{item.title}</a>
+                  {!category && <> <small>{item.subcategory}</small></>}
                 </li>
               ))}
-          </ul>
-        </section>
-      ))}
-    </>
-  );
+            </ul>
+          </div>
+        ))}
+      </section>
+    );
+  });
 }
 export function CategoryTiles() {
   return (
@@ -287,7 +287,7 @@ export function Browse({
       {category && (
         <>
           <div id="wk-local-guides" tabIndex={-1}>
-            <ItemGroups
+            <ItemGroups category={category} scoped={Boolean(sub)}
               matches={localItems.filter(
                 (i) => !sub || subSlug(i.subcategory) === sub,
               )}

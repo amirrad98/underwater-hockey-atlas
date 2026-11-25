@@ -33,6 +33,8 @@ import { entryHref, sourceForUrl, updateQuery } from "./wiki/navigation";
 const Browse = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.Browse})));
 const CategoryTiles = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.CategoryTiles})));
 const WikiSearch = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.WikiSearch})));
+import { earlierHref, earlierReferences } from "./wiki/earlier-references";
+const EarlierReference = React.lazy(()=>import("./wiki/EarlierReference"));
 const SourcePage = React.lazy(()=>import("./wiki/SourcePage"));
 const link = (id: string) => `#/atlas/wiki/${id}`;
 const clubNav = [
@@ -191,6 +193,8 @@ function App() {
           <Glossary id={sub} />
         ) : section === "world" && !sub ? (
           <World key={hash} initialPlace={new URLSearchParams(hash.split("?")[1]).get("place")} />
+        ) : section === "resources" && sub?.startsWith("reference/") ? (
+          <React.Suspense fallback={<p>Loading reference…</p>}><EarlierReference id={sub.slice(10)}/></React.Suspense>
         ) : section === "resources" && !sub ? (
           <><React.Suspense fallback={<p>Loading library…</p>}><Browse search={hash.split("?")[1] ?? ""}/></React.Suspense><Resources/></>
         ) : section === "suppliers" && !sub ? (
@@ -552,16 +556,17 @@ function ArticlePage({ id }: { id: string }) {
 }
 function Source({ r }: { r: (typeof resources)[number] }) {
   const entry = sourceForUrl(r.url);
+  const local = entry ? entryHref(entry.id) : earlierReferences[r.id] ? earlierHref(r.id) : undefined;
   return (
-    <div className="source">
+    <div className="source" data-resource-id={r.id}>
       <div className="source-head">
         <span className="badge">{r.authority}</span>
         <span>
           {r.language} · {r.access}
         </span>
       </div>
-      {entry ? <a href={entryHref(entry.id)}>{r.title} <ArrowUpRight size={15}/></a> : <a href={r.url} target="_blank" rel="noreferrer">{r.title} <ExternalLink size={15}/></a>}
-      {entry && <small><a href={r.url} target="_blank" rel="noreferrer">Publisher website ↗</a></small>}
+      {local ? <a href={local}>{r.title} <ArrowUpRight size={15}/></a> : <a href={r.url} target="_blank" rel="noreferrer">{r.title} <ExternalLink size={15}/></a>}
+      {local && <small><a href={r.url} target="_blank" rel="noreferrer">Publisher website ↗</a></small>}
       <p>{r.note}</p>
       <small>
         {r.publisher} · {r.status} · {r.date}

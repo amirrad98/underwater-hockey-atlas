@@ -4,11 +4,13 @@ import { clubSectionPage } from './club-pages';
 import { ClubGallery } from './ClubGallery';
 import { ClubHero, ClubRoster, localClubAsset } from './ClubMedia';
 import './club-profile.css';
+import { entryHref, sourceForUrl } from './wiki/navigation';
 
 function ClubEvidence({ ids }: { ids: string[] }) {
   return <details className="club-evidence"><summary>Supporting source notes</summary><ul>{[...new Set(ids)].map(id => {
     const source = clubProfile.sources.find(item => item.id === id);
-    return source && <li key={id}><a href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a><p>{source.note}</p><small>{source.publishedDate ? `Published ${source.publishedDate}` : 'Publication date not established'} · Checked {source.checkedAt}</small></li>;
+    const entry = source && sourceForUrl(source.url);
+    return source && <li key={id}>{entry && <a href={entryHref(entry.id)} data-club-citation={id}>Read the local source page · {entry.title}</a>}<a href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a><p>{source.note}</p><small>{source.publishedDate ? `Published ${source.publishedDate}` : 'Publication date not established'} · Checked {source.checkedAt}</small></li>;
   })}</ul></details>;
 }
 

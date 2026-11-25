@@ -593,3 +593,5 @@ header .site-switch a[aria-current] {
     font-size: 0.76rem;
   }
 }
+/* Changing site mode must keep the foreground and background legible together. */
+.site-switch a, .wk-view button { transition: none; }

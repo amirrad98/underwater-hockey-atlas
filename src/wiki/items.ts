@@ -1,4 +1,5 @@
-import { articles, places } from '../data';
+import { earlierReferences, earlierHref } from './earlier-references';
+import { articles, places, resources } from '../data';
 import { drills, scenarios } from '../playbook/data';
 import { suppliers } from '../suppliers';
 import { articleCategory, entryHref, sourceByRecord } from './navigation';
@@ -15,6 +16,19 @@ export interface WikiItem {
   description: string;
 }
 export const items: WikiItem[] = [
+  ...Object.entries(earlierReferences).map(([id, ref]) => {
+    const resource = resources.find((r) => r.id === id)!;
+    return {
+      id,
+      title: resource.title,
+      type: 'Earlier Atlas references',
+      category: ref.category,
+      subcategory: 'Earlier Atlas references',
+      href: earlierHref(id),
+      text: ref.paragraphs.join(' '),
+      description: resource.note,
+    };
+  }),
   ...articles.map((a) => ({
     id: a.id,
     title: a.title,

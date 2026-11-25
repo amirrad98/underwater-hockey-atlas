@@ -87,3 +87,22 @@ test('worker updates delete only this project’s old caches', async ({ page }) 
   expect(keys).toContain('unrelated-project-v1');
   expect(keys).toContain('uwh-atlas:/other-site/:old');
 });
+
+test('unvisited source, evidence, library and category are available offline', async ({page,context})=>{
+  await page.goto('/underwater-hockey-atlas/#/');
+  await page.evaluate(async()=>{
+    await navigator.serviceWorker.ready;
+    if(!navigator.serviceWorker.controller)await new Promise<void>(resolve=>navigator.serviceWorker.addEventListener('controllerchange',()=>resolve(),{once:true}));
+  });
+  await context.setOffline(true);
+  for(const [route,selector] of [['atlas/wiki/category/competition','.wk-card'],['atlas/resources','.wk-card'],['atlas/wiki/source/wuha-l1-course','.wk-video'],['atlas/wiki/source/atlantis-level2?view=evidence','.wk-record']]){
+    await page.goto('/underwater-hockey-atlas/#/'+route);
+    await page.reload();
+    await expect(page.locator(selector).first()).toBeVisible();
+    if(selector==='.wk-video'){
+      await expect(page.getByRole('button',{name:'Video requires a connection'}).first()).toBeDisabled();
+      await expect(page.locator('.wk-video a').first()).toHaveAttribute('href',/^https:\/\/www.youtube.com\/watch/);
+      await expect(page.locator('.wk-video iframe')).toHaveCount(0);
+    }
+  }
+});

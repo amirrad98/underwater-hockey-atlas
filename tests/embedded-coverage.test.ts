@@ -225,3 +225,9 @@ test('inline quotations, typographic sentence endings and dates cannot bypass ve
   assert.throws(() => checkSentences('second', [phrase + ' Another ending.'], seen), /repeated sentence/);
   assert.throws(() => validate({...sample, access: {...sample.access, checkedOn: '2999-01-01'}}, new Map()), /outside source reading evidence/);
 });
+
+test('README and provenance state the same complete access totals as the live corpus', () => {
+  const counts = Object.fromEntries(['read','partial','restricted','unavailable'].map(status=>[status,entries.filter(e=>e.access.status===status).length]));
+  const line = counts.read+' read, '+counts.partial+' partial, '+counts.restricted+' restricted and '+counts.unavailable+' unavailable';
+  for(const name of ['README.md','docs/PROVENANCE.md']) assert.ok(readFileSync(resolve(root,name),'utf8').includes(line),name);
+});

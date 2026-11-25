@@ -1,3 +1,4 @@
+import { sourceForUrl, entryHref } from "./navigation";
 import type { Article } from '../data';
 import { drills, scenarios } from '../playbook/data';
 import { PracticeLinks } from '../playbook/Board';
@@ -41,7 +42,7 @@ export function articleSearchText(article: Article): string {
 
 export function LessonSourceNotes({ article }: { article: Article }) {
   if (!article.sourceNotes?.length) return null;
-  return <div className="lesson-source-notes"><h3>What the sources support</h3>{article.sourceNotes.map(note => <div key={note.sourceId}><p>{note.supports}</p>{note.notClaimed && <p className="evidence-boundary">{note.notClaimed}</p>}<a href={note.url} target="_blank" rel="noreferrer">Inspect original source ↗</a></div>)}</div>;
+  return <div className="lesson-source-notes"><h3>What the sources support</h3>{article.sourceNotes.map(note => <div key={note.sourceId}><p>{note.supports}</p>{note.notClaimed && <p className="evidence-boundary">{note.notClaimed}</p>}<a href={note.url} target="_blank" rel="noreferrer">Inspect original source ↗</a>{sourceForUrl(note.url) && <a data-lesson-citation={note.sourceId} href={entryHref(sourceForUrl(note.url)!.id)}>Read the local source page →</a>}</div>)}</div>;
 }
 
 export function Glossary({ id }: { id?: string }) {

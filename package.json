@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/check_wiki_build.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "map:build": "tsx scripts/build_world_map.ts",
@@ -16,21 +16,22 @@
     "test:offline": "npm run build && playwright test -c playwright.offline.config.ts"
   },
   "dependencies": {
+    "lucide-react": "^0.468.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "lucide-react": "^0.468.0"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^9.0.0",
-    "eslint": "^9.0.0",
-    "typescript-eslint": "^8.0.0",
-    "globals": "^16.0.0",
+    "@playwright/test": "^1.51.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.0",
-    "vite": "^6.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^16.0.0",
+    "tsx": "^4.19.0",
     "typescript": "^5.7.0",
-    "@playwright/test": "^1.51.0",
-    "tsx": "^4.19.0"
+    "typescript-eslint": "^8.0.0",
+    "vite": "^6.0.0"
   }
 }

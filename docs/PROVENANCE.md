@@ -1,5 +1,13 @@
 # Provenance and contribution guide
 
+## Source-by-source reading review
+
+The seven-catalogue inventory has 301 records and 241 canonical keys. Access counts for the 25 November 2026 source review are **201 read, 22 partial, 9 restricted and 9 unavailable**. The [access register](../research/embedded-gaps.json) lists every non-read entry with its date and reason. [Transport observations](evidence/wiki-retrieval.json) record requests, redirects and errors. [Video observations](evidence/wiki-media.json) identify the publisher links and programme metadata used for the 94 local player presentations.
+
+Original writing is stored in [content/entries](../content/entries). Where an independently consulted alternate differs from the inventoried document, the access record identifies the distinction. The 25 supplementary collections are rendered from the seven original research catalogues. The earlier Atlas also cites five starter URLs outside that inventory. Their [local notes](../src/wiki/earlier-references.ts) preserve that boundary.
+
+Run `python3 scripts/build_embedded_gaps.py --check` and `python3 scripts/build_wiki_index.py --check` to reconcile the review and its navigation index. The embedded coverage tests check membership, evidence, originality and quotation limits. Reading status describes access to a source, while each cited publisher retains its own authority and jurisdiction.
+
 The atlas is a curated learning site, not an exhaustive encyclopedia. The original four core JSON catalogs and architecture note are preserved under `research/`, alongside the supplier catalog and expanded learning catalog. The earlier authorized repository transfer resolved the initial archive-access limitation. The repository is now public, including its research archive: the records contain public-source information and original editorial synthesis, not private owner information. Repository publication does not change the copyright or access terms of linked material.
 
 ## Reproducible import

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { BookOpen, ChevronRight, Compass, Layers, List, X } from 'lucide-react';
 import { taxonomy } from './taxonomy';
 import { articleCategory, categoryHref, sourceById } from './navigation';
-import { articles } from '../data';
+import { articles, resources } from '../data';
 import { resolveArticleId, wikiCatalog } from './catalog';
 import { drills, scenarios } from '../playbook/data';
 
@@ -26,8 +26,18 @@ export function WikiBreadcrumbs({
       : kind === 'category'
         ? (id as keyof typeof taxonomy)
         : undefined;
-  const toolTitles = section === 'glossary' ? wikiCatalog.conceptGlossary : section === 'drills' ? drills : section === 'board' ? scenarios : [];
-  const toolTitle = toolTitles.find(item=>item.id===kind)?.title;
+  const toolTitles =
+    section === 'glossary'
+      ? wikiCatalog.conceptGlossary
+      : section === 'drills'
+        ? drills
+        : section === 'board'
+          ? scenarios
+          : [];
+  const toolTitle =
+    section === 'resources' && kind === 'reference'
+      ? resources.find((r) => r.id === id)?.title
+      : toolTitles.find((item) => item.id === kind)?.title;
   const title = entry
     ? entry.title
     : article

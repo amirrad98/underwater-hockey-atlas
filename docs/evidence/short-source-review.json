@@ -26,7 +26,7 @@
   "asia-2026": {
     "url": "https://www.cmas.org/underwater-hockey-events/2026-cmas-asian-championship-underwater-hockey.html",
     "decision": "expanded",
-    "detail": "What the August invitation charged",
+    "detail": "What changes after the June entry deadline. The published late-entry line gives €2,900 per team and a cut-off of 1 July.",
     "baselineBodyWords": 234
   },
   "atlantis-132": {
@@ -86,13 +86,13 @@
   "belgium-clubs": {
     "url": "https://www.belgiumuwh.be/clubs-in-belgium/",
     "decision": "expanded",
-    "detail": "Finding a session in Brussels, Genk or Antwerp",
+    "detail": "From Bruges to Waterloo. Black Swaens lists LAGO Brugge Olympia on Doornstraat in Bruges, with Wednesday evening and Saturday sessions.",
     "baselineBodyWords": 230
   },
   "blake-evolution": {
     "url": "https://www.gbuwh.co.uk/page/evolution-of-underwater-hockey",
     "decision": "expanded",
-    "detail": "Taking the game to another pool",
+    "detail": "Added the kitchen-table design meeting, transport and tile constraints, early equipment names and the order in which the pusher and squid were made.",
     "baselineBodyWords": 246
   },
   "boa-about": {
@@ -145,8 +145,8 @@
   },
   "boa-shipping": {
     "url": "https://shop.gbuwh.co.uk/delivery-shipping/",
-    "decision": "expanded",
-    "detail": "Planning dispatch around an event",
+    "decision": "retained",
+    "detail": "The BOA notice covers volunteer dispatch, six delivery zones, the UK order threshold, courier choice, taxes and the returns clauses; it supplies no further country rates.",
     "baselineBodyWords": 242
   },
   "boa-shop": {
@@ -158,7 +158,7 @@
   "boa-welfare": {
     "url": "https://www.gbuwh.co.uk/page/safeguarding-welfare",
     "decision": "expanded",
-    "detail": "Where the paperwork goes",
+    "detail": "Keeping a volunteer check up to date. The association says its background checks are free for members volunteering on committees, as coaches or as referees.",
     "baselineBodyWords": 250
   },
   "brazil-acre-study": {
@@ -183,7 +183,7 @@
   "breier": {
     "url": "https://www.breier-sports.com/en/12-underwater-hockey-uwh-fins",
     "decision": "expanded",
-    "detail": "Complete fins and spare blades",
+    "detail": "Complete fins, spare blades and adjustment pieces. Within the 500 mm family, the shop separates paired bifins with foot pockets from replacement blades.",
     "baselineBodyWords": 246
   },
   "breier-contact": {
@@ -206,8 +206,8 @@
   },
   "camo": {
     "url": "https://camosub.ca/",
-    "decision": "expanded",
-    "detail": "The 2026–27 invitation",
+    "decision": "retained",
+    "detail": "The season invitation and reopening notice already cover Joseph-Charbonneau, both sports, the three equipment-inclusive trials, payment options and the registration service.",
     "baselineBodyWords": 241
   },
   "canada-nationals-2026": {
@@ -237,8 +237,8 @@
   },
   "canam-shipping": {
     "url": "https://www.canamuwhgear.com/articles.php?ID=57",
-    "decision": "expanded",
-    "detail": "The international handling fee",
+    "decision": "retained",
+    "detail": "The complete shipping notice covers the regional fee threshold, normal delivery range, customs delays and carrier claims; it offers no more detailed destination table.",
     "baselineBodyWords": 241
   },
   "chicago": {
@@ -250,7 +250,7 @@
   "city-aquatics": {
     "url": "https://www.princegeorge.ca/parks-recreation/aquatics",
     "decision": "expanded",
-    "detail": "Planning access to Canfor",
+    "detail": "Added the municipal Leisure Access admission, pass and lesson provisions, including the published credit limit.",
     "baselineBodyWords": 237
   },
   "ckpg-2023": {
@@ -395,7 +395,7 @@
   "cmas-results": {
     "url": "https://www.cmas.org/hockey/results.html",
     "decision": "expanded",
-    "detail": "Following one championship",
+    "detail": "Added the eighth Asian Cup and the different continental series, days and placings documents in 2025.",
     "baselineBodyWords": 246
   },
   "core-goals": {
@@ -413,7 +413,7 @@
   "core-shipping": {
     "url": "https://coreuwhgear.com/en/shipping/",
     "decision": "expanded",
-    "detail": "Comparing two packages",
+    "detail": "What changes for a heavier team order. A club ordering from Canada can follow the USA and Canada column down the table.",
     "baselineBodyWords": 246
   },
   "cuga-clubs": {
@@ -455,7 +455,7 @@
   "dorsal-contact": {
     "url": "https://www.dorsalgear.co.nz/contact.html",
     "decision": "expanded",
-    "detail": "From the Original to the Elite",
+    "detail": "From the wooden workshop to a repeatable design. Jane Hocking describes wooden sticks whose shapes were hard to duplicate and whose paint and exposed wood needed attention.",
     "baselineBodyWords": 241
   },
   "dorsal-dealers": {
@@ -587,13 +587,13 @@
   "france-hockey": {
     "url": "https://hockeysub.ffessm.fr/",
     "decision": "expanded",
-    "detail": "Which update to open",
+    "detail": "Added the federation’s three practice settings, participant/helper licences and distinct routes for finding a club and training material.",
     "baselineBodyWords": 250
   },
   "fvas-course": {
     "url": "https://www.fvas.com.ve/curso-intro-hockeysub-2026-2027/",
     "decision": "expanded",
-    "detail": "From first equipment to starting a club",
+    "detail": "Added the intended athletes and future officials, digital materials, separate registration form and WhatsApp information group.",
     "baselineBodyWords": 247
   },
   "greenway-geocode": {
@@ -653,7 +653,7 @@
   "more-goals": {
     "url": "https://uwhstore.more-sport.com/en/home/196-pair-of-goals-for-underwater-hockey.html",
     "decision": "expanded",
-    "detail": "Buying, leasing and storing",
+    "detail": "Changing a goal between competition and training. J.",
     "baselineBodyWords": 230
   },
   "more-home": {
@@ -682,14 +682,14 @@
   },
   "nob-ref-course": {
     "url": "https://onderwaterhockey.nl/verder-met-owh/opleidingen/scheidsrechterscursus/",
-    "decision": "expanded",
-    "detail": "Preparation and assessment",
+    "decision": "retained",
+    "detail": "The NOB announcement already covers study hours, the three-referee system, exam examples, qualifications, weekend hosting, fee and registration; the course lessons themselves are not published here.",
     "baselineBodyWords": 247
   },
   "nova-club": {
     "url": "https://www.novauwh.com/vancouver.html",
     "decision": "expanded",
-    "detail": "Vancouver and Auckland",
+    "detail": "Vancouver players on regional and national sides. NOVA credits the younger Hocking brother with founding the Vancouver club before he left to coach at Tahoe.",
     "baselineBodyWords": 249
   },
   "nugss-status": {
@@ -707,7 +707,7 @@
   "nz-policies": {
     "url": "https://www.underwaterhockeynz.com/ABOUT-1/POLICIESREPORTS",
     "decision": "expanded",
-    "detail": "Tournament paperwork and club administration",
+    "detail": "Financial papers and the annual meeting series. The association makes a reserves policy available under its financial documents.",
     "baselineBodyWords": 249
   },
   "nz-ref-resources": {
@@ -719,7 +719,7 @@
   "pucku-tourist": {
     "url": "https://pucku.org/tourist/list",
     "decision": "expanded",
-    "detail": "Examples from Australian cities",
+    "detail": "Countries listed outside the Australian section. In Buenos Aires the directory associates ASES Hockeysub and M.F.",
     "baselineBodyWords": 235
   },
   "quebec-instructors": {
@@ -755,7 +755,7 @@
   "sauwhf-refereeing": {
     "url": "https://sauwhf.co.za/refereeing/",
     "decision": "expanded",
-    "detail": "Progressing from Level 1 to Level 2",
+    "detail": "After the exam and at renewal. The federation enters candidates into its database when they reach the exam mark, then issues their certificate after their practical hours are logged.",
     "baselineBodyWords": 254
   },
   "science-hemoptysis": {
@@ -775,7 +775,7 @@
   "sf-new": {
     "url": "https://sfuwh.org/practices/new-joiners/",
     "decision": "expanded",
-    "detail": "Finding the entrance and paying for practice",
+    "detail": "Swimming experience for a young beginner. The San Francisco youth programme is for ages eleven to eighteen and asks newcomers to have competitive swim-team experience.",
     "baselineBodyWords": 248
   },
   "singapore": {
@@ -804,8 +804,8 @@
   },
   "spearmaster-uwh": {
     "url": "https://www.spearmaster.co.za/pg/108149/underwater-hockey",
-    "decision": "expanded",
-    "detail": "Selecting a puck and fin blade",
+    "decision": "retained",
+    "detail": "The department lists three puck hardnesses, fibreglass blades and their colours, three strap sizes and O.M.E.R. foot pockets; these specifications are already in the two sections.",
     "baselineBodyWords": 244
   },
   "sportalsub": {
@@ -859,7 +859,7 @@
   "tssf-hockey": {
     "url": "https://www.tssf.gov.tr/sualti-hokeyi/",
     "decision": "expanded",
-    "detail": "From an early national team to wider competition",
+    "detail": "What the Turkish introduction calls a foul. The federation’s game description gives examples of interference involving the free hand, using the hand or stick incorrectly to advance the puck, deliberately colliding with an opponent and entering the pool illegally as a substitute or penalised player.",
     "baselineBodyWords": 251
   },
   "tuha-beginners": {
@@ -913,7 +913,7 @@
   "uha-states": {
     "url": "https://underwaterhockeyaustralia.org.au/about-uha/state-branches/",
     "decision": "expanded",
-    "detail": "Three examples from the national club list",
+    "detail": "Read a time alongside its location. In Cairns the directory separates Monday and Thursday nights at Tobruk Memorial Pool from the Wednesday skills session.",
     "baselineBodyWords": 242
   },
   "unbc-history": {
@@ -931,7 +931,7 @@
   "usoa-development": {
     "url": "https://www.underwater-society.org/page/show/4567140-usoa-uwh-committee",
     "decision": "expanded",
-    "detail": "Who can request development funding",
+    "detail": "Added named competitions and regional officer roles and the vacancies shown on the committee page.",
     "baselineBodyWords": 234
   },
   "usoa-documents": {
@@ -961,7 +961,7 @@
   "usoa-referees": {
     "url": "https://www.underwater-society.org/uwhreferees",
     "decision": "expanded",
-    "detail": "Logging a game and finding an assessment",
+    "detail": "Who handles referee questions and rules questions. The US page separately names John Kulsa as referee director and Don Mathews as rules director.",
     "baselineBodyWords": 246
   },
   "uwh-injury-study-2024": {
@@ -991,8 +991,8 @@
   },
   "uwhnews": {
     "url": "https://www.youtube.com/@UWHNEWS/streams",
-    "decision": "expanded",
-    "detail": "Choosing a French championship recording",
+    "decision": "retained",
+    "detail": "The programme index is covered by the two event sections and 30 distinct local player notes, each tied to its broadcast. Repeating the event headings in another section adds no coverage.",
     "baselineBodyWords": 237
   },
   "uwhnz-clubs": {
@@ -1058,7 +1058,7 @@
   "vdst-league": {
     "url": "https://www.vdst.de/2024/12/15/hinrunde-unterwasser-hockey-liga-2024-2025/",
     "decision": "expanded",
-    "detail": "How the first weekend affected the table",
+    "detail": "How the leading teams fared in Berlin. Berlin’s STB1 beat Munich’s Black Marlins 7–0 and TCO alecto 4–0.",
     "baselineBodyWords": 240
   },
   "wada-list": {

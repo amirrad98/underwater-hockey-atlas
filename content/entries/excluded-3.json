@@ -31,11 +31,11 @@
       "fact": "The earlier equipment list uses the name Hockeysub."
     },
     {
-      "locator": "Exclusion URL",
+      "locator": "Historical supplier listing, website",
       "fact": "The listing points to the dot-com domain."
     },
     {
-      "locator": "Exclusion reason",
+      "locator": "Historical supplier listing, availability",
       "fact": "Earlier automated access failed while retrieving robots information."
     }
   ],

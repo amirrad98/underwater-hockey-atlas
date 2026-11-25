@@ -11,7 +11,7 @@
     "map precision",
     "facility"
   ],
-  "summary": "The city-linked Canfor Leisure Pool map URL encodes both a map viewing position and a destination. The earlier club record identifies which values belong to the place. This distinction matters when showing the venue on the directory map.",
+  "summary": "The city-linked Canfor Leisure Pool map URL encodes both a map viewing position and a destination. Use the destination for directions to 670 Quebec Street. The coordinates for the centre of the map view fall at a different point.",
   "sections": [
     {
       "heading": "Separating the camera from the place",
@@ -34,7 +34,7 @@
   ],
   "keyFacts": [
     {
-      "locator": "Club inventory, evidence note",
+      "locator": "Municipal pool map link, destination coordinates",
       "fact": "The source is recorded as a municipal link to a map."
     },
     {

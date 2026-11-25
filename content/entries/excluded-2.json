@@ -27,16 +27,16 @@
   ],
   "keyFacts": [
     {
-      "locator": "Supplier exclusion, name",
-      "fact": "The US lead has its own name in the exclusion list."
+      "locator": "Historical US supplier listing, shop name",
+      "fact": "The earlier US supplier name is Bentfish USA."
     },
     {
-      "locator": "Supplier exclusion, URL",
+      "locator": "Historical US supplier listing, website",
       "fact": "The recorded host is www.bentfishusa.com."
     },
     {
-      "locator": "Supplier exclusion, reason",
-      "fact": "The prior researchers could not confirm the US storefront."
+      "locator": "Historical US supplier listing, availability",
+      "fact": "The historical address returned no current US hockey shop."
     }
   ],
   "access": {

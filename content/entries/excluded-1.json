@@ -27,15 +27,15 @@
   ],
   "keyFacts": [
     {
-      "locator": "Historical supplier list, exclusions.name",
+      "locator": "Historical supplier list, shop name",
       "fact": "The earlier equipment list calls the business My Octopush."
     },
     {
-      "locator": "Exclusion reason",
+      "locator": "Historical supplier listing, availability",
       "fact": "A manufacturer dealer listing supplied the lead."
     },
     {
-      "locator": "Exclusion reason",
+      "locator": "Historical supplier listing, availability",
       "fact": "The earlier direct storefront check failed."
     }
   ],

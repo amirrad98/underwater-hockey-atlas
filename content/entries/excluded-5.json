@@ -27,15 +27,15 @@
   ],
   "keyFacts": [
     {
-      "locator": "Exclusion, name",
+      "locator": "Historical seller name",
       "fact": "The supplier’s full name in the earlier list is SA Underwater Sports Gear."
     },
     {
-      "locator": "Exclusion, reason",
+      "locator": "Earlier storefront description",
       "fact": "An earlier search result identified equipment associated with this supplier."
     },
     {
-      "locator": "Exclusion, URL",
+      "locator": "Historical seller address",
       "fact": "The domain supplied for verification is sausgear.com."
     }
   ],

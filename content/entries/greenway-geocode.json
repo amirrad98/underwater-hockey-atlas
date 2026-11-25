@@ -11,7 +11,7 @@
     "suburb precision",
     "Canberra"
   ],
-  "summary": "This coordinate record is for Greenway as a suburb of Australia. It gives the same location in several coordinate formats and explicitly labels the feature type. In the Atlas that distinction prevents a regional marker from being mistaken for a surveyed swimming-pool entrance.",
+  "summary": "This coordinate record is for Greenway as a suburb of Australia. It gives the same location in several coordinate formats and explicitly labels the feature type. The coordinates locate the suburb in the ACT. The separate Lakeside Leisure Centre directions take visitors to the pool itself.",
   "sections": [
     {
       "heading": "What the numbers locate",

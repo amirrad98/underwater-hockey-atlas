@@ -453,3 +453,16 @@ test('broadcast descriptions identify each feed and distinguish the youth format
     assert.match(video.summary, /Cahors/.test(video.title) ? /three-against-three/ : /six-against-six/);
   }
 });
+
+test('B4 expansions add verifiable material beyond the former summaries', () => {
+  const expected = new Map<string, RegExp[]>([
+    ['fvas-course', [/prospective judges/i, /digital learning materials/i, /registration form/i, /WhatsApp group/i]],
+    ['blake-evolution', [/kitchen table/i, /bicycle or bus/i, /cuttle to gully/i, /Willis had to cast the disc/i]],
+    ['cmas-results', [/eighth Asian Cup/i, /Europe–Africa has six/i, /Asia–Oceania.*first five days/i]],
+  ]);
+  for (const [id, details] of expected) {
+    const e = entries.find(entry => entry.id === id)!;
+    const paragraphs = e.sections.flatMap(section => section.paragraphs).join(' ');
+    for (const detail of details) assert.match(paragraphs, detail, id);
+  }
+});

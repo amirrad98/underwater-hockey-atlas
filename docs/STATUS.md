@@ -182,3 +182,10 @@ R3-1 progress delivered: 60-western-australia-coaching, 4 images; receipt messag
 R3-9 progress delivered: 61-source-card-language, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:6433bb0d-5e8b-4e13-a129-681033e45a87.
 R3-5 progress delivered: 62-reader-evidence-commentary, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:2edb6e60-ac6d-4191-8857-c7d3f001a137.
 B3 progress delivered: 63-publication-language-regression, 4 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:755f7ae7-4b19-45f0-81d9-1f5ca297d4b6.
+
+### B4 re-audit after PG-R3-06
+
+Compared expanded paragraphs with the bodies at ae0bf30 and the primary-source notes. The Venezuelan course now covers digital materials, eligible roles and registration. The British history includes Blake’s kitchen-table discussion and prototype constraints. The CMAS archive distinguishes Asian Cup and two intercontinental series. The comparison also changed federation directories, tournament placings, official training, club entry information, shipping tables and product ranges. Six redundant additions were removed altogether: camo, canam-shipping, boa-shipping, nob-ref-course, spearmaster-uwh and uwhnews. Their individual reasons are in the evidence file. No length floor was changed.
+
+With WA recovered, 203 sources are read. The new body minimum is 221, median 295, with 60 under 260 (45 under 250 and none under 200). The baseline is 201 read, 226 minimum, 246 median, 180 under 260. The shortest ten by length and then ID are club-prices 221, uwhnz-clubs 221, ckpg-2023 224, usoa-documents 226, uwhshop-contact 228, spearmaster-uwh 229, usoa-club-box 229, cuga-home 232, spearmaster-home 232 and hydro-about 233. Every one of the 60 remaining short read pages has a distinct reason.
+B4 progress delivered: 64-distinct-source-details, 6 images; receipt message:mcp:ab9f1098-3a2a-4048-ad71-801889a5c564:thread-send:5f124ff5-3e86-46d9-9ef2-8512e8403dcf.

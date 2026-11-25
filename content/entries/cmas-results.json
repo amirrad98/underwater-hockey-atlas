@@ -10,24 +10,25 @@
     "CMAS",
     "competitions"
   ],
-  "summary": "The CMAS results archive distinguishes a final ranking from daily scores, daily standings and the published schedule. Its 2026 age-group world championship series gives a reader several ways to reconstruct an event without confusing what was planned with what happened.",
+  "summary": "CMAS groups underwater hockey results by competition. Its archive includes age-group world championships, the eighth Asian Cup and the Europe–Africa and Asia–Oceania intercontinental series. Daily scores, standings, schedules and final placings are separate downloads.",
   "sections": [
     {
       "heading": "Choose the document for the point in time",
       "paragraphs": [
-        "Under world championships, the 2026 age-group series leads with a final ranking and lists results for days one through eight. It also lists schedules for days seven and eight separately from results on those days. A schedule can establish an intended fixture or court allocation; it cannot establish that a team won or even that the game ran as planned. The final ranking is the appropriate starting point for a final position. A daily results file can help trace how a team got there, provided that the category and date of the individual game match. The listing itself is evidence of the documents’ existence and order. It does not print a score or medal list in the document titles."
+        "Under world championships, the 2026 age-group series leads with a final ranking and lists results for days one through eight. It also lists schedules for days seven and eight separately from results on those days. A schedule can establish an intended fixture or court allocation; it cannot establish that a team won or even that the game ran as planned. The final ranking is the appropriate starting point for a final position. A daily results file can help trace how a team got there, provided that the category and date of the individual game match."
       ]
     },
     {
       "heading": "Distinguish editions and stages in the archive",
       "paragraphs": [
-        "Another group is identified as the sixth age-group world championships. The archive names final placings and day-eight results, but it also distinguishes day-six standings from day-six results and does the same for day five. Standings may aggregate several games, whereas a result belongs to a particular fixture. The tournament identity is especially important when two entries both say day eight. The 2026 Asian and Asian age-group championships also have a separate results record on the federation site. It should not be merged into the world age-group series merely because the year and the words age group coincide. For a reproducible citation include the competition, category where given, document type and day or final status. This preserves enough information to retrieve the same record after the archive grows."
+        "Another group is identified as the sixth age-group world championships. The archive names final placings and day-eight results, but it also distinguishes day-six standings from day-six results and does the same for day five. Standings may aggregate several games, whereas a result belongs to a particular fixture. The tournament identity is especially important when two entries both say day eight. The 2026 Asian and Asian age-group championships also have a separate results record on the federation site. It should not be merged into the world age-group series merely because the year and the words age group coincide."
       ]
     },
     {
-      "heading": "Following one championship",
+      "heading": "Asian Cup and intercontinental championships",
       "paragraphs": [
-        "For the 2026 world age-group competition, the archive supplies daily results and separate Day 7 and Day 8 schedules. A schedule tells a spectator when a game was due. The results for that day report what happened on court, and the final ranking is the document for each team's overall place."
+        "For the 2024 eighth Asian Cup, CMAS pairs day-one results with the standings after that day. Day two and day three each have their own scores and updated standings. The series also lists the fourth day’s results and a separate final placings sheet. To look up a placing at that cup, choose the Asian Cup group and its final document.",
+        "The 2025 intercontinental competition has two geographic series. Europe–Africa has six successive daily results files. Asia–Oceania has results after each of the first five days plus a file naming the final results and placings. The day number therefore needs its region as well as its year."
       ]
     }
   ],

@@ -1,0 +1,59 @@
+{
+  "id": "cmas-equipment-record",
+  "title": "CMAS UWH Equipment Guide",
+  "inventoryIds": [
+    "rules:resources:cmas-equipment"
+  ],
+  "category": "equipment",
+  "subcategory": "Competition equipment",
+  "tags": [
+    "document record",
+    "equipment inspection",
+    "CMAS"
+  ],
+  "summary": "The CMAS document record identifies a July 2024 equipment PDF. Its title, size and publication date can be matched to the illustrated sheet distributed by the Czech hockey library, providing a way to identify exactly which guidance a reader is using.",
+  "sections": [
+    {
+      "heading": "Identify the sheet before inspecting equipment",
+      "paragraphs": [
+        "The catalogue page gives the publication date as 4 July 2024 and identifies the file as a PDF of 733.26 KB. The copy in the Czech national hockey library is a single A4 page, has a PDF creation date of 4 July 2024 and is 750,854 bytes, consistent with the displayed file size. Its masthead identifies it as tournament guidance on equipment. This information helps distinguish it from a multi-page playing rulebook or a club’s shopping list. The sheet cites version twelve, volume one in the lower margin. That printed reference is a better clue to the edition used for its illustrations than a later update date on a website hosting the file."
+      ]
+    },
+    {
+      "heading": "A worked equipment inspection using the document",
+      "paragraphs": [
+        "For a stick with identification on it, compare the two marked examples along the bottom. A name in the playing area appears on the restricted side, while the approved example puts the name where the hand hides it on the handle. Then check the outline of the stick against the printed dimensions and the illustrated examples of shapes. The rule extract sets a maximum projection beyond the heel of the hand of twenty-five millimetres. For a glove, first identify what an official sees when it is worn on the playing hand. The chart gives examples conditional on which colour stick is held, and treats hidden palm colour separately. The approved puck column is expressly headed with the year 2024. This makes the sheet a visual reference for decisions in that edition and explains why documenting the date matters."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "CMAS file properties",
+      "fact": "The public listing supplies both the file type and the July publication date."
+    },
+    {
+      "locator": "Illustration, bottom right",
+      "fact": "A player identifier hidden on the handle is illustrated on the approved side."
+    },
+    {
+      "locator": "Printed rule 3.3.9.5",
+      "fact": "The sheet describes white or black sticks with discreet identification marks."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read CMAS document metadata and inspected the rendered single-page PDF retrieved via the Czech hockey association.",
+    "note": "Publisher metadata reached through web retrieval. Copy inspected at https://www.uwh.cz/wp-content/uploads/2026/07/CMAS-UWH-Equipment-Guide.pdf Retrieved 403 https://www.cmas.org/document/cmas-uwh-equipment-guide.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "cmas-equipment-download"
+  ]
+}

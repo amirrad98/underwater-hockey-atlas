@@ -1,0 +1,59 @@
+{
+  "id": "czech-safety-2026",
+  "title": "Pravidla bezpečného chování UWH 2026",
+  "inventoryIds": [
+    "rules:resources:czech-safety-2026"
+  ],
+  "category": "safety-health",
+  "subcategory": "Club and travel safety",
+  "tags": [
+    "Czechia",
+    "pool supervision",
+    "travel"
+  ],
+  "summary": "This one-page Czech conduct sheet sets expectations for participants travelling with a group, entering the pool and working in a gym. Its practical instructions identify when a coach must know a participant’s whereabouts and what to do if the group becomes separated.",
+  "sections": [
+    {
+      "heading": "Staying with the group",
+      "paragraphs": [
+        "The first block asks participants to follow their coaches and leaders, stay together during transfers and obtain the coach’s permission before leaving the assigned place alone. Road safety applies when the group is moving between locations. For foreign travel the sheet says to carry a valid travel document and identifies a passport. Someone who becomes lost should contact the coach or approach the local police. Health problems and injuries must be reported to the coach immediately. Loss of personal belongings is reported promptly to the group leader. The block also prohibits weapons, alcohol, drugs and other addictive substances and expressly includes electronic cigarettes in the smoking prohibition. These instructions concern the whole trip, including time outside the sports facility."
+      ]
+    },
+    {
+      "heading": "From the changing room to the pool or gym",
+      "paragraphs": [
+        "The second block requires a shower before pool entry. Enter the water on the coach’s instruction and tell the coach when leaving the pool area, including a short departure to the toilet. Participants must follow the facility’s own rules, avoid running and obtain explicit permission before jumping into the pool. Remove jewellery and other objects that might harm the wearer or somebody else. The gym block changes the equipment requirements again. It calls for suitable sports clothing and footwear intended for indoor use, compliance with instructions on apparatus and equipment, and no eating or chewing gum. The original sheet places these three groups of instructions on the same page, making it possible for a coach to brief the travelling group before separating out venue-specific details."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "General rules",
+      "fact": "A lost participant is directed to the coach or local police."
+    },
+    {
+      "locator": "Pool rules",
+      "fact": "The examples of items to remove include bracelets, chains and rings."
+    },
+    {
+      "locator": "Gym rules",
+      "fact": "Footwear must be suitable for indoor use."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Rendered and visually read the complete Czech single-page PDF, dated in its printed header 15 January 2026.",
+    "note": "Retrieved 200 https://www.uwh.cz/wp-content/uploads/2026/01/Pravidla-bezpecneho-chovani-UWH-2026.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Český podvodní hokej",
+    "url": "https://www.uwh.cz/wp-content/uploads/2026/01/Pravidla-bezpecneho-chovani-UWH-2026.pdf",
+    "language": "Czech",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:safety",
+    "czech-library"
+  ]
+}

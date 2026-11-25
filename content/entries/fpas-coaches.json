@@ -1,0 +1,58 @@
+{
+  "id": "fpas-coaches",
+  "title": "FPAS coach education",
+  "inventoryIds": [
+    "coaching:sources:fpas-coaches"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "Coach education",
+  "tags": [
+    "instruction",
+    "coach development"
+  ],
+  "summary": "Portugal’s underwater federation places its coaches in a national professional training structure. Its overview explains which training is shared among sports, which is specific to underwater activities, and when a coach chooses a particular discipline.",
+  "sections": [
+    {
+      "heading": "Three parts to a professional route",
+      "paragraphs": [
+        "The federation describes its underwater activities courses as part of the national coach education programme. Portugal’s sport and youth institute, IPDJ, recognises that programme and is identified as the institution awarding the professional sport coach title, abbreviated TPTD. The page breaks the training into three components. General training is shared across courses from different federations. Specific training concerns underwater activities. Finally the trainee works in a practical placement, called an estágio. Those components answer three different questions for someone entering the field. What does coaching across sports have in common? What changes in an aquatic environment? Where will the candidate apply the learning in practice? Completing a single hockey topic on an online course cannot stand in for all three components in the route described here."
+      ]
+    },
+    {
+      "heading": "Where hockey specialisation enters",
+      "paragraphs": [
+        "Grade I is the entry level and covers adaptation to the water, prevention and emergency matters, and both individual and team disciplines. At grades II and III the federation describes a branch of specialisation in one of ten underwater sports. That distinction helps explain why an aspiring hockey coach encounters subjects outside hockey in the first grade. The table at the bottom points to a Grade I programme for 2026–27, with January 2026 shown alongside the file. It also separates a 2019 frequently asked questions document on the title from the listed legal materials, including the 2020 order on continuing education for renewal. A coach checking arrangements for a particular intake can therefore distinguish the course programme from the materials concerning later professional standing."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Opening paragraph",
+      "fact": "The professional title is identified by the initials TPTD."
+    },
+    {
+      "locator": "Grade I description",
+      "fact": "The foundation combines collective and individual underwater sports."
+    },
+    {
+      "locator": "Document table",
+      "fact": "The page directs readers to IPDJ for the wider legal framework."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://fpas.pt/federacao/treinadores/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FPAS",
+    "url": "https://fpas.pt/federacao/treinadores/",
+    "language": "Portuguese",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "article:formations"
+  ]
+}

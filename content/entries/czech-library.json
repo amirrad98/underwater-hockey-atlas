@@ -1,0 +1,59 @@
+{
+  "id": "czech-library",
+  "title": "Dokumenty a odkazy",
+  "inventoryIds": [
+    "rules:resources:czech-library"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "National document libraries",
+  "tags": [
+    "Czechia",
+    "manuals",
+    "research"
+  ],
+  "summary": "The Czech hockey library puts formal competition material alongside local safety instructions, student research and a media archive. The document names and years distinguish current Czech-language resources from translations, earlier competitions and independent study projects.",
+  "sections": [
+    {
+      "heading": "Competition documents and local administration",
+      "paragraphs": [
+        "Under the competition rules heading the library lists a second Czech version of the 2025 rules, an equipment guide, the February 2025 version thirteen playing rules and version one of the tournament regulations from the same month. It keeps an older 2019 competitions file in the same group. Date and version are therefore important when passing a file to an event official. The next heading groups a request for assessment of medical fitness with the 2026 rules of safe conduct. A participant preparing paperwork for a trip would look there, while a referee preparing a court or checking a stick would begin in the first group. The organisational links also distinguish the Czech diving federation and CMAS from individual clubs such as Pilsen Squids or Serrasalmus."
+      ]
+    },
+    {
+      "heading": "Student work and local reporting",
+      "paragraphs": [
+        "The teaching and study section preserves individually attributed projects. Hnilicová’s 2022 work is identified with choosing a suitable pool. Richta’s 2021 title concerns puck handling and individual skills, while Tylová’s concerns fin swimming in hockey. Macek’s 2022 item takes up recording hockey, and Barnaš’s 2022 work is identified as a Czech translation of the rules. The equipment study carries the name Václav and the year 2021. These records tell a reader who examined a topic and when. They should be cited differently from a federation rule or the recently listed Czech rule text. Media references have their own dates, including a Pilsen Squids television report on 4 December 2023 and a Prague Narwhals interview on 21 November of that year."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Rules and competitions",
+      "fact": "Two separate February 2025 CMAS documents cover play and tournament administration."
+    },
+    {
+      "locator": "Documents",
+      "fact": "The safe-conduct sheet is marked 2026."
+    },
+    {
+      "locator": "Teaching materials",
+      "fact": "A Czech translation study from 2022 is separately indexed from the 2025 Czech rules."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.uwh.cz/dokumenty-a-odkazy/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Český podvodní hokej",
+    "url": "https://www.uwh.cz/dokumenty-a-odkazy/",
+    "language": "Czech",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-equipment-download"
+  ]
+}

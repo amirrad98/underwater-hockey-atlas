@@ -1,0 +1,59 @@
+{
+  "id": "science-apnea",
+  "title": "Physiological responses to repeated apneas in UWH players and controls",
+  "inventoryIds": [
+    "world:sources:science-apnea"
+  ],
+  "category": "history-science",
+  "subcategory": "physiology",
+  "tags": [
+    "laboratory research",
+    "respiratory measurements",
+    "safety"
+  ],
+  "summary": "This 2007 laboratory comparison recorded breathing and circulatory responses in trained underwater hockey players and a control group. The task involved exercise with the face in water rather than match play. The publicly indexed abstract gives the comparisons and the main physiological findings.",
+  "sections": [
+    {
+      "heading": "What was observed",
+      "paragraphs": [
+        "The investigators collected respiratory measurements around repeated laboratory observations and monitored heart rate and arterial oxygen saturation. They also sampled venous blood. Before the series, ventilation differed between the groups. Both groups showed a slowing of heart rate and an increase in mean arterial blood pressure during the observations. The authors report higher oxygen saturation in the hockey group after the later observations and lower post-exercise lactate concentrations in that group. These measurements describe a particular laboratory comparison. They are not timings of player activity in competition."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 the PubMed website returned a cookie prompt, but the National Library of Medicine’s record service supplied the authors’ abstract. The complete article was not reviewed. The abstract alone does not establish whether prior selection into underwater hockey accounts for some of the group differences. It provides no basis for a safe underwater duration or a training target. Breath-hold work must never be attempted alone, and hyperventilation before underwater activity is dangerous."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Abstract, groups",
+      "fact": "The comparison involved trained hockey players and untrained controls."
+    },
+    {
+      "locator": "Abstract, methods",
+      "fact": "Heart rate and oxygen saturation were recorded continuously."
+    },
+    {
+      "locator": "Abstract, results",
+      "fact": "The reported cardiovascular response occurred in both groups."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Retrieved the matching PubMed record as XML through NCBI Entrez EFetch after the HTML endpoint returned a cookie prompt.",
+    "note": "PMID 18251437, abstract and journal record inspected. Retrieved 203 https://pubmed.ncbi.nlm.nih.gov/18251437/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Undersea & Hyperbaric Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "uwh-submersion-study-2023",
+    "article:safety"
+  ]
+}

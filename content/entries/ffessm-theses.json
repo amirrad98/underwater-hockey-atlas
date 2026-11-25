@@ -1,0 +1,60 @@
+{
+  "id": "ffessm-theses",
+  "title": "FFESSM MEF2 thesis library",
+  "inventoryIds": [
+    "coaching:sources:ffessm-theses",
+    "wiki:sources:ffessm-theses",
+    "playbook:sources:ffessm-theses"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "Coach education",
+  "tags": [
+    "instruction",
+    "coach development"
+  ],
+  "summary": "The federation indexes work submitted during MEF2 coach training. Its abstracts range from evaluating young players to analysing a division-one match and designing a national development pathway. The author, date, subject and scope accompany each project.",
+  "sections": [
+    {
+      "heading": "Choose a project by the question it asks",
+      "paragraphs": [
+        "Two November 2015 projects address quite different problems. Benjamin Mayen considers the pathway to elite competition. The abstract proposes a player reference framework, recognition of clubs that develop young players and a body dedicated to high performance. These are proposals in a trainee’s project, so a reader looking for a federation decision implementing them would need separate evidence. Raphaël Ginsbourger instead asks how to analyse video. The entry identifies a division-one match as the worked example and points to video material. A coach seeking a way to review a match with players will find that second abstract closer to the task than the first, despite their shared date."
+      ]
+    },
+    {
+      "heading": "Following development across sessions and organisations",
+      "paragraphs": [
+        "Sylvain Bazire and Michel Balster’s January 2011 project suggests tracking a young player’s learning in a booklet, with evaluation tests and symbols for levels. Xavier Beaulieu’s January 2014 work also uses a booklet but places it beside the organisation of training sessions and validation of player levels. The scope widens again with Bruno Barillère’s August 2014 guide to planning and sustaining a club. Pierre Cambou looks beyond the club in a January 2011 project on what a regional commission can do to support development. Its summary identifies tables of actions and indicators of success. Together these descriptions let an organiser select evidence at the right scale. A technical assessment of one young player, a plan for a season of club activity and an indicator of regional growth answer different questions even when all three concern development."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "November 2015, techniques and tactics",
+      "fact": "Ginsbourger illustrates the proposed method with a D1 match."
+    },
+    {
+      "locator": "January 2014, tools and clubs",
+      "fact": "Beaulieu links session organisation to validation of a player’s level."
+    },
+    {
+      "locator": "January 2011, regional actions",
+      "fact": "Cambou’s summary specifically mentions indicators for judging success."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/memoires-ef2 via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM",
+    "url": "https://hockeysub.ffessm.fr/memoires-ef2",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "article:formations"
+  ]
+}

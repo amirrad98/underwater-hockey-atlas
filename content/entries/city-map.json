@@ -1,0 +1,59 @@
+{
+  "id": "city-map",
+  "title": "Canfor Leisure Pool map linked by City",
+  "inventoryIds": [
+    "club:sources:city_map"
+  ],
+  "category": "world",
+  "subcategory": "north-america",
+  "tags": [
+    "Prince George",
+    "map precision",
+    "facility"
+  ],
+  "summary": "The city-linked Canfor Leisure Pool map URL encodes both a map viewing position and a destination. The earlier club record identifies which values belong to the place. This distinction matters when showing the venue on the directory map.",
+  "sections": [
+    {
+      "heading": "Separating the camera from the place",
+      "paragraphs": [
+        "The pair immediately following the at-sign in the URL is 53.9144313, −122.7498719. A zoom value follows it. The place-specific values farther along are 53.9144691 and −122.7478262. The club catalog directs the importer to use the latter pair, introduced by the 3d and 4d markers. This is a point derived from a municipality-linked map address. Its number of decimal places does not imply an independent survey of the building."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The maps URL returned a basic Google Maps shell on 25 November 2026. A second direct request likewise exposed no readable place body; a web retrieval also failed. The encoded destination and the city-link provenance are the evidence available. No practice time, door location or current pool access arrangement could be established from that shell."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Club inventory, evidence note",
+      "fact": "The source is recorded as a municipal link to a map."
+    },
+    {
+      "locator": "Destination fields in URL",
+      "fact": "The destination longitude is −122.7478262."
+    },
+    {
+      "locator": "Map viewport",
+      "fact": "The at-sign coordinates describe the map view separately from the destination."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Inspected the linked place URL and the returned map shell on two requests.",
+    "note": "Only the address structure was available in the response. Retrieved 200 https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262 via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "City of Prince George link to Google Maps",
+    "url": "https://www.google.com/maps/place/Canfor%2BLeisure%2BPool/@53.9144313,-122.7498719,17z/data=!3m1!4b1!4m5!3m4!1s0x538899683bc1a4a1:0x9493fa07ccfd0ab6!8m2!3d53.9144691!4d-122.7478262",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "fall-2026-schedule",
+    "article:world-guide"
+  ]
+}

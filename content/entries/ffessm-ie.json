@@ -1,0 +1,58 @@
+{
+  "id": "ffessm-ie",
+  "title": "FFESSM Initiateur-Entraîneur",
+  "inventoryIds": [
+    "coaching:sources:ffessm-ie"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "Coach education",
+  "tags": [
+    "instruction",
+    "coach development"
+  ],
+  "summary": "The March 2025 initiateur-entraîneur outline covers the first contact a newcomer has with a French club, supervised teaching practice, and the written, poolside and oral parts of the assessment. It also identifies which records the organiser returns to the national college.",
+  "sections": [
+    {
+      "heading": "Who leads and who may qualify",
+      "paragraphs": [
+        "The role spans recruiting players, welcoming people at a club and introducing them to hockey. Its holder can lead training and has pool safety responsibilities, for which the federation specifies RIFA HS. The list also covers serving as pool director and taking a team to regional championships or the particular national divisions D4M and D3F. Those division names matter when describing the competitive scope of the award. A candidate must have reached sixteen on the date of the examination. The suggested two to three years of competition experience is worded as advice. It has a different status from the age condition. Training takes place locally or regionally under the arrangements described for the club and regional committee."
+      ]
+    },
+    {
+      "heading": "How a session becomes a registered qualification",
+      "paragraphs": [
+        "The theory block lasts seven hours, may be split across sessions, and is taught by one or more MEF1 coaches using volume zero of the qualification manual. Practical experience takes place during introductions and ordinary training in the pool. The examination adds three distinct pieces of evidence. A written paper covers UV1, an assessor can observe pool teaching in action, and the candidate takes part in an interview. Section four lists a worked written examination and correction for organisers alongside forms for validating UV2 and UV3. The organiser sends a session record to the CNI so the candidates can be entered into the national file. Section five separately supplies the candidate’s enrolment sheet. This distinction helps a club keep the application and the record of assessment in the right hands."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "§1, responsibilities",
+      "fact": "Promoting hockey locally and regionally is included alongside direct instruction."
+    },
+    {
+      "locator": "§2, training",
+      "fact": "Theory is based on volume zero and is accompanied by practical work in the water."
+    },
+    {
+      "locator": "§4, organiser resources",
+      "fact": "An example examination and its correction are named for UV1."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/initiateur-entraineur via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM",
+    "url": "https://hockeysub.ffessm.fr/initiateur-entraineur",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "article:formations"
+  ]
+}

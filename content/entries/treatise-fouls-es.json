@@ -1,0 +1,59 @@
+{
+  "id": "treatise-fouls-es",
+  "title": "Treatise of Underwater Hockey Fouls",
+  "inventoryIds": [
+    "rules:resources:treatise-fouls-es"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "commentary",
+  "tags": [
+    "Spanish",
+    "commercial book",
+    "officials"
+  ],
+  "summary": "The Spanish-language item in the referee reading list has its own retailer identifier. It belongs to the multilingual catalog of commentary on fouls. The available evidence identifies the intended book, while the Spanish product description and paid contents remain unconfirmed.",
+  "sections": [
+    {
+      "heading": "Following the Spanish-language lead",
+      "paragraphs": [
+        "The public referee resource hub lists a Spanish treatise as one of three language choices. The description of the English paperback links that choice to product B09NR5R2MP. Together these references help a reader locate the item without assuming that the printing history or pagination of the English book also applies in Spanish."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "At the check on 25 November 2026 the Spanish storefront returned service errors on both attempts, and an independent retrieval also failed. Its subject and author attribution are retained from the rules catalog. There was no accessible basis for identifying the translator, checking a particular Spanish example against a rule or confirming which edition of the rules its examples use."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Catalog language field",
+      "fact": "The intended reading language is Spanish."
+    },
+    {
+      "locator": "English book description",
+      "fact": "The identifier ending in 2MP is labelled as the Spanish version."
+    },
+    {
+      "locator": "Catalog rights note",
+      "fact": "The source is catalogued as a commercial copyrighted publication."
+    }
+  ],
+  "access": {
+    "status": "unavailable",
+    "checkedOn": "2026-11-25",
+    "method": "Two retail requests and a web fetch failed. Read the committee index and the English-edition link.",
+    "note": "Retrieved 503 https://www.amazon.com/dp/B09NR5R2MP via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Don Mathews (catalog attribution)",
+    "url": "https://www.amazon.com/dp/B09NR5R2MP",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

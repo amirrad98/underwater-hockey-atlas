@@ -1,0 +1,61 @@
+{
+  "id": "wuha-manual",
+  "title": "Wellington schools coaching manual",
+  "inventoryIds": [
+    "coaching:sources:wuha-manual"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "coaching-manuals",
+  "tags": [
+    "schools",
+    "Wellington",
+    "historical manual"
+  ],
+  "summary": "Wellington’s school coaching manual approaches a season through motivation, team development and the practical problems of teaching beginners. The cover identifies revision 2, edited by Steve Stoke in June 1999, and credits school coaches from 1992. The dates matter when using its equipment and coaching advice.",
+  "sections": [
+    {
+      "heading": "The coach has to learn about the team",
+      "paragraphs": [
+        "The motivation chapter presents an experienced coach’s own account of working with a school team. It distinguishes several sources of a coach’s influence, including rewards, expertise, formal authority and the example set in relationships. A reward need not cost money. The chapter also distinguishes a difficulty affecting an individual from a difficulty in the group’s culture. Those distinctions give a coach something specific to investigate before interpreting poor participation as a lack of effort.",
+        "The author advocates using an objective that players can check during their preparations. If improvement can be observed across a term, feedback can refer to progress the group has actually seen. The chapter ultimately describes the coach’s task as helping a team achieve its objectives and develop its potential. These are the author’s coaching judgments, recorded in a particular school setting."
+      ]
+    },
+    {
+      "heading": "Why a beginner can struggle before reaching the puck",
+      "paragraphs": [
+        "Chapter six turns to basic water skills. Its opening argument is that an experienced player can forget how many tasks a beginner faces before any hockey is possible. The equipment subsection gives concrete examples: a borrowed fin may pinch, a mask may leak, or a snorkel attachment may compromise the seal. The coach is asked to resolve discomfort so the player can concentrate on learning.",
+        "Read those two parts of the manual together and a useful distinction emerges. A player who repeatedly stops may need help with a borrowed mask rather than encouragement to try harder. At a supervised practice, addressing fit first gives both coach and player a clearer view of the skill they are trying to learn. The manual is a historical coaching source, so equipment standards and safety procedures for a current school program need their own dated references."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Cover",
+      "fact": "The editor named for revision two is Steve Stoke."
+    },
+    {
+      "locator": "Section 2, Motivation",
+      "fact": "The account distinguishes team culture from individual obstacles."
+    },
+    {
+      "locator": "Section 6.1",
+      "fact": "Borrowed equipment fit is treated as a coaching concern."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the cover, contents and sections 2 and 6 of the 51-page school coaching PDF.",
+    "note": "Retrieved 200 https://www.wuha.org.nz/uploads/6/1/4/5/6145499/word_wuha_manual_6.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Wellington Underwater Hockey Association",
+    "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/word_wuha_manual_6.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-beginners",
+    "article:first-session"
+  ]
+}

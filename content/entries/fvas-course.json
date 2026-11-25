@@ -1,0 +1,58 @@
+{
+  "id": "fvas-course",
+  "title": "FVAS / Sportsub introduction to underwater hockey 2026–2027",
+  "inventoryIds": [
+    "coaching:sources:fvas-course"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "Coach education",
+  "tags": [
+    "instruction",
+    "coach development"
+  ],
+  "summary": "An August 2026 course announcement describes the Venezuelan federation’s online introduction to hockey. Prospective participants can see the entry requirements, completion certificate, teaching topics and published study window before deciding whether to enrol.",
+  "sections": [
+    {
+      "heading": "Format and eligibility",
+      "paragraphs": [
+        "Sportsub and the Venezuelan underwater federation describe an asynchronous distance course on the Sportsub academy’s Moodle installation. Miguel Cedeño is named as principal instructor, with invited international contributors. The advertised workload is twenty academic hours including independent study, and participants work at their own pace after starting. The published availability window runs from 31 August 2026 to 31 December 2027. Participants must be at least fourteen at the start and have previous experience with underwater activities or aquatic sports. The announcement also calls for a willingness to learn and practise hockey. It lists a price of US$35, payable in bolívares at the official rate at payment. These are details of the named course offering, rather than a general tariff or eligibility rule for hockey in Venezuela."
+      ]
+    },
+    {
+      "heading": "What participants are being prepared for",
+      "paragraphs": [
+        "The syllabus starts with the sport’s history and its national and international organisation, then describes personal gear, pool equipment, playing area, time, positions and basic rules. The next unit takes the reader from individual technique to collective tactics and introductory exercises. A section on the sport worldwide includes national and international championships. The final suggestions include starting a team or club and adapting to local circumstances. That range makes the announcement relevant to someone organising a first group as well as a player looking for a theoretical introduction. The award identified here is a digital certificate of participation endorsed by Sportsub and FVAS, made available on completion. The closing paragraph points to a further course for coaches of collective underwater sports."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Date and delivery",
+      "fact": "The announcement is dated 23 August 2026 and specifies fully online delivery."
+    },
+    {
+      "locator": "Participant requirements",
+      "fact": "Previous aquatic experience is listed in addition to the minimum age."
+    },
+    {
+      "locator": "Course contents",
+      "fact": "Local adaptations and establishing a team appear near the end of the outline."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.fvas.com.ve/curso-intro-hockeysub-2026-2027/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Sportsub / FVAS",
+    "url": "https://www.fvas.com.ve/curso-intro-hockeysub-2026-2027/",
+    "language": "Spanish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "article:formations"
+  ]
+}

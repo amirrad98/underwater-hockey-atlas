@@ -1,0 +1,61 @@
+{
+  "id": "uwhportal",
+  "title": "Underwater Hockey Portal",
+  "inventoryIds": [
+    "world:sources:uwhportal"
+  ],
+  "category": "competition",
+  "subcategory": "tournament-platforms",
+  "tags": [
+    "UWH Portal",
+    "fixtures",
+    "club management"
+  ],
+  "summary": "UWH Portal describes how organizers manage tournament draws and how players follow them. The same platform advertises weekly practice registration and club communication. Its event cards show named examples across several countries, with dates and venues provided by the people maintaining the listings.",
+  "sections": [
+    {
+      "heading": "From a tournament to a court assignment",
+      "paragraphs": [
+        "The homepage identifies a sequence of tournament functions: construct a round robin, advance through a bracket, schedule games in the pool and assign referees. For a player, those functions come together as a practical question about the next match or officiating duty. The mobile description says that schedules and scores update as matches finish and that notifications can relay a reassignment of the court or a change affecting a team. This is the platform’s description of its services; the public homepage does not certify that every organizer maintains every event in the same way.",
+        "The inspected event carousel included club championships in Stellenbosch, a potluck tournament in Los Angeles and an international three-on-three event in Medellín. It also listed an Australian national championship in Hobart in January 2027. The range makes the portal useful for finding events of different sizes without assuming every listing is a world or national championship."
+      ]
+    },
+    {
+      "heading": "What the club tools add",
+      "paragraphs": [
+        "A captain can use the club side for weekly practice responses, attendance, dues and roster management. The phone-app section separately describes club chats, replies and push notifications, including practical messages such as coordinating transport. Someone looking up a local practice consequently has a different route from someone checking an international bracket.",
+        "For source attribution, a card on the homepage is a starting point. Individual event pages retain more precise administrative evidence, including registration cutoffs and attached captains’ notes for the Canadian nationals. Reading an event record preserves the connection between a tournament date and its specific organizer."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Tournaments & Fixtures",
+      "fact": "The homepage advertises automated round robins and referee assignments."
+    },
+    {
+      "locator": "Clubs & Training",
+      "fact": "Attendance and dues management are listed among captain functions."
+    },
+    {
+      "locator": "Global Events & Tournaments",
+      "fact": "The displayed Hobart event is dated January 2027."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwhportal.com/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWH Portal / Atlantis Sports",
+    "url": "https://uwhportal.com/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "canada-nationals-2026",
+    "article:world-guide"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "science-hemoptysis",
+  "title": "Lung physiology at play: hemoptysis due to UWH",
+  "inventoryIds": [
+    "world:sources:science-hemoptysis"
+  ],
+  "category": "history-science",
+  "subcategory": "case-reports",
+  "tags": [
+    "medical case report",
+    "hemoptysis",
+    "study design"
+  ],
+  "summary": "A 2014 case report describes a competitive underwater hockey player who coughed blood after strenuous games. The authors distinguish their patient’s observed history from their proposed explanation involving pressure changes in the lung’s small blood vessels.",
+  "sections": [
+    {
+      "heading": "What happened in the reported case",
+      "paragraphs": [
+        "A 34-year-old man presented to an emergency department after coughing up bright red blood following a demanding game. He recalled two similar episodes after earlier games. The authors describe him as a nonsmoker with no history of respiratory disease. At presentation his vital signs and physical examination were unremarkable. The article reports normal blood tests and a normal chest radiograph; the CT angiogram showed no evidence of pulmonary embolism. These findings are part of the clinical investigation of one patient and cannot determine the cause of similar symptoms in somebody else.",
+        "The repeated association with intense games was an important feature of this history. It gave the authors a reason to consider exertion and immersion together. There was no comparison group of players with or without symptoms. A case report therefore cannot supply an incidence rate for the sport."
+      ]
+    },
+    {
+      "heading": "The authors’ proposed explanation",
+      "paragraphs": [
+        "The discussion proposes that several demands acting together stressed the pulmonary capillaries. Strenuous exercise increased the circulation required, immersion redistributed blood centrally and pressure changes in the chest may have contributed. The authors present capillary stress failure as their explanation for the case. They did not measure each proposed mechanism during the symptomatic games.",
+        "The article compares reports from other aquatic activities while preserving differences in how each sport is practised. Its research value is the description of a clinical presentation and a mechanism to investigate. It gives no player-specific thresholds for exertion or time underwater and supplies no basis for reproducing the conditions as an exercise."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Case report, section 2",
+      "fact": "The patient described two previous episodes after games."
+    },
+    {
+      "locator": "Case report, investigations",
+      "fact": "Chest imaging did not show a pulmonary embolus."
+    },
+    {
+      "locator": "Discussion, section 3",
+      "fact": "The authors explicitly frame the mechanism as a hypothesis."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read PubMed PMID 26029522 and the Introduction, Case report and Discussion in the linked PMC full text via NCBI EFetch.",
+    "note": "Full text available as https://pmc.ncbi.nlm.nih.gov/articles/PMC3969602/ . Retrieved 203 https://pubmed.ncbi.nlm.nih.gov/26029522/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Respiratory Medicine Case Reports",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26029522/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "uwh-injury-study-2024",
+    "article:safety"
+  ]
+}

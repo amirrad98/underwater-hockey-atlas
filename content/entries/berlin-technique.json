@@ -1,0 +1,59 @@
+{
+  "id": "berlin-technique",
+  "title": "Sporttaucher Berlin underwater hockey",
+  "inventoryIds": [
+    "coaching:sources:berlin-technique"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "Individual and team skills",
+  "tags": [
+    "Germany",
+    "flick",
+    "spacing"
+  ],
+  "summary": "A Berlin club that dates its own hockey play to 2017 explains why the front edge of a stick matters, where the goal actually scores and how passing distance changes when opponents close the space between teammates.",
+  "sections": [
+    {
+      "heading": "The puck, the stick and the open goal",
+      "paragraphs": [
+        "The club describes sticks with a sloping front edge that helps lift the puck from the bottom. It notes that small shape changes can be felt by the player and that players carry a white and a black stick. The puck description distinguishes the lead core, a softer ring around the outside and harder sliding surfaces, then mentions fully coated versions. The distinction between the whole goal and its trough is especially helpful. Berlin gives the overall width as 3.36 metres and the length of the scoring channel as three metres. Ramps lead in from the front and sides. A back plate rises on the wall side, and the club explains why hitting the scoring surface can count even if the puck does not remain lying in the channel."
+      ]
+    },
+    {
+      "heading": "Team spacing changes the pass",
+      "paragraphs": [
+        "The starting example gives each team three attackers and three defenders. The centre forwards head for the puck on the starting signal, then try to put it into a teammate’s possession. In open space a pass might travel two or three metres. When the opposition restricts the gap, the same aim can be achieved with a direct transfer between sticks. Accuracy and spacing have to be interpreted together. The technique list includes guiding, controlling, protecting and taking the puck as well as shooting. The club calls particular attention to the flick as a throwing movement of the puck with the stick. Short practice games can put these actions back into context. Any pool work involving breath holds requires supervision, ordinary breathing and freedom to surface at once without chasing a target."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Stick section",
+      "fact": "Berlin illustrates variation in shape while specifying a bounding box for the stick."
+    },
+    {
+      "locator": "Goal section",
+      "fact": "The described scoring channel is twelve centimetres wide and two centimetres deep."
+    },
+    {
+      "locator": "Positions and roles",
+      "fact": "The defensive task list includes distributing the puck to the forwards."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://sporttaucher-berlin.de/unterwasser-hockey/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Sporttaucher Berlin",
+    "url": "https://sporttaucher-berlin.de/unterwasser-hockey/",
+    "language": "German",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:passing",
+    "article:equipment"
+  ]
+}

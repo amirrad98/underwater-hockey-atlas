@@ -1,0 +1,61 @@
+{
+  "id": "uwhreferees-hub",
+  "title": "UWHReferees.org",
+  "inventoryIds": [
+    "rules:resources:uwhreferees-hub"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "referee-education",
+  "tags": [
+    "committee",
+    "official opportunities",
+    "assessment"
+  ],
+  "summary": "The referee committee’s hub brings together rule references, forms, conduct documents and international opportunities. Its public labels distinguish drafts, future resources and closed deadlines. That context is important when the same page offers both training material and an invitation to apply for an event.",
+  "sections": [
+    {
+      "heading": "A quick-reference shelf for different tasks",
+      "paragraphs": [
+        "The Instant View group begins with Rules of Play version thirteen and a separate tournament regulations document. The conduct material appears in two forms: a long CMAS version and a tournament signature version. A person seeking something to sign therefore has a different destination from someone studying the full discussion of conduct. The management plan is labelled draft four. The Level 3 assessment form is described as covering five languages, and the fitness test is explicitly marked as forthcoming. A line in the index is not evidence that a final test was available for use.",
+        "The site also links foul commentary in English, French and Spanish. It keeps those books in the links group rather than equating them with the rulebook. This distinction helps a new official choose between the governing document, an assessment form and an author’s explanation of fouls."
+      ]
+    },
+    {
+      "heading": "An invitation that carries its own deadline",
+      "paragraphs": [
+        "The opportunities section describes the 2027 elite world championship in Clermont-Ferrand, France, scheduled for 14–24 April. The page lists an October 2026 expression-of-interest and application period and identifies 31 October as the deadline. A visible sign-up link in November does not, by itself, extend that deadline. A purchase period in December is described for people who have been selected.",
+        "The committee describes its responsibilities as managing referee training and overseeing referee operations at CMAS hockey tournaments. Its composition includes a director, deputy director, rules director and an additional member. Those organizational details explain why the hub contains both educational and tournament material."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Instant View",
+      "fact": "The Level 3 form is marked as available in five languages."
+    },
+    {
+      "locator": "Current Referee Opportunities",
+      "fact": "The published application deadline is 31 October 2026."
+    },
+    {
+      "locator": "Committee description",
+      "fact": "The committee identifies both training and tournament oversight functions."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://uwhreferees.org/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "CMAS UWH Referee Committee, UWHReferees.org",
+    "url": "https://uwhreferees.org/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

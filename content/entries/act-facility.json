@@ -1,0 +1,61 @@
+{
+  "id": "act-facility",
+  "title": "Lakeside Leisure Centre ACT directions",
+  "inventoryIds": [
+    "world:sources:act-facility"
+  ],
+  "category": "world",
+  "subcategory": "oceania",
+  "tags": [
+    "facility access",
+    "Greenway",
+    "Australia"
+  ],
+  "summary": "The leisure centre’s own directions explain how to reach the Greenway facility by road and bus and describe its parking arrangements. They supply independent evidence about access to the venue used in the ACT club listing, while the club remains the source for when hockey takes place.",
+  "sections": [
+    {
+      "heading": "Read the directions from the facility side",
+      "paragraphs": [
+        "The centre describes its position in Greenway relative to the lake and city centre. In the Driving section it suggests access by the Tuggeranong highway and gives an approximate seventeen-minute drive from the city centre. That is the operator’s orientation for visitors. It is not a measured journey time for a particular day or a precise location for the playing court inside the building. A traveller comparing map results should first identify the centre and its suburb, then use the access guidance.",
+        "The parking paragraph places free parking directly outside and says accessible parking is available. It does not tell a visitor whether a particular bay will be empty at practice time. That distinction matters if someone is working backward from a fixed pool booking."
+      ]
+    },
+    {
+      "heading": "Match the bus stop with the hockey listing",
+      "paragraphs": [
+        "For public transport the page names route R4 and the Lakeside Leisure Centre stop on Anketell Street. The street and centre names provide a more useful cross-check for arrival than a pin for Greenway as a whole. The ACT club’s own notice independently places its Thursday social game at Lakeside. The club and the facility are answering different practical questions.",
+        "Together the sources let an Atlas reader connect a team’s stated venue with the operator’s suggested arrival route. The centre’s directions alone contain no team registration, beginner equipment offer or session time. A visit for hockey therefore still depends on the organizer’s session information as well as access to the building."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Driving",
+      "fact": "The operator identifies the location as Greenway."
+    },
+    {
+      "locator": "Parking",
+      "fact": "The site identifies free parking outside the centre."
+    },
+    {
+      "locator": "Public Transport",
+      "fact": "The suggested R4 stop is named for the facility on Anketell Street."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the source through the web retrieval service after direct HTTP access failed.",
+    "note": "The public facility directions were readable using the secondary retrieval service. Retrieved 403 https://www.lakesideleisure.com.au/contact/getting-here/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Lakeside Leisure Centre",
+    "url": "https://www.lakesideleisure.com.au/contact/getting-here/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "act-club",
+    "article:world-guide"
+  ]
+}

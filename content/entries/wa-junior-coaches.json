@@ -7,46 +7,48 @@
   "category": "clubs",
   "subcategory": "junior-programmes",
   "tags": [
-    "junior coaching",
-    "team management"
+    "Western Australia",
+    "selection",
+    "junior coaches"
   ],
-  "summary": "The coaching inventory describes a Western Australian document for people responsible for junior teams. Its account of version 2.3 concerns selection, communication and player development. The document could not be retrieved during this review, so the scope here is limited to the earlier record.",
+  "summary": "Version 2.3 of the Western Australian junior state coach guidelines distinguishes the selection of coaches from the selection of players. The opening pages identify who assesses each group and describe how coaches are expected to work with young players, captains and officials.",
   "sections": [
     {
-      "heading": "What the catalog records",
+      "heading": "Two selection processes",
       "paragraphs": [
-        "The catalog dates version 2.3 to 14 January 2024 and describes a twelve-page association document. Its subject is the work of a junior team coach, including how players are selected fairly and how the team is managed. The version and date identify the particular guidance the earlier researcher inspected."
+        "The association aims to invite written applications for state coaching positions three to six months before the tournament. A panel including the coaching coordinator assesses applicants and recommends coaches to the committee for approval. If a team attracts no nomination or the panel cannot identify a suitable candidate, the guidelines allow several responses: consider someone who applied for a different team, seek additional information or reopen applications.",
+        "Player selection happens after the coach’s appointment. The manager calls for nominations and gives players a deadline. Two selectors join the coach to assess candidates at three selections, and the panel also recommends a captain. The document asks readers to consult the state team selection guidelines and WA bylaws alongside these coaching guidelines."
       ]
     },
     {
       "heading": "What we could not verify",
       "paragraphs": [
-        "On 25 November 2026 the named host failed to resolve on two requests. Without the PDF it was impossible to check the wording of a responsibility, who appoints the coach or how a selection decision is reviewed. This account therefore attributes those subject areas to the catalog."
+        "The host failed DNS resolution on both direct requests on 25 November 2026. A cached PDF preview exposed the first two pages, but a request to inspect further pages failed. The conduct guidance on the opening page asks coaches to plan sessions or arrange cover, treat players equitably, communicate feedback respectfully and work professionally with officials. The role descriptions referenced at the back and the full list of eligibility conditions could not be inspected. This entry is limited to the readable preview of those first pages."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "Catalog, versionDate",
-      "fact": "The recorded edition is 2.3."
+      "locator": "Page 1, heading",
+      "fact": "The displayed version is 2.3 dated 14 January 2024."
     },
     {
-      "locator": "Catalog, access",
-      "fact": "The original reviewer described a twelve-page PDF."
+      "locator": "Page 2, Team Selections",
+      "fact": "The coach joins two selectors for the player assessments."
     },
     {
-      "locator": "Catalog, notes",
-      "fact": "The entry concerns team organization and coaching governance."
+      "locator": "Page 2, State Coach Selection Process",
+      "fact": "The committee receives recommendations from an assessment panel."
     }
   ],
   "access": {
-    "status": "unavailable",
+    "status": "partial",
     "checkedOn": "2026-11-25",
-    "method": "Attempted the catalogued address twice. See the HTTP retrieval observations.",
-    "note": "On 25 November 2026 the named host failed to resolve on two requests. Without the PDF it was impossible to check the wording of a responsibility, who appoints the coach or how a selection decision is reviewed. This account therefore attributes those subject areas to the catalog. No HTTP response from https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf via 2 HTTP requests."
+    "method": "Read cached PDF pp. 1–2 through web retrieval; two direct requests failed DNS.",
+    "note": "The remainder of the 12-page PDF was not accessible for review. Retrieved 000 https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf via 2 HTTP requests."
   },
   "attribution": {
-    "publisher": "Western Australia junior coaching guidelines (catalog attribution)",
+    "publisher": "WA Underwater Hockey",
     "url": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
     "language": "English",
     "rights": "Original editorial summary. The publisher retains rights to the underlying work."

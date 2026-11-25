@@ -1,0 +1,201 @@
+{
+  "id": "wuha-l1-course",
+  "title": "Referee L 1 Course Videos and Documents",
+  "inventoryIds": [
+    "rules:resources:wuha-l1-course"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "Referee education",
+  "tags": [
+    "New Zealand",
+    "Level 1",
+    "signals"
+  ],
+  "summary": "Wellington’s first-level referee course assembles a quick reference, formal standard, rules manuals, presentations, a practical assessment form and a collection of short explanatory videos. The association credits the video developers at the 2019 World Championships.",
+  "sections": [
+    {
+      "heading": "Preparing for an assessment",
+      "paragraphs": [
+        "The page first pairs the quick reference with the CMAS Level 1 standard. It then identifies its rule references separately, naming the February 2025 rules of play and the 2025 tournament regulations. This arrangement gives a learner sources for different questions. The short guide helps recall an action, the standard sets out what a candidate is expected to do, and the manuals locate the formal competition provisions. The presentation list begins with orientation and an introduction, then covers game procedures, the responsibilities of officials, rules and signals. A separate positioning presentation explicitly concerns a crew of three referees. The listed practical assessment is a downloadable New Zealand Level 1 water assessment form. It gives the practical part of the course an identifiable document of its own."
+      ]
+    },
+    {
+      "heading": "Use the clips to distinguish related decisions",
+      "paragraphs": [
+        "The recordings include the starting procedure, scoring process, equal puck and advantage puck. A second cluster names situations an official might see during play, such as a false start, illegal advancement, holding the barrier or using a free arm. For example, stopping the puck illegally and gaining an advantage through obstruction have their own video titles. Treating all physical contact as one category would miss the distinction the course makes between decisions about the puck and decisions about an opponent’s freedom of movement. Penalty shot, penalty goal and the penalty area also receive separate recordings. The credited films come from the 2019 Worlds team, while the listed manuals are newer. The descriptions in this entry identify topics from Wellington’s course labels and the video publisher’s metadata."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Reference Rules Manuals",
+      "fact": "Wellington names separate 2025 documents for playing rules and tournament organisation."
+    },
+    {
+      "locator": "Course presentations",
+      "fact": "One presentation covers fouls and penalties and another covers three-referee positioning."
+    },
+    {
+      "locator": "Video credit",
+      "fact": "The Wellington page thanks Lewis and the 2019 World Championship team."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the course page, its embedded video list and each video’s public oEmbed title.",
+    "note": "Retrieved 200 https://www.wuha.org.nz/referee-l1-course-videos-and-documents.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Wellington Underwater Hockey Association",
+    "url": "https://www.wuha.org.nz/referee-l1-course-videos-and-documents.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "wuha-l1-standard"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "The Referee's",
+      "summary": "Wellington includes this lesson on the referee's in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=UbSKrg2W_XU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UbSKrg2W_XU"
+    },
+    {
+      "provider": "youtube",
+      "title": "The Kit",
+      "summary": "Wellington includes this lesson on equipment used by officials in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=ywsCHKXi_mI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ywsCHKXi_mI"
+    },
+    {
+      "provider": "youtube",
+      "title": "Starting Play",
+      "summary": "Wellington includes this lesson on how the start is administered in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=uh7H0yqzAPw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/uh7H0yqzAPw"
+    },
+    {
+      "provider": "youtube",
+      "title": "The Scoring Process",
+      "summary": "Wellington includes this lesson on how officials handle a score in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=p5D5WwRsGo4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/p5D5WwRsGo4"
+    },
+    {
+      "provider": "youtube",
+      "title": "Equal Puck",
+      "summary": "Wellington includes this lesson on an equal-puck restart in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=mj4l-zj1FJU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/mj4l-zj1FJU"
+    },
+    {
+      "provider": "youtube",
+      "title": "Advantage Puck",
+      "summary": "Wellington includes this lesson on the advantage-puck procedure in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=Hr8XxlIDVAc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Hr8XxlIDVAc"
+    },
+    {
+      "provider": "youtube",
+      "title": "Breaking (False Start)",
+      "summary": "Wellington includes this lesson on breaking (false start) in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=EKDFSvj7LK0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/EKDFSvj7LK0"
+    },
+    {
+      "provider": "youtube",
+      "title": "Illegal Advancement",
+      "summary": "Wellington includes this lesson on illegal advancement in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=ndw4lyVxDlk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ndw4lyVxDlk"
+    },
+    {
+      "provider": "youtube",
+      "title": "Stick Infringement",
+      "summary": "Wellington includes this lesson on stick infringement in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=v_Dy-izUZ_w",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/v_Dy-izUZ_w"
+    },
+    {
+      "provider": "youtube",
+      "title": "Obstruction and Barging",
+      "summary": "Wellington includes this lesson on obstruction and barging in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=kuns2RVBvp8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kuns2RVBvp8"
+    },
+    {
+      "provider": "youtube",
+      "title": "Puck out of Bounds",
+      "summary": "Wellington includes this lesson on puck out of bounds in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=d-YHqMC97EQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/d-YHqMC97EQ"
+    },
+    {
+      "provider": "youtube",
+      "title": "Holding the Barrier",
+      "summary": "Wellington includes this lesson on holding the barrier in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=Ek16ZqHqDv8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Ek16ZqHqDv8"
+    },
+    {
+      "provider": "youtube",
+      "title": "Illegally Stopping the Puck",
+      "summary": "Wellington includes this lesson on illegally stopping the puck in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=IkxwFAPZZbg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/IkxwFAPZZbg"
+    },
+    {
+      "provider": "youtube",
+      "title": "Delay of Game (The Corner Rule)",
+      "summary": "Wellington includes this lesson on delay of game (the corner rule) in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=juI7DgWQaPc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/juI7DgWQaPc"
+    },
+    {
+      "provider": "youtube",
+      "title": "Illegal Substitution",
+      "summary": "Wellington includes this lesson on illegal substitution in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=4nZUjTNwvdU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/4nZUjTNwvdU"
+    },
+    {
+      "provider": "youtube",
+      "title": "Illegal use of Free Arm",
+      "summary": "Wellington includes this lesson on illegal use of free arm in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=PrEQ_oZ6JdU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/PrEQ_oZ6JdU"
+    },
+    {
+      "provider": "youtube",
+      "title": "Unsportsmanlike Conduct",
+      "summary": "Wellington includes this lesson on unsportsmanlike conduct in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=fhYjlDVpuKE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/fhYjlDVpuKE"
+    },
+    {
+      "provider": "youtube",
+      "title": "Penalty Shot",
+      "summary": "Wellington includes this lesson on penalty shot in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=Re7Q20rzx-4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Re7Q20rzx-4"
+    },
+    {
+      "provider": "youtube",
+      "title": "Penalty Goal",
+      "summary": "Wellington includes this lesson on penalty goal in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=pW3Jg3Q_6Rg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/pW3Jg3Q_6Rg"
+    },
+    {
+      "provider": "youtube",
+      "title": "The Sin Bin",
+      "summary": "Wellington includes this lesson on the penalty area and time penalties in its Level 1 course. The topic is identified by the course listing and publisher title.",
+      "watchUrl": "https://www.youtube.com/watch?v=9RBVe2-Chlo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/9RBVe2-Chlo"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "uwhnews",
+  "title": "UWH NEWS streams",
+  "inventoryIds": [
+    "coaching:sources:uwhnews",
+    "coaching:mediaLinks:media-1-ffessm-video"
+  ],
+  "category": "competition",
+  "subcategory": "Match broadcasts",
+  "tags": [
+    "France",
+    "youth",
+    "three on three"
+  ],
+  "summary": "The broadcaster’s streams tab groups together court coverage, commentary, youth championships and studio programmes. Its own programme labels make it possible to distinguish different age groups, game formats and rounds when several uploads belong to a single event.",
+  "sections": [
+    {
+      "heading": "How to recognise a competition in the listing",
+      "paragraphs": [
+        "The channel lists the French division-one opening round for 2026–27 with individual records for the two days, the two courts and the commentary. Look for the round, day and court together when identifying a recording. At Le Puy the titles use a similar arrangement for the sixth season of the youth Opens series. The court feeds there carry the six-against-six label and the event is described as a single stage. The Cahors entries in the same season are different. They identify an opening stage played three against three, with a record for each day. Looking only at the series name would bring full-team and small-sided hockey together and could give a misleading impression of the amount of space or the number of players involved."
+      ]
+    },
+    {
+      "heading": "Age groups and programmes away from a single court",
+      "paragraphs": [
+        "The Lagny-sur-Marne recordings name the French championship season 2025–26. Some of the titles distinguish benjamins from cadets on the same day. Others identify commentary or the podiums, making the presentation of results a separate item from following a game. The listing also includes a regional divisional playoff at Chelles, and day and court feeds for the final stage of the fifth Opens season at Sarcelles. Episodes of the channel’s On Avoine programme appear alongside these event recordings. Their episode and season numbers serve a different purpose from championship stages. This index describes what the broadcaster has labelled. It does not assign a final score or identify an individual play from an unviewed recording."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Streams, Cahors",
+      "fact": "Both day records specify three against three in the first stage."
+    },
+    {
+      "locator": "Streams, Lagny-sur-Marne",
+      "fact": "The podium recording is labelled separately from the youth divisions."
+    },
+    {
+      "locator": "Streams, Le Puy",
+      "fact": "The youth league titles specify season six and identify two courts."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read publisher channel description and structured programme metadata from the live YouTube Streams tab.",
+    "note": "Retrieved 200 https://www.youtube.com/@UWHNEWS/streams via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "UWH NEWS",
+    "url": "https://www.youtube.com/@UWHNEWS/streams",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "ffessm-video"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Cahors, second day",
+      "summary": "The channel labels this the second day of the opening three-on-three stage in season six. This description uses the broadcast title.",
+      "watchUrl": "https://www.youtube.com/watch?v=VIOVeGV1daU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VIOVeGV1daU"
+    },
+    {
+      "provider": "youtube",
+      "title": "Lagny-sur-Marne, benjamins",
+      "summary": "The channel identifies the younger division on day two of the 2025–26 French championship. The programme metadata supplies the division and date range.",
+      "watchUrl": "https://www.youtube.com/watch?v=frl_3T-Op_E",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/frl_3T-Op_E"
+    },
+    {
+      "provider": "youtube",
+      "title": "Le Puy, youth court one",
+      "summary": "The broadcaster identifies day two of the youth six-on-six stage at Le Puy. The title locates the feed on the first court.",
+      "watchUrl": "https://www.youtube.com/watch?v=2wjvpWvnfO4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/2wjvpWvnfO4"
+    }
+  ]
+}

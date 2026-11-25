@@ -1,0 +1,59 @@
+{
+  "id": "core-pucks",
+  "title": "Core UWH Gear: multi-puck order listing",
+  "inventoryIds": [
+    "suppliers:sources:core-pucks"
+  ],
+  "category": "equipment",
+  "subcategory": "club-equipment",
+  "tags": [
+    "pucks",
+    "bulk orders",
+    "historical listing"
+  ],
+  "summary": "The Core source record describes an earlier quantity-order option for underwater hockey pucks. It was preserved as evidence for club purchasing. The linked product now resolves to a missing page, so the earlier quantity and colour details remain historical.",
+  "sections": [
+    {
+      "heading": "What the earlier observation supports",
+      "paragraphs": [
+        "The supplier research records a listing for orders of six or more pucks. It also notes that other colours were available by request. These details explain why a single product page was cited in an account of buying equipment for a group. They do not establish a bulk unit price or the number of pucks that can be ordered today."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 the English product address redirected to a shorter product path that returned HTTP 404. The retry reached the same missing page. Without a current product description, the quantity condition and colour options here rely exclusively on the earlier supplier observation. No present stock, substitute product or shipping charge was verified."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Supplier source, evidenceSummary",
+      "fact": "The original quantity observation concerned at least six pucks."
+    },
+    {
+      "locator": "Supplier source, colour note",
+      "fact": "Alternative colours were recorded as requiring a request."
+    },
+    {
+      "locator": "Direct URL check",
+      "fact": "The redirected product path responded with a missing-page error."
+    }
+  ],
+  "access": {
+    "status": "unavailable",
+    "checkedOn": "2026-11-25",
+    "method": "Fetched original URL twice and followed both redirects; secondary retrieval failed.",
+    "note": "Retrieved 404 https://coreuwhgear.com/product/6x-underwater-hockey-puck/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Core UWH Gear",
+    "url": "https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "core-shipping",
+    "article:equipment"
+  ]
+}

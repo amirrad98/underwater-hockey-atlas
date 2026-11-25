@@ -1,0 +1,61 @@
+{
+  "id": "wuha-signals-course",
+  "title": "Level 1 Course Section 5: Rules and Signals",
+  "inventoryIds": [
+    "rules:resources:wuha-signals-course"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "referee-education",
+  "tags": [
+    "hand signals",
+    "restarts",
+    "training slides"
+  ],
+  "summary": "Section five of this Level 1 course uses signals to connect what the officials see with what happens next. Its opening examples compare starting the match with restarting after a goal, then explain which pieces of information a referee’s signals should communicate.",
+  "sections": [
+    {
+      "heading": "Observe the two groups before the buzzer",
+      "paragraphs": [
+        "The setup slide places players at their respective walls with a hand visible and substitutes in the substitution area. It directs the three water referees to take their positions and use a raised hand to show readiness. The chief referee gives advance warnings. The slide specifies thirty seconds before starting play or the second half and fifteen seconds before the end of a timeout. These are instructions from this training material and should be checked against the applicable match regulations when used at an event.",
+        "The following example considers the restart after a goal. Teams again return to their walls. The slide describes a wait of up to thirty seconds and conditions under which the chief can restart sooner, including readiness of the scoring team and signals from the water referees. The two examples explain why observing a raised hand alone does not tell a spectator which stage of a match they are watching."
+      ]
+    },
+    {
+      "heading": "Three questions a signal has to answer",
+      "paragraphs": [
+        "The opening hand-signals guidance separates the type of infringement, the team against which it is called and the action the referee intends to take. A trainee who recognizes the gesture for a foul still has to communicate the direction and outcome. The presentation asks for clear, prompt movements so that players and the other officials can follow the decision.",
+        "As an exercise in reading the material, a trainee can describe a stoppage in those three parts before looking at the corresponding example. That approach uses the slides to understand officiating communication without treating a historical training deck as a substitute for the current rulebook."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Setup at the Start of the Game",
+      "fact": "Substitutes are shown as a separate readiness check."
+    },
+    {
+      "locator": "Setup to Restart the Game after Goal",
+      "fact": "The slide permits an earlier restart under stated readiness conditions."
+    },
+    {
+      "locator": "Part One, guidelines",
+      "fact": "The guidance distinguishes the infringement, the team and the action."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the PDF training slides, particularly Section 5 opening restart examples and Part One on hand signals.",
+    "note": "Retrieved 200 https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Referee Committee",
+    "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_ref_training_course_section5_rules_and_signals.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

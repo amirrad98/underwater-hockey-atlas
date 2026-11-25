@@ -1,0 +1,59 @@
+{
+  "id": "uwhref-l3-assessment",
+  "title": "L 3 Assessment Form (5 Languages)",
+  "inventoryIds": [
+    "rules:resources:uwhref-l3-assessment"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "Referee assessment",
+  "tags": [
+    "Level 3",
+    "scorekeeper",
+    "timekeeper"
+  ],
+  "summary": "A public assessment grid breaks referee performance into observable actions across several roles. Its scoring columns sit alongside descriptions of the standard and guidance about what an assessor should look for, including duties performed out of the water.",
+  "sections": [
+    {
+      "heading": "An assessment record has more than a numeric mark",
+      "paragraphs": [
+        "The grid places the relevant standard beside a description of how it is assessed. Performance columns run from six down to one and there is space for an action plan. That arrangement allows an assessor to distinguish what is expected from the observation that supports a rating and the work a candidate might do next. One historically dated fitness row distinguishes the format for round-robin duties from the format for playoff and finals duties. Its accompanying note explicitly discusses the 2023 championship and a change to the opening lengths of the test. Treating those figures as a current personal training prescription would lose their date and their purpose. The sheet assesses official duties and is especially informative about the division of work between different members of a referee team."
+      ]
+    },
+    {
+      "heading": "What the deck assistants contribute",
+      "paragraphs": [
+        "The timekeeper section puts communication alongside accuracy. It asks the official to repeat relevant calls, alert the chief if a timeout request from the water was missed, and keep the chief informed about remaining time in the match and penalty box. The last two minutes and timeouts receive specific mention. The scorer section has a different documentary responsibility. It calls for a completed score sheet and necessary signatures, and for keeping track of warnings and identifying repeat offenders to the chief so escalation can be considered. Both assistants are asked to watch for substitution problems and false starts. A good assessment therefore looks for information travelling from the assistants back to the chief as well as instructions travelling from the chief to them."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Rows 68–71",
+      "fact": "The timekeeper has separate criteria for alertness, managing time and supporting the chief."
+    },
+    {
+      "locator": "Row 75",
+      "fact": "Readiness of the completed and signed score sheet is an observable outcome."
+    },
+    {
+      "locator": "Row 76",
+      "fact": "Warnings and repeat offenders belong in the feedback supplied by the scorer."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the public Google Sheets HTML grid with row numbers and assessment descriptors.",
+    "note": "Retrieved 200 https://docs.google.com/spreadsheets/d/1uuFyTbr_cJpySXvrMBwop2FbC3ImNRc8/edit?ouid=104895291579976525334&rtpof=true&sd=true&usp=drive_link via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "UWH Referees",
+    "url": "https://docs.google.com/spreadsheets/d/1uuFyTbr_cJpySXvrMBwop2FbC3ImNRc8/edit?ouid=104895291579976525334&rtpof=true&sd=true&usp=drive_link",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "wuha-l1-standard"
+  ]
+}

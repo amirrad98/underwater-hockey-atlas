@@ -1,0 +1,60 @@
+{
+  "id": "flick-research",
+  "title": "Flick biomechanics study",
+  "inventoryIds": [
+    "coaching:sources:flick-research",
+    "world:sources:science-flick"
+  ],
+  "category": "history-science",
+  "subcategory": "biomechanics",
+  "tags": [
+    "flick",
+    "kinematics",
+    "laboratory study"
+  ],
+  "summary": "Seventeen underwater hockey players took part in a laboratory study of the flick. Two underwater cameras captured joint motion. The authors also compared movement and pass distance before and after six weeks of exercises. This account draws on the published abstract indexed by PubMed.",
+  "sections": [
+    {
+      "heading": "What the cameras and follow-up measured",
+      "paragraphs": [
+        "The authors report a mean participant age of 26.2 years and mean playing experience of 6.2 years. They used motion analysis to examine the shoulder, elbow, wrist and body as the stick took the puck through the flick. Describing that action is one part of the study. A second comparison followed the participants through the Thrower’s Ten program and measured flick distance again at six weeks. The abstract reports changes in elbow and wrist extension, body rotation and throwing distance across the two measurements. Those are measured laboratory outcomes, distinct from effects on scoring in an actual match."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The public journal record retrieved on 25 November 2026 contained the abstract and citation. The complete protocol, individual results and full discussion were not available in the material inspected. In particular, the abstract provides no evidence that the observed improvement protects against injury. A coach may use this record to identify a study of the movement, but an individual exercise prescription cannot be derived from its before-and-after summary."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Abstract, methods",
+      "fact": "Two underwater cameras supplied the movement observations."
+    },
+    {
+      "locator": "Abstract, design",
+      "fact": "The authors describe the work as a descriptive laboratory study."
+    },
+    {
+      "locator": "Citation",
+      "fact": "The paper appears in volume 33 of the Journal of Sport Rehabilitation."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Retrieved the matching PubMed record as XML through NCBI Entrez EFetch after the HTML endpoint returned a cookie prompt.",
+    "note": "Read the indexed abstract of PMID 39117311, DOI 10.1123/jsr.2024-0004. Retrieved 203 https://pubmed.ncbi.nlm.nih.gov/39117311/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Deniz and colleagues, Journal of Sport Rehabilitation",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "atlantis-flick",
+    "article:passing"
+  ]
+}

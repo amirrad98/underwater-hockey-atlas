@@ -1,0 +1,104 @@
+{
+  "id": "ffessm-video",
+  "title": "FFESSM direct-video hub",
+  "inventoryIds": [
+    "coaching:sources:ffessm-video",
+    "wiki:sources:ffessm-video"
+  ],
+  "category": "competition",
+  "subcategory": "Match broadcasts",
+  "tags": [
+    "France",
+    "Division 1",
+    "livestream"
+  ],
+  "summary": "The federation’s direct-video page provides six feeds for the opening round of French division one at Sarcelles. Each day has a commentary option and separate coverage for courts one and two, so a viewer can choose a day and playing area.",
+  "sections": [
+    {
+      "heading": "Find the correct court",
+      "paragraphs": [
+        "The competition heading identifies the first round of the French division-one championship. Under the first day, Saturday, the federation gives commentary its own line and then labels two more choices by terrain, meaning the playing court. Sunday repeats that arrangement. Two games taking place at the same time could therefore require different links. Someone looking for a particular team will need its scheduled court as well as its day to choose the appropriate feed. A commentator’s programme has its own destination even when the day and competition are the same as the two court feeds. The page does not supply a list of fixtures, a court assignment for individual clubs or the result of a particular game."
+      ]
+    },
+    {
+      "heading": "Distinguish the page date from the event label",
+      "paragraphs": [
+        "The article displays a publication line dated 28 March 2025. The six video titles returned by YouTube’s public metadata service, however, identify the 2026–27 season, first round. Treating the article’s date as the date of every linked recording would put the material into the wrong season. Here the federation’s own day and court labels are paired with the season in the linked publisher metadata. For example, the entry for Sunday on court two corresponds to the title identifying day two, terrain two. The page also points to other federation competition material, including calendars and a photo report for the 2024 Masters championship. Those are neighbouring news items. They do not supply scores, timestamps or a commentary transcript for these six streams."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Article header",
+      "fact": "The heading places the championship round at Sarcelles."
+    },
+    {
+      "locator": "Saturday, first day",
+      "fact": "The microphone line is separate from both court links."
+    },
+    {
+      "locator": "Sunday, second day",
+      "fact": "The page provides two pool icons for the separate court feeds."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the federation broadcast listing and retrieved oEmbed titles for all six video destinations.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/direct-video via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM",
+    "url": "https://hockeysub.ffessm.fr/direct-video",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:world-guide",
+    "article:rules"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Saturday · commentary",
+      "summary": "FFESSM identifies this as the commentary feed on Saturday; the video title identifies the first division-one round of 2026–27. Summary based on programme metadata.",
+      "watchUrl": "https://www.youtube.com/watch?v=eBDjFJQQbPg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/eBDjFJQQbPg"
+    },
+    {
+      "provider": "youtube",
+      "title": "Saturday · court one",
+      "summary": "FFESSM identifies this as the court one feed on Saturday; the video title identifies the first division-one round of 2026–27. Summary based on programme metadata.",
+      "watchUrl": "https://www.youtube.com/watch?v=lnqFz5lJRkA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/lnqFz5lJRkA"
+    },
+    {
+      "provider": "youtube",
+      "title": "Saturday · court two",
+      "summary": "FFESSM identifies this as the court two feed on Saturday; the video title identifies the first division-one round of 2026–27. Summary based on programme metadata.",
+      "watchUrl": "https://www.youtube.com/watch?v=Tz-io958rJM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Tz-io958rJM"
+    },
+    {
+      "provider": "youtube",
+      "title": "Sunday · commentary",
+      "summary": "FFESSM identifies this as the commentary feed on Sunday; the video title identifies the first division-one round of 2026–27. Summary based on programme metadata.",
+      "watchUrl": "https://www.youtube.com/watch?v=5Z9qmi8LDCA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/5Z9qmi8LDCA"
+    },
+    {
+      "provider": "youtube",
+      "title": "Sunday · court one",
+      "summary": "FFESSM identifies this as the court one feed on Sunday; the video title identifies the first division-one round of 2026–27. Summary based on programme metadata.",
+      "watchUrl": "https://www.youtube.com/watch?v=WH0vgpjkwCc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/WH0vgpjkwCc"
+    },
+    {
+      "provider": "youtube",
+      "title": "Sunday · court two",
+      "summary": "FFESSM identifies this as the court two feed on Sunday; the video title identifies the first division-one round of 2026–27. Summary based on programme metadata.",
+      "watchUrl": "https://www.youtube.com/watch?v=USHWOtB_Xcg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/USHWOtB_Xcg"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ffessm-vol2",
+  "title": "Règles françaises: Volume 2, Règles du jeu",
+  "inventoryIds": [
+    "rules:resources:ffessm-vol2"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "national-documents",
+  "tags": [
+    "France",
+    "edition differences",
+    "refereeing"
+  ],
+  "summary": "The front matter of the French playing rules teaches readers how to recognize a national amendment. This February 2025 French volume identifies an international baseline from November 2022. Its paired version labels and article prefixes are essential for citing it accurately.",
+  "sections": [
+    {
+      "heading": "Which version applies to a passage",
+      "paragraphs": [
+        "Page two describes a French adaptation of the international CMAS rules. When the national and international wording differs, the document includes both so a reader can identify the difference. The Wi prefix denotes an international-only article and Fr denotes a French-only article. A clause without a prefix applies in both settings as described by this edition. The document identifies French version 12.1 and international version 12.0. Treating the French publication month as the date of a new international edition would lose that distinction.",
+        "The revision history on the same page calls the February 2025 French changes minor corrections. It separately records the introduction of a one-minute penalty in the October 2022 French revision. The contents page places signals in section 13, timing in section 14 and advantage in section 16."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "On 25 November 2026 the inventoried direct file returned a missing-page response on two attempts. An earlier cached copy supplied the cover, preamble and contents, but a further retrieval for the detailed clauses returned 404. The edition information above comes from that preview. It cannot establish which replacement document the federation currently applies at an individual French competition."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Cover",
+      "fact": "The volume is titled as the second volume, on playing rules."
+    },
+    {
+      "locator": "Preamble, p. 2",
+      "fact": "Unprefixed articles are shared by both versions described."
+    },
+    {
+      "locator": "Contents, p. 3",
+      "fact": "The advantage rule is indexed as section 16.1."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Read cached PDF cover, preamble and contents, pp. 1–3, after direct HTTP 404.",
+    "note": "The indexed 55-page file was unavailable on follow-up. Retrieved 404 https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "FFESSM, Commission Nationale de Hockey Subaquatique",
+    "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/f7fcfa07d81409556a03ef34a97888a678a6c6b6.pdf",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "ffessm-advantage",
+    "article:rules"
+  ]
+}

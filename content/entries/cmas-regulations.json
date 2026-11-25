@@ -1,0 +1,62 @@
+{
+  "id": "cmas-regulations",
+  "title": "CMAS underwater hockey regulations hub",
+  "inventoryIds": [
+    "coaching:sources:cmas-regulations",
+    "rules:resources:cmas-regulations",
+    "world:sources:cmas-rules",
+    "wiki:sources:cmas-regulations"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "Rules and determinations",
+  "tags": [
+    "CMAS",
+    "rulebooks",
+    "governance"
+  ],
+  "summary": "The federation’s hockey regulations index identifies the two February 2025 competition documents and a set of narrower determinations and policies. It helps readers distinguish the rules of a match from the organisation of a tournament and the development of officials.",
+  "sections": [
+    {
+      "heading": "Which document answers the question?",
+      "paragraphs": [
+        "The first two entries concern tournament regulations and rules of play. Both have February 2025 in their titles. A question about organising a competition belongs first with the tournament regulations, while a question about what happens when the puck is played belongs with the playing rules. The federation also lists a determination on teams tied in a points table, dated January 2023. That subject concerns ranking teams within a competition, a different issue from the score being equal when time expires in one game. A further determination identifies the corner rule under delay of game. The coexistence of a general manual and a specific interpretation makes the index valuable when a club official wants to trace a disputed call to the relevant document."
+      ]
+    },
+    {
+      "heading": "Eligibility, referee development and welfare",
+      "paragraphs": [
+        "Two eligibility listings are visible, one described generally and the other specifying citizenship and residency and dated March 2025. That distinction is worth retaining when recording the authority for a selection decision. Three separately named referee publications cover course standards, an overview of standards, and the standards themselves. The code of conduct is identified specifically with the 2025 Worlds. For welfare and equipment, the list includes a concussion policy and an equipment guide. It also names internal regulations with the year 2024. These are document identities confirmed on the index. Their presence alone does not establish the wording of an individual clause or the edition adopted by a particular domestic competition. The linked local manual entries give the edition and access evidence for individual texts."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Regulations, first two listings",
+      "fact": "Both playing rules and tournament regulations carry the February 2025/02 label."
+    },
+    {
+      "locator": "Rules determinations",
+      "fact": "Delay of game in a corner has its own listing."
+    },
+    {
+      "locator": "Referee materials",
+      "fact": "An overview, a course standard and referee standards have distinct names."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the CMAS regulations list via the web index after two direct HTTP failures.",
+    "note": "Public list retrieved from CMAS via indexed HTML. Retrieved 403 https://www.cmas.org/hockey/how-to-regulations.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/hockey/how-to-regulations.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

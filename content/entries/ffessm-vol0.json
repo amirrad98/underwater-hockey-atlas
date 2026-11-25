@@ -1,0 +1,59 @@
+{
+  "id": "ffessm-vol0",
+  "title": "Règles françaises: Procédures et obligations",
+  "inventoryIds": [
+    "rules:resources:ffessm-vol0"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "national-documents",
+  "tags": [
+    "France",
+    "competition procedures",
+    "version history"
+  ],
+  "summary": "The research identified a French version 13 procedures volume dated September 2025. Its original file is no longer available at the inventoried address. The French federation’s rules page now links a version 14 document dated October 2026.",
+  "sections": [
+    {
+      "heading": "Which French volume the catalog means",
+      "paragraphs": [
+        "The archive describes forty-six pages of national competition procedures, including age categories, eligibility and championship organization. These are French administrative rules. The shared number thirteen in two different document titles would be a poor basis for identifying this as a translation of the international Rules of Play. The current federation index still describes the procedures volume as specific to organizing hockey competitions in France."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The old PDF returned a missing-page response on both attempts on 25 November 2026. The live federation index led to a replacement whose cover identifies version 14, October 2026. That cover confirms a later title and edition but cannot verify clauses in the missing September 2025 document. The older page count, date and scope here therefore come from the rules research record."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Rules catalog, edition",
+      "fact": "The inventoried French document is identified as version 13."
+    },
+    {
+      "locator": "Federation index, Procédures et obligations",
+      "fact": "The index distinguishes competition organization from play."
+    },
+    {
+      "locator": "Replacement cover",
+      "fact": "The later French file carries version 14 and an October 2026 date."
+    }
+  ],
+  "access": {
+    "status": "unavailable",
+    "checkedOn": "2026-11-25",
+    "method": "Retried historical PDF; read FFESSM rules index and the cover of its replacement.",
+    "note": "Replacement: https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf . Retrieved 404 https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "FFESSM, Commission Nationale de Hockey Subaquatique",
+    "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "ffessm-vol2"
+  ]
+}

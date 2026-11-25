@@ -1,0 +1,59 @@
+{
+  "id": "tssf-coaching",
+  "title": "TSSF assistant-coach program example",
+  "inventoryIds": [
+    "coaching:sources:tssf-coaching"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "Coach education",
+  "tags": [
+    "Türkiye",
+    "assistant coach",
+    "course schedule"
+  ],
+  "summary": "The Istanbul timetable for July 2024 shows how a first-level practical course for assistant coaches distributed sport-specific teaching, rules, lifesaving and examination across a week. Parallel schedules for other sports make the discipline heading important.",
+  "sections": [
+    {
+      "heading": "Reading the hockey timetable",
+      "paragraphs": [
+        "The heading designates Istanbul, 22 through 28 July 2024, and the first level of practical education for assistant underwater hockey coaches. The columns identify the date, time, subject and instructor. Hüseyin Cavlı is named against technical and tactical sport instruction at the beginning of the week. Repetition marks carry the instructor name into subsequent cells. On 23, 24 and 25 July the morning and afternoon blocks are again devoted to this subject, with a lunch break between them. Someone extracting a particular instructor or a particular day should therefore read vertically within the hockey table before moving to the schedules that follow. The document repeats a very similar layout for finswimming and freediving, where the subject labels may look identical but the instructor and discipline change."
+      ]
+    },
+    {
+      "heading": "The change of subject near the end of the week",
+      "paragraphs": [
+        "The morning of 26 July opens with rules from 08:30 to 10:30 under Muhammed Ali Eyüpoğlu, then switches to specialised training. The following day puts more specialised training in the morning and lifesaving in the water in the afternoon. The 28 July row returns to lifesaving in the morning and lists the examination for 13:30 to 17:30. This sequencing shows that practical preparation included more than teaching stick skills. The federation devoted named blocks to rules and water rescue before assessment. The table is an example of delivery on specific dates. It supplies neither the examination questions nor an account of which candidates passed. Its value for a club comparing training systems is the explicit allocation of subjects and people to a particular programme."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Heading above first table",
+      "fact": "The hockey programme is identified as first-level assistant coach practical training."
+    },
+    {
+      "locator": "26 July, first morning block",
+      "fact": "Rules knowledge has a two-hour slot before specialised training."
+    },
+    {
+      "locator": "28 July, afternoon",
+      "fact": "The examination occupies the final listed afternoon block."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the published timetable and distinguished the hockey rows from adjacent discipline schedules.",
+    "note": "Retrieved 200 https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Türkiye Sualtı Sporları Federasyonu",
+    "url": "https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/",
+    "language": "Turkish",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "article:first-session"
+  ]
+}

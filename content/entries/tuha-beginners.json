@@ -1,0 +1,59 @@
+{
+  "id": "tuha-beginners",
+  "title": "Tasmania beginner's guide",
+  "inventoryIds": [
+    "coaching:sources:tuha-beginners"
+  ],
+  "category": "learn",
+  "subcategory": "Getting started",
+  "tags": [
+    "beginner",
+    "snorkelling",
+    "posture"
+  ],
+  "summary": "Tasmania’s illustrated beginners’ guide introduces a new player to the start of a game, the protective equipment and the difference body position makes when receiving or moving the puck. It closes with an invitation to try loan equipment.",
+  "sections": [
+    {
+      "heading": "What a newcomer sees at the pool",
+      "paragraphs": [
+        "The guide starts a game with two groups of six at opposite ends of the pool. A puck on the bottom at the centre gives both groups the same destination when the buzzer sounds. A goal sends them back to their ends for another start. The two halves last fifteen minutes each in the format described. An underwater buzzer gives the officials a way of stopping play that reaches players looking down at the bottom. Some of the equipment makes more sense in that setting. A light or dark cap identifies the side a player is on even from above, and the vented guards over the ears protect them in close play. The hand holding the stick wears the padded glove because it works close to other sticks, the puck and the pool floor."
+      ]
+    },
+    {
+      "heading": "Making room to play the puck",
+      "paragraphs": [
+        "In the finning section, surface splash is a useful outward sign that a beginner is lifting the blades out of the water. The guide suggests allowing some bend at the knee while avoiding an exaggerated cycling motion. It then moves from travelling to positioning. Reaching forward with the upper body pressed flat against the tiles can leave the back half floating up, restrict the shoulders and leave the player little room to move the stick. The illustrated alternative frees the playing arm to work under the body and gives the player a better view ahead. Learn these movements in a supervised club session. Never practise breath holds alone, hyperventilate, or use time underwater as a training goal."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Sink and swim",
+      "fact": "After a goal the teams return to their own ends for the restart."
+    },
+    {
+      "locator": "Stick and cap",
+      "fact": "The guide identifies both right- and left-handed versions of sticks and gloves."
+    },
+    {
+      "locator": "What’s next?",
+      "fact": "The 2019 guide describes adult and child loan gear for a trial."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the association’s 2019 beginner PDF, including the equipment and illustrated technique explanations.",
+    "note": "Retrieved 200 https://www.underwaterhockey.com.au/uploads/1/0/4/3/10438895/beginners_guide_to_underwater_hockey.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Tasmanian Underwater Hockey Association",
+    "url": "https://www.underwaterhockey.com.au/uploads/1/0/4/3/10438895/beginners_guide_to_underwater_hockey.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "article:equipment"
+  ]
+}

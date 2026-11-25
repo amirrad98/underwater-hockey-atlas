@@ -1,0 +1,58 @@
+{
+  "id": "ffessm-training",
+  "title": "FFESSM coach qualification hub",
+  "inventoryIds": [
+    "coaching:sources:ffessm-training"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "Coach education",
+  "tags": [
+    "instruction",
+    "coach development"
+  ],
+  "summary": "The French federation groups the administration of its two federal coach qualifications on one page. Candidates and course organisers share a registration form, then use different documentation for attendance, evaluation, course booklets and payment.",
+  "sections": [
+    {
+      "heading": "Choose the document by its job",
+      "paragraphs": [
+        "The French national college of instructors oversees the system described here. The opening distinguishes two books that might otherwise be easy to confuse. The qualifications manual defines what the training is supposed to achieve. The coaching guide is the instructional reference for people working with players. A candidate preparing a lesson might want the latter, whereas someone establishing the objectives of an award should start with the former. The page identifies both within the same introduction before turning to the procedure for becoming a federal coach. Its download panel includes the 2021 coach guide alongside a procedure sheet for the first grade."
+      ]
+    },
+    {
+      "heading": "Follow the numbered sequence",
+      "paragraphs": [
+        "Item one points MEF1 applicants to their registration procedure. Item two provides the application sheet bearing both grade names. The third item changes audience and purpose. Its two sheets concern validation at a French national camp for MEF1, one for recording attendance and another for evaluating the candidate’s conduct of the camp. A name on an attendance sheet and an assessment of a candidate leading an activity document different things. Item four provides two numbered booklets for the second grade. Item five then branches into separate payment links for the two qualifications. This ordering is useful when assembling a candidate file because having paid the fee does not, by itself, document attendance or the evaluation. There is no fee amount in the visible payment list, so it is a route to the relevant transaction rather than a published tariff."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Introduction",
+      "fact": "CNI is the national instructor college named as overseeing instructor and coach training."
+    },
+    {
+      "locator": "Item 3",
+      "fact": "Both validation documents in this item are explicitly labelled MEF1."
+    },
+    {
+      "locator": "Items 4–5",
+      "fact": "The second-grade booklets and the grade-specific payment links appear in different parts of the procedure."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/encadrement via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM",
+    "url": "https://hockeysub.ffessm.fr/encadrement",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "article:formations"
+  ]
+}

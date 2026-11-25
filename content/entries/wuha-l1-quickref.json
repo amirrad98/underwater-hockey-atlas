@@ -1,0 +1,61 @@
+{
+  "id": "wuha-l1-quickref",
+  "title": "UWH Referee Level 1 Quick Reference Guide",
+  "inventoryIds": [
+    "rules:resources:wuha-l1-quickref"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "referee-education",
+  "tags": [
+    "level one",
+    "signals",
+    "quick reference"
+  ],
+  "summary": "This 2021 quick guide is a poolside reference for a Level 1 referee. It brings together habits of observation, restart diagrams, hand signals and an indicative penalty table. The introductory note directs readers to the rules themselves for the full basis of a decision.",
+  "sections": [
+    {
+      "heading": "Watch more than the puck",
+      "paragraphs": [
+        "The opening section distinguishes maintaining control of a match from making the referee its center of attention. A water official needs a position close enough to see an infringement without becoming an obstacle. The guide links position to field of view: a referee nearer the contest can attend to its immediate details, while a referee farther out can observe the wider play. Rotation in a three-referee system helps distribute those tasks. Clear signals let the other officials understand what the observer saw.",
+        "The chief referee must scan a different set of events. In addition to the signals coming up from underwater, the guide names substitutions, surface incidents, overall playing time and time penalties. An official can follow the puck correctly and still miss an important event at the substitution area."
+      ]
+    },
+    {
+      "heading": "Use the later parts as references to a decision",
+      "paragraphs": [
+        "The illustrated material supplies positioning and signal reminders so a learner can connect what happened in the game with what the other officials need to see. Part C groups hand signals. Part D then presents a penalty guide and explicitly qualifies it as guidance based on a rule in the edition used. A reader should carry that qualification with any extracted example.",
+        "The date on the cover is particularly relevant to the final table. This guide predates the 2025 combined CMAS playing rules. It can help a trainee recognize the kinds of information a call conveys, but a competition ruling should be traced back to the governing text and edition for that event."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Cover, Note to Users",
+      "fact": "The quick guide directs users to the complete playing rules."
+    },
+    {
+      "locator": "Part A",
+      "fact": "The chief referee must attend to substitutions and surface fouls."
+    },
+    {
+      "locator": "Part D heading",
+      "fact": "The penalty table identifies itself as a guide only."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the PDF cover, Part A, restart and hand-signal sections and Part D heading.",
+    "note": "Retrieved 200 https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_referee_-_quick_reference_guide_v5.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Underwater Hockey Referee Committee",
+    "url": "https://www.wuha.org.nz/uploads/6/1/4/5/6145499/210316_cmas_level_1_referee_-_quick_reference_guide_v5.pdf",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "cmas-rules-v13",
+    "article:rules"
+  ]
+}

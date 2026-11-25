@@ -1,0 +1,110 @@
+{
+  "id": "tuha-training",
+  "title": "Tasmania training and rule videos",
+  "inventoryIds": [
+    "coaching:sources:tuha-training"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "Interpreting play",
+  "tags": [
+    "restarts",
+    "delay of game",
+    "Tasmania"
+  ],
+  "summary": "Dave Hilder’s referee notes work through decisions that arise during club play in Hobart. Examples show how visible contact at the end wall, possession after the start and a second teammate in the corner affect the referee’s call.",
+  "sections": [
+    {
+      "heading": "Watch the hands and the possession signal",
+      "paragraphs": [
+        "The start-of-play explanation cites rule 15.1.1. The official needs to see a hand touching the end line. A foot or another part of the body against the submerged wall does not give the deck referee the required evidence. A substitute who joins after the buzzer but before the possession signal still has to establish contact with the end. Once the referees signal possession by lowering their arms, a player can enter using the prescribed substitution method and go directly into play. The note also distinguishes the signal for a goal from the subsequent restart. Hilder tells the chief referee to notice the time when signalling the goal. Rule 15.1.6 in the quoted edition permits restarting when the scoring team is ready or when thirty seconds have elapsed, whichever happens first."
+      ]
+    },
+    {
+      "heading": "Possession in the corner and pucks leaving the court",
+      "paragraphs": [
+        "In the corner example, two members of the same side successively holding the puck in the specified area can trigger an advantage puck. An obvious attempt to take it out matters, and an opponent gaining possession changes the sequence. Merely touching the puck is not the same as possessing it. The explanation illustrates the difference with a second player who moves the puck under the body but makes no apparent attempt to leave. The out-of-bounds discussion separately distinguishes a direct flick, an opponent’s deflection and an intentional deflection by a teammate to stall. It directs attention to who actually deflected the puck when assigning the subsequent time penalty. These local teaching notes identify the rule numbers of their own edition."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "15.1.3 in Start of play",
+      "fact": "The possession signal changes what a substitute entering the court must do."
+    },
+    {
+      "locator": "16.2.2 in Delay of Game, part one",
+      "fact": "The described corner is within a one-metre radius of the intersection."
+    },
+    {
+      "locator": "16.2.3 in Delay of Game, part two",
+      "fact": "The initial team caution matters when assessing a subsequent delay offence."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://www.underwaterhockey.com.au/training.html via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Tasmanian Underwater Hockey Association",
+    "url": "https://www.underwaterhockey.com.au/training.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "treatise-fouls-en"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Starting Play",
+      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on starting play with the written explanation. The title identifies the subject.",
+      "watchUrl": "https://www.youtube.com/watch?v=uh7H0yqzAPw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/uh7H0yqzAPw"
+    },
+    {
+      "provider": "youtube",
+      "title": "Delay of Game (The Corner Rule)",
+      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on delay of game (the corner rule) with the written explanation. The title identifies the subject.",
+      "watchUrl": "https://www.youtube.com/watch?v=juI7DgWQaPc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/juI7DgWQaPc"
+    },
+    {
+      "provider": "youtube",
+      "title": "Illegal use of Free Arm",
+      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on illegal use of free arm with the written explanation. The title identifies the subject.",
+      "watchUrl": "https://www.youtube.com/watch?v=PrEQ_oZ6JdU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/PrEQ_oZ6JdU"
+    },
+    {
+      "provider": "youtube",
+      "title": "Holding the Barrier",
+      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on holding the barrier with the written explanation. The title identifies the subject.",
+      "watchUrl": "https://www.youtube.com/watch?v=Ek16ZqHqDv8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Ek16ZqHqDv8"
+    },
+    {
+      "provider": "youtube",
+      "title": "Illegally Stopping the Puck",
+      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on illegally stopping the puck with the written explanation. The title identifies the subject.",
+      "watchUrl": "https://www.youtube.com/watch?v=IkxwFAPZZbg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/IkxwFAPZZbg"
+    },
+    {
+      "provider": "youtube",
+      "title": "Stick Infringement",
+      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on stick infringement with the written explanation. The title identifies the subject.",
+      "watchUrl": "https://www.youtube.com/watch?v=v_Dy-izUZ_w",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/v_Dy-izUZ_w"
+    },
+    {
+      "provider": "youtube",
+      "title": "Obstruction and Barging",
+      "summary": "The Tasmanian referee notes pair this publisher-labelled lesson on obstruction and barging with the written explanation. The title identifies the subject.",
+      "watchUrl": "https://www.youtube.com/watch?v=kuns2RVBvp8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kuns2RVBvp8"
+    }
+  ]
+}

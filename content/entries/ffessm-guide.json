@@ -1,0 +1,59 @@
+{
+  "id": "ffessm-guide",
+  "title": "FFESSM Guide de l'Entraîneur",
+  "inventoryIds": [
+    "coaching:sources:ffessm-guide",
+    "playbook:sources:ffessm-guide"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "Coach education",
+  "tags": [
+    "instruction",
+    "coach development"
+  ],
+  "summary": "Benjamin Mayen’s July 2021 guide asks what a player needs to learn in order to solve problems in a match. Its framework connects what a coach sees at poolside to what the player perceives and can actually do.",
+  "sections": [
+    {
+      "heading": "What problem is the player solving?",
+      "paragraphs": [
+        "The preamble gives the book a longer horizon than getting a particular team ready for its next competition. Mayen wants players to learn to call on their own resources in a changing game. The first part builds a vocabulary for that work. Its dictionary distinguishes talking about a learner from describing play, a movement, the use of the puck or a phase of a match. Those distinctions matter when two people watch the same turnover. Seeing the puck lost tells the observer what happened. It does little on its own to explain what the carrier had seen, which options were open, or whether the carrier could execute an intended pass."
+      ]
+    },
+    {
+      "heading": "From observation to a teaching situation",
+      "paragraphs": [
+        "The reasoning model on pages 15–16 puts the demands of the task alongside the resources the player already has. A tactical instruction can be understood perfectly and still be impossible for the learner to carry out. Part two follows that idea from the balance between opponents and the directions and distances of play down to individual actions such as carrying, protecting, passing, receiving and feinting. Part three gives the coach a way to turn that analysis into a session. Decide what change you want to see, identify something observable, specify how to tell when it succeeds, and consider an adjustment if the activity produces a different result. Evaluating the session includes looking at the coach’s own conduct. The sequence makes individual technique part of the collective problem it is intended to solve."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Preamble, p. 3",
+      "fact": "The author distinguishes a player’s long-term formation from preparation for one competition."
+    },
+    {
+      "locator": "Part 1, §3",
+      "fact": "Tactical intentions and the balance of forces introduce the game’s fundamental problems."
+    },
+    {
+      "locator": "Part 3, §2",
+      "fact": "Objectives, observable behaviour, success criteria and remedial changes are separate planning decisions."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read extracted French PDF text, including the preamble, contents and reasoning model.",
+    "note": "Retrieved 200 https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "FFESSM / Benjamin Mayen",
+    "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/c91b83580386fe1b0353f71814fcdf5fe6446f71.pdf",
+    "language": "French",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "article:formations"
+  ]
+}

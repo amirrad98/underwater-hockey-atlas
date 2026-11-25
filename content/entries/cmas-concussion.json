@@ -8,42 +8,45 @@
   "subcategory": "concussion",
   "tags": [
     "concussion",
-    "international policy"
+    "international policy",
+    "medical clearance"
   ],
-  "summary": "The international hockey regulations index lists a CMAS concussion policy. The rules research identifies it as sport-specific and records that the policy file could not be inspected. The listing establishes the reference to consult without establishing a clinical management schedule.",
+  "summary": "The one-page CMAS concussion policy assigns separate responsibilities for immediate removal, medical clearance and reporting during a tournament. A public copy linked by the referee committee makes those requirements readable even though the catalogued federation download was blocked.",
   "sections": [
     {
-      "heading": "What the reference identifies",
+      "heading": "The tournament response",
       "paragraphs": [
-        "In the CMAS regulations collection the concussion policy has a distinct title and download. It is separate from rulebooks and from the independently catalogued protocols issued in individual countries. Retaining that jurisdiction matters because a procedure from a national organization cannot automatically be presented as the wording of the international commission."
+        "The policy starts with the decision to take a player out of the pool when concussion is suspected or symptoms are present. It asks referees to help with removal if needed and to summon trained pool or medical personnel immediately. It discusses removing the player’s mask, cap and snorkel promptly. The order matters to the officials reading the policy: access to trained assistance and the player take priority over collecting the rest of the playing kit.",
+        "The document also assigns follow-up work. A player removed because of suspected concussion needs full medical clearance acceptable to the technical delegate before playing again in that tournament. Every concussion incident is to be recorded on the game sheet and reported to that delegate. The game record and the clearance are different decisions. Writing down what happened does not authorize a return."
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "What officials may notice",
       "paragraphs": [
-        "The CMAS download returned access errors on two requests on 25 November 2026. A second web retrieval also failed to obtain the file. The public index and the catalog establish the title and subject only. No date, return-to-play interval, assessment procedure or medical clearance provision was verified in this policy."
+        "The guidance distinguishes observable signs, symptoms described by the player and red flags. For example, difficulty swimming or coming out of the pool is something a teammate might see, whereas a headache or sensitivity to light might only be known if the player reports it. The text cautions that signs can be delayed and that loss of consciousness is not required. It tells officials to stop play immediately when an injury may involve concussion.",
+        "The page includes memory prompts tied to the game. These are presented as possible aids to recognizing a problem. The operative clearance paragraph still requires medical assessment. The document gives no automatic return interval and no basis for treating a correct answer about the game as permission to continue playing."
       ]
     }
   ],
   "keyFacts": [
     {
-      "locator": "CMAS hockey regulations",
-      "fact": "A distinct concussion policy appears in the federation list."
+      "locator": "Policy, Reporting",
+      "fact": "The technical delegate receives the incident report."
     },
     {
-      "locator": "Rules inventory, region",
-      "fact": "The catalog gives the jurisdiction as global."
+      "locator": "Medical Clearance",
+      "fact": "Return during the tournament depends on full medical clearance."
     },
     {
-      "locator": "Rules inventory, date field",
-      "fact": "The internal policy date and version were not verified."
+      "locator": "Guidance to Referees / Coaches / Managers",
+      "fact": "Changes in how a player participates can be relevant even without loss of consciousness."
     }
   ],
   "access": {
-    "status": "restricted",
+    "status": "read",
     "checkedOn": "2026-11-25",
-    "method": "Retried the download address, checked the CMAS regulations index and attempted a separate web retrieval.",
-    "note": "The CMAS download returned access errors on two requests on 25 November 2026. A second web retrieval also failed to obtain the file. The public index and the catalog establish the title and subject only. No date, return-to-play interval, assessment procedure or medical clearance provision was verified in this policy. Retrieved 403 https://www.cmas.org/document/cmas-uwh-concussion-policy/download.html via 2 HTTP requests."
+    "method": "Read all of the one-page CMAS policy PDF linked under Concussion Policy by uwhreferees.org.",
+    "note": "Original URL denied requests. Verified the identically titled committee copy at https://drive.google.com/file/d/1j9-vLZrx6vymbeOCS8Z75K9q8Y_XZJ3f/view . Internal publication date unspecified. Retrieved 403 https://www.cmas.org/document/cmas-uwh-concussion-policy/download.html via 2 HTTP requests."
   },
   "attribution": {
     "publisher": "CMAS",

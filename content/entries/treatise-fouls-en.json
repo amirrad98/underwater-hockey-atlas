@@ -1,0 +1,59 @@
+{
+  "id": "treatise-fouls-en",
+  "title": "Treatise of Underwater Hockey Fouls",
+  "inventoryIds": [
+    "rules:resources:treatise-fouls-en"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "commentary",
+  "tags": [
+    "English",
+    "foul interpretation",
+    "commercial book"
+  ],
+  "summary": "The English-language retailer listing identifies an 80-page guide to interpreting underwater hockey fouls. It names the author and contributor, describes the intended readers and points to French and Spanish versions. The public product description was accessible; the book itself was not inspected.",
+  "sections": [
+    {
+      "heading": "What the bibliographic details establish",
+      "paragraphs": [
+        "Amazon lists Don Mathews III as author and John Kulsa as contributor. The paperback details show 7 February 2021 as the publication date, English as the language and 979-8704961499 as the ISBN-13. The description addresses players, referees, coaches and managers and says the guide uses examples, interpretations and rule references to explain why officials make decisions. The same description links two other product identifiers for translations. Those links let a reader distinguish the English item from other versions of the title."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The page was read on 25 November 2026. The public listing gives a description of what is sold, but it did not supply a reviewed copy of the book. No individual foul example or proposed ruling is reproduced here. A publication date in 2021 is also relevant to a reader comparing its commentary with the CMAS rules published in February 2025. Clause numbers and interpretations need to be traced to the edition actually used for a match."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Paperback details",
+      "fact": "The listed print length is eighty pages."
+    },
+    {
+      "locator": "Author line",
+      "fact": "The page distinguishes author and contributor roles."
+    },
+    {
+      "locator": "Product description",
+      "fact": "The English product page links both French and Spanish alternatives."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Only the retail page, bibliography and public description were read. Retrieved 200 https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Don Mathews III, with John Kulsa; Amazon listing",
+    "url": "https://www.amazon.com/Treatise-Underwater-Hockey-Fouls-understanding/dp/B08VYR2B8T",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "cmas-rules-v13"
+  ]
+}

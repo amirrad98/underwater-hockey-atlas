@@ -1,0 +1,59 @@
+{
+  "id": "cmas-equipment-download",
+  "title": "CMAS equipment guide",
+  "inventoryIds": [
+    "coaching:sources:cmas-equipment"
+  ],
+  "category": "equipment",
+  "subcategory": "Competition equipment",
+  "tags": [
+    "CMAS",
+    "gloves",
+    "sticks"
+  ],
+  "summary": "This July 2024 one-page visual guide compares restricted and approved examples. It shows where a glove colour depends on the player’s stick colour, what markings can be hidden on a handle and which puck models the chart labels approved for 2024.",
+  "sections": [
+    {
+      "heading": "Read the colours in context",
+      "paragraphs": [
+        "The left strip uses a red border to identify restricted examples, including bright yellow and orange gloves. In the green area the chart shows approved examples in several colours and patterns. Two adjoining columns qualify the decision still further. One is for use only with a white stick and the other only with a black stick. A dark blue glove appears in the former and a white glove in the latter. The rule extract underneath explains the purpose of that distinction. A glove must visibly contrast with the player’s stick and the match puck and must avoid confusion with the water referee’s glove. A separate row identifies hidden palm colour, so a photograph of the palm alone gives incomplete information about how an official will see the hand during play."
+      ]
+    },
+    {
+      "heading": "Stick checks and the year on the puck list",
+      "paragraphs": [
+        "The lower row shows a discoloured stick and a name on the playing area among the restricted examples. The approved side includes examples of design features and a name hidden on the handle. The printed extract describes a stick fitting wholly within a box measuring 100 by 350 by 50 millimetres. It also rules out enclosing more than half of the puck or locking it to the stick. The far-right column identifies Canam Uni2, Simms, Parore and Hero as puck examples approved in 2024. The reference at the foot is expressly version twelve, volume one. Use this sheet to understand its photographic comparisons and check current event documentation before interpreting its dated list as approval for a later competition."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Lower text, 3.3.2",
+      "fact": "The glove reinforcement must be free of rigid or sharp material."
+    },
+    {
+      "locator": "Lower text, 3.3.9.3",
+      "fact": "The listed minimum corner radius around the stick perimeter is ten millimetres."
+    },
+    {
+      "locator": "Bottom two example rows",
+      "fact": "The chart distinguishes hidden palm colour from the visible playing surface and handle markings."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Rendered and visually read the single-page July 2024 CMAS PDF from the Czech national hockey document library.",
+    "note": "CMAS download required login. Public same-title copy, 750854 bytes, published on https://www.uwh.cz/wp-content/uploads/2026/07/CMAS-UWH-Equipment-Guide.pdf Retrieved 403 https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/cmas-uwh-equipment-guide/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:equipment",
+    "cmas-rules-v13"
+  ]
+}

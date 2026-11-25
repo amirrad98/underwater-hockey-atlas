@@ -1,0 +1,68 @@
+{
+  "id": "quebec-instructors",
+  "title": "Québec Subaquatique underwater hockey instruction",
+  "inventoryIds": [
+    "coaching:sources:quebec-instructors"
+  ],
+  "category": "skills-coaching",
+  "subcategory": "Coach education",
+  "tags": [
+    "Quebec",
+    "recreational instruction",
+    "clubs"
+  ],
+  "summary": "The provincial body combines an explanation of hockey, a town-by-town contact list and a recreational instructor pathway. Its instructor section distinguishes requirements to take part from proof needed for certification and continuing recognition.",
+  "sections": [
+    {
+      "heading": "From trying the sport to finding a group",
+      "paragraphs": [
+        "The account traces the sport to Alan Blake in England and credits Rodrigue Sarrazin with bringing the game to Quebec after a diving trip to the United States. Its description follows six players per side, a puck on the bottom and a three-metre goal. Passing matters because a teammate with the puck gives another player a chance to surface. A newcomer can then use the local directory to move from the general description to an actual venue. The listing identifies Joseph-Charbonneau pool in Montréal and the PEPS at Université Laval in Québec. Rimouski lists two places, Complexe Desjardins and Pierre-Harvey pool. The federation directs readers to the organisers for the dates of beginner sessions, an important distinction where a single town lists more than one venue."
+      ]
+    },
+    {
+      "heading": "What qualifies a recreational instructor",
+      "paragraphs": [
+        "Candidates must be at least sixteen. The potential audience includes players and coaches as well as physical education teachers, lifeguard-instructors and swimmers. Participants need a Gmail address for Google Classroom. The course combines videos, quizzes and a final examination with experience conducting an introduction in the pool. Session plans are included to support that first teaching assignment. The certification process calls for current CPR/AED first aid, a criminal background check and evidence of course completion. First aid can be completed before applying for certification, so its timing differs from simply opening an account for online instruction. Recognition also depends on validated membership. Keeping both the membership and first aid certification current is part of remaining active as an instructor."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Prerequisites",
+      "fact": "The criminal background check accompanies the request for certification."
+    },
+    {
+      "locator": "Included",
+      "fact": "Coordination of the pool practicum appears alongside online materials."
+    },
+    {
+      "locator": "Club locations",
+      "fact": "Gaspé’s listed venue is the Marcel-Bujold Sports Pavilion."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the article body in the publisher’s HTML.",
+    "note": "Retrieved 200 https://quebecsubaquatique.ca/en/diving-resources-and-regulations/underwater-activities/underwater-hockey/ via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Québec Subaquatique",
+    "url": "https://quebecsubaquatique.ca/en/diving-resources-and-regulations/underwater-activities/underwater-hockey/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:first-session",
+    "article:world-guide"
+  ],
+  "embeds": [
+    {
+      "provider": "youtube",
+      "title": "Discovering underwater hockey",
+      "summary": "Québec Subaquatique lists this French-language introduction in its hockey resources. The video title and federation listing identify its subject.",
+      "watchUrl": "https://www.youtube.com/watch?v=UzhO5trZ7oE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UzhO5trZ7oE"
+    }
+  ]
+}

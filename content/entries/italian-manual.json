@@ -1,0 +1,59 @@
+{
+  "id": "italian-manual",
+  "title": "Hockey Subacqueo for Dummies",
+  "inventoryIds": [
+    "coaching:sources:italian-manual"
+  ],
+  "category": "learn",
+  "subcategory": "Handbooks",
+  "tags": [
+    "Italy",
+    "history",
+    "team play"
+  ],
+  "summary": "This Italian first edition combines a participant’s history of the sport in Bologna with a coaching handbook. The most distinctive material connects the early clubs and competitions to practical advice on decisions made by an entire team.",
+  "sections": [
+    {
+      "heading": "Bologna as a starting point",
+      "paragraphs": [
+        "The title page dates edition 1.0 to 16 March 2015. The opening recollection describes a meeting in September 1995 with three French national players. The history chapter separately places early trials in Bologna in December of that year. Those are two events in the story, which helps explain why reducing the account to a single founding day would lose information. The account names local diving groups and traces contact with Slovenian teams in both directions. A historical results list gives 2000 as the year of the first Italian championship in Bologna and places Assetto Variabile Bologna first, Sub Nettuno Bologna second and Uisp 2 Bologna third. Such details are especially valuable in a club history because they identify which local groups the author is discussing."
+      ]
+    },
+    {
+      "heading": "Decisions for the defender and the supporting players",
+      "paragraphs": [
+        "The positional chapter gives a central defender a choice when an opponent attacks through the middle. An attempted steal must have a strong prospect of working. Slowing the attack is also a useful intervention, and the player has responsibilities on both walls as well as through the centre. Close support of the outside defenders is singled out. The later team-play sections address involving teammates, attacking and defending as a group of six, and making primary and secondary substitutions. Elsewhere the book separates the text of its rules from a chapter interpreting situations such as substitutions, equal pucks and hand contact. Its rules and conditioning discussion belong to this 2015 edition. Follow current competition rules and supervised safety guidance for play today. Avoid solo breath holds, hyperventilation and attempts to reach a submersion time."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Contents, chapters 3 and 4",
+      "fact": "Rules start on printed page 17 and their interpretation starts on page 41."
+    },
+    {
+      "locator": "Historical almanac, Bologna 2000",
+      "fact": "Three Bologna teams occupy the first three places in the listed championship."
+    },
+    {
+      "locator": "Chapter 8.4",
+      "fact": "Substitution receives its own discussion after the section on collective play."
+    }
+  ],
+  "access": {
+    "status": "read",
+    "checkedOn": "2026-11-25",
+    "method": "Read the 2015 Italian PDF, including the historical account, almanac, contents and positional material.",
+    "note": "Retrieved 200 https://www.circoloinzani.it/wp/wp-content/uploads/2020/02/LEONE-TAROZZI-UWH-FOR-DUMMIES.pdf via 1 HTTP request."
+  },
+  "attribution": {
+    "publisher": "Hockey Subacqueo for Dummies",
+    "url": "https://www.circoloinzani.it/wp/wp-content/uploads/2020/02/LEONE-TAROZZI-UWH-FOR-DUMMIES.pdf",
+    "language": "Italian",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:history",
+    "article:formations"
+  ]
+}

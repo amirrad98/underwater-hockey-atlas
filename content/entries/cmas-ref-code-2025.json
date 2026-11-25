@@ -1,0 +1,59 @@
+{
+  "id": "cmas-ref-code-2025",
+  "title": "CMAS UWH 2025 Worlds Referee Code of Conduct",
+  "inventoryIds": [
+    "rules:resources:cmas-ref-code-2025"
+  ],
+  "category": "rules-refereeing",
+  "subcategory": "Referee conduct",
+  "tags": [
+    "Worlds 2025",
+    "ethics",
+    "discipline"
+  ],
+  "summary": "The CMAS index names a code for referees at the 2025 Worlds. A referee committee copy of the longer February 2025 ethical code supplies related text on reporting and sanctions, while the exact event file remains unconfirmed.",
+  "sections": [
+    {
+      "heading": "What the longer committee document covers",
+      "paragraphs": [
+        "The committee’s seventeen-page code has a revision history identifying a July 2023 draft used at the World Championships and version one dated February 2025. Its application paragraph covers officials at CMAS-sanctioned tournaments and encourages national federations to adapt the relevant sections for their own codes. In section 2.2, complaints go to the tournament referee, and possible measures include a warning, withdrawal of game credit in the logbook, training and reassignment. Section 3.2.3 asks that conduct issues be entered in the referee logbook whether resolved or unresolved. This is evidence from the longer committee document, which is independently identifiable by its title and revision history."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The indexed Worlds download refused direct requests on 25 November 2026. The separately circulated code has a placeholder in its board approval line. Neither its February date nor the reference to Worlds in its revision history establishes that it is identical to the event-specific file. The event and document type here rely on the CMAS index; the clause numbers refer only to the committee’s long version."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "CMAS index, last regulation",
+      "fact": "The listing explicitly identifies the 2025 Worlds."
+    },
+    {
+      "locator": "Committee copy, p. 2",
+      "fact": "The revision block distinguishes the 2023 draft from February 2025."
+    },
+    {
+      "locator": "Committee copy, §3.2.3",
+      "fact": "The longer code calls for recording conduct issues in the logbook."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Retried original, read CMAS document listing and inspected the committee-hosted long code.",
+    "note": "Could not establish textual identity between the Worlds-specific item and the longer public document. Retrieved 403 https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "CMAS",
+    "url": "https://www.cmas.org/document/cmas-uwh-2025-worlds-referee-code-of-conduct/download.html",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "article:rules",
+    "uwhreferees-hub"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "science-co2",
+  "title": "Carbon dioxide response and breath-hold times in UWH players",
+  "inventoryIds": [
+    "world:sources:science-co2"
+  ],
+  "category": "history-science",
+  "subcategory": "physiology",
+  "tags": [
+    "carbon dioxide",
+    "historical research",
+    "breath-hold safety"
+  ],
+  "summary": "In this 1987 study, researchers compared the ventilatory response of male underwater hockey players with that of men participating in land sports. The abstract reports a group difference in the response to carbon dioxide, alongside a different result for measured breath-hold times.",
+  "sections": [
+    {
+      "heading": "Two outcomes that should be read separately",
+      "paragraphs": [
+        "The comparison enrolled 34 male hockey players and 28 male athletes from land sports. Using a rebreathing measurement, the investigators found a lower average slope of the ventilatory response to carbon dioxide in the hockey group. In the paper’s interpretation this represented greater tolerance to carbon dioxide. In contrast, the comparison of breath-hold times at two lung volumes found no significant difference between the full groups. A subgroup of eight international hockey players showed longer times. That subgroup result cannot be substituted for the finding across all 34 players."
+      ]
+    },
+    {
+      "heading": "What we could not verify",
+      "paragraphs": [
+        "The original web address challenged the reader during the 25 November 2026 check. The matching PubMed XML record supplied the abstract, but the full paper was unavailable in that material. The small international subgroup and the all-male comparison limit what the abstract establishes about players generally. The results provide no individual safety limit, no duration target and no reason to practice breath holding without supervision or to hyperventilate before a dive."
+      ]
+    }
+  ],
+  "keyFacts": [
+    {
+      "locator": "Abstract, comparison",
+      "fact": "The study included 62 participants across the two groups."
+    },
+    {
+      "locator": "Abstract, subgroup",
+      "fact": "Eight of the hockey players were international players."
+    },
+    {
+      "locator": "Journal record",
+      "fact": "The paper is indexed in Undersea Biomedical Research for 1987."
+    }
+  ],
+  "access": {
+    "status": "partial",
+    "checkedOn": "2026-11-25",
+    "method": "Retrieved the matching PubMed record as XML through NCBI Entrez EFetch after the HTML endpoint returned a cookie prompt.",
+    "note": "Read PubMed record 3120387 including the abstract and bibliographic fields. Retrieved 203 https://pubmed.ncbi.nlm.nih.gov/3120387/ via 2 HTTP requests."
+  },
+  "attribution": {
+    "publisher": "Undersea Biomedical Research",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
+    "language": "English",
+    "rights": "Original editorial summary. The publisher retains rights to the underlying work."
+  },
+  "related": [
+    "uwh-submersion-study-2023",
+    "article:safety"
+  ]
+}

@@ -594,3 +594,21 @@ test('expanded directory notes identify the Vancouver pools and equipment orderi
     await expect(item).not.toContainText(/automated requests|recent crawl|focused pass|technical obstacle/i);
   }
 });
+
+test('the corrected rule, retail and event pages give decisions, products and scores', async ({ page }) => {
+  for (const [id, fact] of [
+    ['ffessm-rules', /French competition.*tactical opening/],
+    ['uwhshop', /Breier V3 hockey fins at €235/],
+    ['tasmania', /Berserkers beat the Depth Chargers 9–3/],
+    ['excluded-6', /Mares Gamma mask or goggle was £14.99/],
+    ['usoa-referees', /\$100 cash deposit/],
+    ['uwhnz-schools', /Queen Margaret College/],
+  ] as const) {
+    await go(page, 'atlas/wiki/source/' + id + '?view=reading');
+    const article = page.locator('[data-entry="' + id + '"]');
+    await expect(article).toBeVisible();
+    await article.locator('details').evaluateAll(nodes => nodes.forEach(d => d.setAttribute('open', '')));
+    await expect(article).toContainText(fact);
+    await expect(article).not.toContainText(/separate labels|navigation entry|more accurate to preserve the duration|earlier specialist equipment directory omitted/);
+  }
+});

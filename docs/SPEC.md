@@ -167,3 +167,14 @@ architecture note under `research/`.
   allows a milestone-completion commit; FAIL findings recorded in docs/STATUS.md.
 - **R-PROC-3** The project passes only with the guardian protocol satisfied and a rater score ≥ 90
   under the rubric in docs/PLANS.md §Rubric.
+
+## Source media amendment
+
+> "now go through all the sources and add the images and also embed the videos in the related page"
+
+- R-MEDIA-1. Visit the actual source of all 241 entries in Playwright Chromium, including PDFs. Inventory every underwater hockey image and video, with entry ID, type, provider/URL, title, observed subject, licence and decision. Aggregate decorative exclusions. Record retrieval failures and retries separately from sources inspected.
+- R-MEDIA-2. Place every publisher-provided YouTube or Vimeo programme on its source entry with a validated privacy-enhanced click-to-load player, evidenced description (identify title-only evidence) and provider fallback. Give other video platforms a labelled watch card and summary without loading their scripts.
+- R-MEDIA-3. Place videos on every clearly related lesson, article, drill, sequence, glossary and suitable category/collection page. Record each exact route and editorial reason.
+- R-MEDIA-4. Include every relevant clearly reusable image, using exact, verified public domain, CC, existing scoped permission or original authorship evidence. Respect all applicable terms including NC, SA and ND. Record source, credit, licence/version/URL, modifications, dimensions, file, visually verified alt and caption. Display credit and licence on the entry and genuinely related pages. Keep refused images at their source and document each refusal. Add no new club images outside the existing permission.
+- R-MEDIA-5. Store each newly added image once under public/media/<entry-id>/ as WebP or JPEG, ≤250 KB per file and ≤20 MB collectively. Render local images lazily with intrinsic dimensions. Test file/ledger parity, third-party image requests, safe embed/ledger identity, every related placement in a browser and axe serious/critical violations. Preserve all six default validation commands, existing offline and JS budgets, safety notices and routes.
+- R-MEDIA-6. Update README, PROVENANCE and public/media/RIGHTS.md with counts and licences. Complete the four local milestones, independent guardian gates, progress screenshots and handoffs, then validate the committed candidate on a clean RAM-disk export before rating.

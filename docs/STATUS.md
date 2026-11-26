@@ -338,3 +338,7 @@ The supervising audit confirmed it independently and found nothing blocking. `ma
 - The French broadcast page is titled "FFESSM direct-video hub", which names the web page rather than the Sarcelles round it reports.
 - The Tasmanian page's key facts name private individuals for minor matters (door-prize voucher donors, an award winner, a video producer). Consider trimming it to the results.
 - On practice cards, the task description is the one part without a label.
+
+### Source media round
+
+Guardian report 52 PASS approved plan gate 1 and Media A preflight gate 2. Source inventory is in progress.

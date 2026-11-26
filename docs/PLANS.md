@@ -260,3 +260,29 @@ For R4-4 and C4 reread the eight identified archives, federations, club, supplie
 - Apply the milestone screenshot, progress receipt, independent review and separate local commit procedure to E1–E7. After clean validation and final independent gates, send the rater the final local commit, command totals and disposition of every polish requirement.
 - P1 remediation after report 36. Replace the remaining viewer directions in cmas-tv and category-card instructions in more-clubs with verified court coverage and actual product configurations, preserving the account and pricing limitations. Recheck the six verification commands.
 - E7 remediation after report 47. Replace the Australian domestic results URL on FEDECAS with a publication that reports Colombia’s July 2026 age-group Worlds placings. Correct the access note, check additional citation destinations against their descriptions, and validate the resulting clean export.
+
+## Source media amendment
+
+100 points:
+- V1 Video coverage, 30: every official video found on a source is embedded on that entry, and on every clearly related lesson, article, drill or sequence page.
+- I1 Image coverage within the licence limits, 20: every clearly reusable image found is included, and the ledger covers every entry.
+- R1 Rights and attribution, 20: licences correct and verifiable, credits visible, no unlicensed image.
+- A1 Accuracy of summaries, alt text and captions against the media, 10.
+- T1 Technical health, 20: all six commands pass, tests above, performance budgets, accessibility, no regressions.
+
+Hard caps:
+- any unlicensed, hotlinked or traced third-party image: total ≤ 69;
+- any validation command failing: ≤ 69;
+- any video found but not embedded and not justified in the ledger: ≤ 89;
+- an unresolved guardian FAIL or BLOCKED: ≤ 89.
+
+Pass ≥ 90. Existing criteria remain in force.
+
+| Milestone | Binary acceptance criteria |
+|---|---|
+| Media A — inventory | One ledger entry per canonical source; Chromium page/PDF review evidence, every substantive asset and decision, aggregate decorations and explicit access gaps. Retries for failed sources and review of actual published media and rights evidence. |
+| Media B — source videos | Every discovered official YouTube/Vimeo item has a safe user-activated player on its entry, a grounded summary and fallback. Other platforms have labelled summary/watch cards. Ledger and rendered players agree. |
+| Media C — related pages | Subject review covers lessons, articles, drills, sequences, concepts, categories and collections. Every clearly related placement has a route and specific reason. Browser tests visit each route and assert each placement. |
+| Media D — images and integration | Every clearly reusable image has a verified asset-specific licence and credit, reviewed alt/caption, changes, local optimised file and appropriate placements. Unlicensed images remain solely at source. Bidirectional file tests, lazy dimensions, no remote image loads, accessibility, performance, offline and default six validations pass. All three rights/count documents agree. |
+
+For each part obtain independent preflight and implementation/completion/commit/regression audits, document every verdict starting at report 52, and commit locally only after PASS. Capture at most four production screenshots at 1440 and 390 px per part, from progress/96 onward. Send paths, counts and verdict to the owner's progress thread. Use a RAM-disk archive for all downloads, builds and tests. At gates 7 and 8 audit the complete tree before the final commit. Re-export and run all six commands at default settings on the committed candidate, report totals, counts, licences and SHA to the rater. Keep main and remote refs untouched.

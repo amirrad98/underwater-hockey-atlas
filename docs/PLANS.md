@@ -305,3 +305,8 @@ Round one scored 85/100. The original rubric, pass threshold, hard caps, six def
 - M1-4. Correct all 12 roster caption endings and identify refused GoPro photographs accurately in the inventory.
 - M1-5. Group video sets of at least 24 by event, competition or season with collapsed accessible disclosures and counts. Filtering by title opens matching groups. Browser tests exercise grouping and filtering at both widths, including a compact 390 px layout.
 - Record independent reports beginning at 60, use local commits for each reviewed finding, capture archive and UI progress at both widths and send counts and paths. Revalidate the committed candidate on a fresh RAM-disk export before rating.
+
+- G1. Review all 21 Chicago/WUHA referee programmes against the local rulebook. For every unambiguous title add a link to its specific 16.3.x offence or 13.1.x signal and a one-line rule from the atlas. Record ambiguity for every unlinked title. Verify every fragment destination in the rendered rulebook.
+- G2. Standardize YouTube in the inventory, projection, visible text and accessible watch links. Test stored and rendered labels.
+- G3. Record the club-hosting decision for the five distinct club reels shown in 30 Instagram watch-card placements and eight club-site videos alongside remaining access decisions, preserving current publisher watch links pending the owner's decision.
+- G4. Put described programmes first within each group, record the match-broadcast category decision in DECISIONS and test the category and all source players.

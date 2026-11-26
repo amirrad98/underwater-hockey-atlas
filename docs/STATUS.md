@@ -394,3 +394,5 @@ Report 68 passed the revised plan and archive review at gates 3–6. Of 30 gaps,
 Report 69 found six chapter-summary errors. Three absorbed the timestamp from the previous line, two merged simultaneous fixtures and one presented a panel discussion as a scheduled match. Each corrected summary has the supporting original chapter lines in the description evidence.
 
 Report 70 passed M1-2 and closed all six chapter findings. Of 354 distinct player programmes, 352 returned public descriptions (including empty descriptions) and two have publisher-backed playback notices. Empty or boilerplate evidence supports each of the 137 title-only programmes.
+
+Report 71 passed M1-5 and G4. With groups closed at 390 px, the Match broadcasts video section measures 1,764 px for 289 programmes and UWH NEWS measures 1,380 px for 232. Progress screenshots 101 and the counts were sent to the owner.

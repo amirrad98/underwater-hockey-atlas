@@ -29,9 +29,16 @@ test('each source and related page presents its inventoried players and watch li
     await page.goto('/underwater-hockey-atlas/'+route);
     const cards = page.locator('.wk-page-media [data-watch-url]');
     await expect(cards,route).toHaveCount(byIdentity.size);
-    expect(await cards.evaluateAll(nodes => nodes.map(n => ({
+    const actual = await cards.evaluateAll(nodes => nodes.map(n => ({
       url:n.querySelector('a')?.href, title:n.querySelector('h3')?.textContent, load:!!n.querySelector('button'),
-    }))),route).toEqual([...byIdentity.values()].map(m => ({url:m.url,title:m.title,load:!!m.embedUrl})));
+    })));
+    const expected = [...byIdentity.values()].map(m => ({url:m.url,title:m.title,load:!!m.embedUrl}));
+    // Collection order follows event and description coverage. Compare every programme identity.
+    if (byIdentity.size >= 24) {
+      actual.sort((a,b) => a.url!.localeCompare(b.url!));
+      expected.sort((a,b) => a.url.localeCompare(b.url));
+    }
+    expect(actual,route).toEqual(expected);
     await expect(page.locator('.wk-page-media iframe')).toHaveCount(0);
   }
   expect(remote).toEqual([]);
@@ -151,3 +158,47 @@ test('referee cards link to the exact rulebook clause printed on the card', asyn
     await expect(target).toBeInViewport();
   }
 });
+
+for (const [source, keyword] of [
+  ['category/competition/match-broadcasts','cahors'], ['source/uwhnews','cahors'],
+  ['source/stirling-diy','scrimmage'], ['source/singapore','scrimmage'],
+]) {
+  test('large video collection opens event groups for a title search on '+source, async ({page}) => {
+    const route = '#/atlas/wiki/'+source;
+    await page.goto('/underwater-hockey-atlas/'+route);
+    const section = page.locator('.wk-page-media section').filter({has:page.getByRole('searchbox')});
+    const groups = section.locator('details');
+    const expected = pages.get(route)!;
+    await expect(section.locator('[data-watch-url]')).toHaveCount(expected.size);
+    expect(await groups.count()).toBeGreaterThan(1);
+    for (const group of await groups.all()) {
+      const labels = await group.locator('article').evaluateAll(cards => cards.map(card =>
+        card.querySelector('p small')?.textContent?.includes('Title only') ?? false));
+      expect(labels).toEqual([...labels].sort((a,b) => Number(a) - Number(b)));
+      await expect(group.locator('summary')).toContainText('('+labels.length+')');
+    }
+    if (source.includes('match-broadcasts') || source.endsWith('uwhnews')) {
+      await expect(section.locator('summary').filter({hasText:'French Open League'}).first()).toBeVisible();
+    }
+    await expect(section.locator('details[open]')).toHaveCount(0);
+    expect(await section.evaluate(el=>el.getBoundingClientRect().height)).toBeLessThan(2100);
+    const firstGroup = groups.first();
+    const toggle = firstGroup.locator('summary');
+    await toggle.focus();
+    await toggle.press('Enter');
+    await expect(firstGroup.locator('article').first()).toBeVisible();
+    await toggle.press('Enter');
+    await expect(firstGroup.locator('article').first()).toBeHidden();
+    const filter = section.getByRole('searchbox');
+    await filter.fill(keyword);
+    const hits = [...expected.values()].filter(m => m.title.toLowerCase().includes(keyword));
+    expect(hits.length).toBeGreaterThan(0);
+    await expect(section.locator('details:not([open])')).toHaveCount(0);
+    await expect(section.locator('article:visible')).toHaveCount(hits.length);
+    await filter.fill('no-matching-programme-here');
+    await expect(section.getByText('No matching videos.')).toBeVisible();
+    await filter.fill('');
+    await expect(section.locator('details[open]')).toHaveCount(0);
+    await expect(section.locator('article')).toHaveCount(expected.size);
+  });
+}

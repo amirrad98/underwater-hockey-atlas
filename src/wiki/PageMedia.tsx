@@ -9,6 +9,7 @@ interface Video {
   url: string;
   provider: string;
   embedUrl?: string;
+  group: string;
   titleOnly?: boolean;
   playbackNote?: string;
   clause?: string;
@@ -73,7 +74,11 @@ function VideoCard({ video }: { video: Video }) {
   </article>;
 }
 
-export default function PageMedia({ route }: { route: string }) {
+export default function PageMedia({route}: {route:string}) {
+  return <MediaList key={route} route={route} />;
+}
+
+function MediaList({ route }: { route: string }) {
   const [query,setQuery] = useState('');
   const label = useId();
   const ids = data.pages[route];
@@ -82,6 +87,15 @@ export default function PageMedia({ route }: { route: string }) {
   const videos = cards.filter((card): card is Video => card.type === 'video');
   const pictures = cards.filter((card): card is Picture => card.type === 'image');
   const filtered = videos.filter(v => v.title.toLowerCase().includes(query.toLowerCase().trim()));
+  const grouped = videos.length >= 24;
+  const groups = new Map<string, Video[]>();
+  if (grouped) {
+    for (const video of filtered) {
+      const items = groups.get(video.group) ?? [];
+      items.push(video);
+      groups.set(video.group, items);
+    }
+  }
   return <div className="wk-page-media">
     {pictures.length > 0 && <section aria-label="Illustrations and photographs">
       <h2>Images</h2>
@@ -89,10 +103,16 @@ export default function PageMedia({ route }: { route: string }) {
     </section>}
     {videos.length > 0 && <section aria-labelledby={label}>
       <h2 id={label}>Video</h2>
-      {videos.length >= 24 && <label className="wk-media-filter">Find a video among {videos.length} titles
+      {grouped && <label className="wk-media-filter">Find a video among {videos.length} titles
         <input type="search" value={query} onChange={e => setQuery(e.target.value)} />
       </label>}
-      {filtered.map(item => <VideoCard key={item.url} video={item} />)}
+      {grouped ? [...groups].sort(([a],[b]) => Number(a.startsWith('Other ')) - Number(b.startsWith('Other ')) || a.localeCompare(b)).map(([name,items]) =>
+        <details className="wk-video-group" key={name + query} open={Boolean(query.trim())}>
+          <summary>{name} <span>({items.length})</span></summary>
+          {items.sort((a,b) => Number(Boolean(a.titleOnly)) - Number(Boolean(b.titleOnly)))
+            .map(item => <VideoCard key={item.url} video={item} />)}
+        </details>
+      ) : filtered.map(item => <VideoCard key={item.url} video={item} />)}
       {!filtered.length && <p>No matching videos.</p>}
     </section>}
   </div>;

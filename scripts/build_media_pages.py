@@ -2,6 +2,8 @@
 
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
+from video_groups import group_title
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -12,6 +14,7 @@ def project():
     assignments = json.loads((ROOT / "scripts/referee_clauses.json").read_text())
     clauses = dict(line.split(" — ", 1) for section in rulebook["sections"]
                    for line in section.get("bullets", []) if " — " in line)
+    descriptions = json.loads((ROOT / "docs/evidence/video-descriptions.json").read_text())
     pages = {}
     records = {}
     for row in rows:
@@ -51,6 +54,10 @@ def project():
             if clause[:1].isdigit():
                 card["clause"] = clause
                 card["clauseText"] = clauses[clause]
+            if item["type"] == "video":
+                identity = urlsplit(item.get("embedUrl", "")).path.split("/")[-1]
+                title = descriptions.get(identity, {}).get("providerTitle", item["title"])
+                card["group"] = group_title(title, row["id"])
             key = str(len(records))
             records[key] = card
             for route in [

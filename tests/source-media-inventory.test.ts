@@ -208,3 +208,19 @@ test('only the two accepted access limits remain and club videos retain summariz
     assert.ok(cards.every(c => c.decision === 'watch card' && !c.embedUrl && c.subject.trim()));
   }
 });
+
+test('multi-match summaries describe the complete guide and identify representative fixtures', () => {
+  const records: Record<string, {summary:string;descriptionExcerpt:string;matchCount?:number}> =
+    JSON.parse(readFileSync('docs/evidence/video-descriptions.json','utf8'));
+  const guides = Object.values(records).filter(r => r.matchCount !== undefined);
+  assert.equal(guides.length, 52);
+  for (const r of Object.values(records)) assert.doesNotMatch(r.summary, /broadcast guide lists|^At [\d:]+, (?:the|this) (?:broadcast|guide|schedule)/i);
+  for (const r of guides) {
+    assert.ok(r.matchCount! >= 3 && r.descriptionExcerpt.split('\n').length >= r.matchCount!);
+    assert.ok(r.summary.includes(r.matchCount + ' matches'));
+    assert.ok((r.summary.match(/ v /g) ?? []).length >= 3);
+  }
+  assert.equal(records.MfGZhrbKTQ4.matchCount, 20);
+  assert.equal(records.ki5hJPPCJGI.matchCount, 35);
+  assert.equal(records.hMOnqh1sh7A.matchCount, 29);
+});

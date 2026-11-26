@@ -417,3 +417,5 @@ The owner decided on 2026-11-26:
 The first decision amends R-MEDIA-1 for those two named entries alone. The second settles G3. Report 75’s original verdict was BLOCKED. Its rating handoff was permitted by the rater’s round-two brief. The owner authorized these decisions today, after the round-two rating.
 
 Report 77 passed the historical corrections, both owner decisions and the amended R-MEDIA-1. The independent review verified 239 inspected bodies, the two retained access records and all 38 club watch cards.
+
+Report 78 passed the full-guide summaries. It verified all 52 description hashes and chapter sequences, match counts including repeated commentary visits, and the published summaries.

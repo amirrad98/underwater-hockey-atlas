@@ -10,7 +10,33 @@ interface Video {
   provider: string;
   embedUrl?: string;
 }
-interface MediaProjection { pages: Record<string,string[]>; records: Record<string, Video> }
+interface Picture {
+  type: 'image';
+  title: string;
+  subject: string;
+  url: string;
+  alt: string;
+  file: string;
+  width: number;
+  height: number;
+  credit: string;
+  licence: string;
+  licenceUrl: string;
+  changes: string;
+}
+
+function CreditedPicture({picture}: {picture: Picture}) {
+  const base = import.meta.env.BASE_URL;
+  const rights = picture.licenceUrl.startsWith('https://') ? picture.licenceUrl : base + picture.licenceUrl;
+  return <figure className="wk-media-picture" data-picture={picture.file}>
+    <img src={base + picture.file} alt={picture.alt} width={picture.width} height={picture.height} loading="lazy" decoding="async" />
+    <figcaption>
+      <p>{picture.subject}</p>
+      <small>{picture.credit} · <a href={rights}>{picture.licence}</a> · <a href={picture.url}>Image source</a><br />{picture.changes}</small>
+    </figcaption>
+  </figure>;
+}
+interface MediaProjection { pages: Record<string,string[]>; records: Record<string, Video | Picture> }
 const data = projection as MediaProjection;
 
 function VideoCard({ video }: { video: Video }) {
@@ -44,13 +70,21 @@ export default function PageMedia({ route }: { route: string }) {
   const ids = data.pages[route];
   if (!ids?.length) return null;
   const cards = ids.map(id => data.records[id]);
-  const filtered = cards.filter(v => v.title.toLowerCase().includes(query.toLowerCase().trim()));
-  return <section className="wk-page-media" aria-labelledby={label}>
-    <h2 id={label}>Video</h2>
-    {cards.length >= 24 && <label className="wk-media-filter">Find a video among {cards.length} titles
-      <input type="search" value={query} onChange={e => setQuery(e.target.value)} />
-    </label>}
-    {filtered.map(item => <VideoCard key={item.url} video={item} />)}
-    {!filtered.length && <p>No matching videos.</p>}
-  </section>;
+  const videos = cards.filter((card): card is Video => card.type === 'video');
+  const pictures = cards.filter((card): card is Picture => card.type === 'image');
+  const filtered = videos.filter(v => v.title.toLowerCase().includes(query.toLowerCase().trim()));
+  return <div className="wk-page-media">
+    {pictures.length > 0 && <section aria-label="Illustrations and photographs">
+      <h2>Images</h2>
+      <div className="wk-media-pictures">{pictures.map(p => <CreditedPicture key={p.file} picture={p} />)}</div>
+    </section>}
+    {videos.length > 0 && <section aria-labelledby={label}>
+      <h2 id={label}>Video</h2>
+      {videos.length >= 24 && <label className="wk-media-filter">Find a video among {videos.length} titles
+        <input type="search" value={query} onChange={e => setQuery(e.target.value)} />
+      </label>}
+      {filtered.map(item => <VideoCard key={item.url} video={item} />)}
+      {!filtered.length && <p>No matching videos.</p>}
+    </section>}
+  </div>;
 }

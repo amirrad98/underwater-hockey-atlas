@@ -444,6 +444,7 @@ header .site-switch a[aria-current] {
   margin: 22px 0;
 }
 .wk-page .wk-subgroups a {
+  transition: border-color .15s;
   padding: 4px 10px;
   border: 1px solid #bdcedb;
   border-radius: 30px;
@@ -635,3 +636,9 @@ header .site-switch a[aria-current] {
 .wk-media-filter { display: grid; gap: .4rem; max-width: 32rem; }
 .wk-media-filter input { padding: .65rem; font: inherit; }
 main > .wk-page-media { padding: 0 clamp(1rem, 4vw, 3rem); box-sizing: border-box; }
+.wk-media-pictures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; }
+.wk-media-picture { margin: 0; min-width: 0; }
+.wk-media-picture img { display: block; max-width: 100%; width: auto; height: auto; max-height: 26rem; margin: 0 auto; }
+.wk-media-picture figcaption { margin-top: .65rem; }
+.wk-media-picture figcaption p { margin: 0 0 .3rem; }
+.wk-media-picture a { text-decoration: underline; }

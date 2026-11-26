@@ -79,7 +79,7 @@ export function SourceEvidence({ sourceIds, editorialStatus }: { sourceIds: stri
 
 export function PracticeLinks({ articleIds = [], drillIds = [], scenarioIds = [] }: { articleIds?: string[]; drillIds?: string[]; scenarioIds?: string[] }) {
   return <div className="practice-links">
-    {articleIds.map(id => { const article = articles.find(item => item.id === id); return article && <a key={`article-${id}`} aria-label={article.title} href={`#/atlas/wiki/${id}`}><small>READ</small><span>{article.title}</span><ArrowUpRight size={16} /></a>; })}
+    {articleIds.map(id => { const article = articles.find(item => item.id === id); return article && <a key={`article-${id}`} aria-label={article.title} href={`#/atlas/wiki/${id}`}><span>{article.title}</span><ArrowUpRight size={16} /></a>; })}
     {drillIds.map(id => { const drill = drills.find(item => item.id === id); return drill && <a key={`drill-${id}`} href={`#/atlas/drills/${id}`}><small>PRACTISE</small><span>{drill.title}</span><ArrowUpRight size={16} /></a>; })}
     {scenarioIds.map(id => { const scenario = scenarios.find(item => item.id === id); return scenario && <a key={`scenario-${id}`} href={`#/atlas/board/${id}`}><small>VISUALIZE</small><span>{scenario.title}</span><ArrowUpRight size={16} /></a>; })}
   </div>;
@@ -107,7 +107,7 @@ function ScenarioPlayer({ scenario }: { scenario: Scenario }) {
       </div>
       <p className="frame-state">{step ? before ? 'Positions before these actions' : 'Positions after these actions' : 'Starting positions'} · Puck: {state.puck.carrierId ?? 'no carrier'}</p>
       <div className="board-controls" aria-label="Scenario playback"><button onClick={() => move(frame - 1)} disabled={frame === 0}><ArrowLeft size={16} /> Previous</button><button onClick={() => move(0)} aria-label="Restart scenario"><RotateCcw size={16} /> Restart</button><button onClick={() => move(frame + 1)} disabled={frame === scenario.steps.length}>Next <ArrowRight size={16} /></button></div>
-      <ol className="step-progress" aria-label="Scenario steps"><li><button aria-current={frame === 0 ? 'step' : undefined} aria-label="Initial frame" onClick={() => move(0)}>0</button></li>{scenario.steps.map((item, index) => <li key={item.id}><button aria-current={index + 1 === frame ? 'step' : undefined} aria-label={`Step ${index + 1}: ${item.title}`} onClick={() => move(index + 1)}>{index + 1}</button></li>)}</ol>
+      <ol className="step-progress" aria-label="Scenario steps"><li><button aria-current={frame === 0 ? 'step' : undefined} aria-label="Initial frame" onClick={() => move(0)}>Initial frame</button></li>{scenario.steps.map((item, index) => <li key={item.id}><button aria-current={index + 1 === frame ? 'step' : undefined} aria-label={`Step ${index + 1}: ${item.title}`} onClick={() => move(index + 1)}>{index + 1}</button></li>)}</ol>
       {step && <label className="before-toggle"><input type="checkbox" checked={before} onChange={event => setBefore(event.target.checked)} /> Compare starting positions for this step</label>}
       <PlayerJobs players={state.players} />
       <details className="text-alternative"><summary>Read this frame without the diagram</summary><p>{step?.textAlternative ?? scenario.scenario}</p></details>

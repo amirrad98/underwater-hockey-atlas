@@ -981,7 +981,19 @@
         "width": 782,
         "height": 1000,
         "file": "media/atlantis-strike/approach.webp",
-        "decision": "approved for addition"
+        "decision": "added",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/read-the-strike",
+            "reason": "The player’s dive illustrates the approach to the first puck."
+          },
+          {
+            "route": "#/atlas/drills/drill-start-first-outlet",
+            "reason": "The player’s dive illustrates the approach to the first puck."
+          }
+        ],
+        "caption": "A Coast Guard Academy player swims toward the centre of the pool during a game in March 2011.",
+        "licenceVersion": null
       }
     ]
   },
@@ -2970,7 +2982,23 @@
         "width": 875,
         "height": 1000,
         "file": "media/breier/fins-and-grips.webp",
-        "decision": "approved for addition"
+        "decision": "added",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/equipment",
+            "reason": "The fins and retaining grips illustrate the equipment mentioned in this guide."
+          },
+          {
+            "route": "#/atlas/wiki/equipment-care",
+            "reason": "The fins and retaining grips illustrate the equipment mentioned in this guide."
+          },
+          {
+            "route": "#/atlas/resources/reference/chicago-equipment",
+            "reason": "The fins and retaining grips illustrate the equipment mentioned in this guide."
+          }
+        ],
+        "caption": "Technisub Ala fins with separate grips laid out for comparison.",
+        "licenceVersion": "4.0"
       }
     ]
   },
@@ -3632,7 +3660,23 @@
         "width": 960,
         "height": 720,
         "file": "media/chicago-drills/contested-puck.webp",
-        "decision": "approved for addition"
+        "decision": "added",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/puck-control",
+            "reason": "The photograph shows two players contesting possession along the bottom."
+          },
+          {
+            "route": "#/atlas/glossary/puck-control",
+            "reason": "The photograph shows two players contesting possession along the bottom."
+          },
+          {
+            "route": "#/atlas/drills/drill-control-two-exits",
+            "reason": "The photograph shows two players contesting possession along the bottom."
+          }
+        ],
+        "caption": "Players contest possession at the 2009 university nationals in Bangor.",
+        "licenceVersion": "3.0"
       }
     ]
   },
@@ -4975,7 +5019,23 @@
         "width": 960,
         "height": 720,
         "file": "media/club-gear/kit.webp",
-        "decision": "approved for addition"
+        "decision": "added",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/first-session",
+            "reason": "The laid-out cap, mask, fins, snorkel and glove illustrate personal playing kit."
+          },
+          {
+            "route": "#/atlas/wiki/equipment",
+            "reason": "The laid-out cap, mask, fins, snorkel and glove illustrate personal playing kit."
+          },
+          {
+            "route": "#/atlas/wiki/category/equipment",
+            "reason": "The laid-out cap, mask, fins, snorkel and glove illustrate personal playing kit."
+          }
+        ],
+        "caption": "An example of personal playing kit. The white cap has a perforated ear guard.",
+        "licenceVersion": "3.0"
       }
     ]
   },
@@ -5004,14 +5064,21 @@
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_d48d7e9a9b1a435da08a9b966f7fe023~mv2.jpg/v1/fit/w_1000,h_609,q_90,enc_avif,quality_auto/ca3f1f_d48d7e9a9b1a435da08a9b966f7fe023~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-03",
         "subject": "2023–2024 club gallery · A group poses together on the deck beside an indoor lane pool.",
         "alt": "A group poses together on the deck beside an indoor lane pool.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-03.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 811,
+        "height": 608,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_d48d7e9a9b1a435da08a9b966f7fe023~mv2.jpg/v1/fit/w_1000,h_609,q_90,enc_avif,quality_auto/ca3f1f_d48d7e9a9b1a435da08a9b966f7fe023~mv2.jpg",
+        "caption": "2023–2024 club gallery · A group poses together on the deck beside an indoor lane pool.",
+        "licenceVersion": null
       },
       {
         "type": "image",
@@ -5025,314 +5092,496 @@
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_0bc6267e824c403a8a4ae09679ab58a9~mv2.jpg/v1/fit/w_1000,h_609,q_90,enc_avif,quality_auto/ca3f1f_0bc6267e824c403a8a4ae09679ab58a9~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-01",
         "subject": "2023–2024 club gallery · A group in an indoor pool, with masks and snorkels, photographed from the pool edge.",
         "alt": "A group in an indoor pool, with masks and snorkels, photographed from the pool edge.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-01.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 811,
+        "height": 608,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_0bc6267e824c403a8a4ae09679ab58a9~mv2.jpg/v1/fit/w_1000,h_609,q_90,enc_avif,quality_auto/ca3f1f_0bc6267e824c403a8a4ae09679ab58a9~mv2.jpg",
+        "caption": "2023–2024 club gallery · A group in an indoor pool, with masks and snorkels, photographed from the pool edge.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_e44c4ceba652471b9879da4e54043807~mv2.jpg/v1/fit/w_1000,h_609,q_90,enc_avif,quality_auto/ca3f1f_e44c4ceba652471b9879da4e54043807~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-04",
         "subject": "2023–2024 club gallery · A group poses on a shoreline beneath an evening sky.",
         "alt": "A group poses on a shoreline beneath an evening sky.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-04.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 719,
+        "height": 609,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_e44c4ceba652471b9879da4e54043807~mv2.jpg/v1/fit/w_1000,h_609,q_90,enc_avif,quality_auto/ca3f1f_e44c4ceba652471b9879da4e54043807~mv2.jpg",
+        "caption": "2023–2024 club gallery · A group poses on a shoreline beneath an evening sky.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_cf8ec0a43f494dd68011489c505b251d~mv2.jpg/v1/fit/w_1475,h_1970,q_90,enc_avif,quality_auto/ca3f1f_cf8ec0a43f494dd68011489c505b251d~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-05",
         "subject": "2023–2024 club gallery · Players wearing caps, masks and snorkels look up from the water beside the pool edge.",
         "alt": "Players wearing caps, masks and snorkels look up from the water beside the pool edge.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-05.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1475,
+        "height": 1966,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_cf8ec0a43f494dd68011489c505b251d~mv2.jpg/v1/fit/w_1475,h_1970,q_90,enc_avif,quality_auto/ca3f1f_cf8ec0a43f494dd68011489c505b251d~mv2.jpg",
+        "caption": "2023–2024 club gallery · Players wearing caps, masks and snorkels look up from the water beside the pool edge.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_487e096272514e1c99399197a35482e9~mv2.jpg/v1/fit/w_1480,h_1970,q_90,enc_avif,quality_auto/ca3f1f_487e096272514e1c99399197a35482e9~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-06",
         "subject": "2023–2024 club gallery · Swimmers with masks and snorkels gather at the corner of an indoor pool.",
         "alt": "Swimmers with masks and snorkels gather at the corner of an indoor pool.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-06.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1477,
+        "height": 1970,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_487e096272514e1c99399197a35482e9~mv2.jpg/v1/fit/w_1480,h_1970,q_90,enc_avif,quality_auto/ca3f1f_487e096272514e1c99399197a35482e9~mv2.jpg",
+        "caption": "2023–2024 club gallery · Swimmers with masks and snorkels gather at the corner of an indoor pool.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_7912b467772d4c368a8228cd84195f0a~mv2.jpg/v1/fit/w_1222,h_918,q_90,enc_avif,quality_auto/ca3f1f_7912b467772d4c368a8228cd84195f0a~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-07",
         "subject": "2023–2024 club gallery · A group wearing swim caps poses on the pool deck with masks and an underwater hockey stick.",
         "alt": "A group wearing swim caps poses on the pool deck with masks and an underwater hockey stick.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-07.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1222,
+        "height": 916,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_7912b467772d4c368a8228cd84195f0a~mv2.jpg/v1/fit/w_1222,h_918,q_90,enc_avif,quality_auto/ca3f1f_7912b467772d4c368a8228cd84195f0a~mv2.jpg",
+        "caption": "2023–2024 club gallery · A group wearing swim caps poses on the pool deck with masks and an underwater hockey stick.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_1ccc2be6737445bab7fb5d74131962c5~mv2.jpg/v1/fit/w_1576,h_1180,q_90,enc_avif,quality_auto/ca3f1f_1ccc2be6737445bab7fb5d74131962c5~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-09",
         "subject": "2023–2024 club gallery · Participants sit along the edge of an indoor pool with swimming equipment.",
         "alt": "Participants sit along the edge of an indoor pool with swimming equipment.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-09.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1573,
+        "height": 1180,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_1ccc2be6737445bab7fb5d74131962c5~mv2.jpg/v1/fit/w_1576,h_1180,q_90,enc_avif,quality_auto/ca3f1f_1ccc2be6737445bab7fb5d74131962c5~mv2.jpg",
+        "caption": "2023–2024 club gallery · Participants sit along the edge of an indoor pool with swimming equipment.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_9272e9def43f4d5a94566c7c7c3c8740~mv2.jpg/v1/fit/w_1384,h_1840,q_90,enc_avif,quality_auto/ca3f1f_9272e9def43f4d5a94566c7c7c3c8740~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-11",
         "subject": "2023–2024 club gallery · A group takes a selfie beside a poolside handrail.",
         "alt": "A group takes a selfie beside a poolside handrail.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-11.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1380,
+        "height": 1840,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_9272e9def43f4d5a94566c7c7c3c8740~mv2.jpg/v1/fit/w_1384,h_1840,q_90,enc_avif,quality_auto/ca3f1f_9272e9def43f4d5a94566c7c7c3c8740~mv2.jpg",
+        "caption": "2023–2024 club gallery · A group takes a selfie beside a poolside handrail.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_cceaa495b47f49f6b625ab07fdf6e1f3~mv2.jpg/v1/fit/w_1380,h_1840,q_90,enc_avif,quality_auto/ca3f1f_cceaa495b47f49f6b625ab07fdf6e1f3~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-12",
         "subject": "2023–2024 club gallery · Two swimmers give thumbs-up gestures in an indoor pool.",
         "alt": "Two swimmers give thumbs-up gestures in an indoor pool.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-12.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1380,
+        "height": 1840,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_cceaa495b47f49f6b625ab07fdf6e1f3~mv2.jpg/v1/fit/w_1380,h_1840,q_90,enc_avif,quality_auto/ca3f1f_cceaa495b47f49f6b625ab07fdf6e1f3~mv2.jpg",
+        "caption": "2023–2024 club gallery · Two swimmers give thumbs-up gestures in an indoor pool.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_cd9e8777b60446b4bfed9dc874c4c82b~mv2.jpg/v1/fit/w_1422,h_1064,q_90,enc_avif,quality_auto/ca3f1f_cd9e8777b60446b4bfed9dc874c4c82b~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-13",
         "subject": "2023–2024 club gallery · A group sits together on indoor spectator benches.",
         "alt": "A group sits together on indoor spectator benches.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-13.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1418,
+        "height": 1064,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_cd9e8777b60446b4bfed9dc874c4c82b~mv2.jpg/v1/fit/w_1422,h_1064,q_90,enc_avif,quality_auto/ca3f1f_cd9e8777b60446b4bfed9dc874c4c82b~mv2.jpg",
+        "caption": "2023–2024 club gallery · A group sits together on indoor spectator benches.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_df478d8ec6ee4eda8b4cd2dcc88ad4a9~mv2.jpg/v1/fit/w_1600,h_1200,q_90,enc_avif,quality_auto/ca3f1f_df478d8ec6ee4eda8b4cd2dcc88ad4a9~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-14",
         "subject": "2023–2024 club gallery · A large group poses together in an indoor pool.",
         "alt": "A large group poses together in an indoor pool.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-14.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1600,
+        "height": 1200,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_df478d8ec6ee4eda8b4cd2dcc88ad4a9~mv2.jpg/v1/fit/w_1600,h_1200,q_90,enc_avif,quality_auto/ca3f1f_df478d8ec6ee4eda8b4cd2dcc88ad4a9~mv2.jpg",
+        "caption": "2023–2024 club gallery · A large group poses together in an indoor pool.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_e7c3f76a8f904f6785c7079ac98e94d2~mv2.jpg/v1/fit/w_980,h_1310,q_90,enc_avif,quality_auto/ca3f1f_e7c3f76a8f904f6785c7079ac98e94d2~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-15",
         "subject": "2023–2024 club gallery · A seated person holds up two padded gloves.",
         "alt": "A seated person holds up two padded gloves.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-15.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 980,
+        "height": 1306,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_e7c3f76a8f904f6785c7079ac98e94d2~mv2.jpg/v1/fit/w_980,h_1310,q_90,enc_avif,quality_auto/ca3f1f_e7c3f76a8f904f6785c7079ac98e94d2~mv2.jpg",
+        "caption": "2023–2024 club gallery · A seated person holds up two padded gloves.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_81b6615b34d64e34bfcfead3e3afc6ba~mv2.jpeg/v1/fit/w_1482,h_1110,q_90,enc_avif,quality_auto/ca3f1f_81b6615b34d64e34bfcfead3e3afc6ba~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-17",
         "subject": "2023–2024 club gallery · Two people share a sandwich outdoors.",
         "alt": "Two people share a sandwich outdoors.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-17.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1480,
+        "height": 1110,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_81b6615b34d64e34bfcfead3e3afc6ba~mv2.jpeg/v1/fit/w_1482,h_1110,q_90,enc_avif,quality_auto/ca3f1f_81b6615b34d64e34bfcfead3e3afc6ba~mv2.jpeg",
+        "caption": "2023–2024 club gallery · Two people share a sandwich outdoors.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_fd6a2e523611464b97334eb130da6e39~mv2.jpeg/v1/fit/w_1600,h_1198,q_90,enc_avif,quality_auto/ca3f1f_fd6a2e523611464b97334eb130da6e39~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-18",
         "subject": "2023–2024 club gallery · A group poses beside the water at dusk.",
         "alt": "A group poses beside the water at dusk.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-18.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1597,
+        "height": 1198,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_fd6a2e523611464b97334eb130da6e39~mv2.jpeg/v1/fit/w_1600,h_1198,q_90,enc_avif,quality_auto/ca3f1f_fd6a2e523611464b97334eb130da6e39~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A group poses beside the water at dusk.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_3b3ce39a29ef43e98fb210905cd77a2d~mv2.jpeg/v1/fit/w_900,h_1195,q_90,enc_avif,quality_auto/ca3f1f_3b3ce39a29ef43e98fb210905cd77a2d~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-19",
         "subject": "2023–2024 club gallery · A group poses inside a gym with a TimberWhales sign.",
         "alt": "A group poses inside a gym with a TimberWhales sign.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-19.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 896,
+        "height": 1195,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_3b3ce39a29ef43e98fb210905cd77a2d~mv2.jpeg/v1/fit/w_900,h_1195,q_90,enc_avif,quality_auto/ca3f1f_3b3ce39a29ef43e98fb210905cd77a2d~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A group poses inside a gym with a TimberWhales sign.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_6ed35145b1eb4159ac2cd54ebf917cb8~mv2.jpeg/v1/fit/w_895,h_1195,q_90,enc_avif,quality_auto/ca3f1f_6ed35145b1eb4159ac2cd54ebf917cb8~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-20",
         "subject": "2023–2024 club gallery · A group stands together on grass beneath leafy trees.",
         "alt": "A group stands together on grass beneath leafy trees.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-20.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 895,
+        "height": 1193,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_6ed35145b1eb4159ac2cd54ebf917cb8~mv2.jpeg/v1/fit/w_895,h_1195,q_90,enc_avif,quality_auto/ca3f1f_6ed35145b1eb4159ac2cd54ebf917cb8~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A group stands together on grass beneath leafy trees.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_31f6ad0d4dc148c5b0cbcb9eea1f1bf2~mv2.jpeg/v1/fit/w_1600,h_1198,q_90,enc_avif,quality_auto/ca3f1f_31f6ad0d4dc148c5b0cbcb9eea1f1bf2~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-21",
         "subject": "2023–2024 club gallery · A group poses together on the waterfront at dusk.",
         "alt": "A group poses together on the waterfront at dusk.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-21.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1597,
+        "height": 1198,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_31f6ad0d4dc148c5b0cbcb9eea1f1bf2~mv2.jpeg/v1/fit/w_1600,h_1198,q_90,enc_avif,quality_auto/ca3f1f_31f6ad0d4dc148c5b0cbcb9eea1f1bf2~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A group poses together on the waterfront at dusk.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_2fc90efee9a44c6ea6df4005180fbb4b~mv2.jpg/v1/fit/w_1125,h_843,q_90,enc_avif,quality_auto/ca3f1f_2fc90efee9a44c6ea6df4005180fbb4b~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-23",
         "subject": "2023–2024 club gallery · An outdoor group gathering with folding chairs beside a building.",
         "alt": "An outdoor group gathering with folding chairs beside a building.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-23.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1124,
+        "height": 843,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_2fc90efee9a44c6ea6df4005180fbb4b~mv2.jpg/v1/fit/w_1125,h_843,q_90,enc_avif,quality_auto/ca3f1f_2fc90efee9a44c6ea6df4005180fbb4b~mv2.jpg",
+        "caption": "2023–2024 club gallery · An outdoor group gathering with folding chairs beside a building.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_caed3b21a5a8436a97edd32bf64d0007~mv2.jpg/v1/fit/w_1600,h_1198,q_90,enc_avif,quality_auto/ca3f1f_caed3b21a5a8436a97edd32bf64d0007~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-24",
         "subject": "2023–2024 club gallery · Swimmers line up along the edge of an indoor pool.",
         "alt": "Swimmers line up along the edge of an indoor pool.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-24.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1597,
+        "height": 1198,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_caed3b21a5a8436a97edd32bf64d0007~mv2.jpg/v1/fit/w_1600,h_1198,q_90,enc_avif,quality_auto/ca3f1f_caed3b21a5a8436a97edd32bf64d0007~mv2.jpg",
+        "caption": "2023–2024 club gallery · Swimmers line up along the edge of an indoor pool.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_481adbe57dfb4f8d8253aedae8c2612d~mv2.jpeg/v1/fit/w_1464,h_1096,q_90,enc_avif,quality_auto/ca3f1f_481adbe57dfb4f8d8253aedae8c2612d~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-25",
         "subject": "2023–2024 club gallery · A group takes a waterfront selfie at sunset.",
         "alt": "A group takes a waterfront selfie at sunset.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-25.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1461,
+        "height": 1096,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_481adbe57dfb4f8d8253aedae8c2612d~mv2.jpeg/v1/fit/w_1464,h_1096,q_90,enc_avif,quality_auto/ca3f1f_481adbe57dfb4f8d8253aedae8c2612d~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A group takes a waterfront selfie at sunset.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_514b6e2b83da496098b3129afd622814~mv2.jpeg/v1/fit/w_1200,h_1600,q_90,enc_avif,quality_auto/ca3f1f_514b6e2b83da496098b3129afd622814~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-26",
         "subject": "2023–2024 club gallery · A group poses outside a large building with sports bags on the pavement.",
         "alt": "A group poses outside a large building with sports bags on the pavement.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-26.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1200,
+        "height": 1600,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_514b6e2b83da496098b3129afd622814~mv2.jpeg/v1/fit/w_1200,h_1600,q_90,enc_avif,quality_auto/ca3f1f_514b6e2b83da496098b3129afd622814~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A group poses outside a large building with sports bags on the pavement.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_301826338b844cc789c10845f568333c~mv2.jpeg/v1/fit/w_1200,h_1598,q_90,enc_avif,quality_auto/ca3f1f_301826338b844cc789c10845f568333c~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-27",
         "subject": "2023–2024 club gallery · A person jumps with arms and legs outstretched on a beach.",
         "alt": "A person jumps with arms and legs outstretched on a beach.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-27.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1198,
+        "height": 1598,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_301826338b844cc789c10845f568333c~mv2.jpeg/v1/fit/w_1200,h_1598,q_90,enc_avif,quality_auto/ca3f1f_301826338b844cc789c10845f568333c~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A person jumps with arms and legs outstretched on a beach.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_8e2e784f289644808712adee830d3ecc~mv2.jpeg/v1/fit/w_1380,h_1035,q_90,enc_avif,quality_auto/ca3f1f_8e2e784f289644808712adee830d3ecc~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-28",
         "subject": "2023–2024 club gallery · A group takes a selfie beside an indoor pool.",
         "alt": "A group takes a selfie beside an indoor pool.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-28.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1380,
+        "height": 1035,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_8e2e784f289644808712adee830d3ecc~mv2.jpeg/v1/fit/w_1380,h_1035,q_90,enc_avif,quality_auto/ca3f1f_8e2e784f289644808712adee830d3ecc~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A group takes a selfie beside an indoor pool.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_65eac2d85a22499b97cf50193c4864af~mv2.jpeg/v1/fit/w_1199,h_1599,q_90,enc_avif,quality_auto/ca3f1f_65eac2d85a22499b97cf50193c4864af~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-30",
         "subject": "2023–2024 club gallery · A group takes an outdoor selfie beneath a leafy tree.",
         "alt": "A group takes an outdoor selfie beneath a leafy tree.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-30.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1199,
+        "height": 1598,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_65eac2d85a22499b97cf50193c4864af~mv2.jpeg/v1/fit/w_1199,h_1599,q_90,enc_avif,quality_auto/ca3f1f_65eac2d85a22499b97cf50193c4864af~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A group takes an outdoor selfie beneath a leafy tree.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_7e3279cce42b488b8e1940749dc6a51f~mv2.jpeg/v1/fit/w_1599,h_1200,q_90,enc_avif,quality_auto/ca3f1f_7e3279cce42b488b8e1940749dc6a51f~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-31",
         "subject": "2023–2024 club gallery · A group is silhouetted against the waterfront at dusk.",
         "alt": "A group is silhouetted against the waterfront at dusk.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-31.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1599,
+        "height": 1199,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_7e3279cce42b488b8e1940749dc6a51f~mv2.jpeg/v1/fit/w_1599,h_1200,q_90,enc_avif,quality_auto/ca3f1f_7e3279cce42b488b8e1940749dc6a51f~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A group is silhouetted against the waterfront at dusk.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_0f422993e1aa470a8ca81d392f7822c1~mv2.jpeg/v1/fit/w_750,h_999,q_90,enc_avif,quality_auto/ca3f1f_0f422993e1aa470a8ca81d392f7822c1~mv2.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-32",
         "subject": "2023–2024 club gallery · A person near a glass entrance, with a small inset group selfie in the upper corner.",
         "alt": "A person near a glass entrance, with a small inset group selfie in the upper corner.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-32.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 749,
+        "height": 999,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_0f422993e1aa470a8ca81d392f7822c1~mv2.jpeg/v1/fit/w_750,h_999,q_90,enc_avif,quality_auto/ca3f1f_0f422993e1aa470a8ca81d392f7822c1~mv2.jpeg",
+        "caption": "2023–2024 club gallery · A person near a glass entrance, with a small inset group selfie in the upper corner.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_ce12624c6c59468980a94a6e9b28bcba~mv2.jpg/v1/fit/w_1200,h_1600,q_90,enc_avif,quality_auto/ca3f1f_ce12624c6c59468980a94a6e9b28bcba~mv2.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/portfolio",
         "title": "gallery-2023-2024-33",
         "subject": "2023–2024 club gallery · A group sits around a long table inside a restaurant.",
         "alt": "A group sits around a long table inside a restaurant.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/gallery-2023-2024-33.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 1200,
+        "height": 1600,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_ce12624c6c59468980a94a6e9b28bcba~mv2.jpg/v1/fit/w_1200,h_1600,q_90,enc_avif,quality_auto/ca3f1f_ce12624c6c59468980a94a6e9b28bcba~mv2.jpg",
+        "caption": "2023–2024 club gallery · A group sits around a long table inside a restaurant.",
+        "licenceVersion": null
       },
       {
         "type": "video",
@@ -5529,146 +5778,230 @@
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_2f1ab0dc73f44877811b8f0136c46fe5~mv2.jpeg/v1/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Naomi.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-naomi-c",
         "subject": "Website roster image labeled Naomi C.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Naomi C.: a person beside flowering shrubs.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-naomi-c.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 820,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_2f1ab0dc73f44877811b8f0136c46fe5~mv2.jpeg/v1/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Naomi.jpeg",
+        "caption": "Website roster image labeled Naomi C.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_c20e7fc2f2d04e709dc1d3434dade82a~mv2.jpg/v1/crop/x_0,y_67,w_2316,h_2758/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Ella%20S.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-ella-s",
         "subject": "Website roster image labeled Ella S.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Ella S.: a person wearing glasses and a hat beside the water.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-ella-s.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 820,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_c20e7fc2f2d04e709dc1d3434dade82a~mv2.jpg/v1/crop/x_0,y_67,w_2316,h_2758/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Ella%20S.jpg",
+        "caption": "Website roster image labeled Ella S.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_eb1d47eabde6410fbbdca802f42ac5d4~mv2.jpeg/v1/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Taryn.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-taryn-a",
         "subject": "Website roster image labeled Taryn A.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Taryn A.: a swimmer at the pool edge with a mask, snorkel and underwater hockey stick.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-taryn-a.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 820,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_eb1d47eabde6410fbbdca802f42ac5d4~mv2.jpeg/v1/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Taryn.jpeg",
+        "caption": "Website roster image labeled Taryn A.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_7943b5748b974da08324f71cf71a079f~mv2.jpg/v1/crop/x_0,y_50,w_748,h_892/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Stephen%20R.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-professor-puck-aka-rader",
         "subject": "Website roster image labeled Professor Puck aka \"Rader\". Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Professor Puck aka \"Rader\": a person wearing sunglasses with snowy mountains behind.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-professor-puck-aka-rader.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 820,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_7943b5748b974da08324f71cf71a079f~mv2.jpg/v1/crop/x_0,y_50,w_748,h_892/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Stephen%20R.jpg",
+        "caption": "Website roster image labeled Professor Puck aka \"Rader\". Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_c50b80ff109e49c489de0ae317bce5dc~mv2.jpg/v1/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Tate%20F.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-tate-f",
         "subject": "Website roster image labeled Tate F.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Tate F.: a person standing outdoors with folded arms.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-tate-f.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 820,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_c50b80ff109e49c489de0ae317bce5dc~mv2.jpg/v1/fill/w_688,h_820,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Tate%20F.jpg",
+        "caption": "Website roster image labeled Tate F.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_4521bb0c2b14464bad64960ab93a1810~mv2.jpg/v1/crop/x_0,y_0,w_634,h_755/fill/w_633,h_755,al_c,q_85,enc_avif,quality_auto/IMG_7938%20(2)_edited_edited.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-benjamin-i",
         "subject": "Website roster image labeled Benjamin I.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Benjamin I.: a person wearing a jacket outdoors beneath a blue sky.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-benjamin-i.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 633,
+        "height": 755,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_4521bb0c2b14464bad64960ab93a1810~mv2.jpg/v1/crop/x_0,y_0,w_634,h_755/fill/w_633,h_755,al_c,q_85,enc_avif,quality_auto/IMG_7938%20(2)_edited_edited.jpg",
+        "caption": "Website roster image labeled Benjamin I.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_381383c338d94a849f6db01b5db9f0ba~mv2.jpeg/v1/crop/x_0,y_148,w_1104,h_1103/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Phoenix.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-phoenix-c",
         "subject": "Website roster image labeled Phoenix C.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Phoenix C.: a close-up outdoor portrait beside a moss-covered tree.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-phoenix-c.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 688,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_381383c338d94a849f6db01b5db9f0ba~mv2.jpeg/v1/crop/x_0,y_148,w_1104,h_1103/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Phoenix.jpeg",
+        "caption": "Website roster image labeled Phoenix C.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_3c49dfd5814d48949e859a2581285c1d~mv2.jpeg/v1/crop/x_0,y_397,w_1200,h_1199/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Shayden%20H.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-shayden-h",
         "subject": "Website roster image labeled Shayden H.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Shayden H.: a person wearing a cap beside trees and water.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-shayden-h.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 688,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_3c49dfd5814d48949e859a2581285c1d~mv2.jpeg/v1/crop/x_0,y_397,w_1200,h_1199/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Shayden%20H.jpeg",
+        "caption": "Website roster image labeled Shayden H.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_3ef938e153c6426b85fa732b04da5e15~mv2.jpeg/v1/crop/x_0,y_224,w_1170,h_1170/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Josh%20L.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-joshua-l",
         "subject": "Website roster image labeled Joshua L.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Joshua L.: a swimmer resting their arms on the edge of an indoor pool.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-joshua-l.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 688,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_3ef938e153c6426b85fa732b04da5e15~mv2.jpeg/v1/crop/x_0,y_224,w_1170,h_1170/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Josh%20L.jpeg",
+        "caption": "Website roster image labeled Joshua L.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_f0399c31bf0c4110ad922a81b0d7ed3d~mv2.jpg/v1/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_20250123_132634.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-keegan-m",
         "subject": "Website roster image labeled Keegan M.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Keegan M.: a person standing beside a bicycle outdoors.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-keegan-m.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 688,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_f0399c31bf0c4110ad922a81b0d7ed3d~mv2.jpg/v1/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_20250123_132634.jpg",
+        "caption": "Website roster image labeled Keegan M.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_62fed8a5c7004a4fb3d7b27b8e418c74~mv2.jpeg/v1/crop/x_0,y_360,w_1239,h_1240/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Amir%20A.jpeg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-amir-a",
         "subject": "Website roster image labeled Amir A.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Amir A.: a person standing on a paddleboard on a lake.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-amir-a.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 688,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_62fed8a5c7004a4fb3d7b27b8e418c74~mv2.jpeg/v1/crop/x_0,y_360,w_1239,h_1240/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Amir%20A.jpeg",
+        "caption": "Website roster image labeled Amir A.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       },
       {
         "type": "image",
         "provider": "UNBC TimberWhales",
-        "url": "https://static.wixstatic.com/media/ca3f1f_df96b7a037ee4617887f3668b1db4461~mv2.jpg/v1/crop/x_188,y_0,w_1080,h_1080/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Piper.jpg",
+        "url": "https://timberwhales.wixsite.com/unbc-timberwhales/team",
         "title": "portrait-piper-f",
         "subject": "Website roster image labeled Piper F.. Undated; current membership and role unconfirmed.",
         "alt": "Website roster portrait labeled Piper F.: a close-up portrait of a person wearing a grey sweatshirt.",
-        "licence": "TimberWhales project permission • public/club/RIGHTS.txt",
+        "licence": "Atlas-specific club permission",
         "credit": "UNBC TimberWhales official website; no individual photographer credit published.",
         "file": "club/portrait-piper-f.jpg",
-        "decision": "existing permitted club file"
+        "decision": "existing permitted club file",
+        "width": 688,
+        "height": 688,
+        "licenceUrl": "club/RIGHTS.txt",
+        "changes": "Original club rendition, unchanged.",
+        "sourceImageUrl": "https://static.wixstatic.com/media/ca3f1f_df96b7a037ee4617887f3668b1db4461~mv2.jpg/v1/crop/x_188,y_0,w_1080,h_1080/fill/w_688,h_688,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Piper.jpg",
+        "caption": "Website roster image labeled Piper F.. Undated; current membership and role unconfirmed.",
+        "licenceVersion": null
       }
     ]
   },
@@ -13586,7 +13919,27 @@
         "width": 960,
         "height": 960,
         "file": "media/italian-manual/player-equipment.webp",
-        "decision": "approved for addition"
+        "decision": "added",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/equipment",
+            "reason": "The numbered illustration shows how the pieces fit on a player."
+          },
+          {
+            "route": "#/atlas/wiki/equipment-and-pool-compliance",
+            "reason": "The numbered illustration shows how the pieces fit on a player."
+          },
+          {
+            "route": "#/atlas/glossary/equipment-system",
+            "reason": "The numbered illustration shows how the pieces fit on a player."
+          },
+          {
+            "route": "#/atlas/wiki/start-here",
+            "reason": "The numbered illustration shows how the pieces fit on a player."
+          }
+        ],
+        "caption": "Equipment in use, with callouts from the headgear to the puck and playing hand.",
+        "licenceVersion": "3.0"
       }
     ]
   },
@@ -21118,7 +21471,23 @@
         "width": 275,
         "height": 183,
         "file": "media/tuha-beginners/mask.webp",
-        "decision": "approved for addition"
+        "decision": "added",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/equipment",
+            "reason": "The twin-lens mask illustrates this basic part of a player’s kit."
+          },
+          {
+            "route": "#/atlas/wiki/first-session",
+            "reason": "The twin-lens mask illustrates this basic part of a player’s kit."
+          },
+          {
+            "route": "#/atlas/glossary/equipment-system",
+            "reason": "The twin-lens mask illustrates this basic part of a player’s kit."
+          }
+        ],
+        "caption": "A twin-lens, low-volume mask used in underwater hockey.",
+        "licenceVersion": "3.0"
       }
     ]
   },
@@ -21269,7 +21638,27 @@
         "width": 320,
         "height": 240,
         "file": "media/tuha-equipment/glove-stick-puck.webp",
-        "decision": "approved for addition"
+        "decision": "added",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/equipment",
+            "reason": "The photo shows the short stick in the protected hand beside the puck."
+          },
+          {
+            "route": "#/atlas/wiki/puck-control",
+            "reason": "The photo shows the short stick in the protected hand beside the puck."
+          },
+          {
+            "route": "#/atlas/wiki/diy-boundaries",
+            "reason": "The photo shows the short stick in the protected hand beside the puck."
+          },
+          {
+            "route": "#/atlas/resources/reference/chicago-equipment",
+            "reason": "The photo shows the short stick in the protected hand beside the puck."
+          }
+        ],
+        "caption": "The short stick, glove and weighted puck together on the pool floor.",
+        "licenceVersion": "3.0"
       }
     ]
   },

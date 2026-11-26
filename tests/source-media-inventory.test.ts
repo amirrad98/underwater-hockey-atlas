@@ -69,3 +69,12 @@ test('related video placements follow the programme subject', () => {
   assert.ok(routes(nationals).includes('#/atlas/wiki/source/canada-nationals-2026'));
   assert.ok(routes(row('tasmania').media.find(m => m.title.endsWith('Tasmania promo'))!).includes('#/atlas/wiki/start-here'));
 });
+
+test('every player target shipped to the browser matches the licensed presentation ledger', () => {
+  const projection: {pages:Record<string,string[]>; records:Record<string,{url:string;embedUrl?:string}>} =
+    JSON.parse(readFileSync('src/wiki/media-pages.json','utf8'));
+  const allowed = new Set(reviews.flatMap(r => r.media.filter(m => m.decision === 'embed').map(m =>
+    m.url+' '+(m as Asset & {embedUrl:string}).embedUrl)));
+  const actual = new Set(Object.values(projection.records).filter(v => v.embedUrl).map(v => v.url+' '+v.embedUrl));
+  assert.deepEqual([...actual].sort(), [...allowed].sort());
+});

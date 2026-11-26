@@ -1,3 +1,5 @@
+import AxeBuilder from "@axe-core/playwright";
+
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 
@@ -40,4 +42,72 @@ test('collection media follows the selected collection with other query filters 
   await expect(page.locator('[data-watch-url="https://www.instagram.com/reel/DfQ9bdRB9Yd/"]')).toBeVisible();
   await page.goto('/underwater-hockey-atlas/#/atlas/wiki/category/clubs?collection=club-open_questions');
   await expect(page.locator('[data-watch-url="https://www.instagram.com/reel/DfQ9bdRB9Yd/"]')).toHaveCount(0);
+});
+
+interface ImageItem { type: string; file: string; alt: string; width: number; height: number; decision: string; licence: string; credit: string; placements?: {route:string}[] }
+const imageLedger: {id:string;media:ImageItem[]}[] = JSON.parse(readFileSync('docs/evidence/media-inventory.json','utf8'));
+const imagePages = new Map<string,Map<string,ImageItem>>();
+for (const row of imageLedger) {
+  for (const item of row.media.filter(m => m.decision === 'added' || m.decision === 'existing permitted club file')) {
+    for (const route of ['#/atlas/wiki/source/'+row.id,...(item.placements ?? []).map(p=>p.route)]) {
+      const images=imagePages.get(route) ?? new Map<string,ImageItem>();
+      images.set(item.file,item);
+      imagePages.set(route,images);
+    }
+  }
+}
+
+test('each published picture loads locally with dimensions, description and visible attribution', async ({page}) => {
+  test.setTimeout(180000);
+  const remote:string[]=[];
+  page.on('request',r=>{if(r.resourceType()==='image' && /^https?:/.test(r.url()) && new URL(r.url()).hostname!=='127.0.0.1') remote.push(r.url());});
+  for (const [route,images] of imagePages) {
+    await page.goto('/underwater-hockey-atlas/'+route);
+    await expect(page.locator('[data-picture]'),route).toHaveCount(images.size);
+    for (const image of images.values()) {
+      const figure=page.locator('[data-picture="'+image.file+'"]');
+      const img=figure.locator('img');
+      await img.scrollIntoViewIfNeeded();
+      await expect.poll(()=>img.evaluate(i=>(i as HTMLImageElement).naturalWidth)).toEqual(image.width);
+      await expect(img).toHaveAttribute('loading','lazy');
+      await expect(img).toHaveAttribute('width',String(image.width));
+      await expect(img).toHaveAttribute('height',String(image.height));
+      await expect(img).toHaveAttribute('alt',image.alt);
+      await expect(figure.locator('figcaption')).toContainText(image.credit);
+      await expect(figure.getByRole('link',{name:image.licence,exact:true})).toBeVisible();
+    }
+  }
+  expect(remote).toEqual([]);
+});
+
+const mediaRoutes = [...new Set([...pages.keys(),...imagePages.keys()])].sort();
+for (let i=0;i<mediaRoutes.length;i+=8) {
+  test('media page accessibility, routes '+(i+1)+'–'+Math.min(i+8,mediaRoutes.length), async ({page}) => {
+    test.setTimeout(180000);
+    for (const route of mediaRoutes.slice(i,i+8)) {
+      await page.goto('/underwater-hockey-atlas/'+route);
+      await page.locator('.wk-page-media').waitFor();
+      const result=await new AxeBuilder({page}).analyze();
+      expect(result.violations.filter(v=>v.impact==='critical'||v.impact==='serious').map(v=>[v.id,v.nodes.map(n=>n.target)]),route).toEqual([]);
+    }
+  });
+}
+
+test('rendered site images resolve locally on every source and main navigation route', async ({page}) => {
+  test.setTimeout(240000);
+  const external = new Set<string>();
+  page.on('request',r=>{
+    if(r.resourceType()==='image' && /^https?:/.test(r.url()) && new URL(r.url()).hostname!=='127.0.0.1') external.add(r.url());
+  });
+  const routes = new Set(['#/','#/about','#/join','#/team','#/gallery','#/atlas','#/atlas/wiki','#/atlas/resources',
+    '#/atlas/world','#/atlas/drills','#/atlas/suppliers','#/atlas/search','#/atlas/board','#/atlas/glossary',
+    ...ledger.map(e=>'#/atlas/wiki/source/'+e.id),...mediaRoutes]);
+  for (const route of routes) {
+    await page.goto('/underwater-hockey-atlas/'+route);
+    if (route.includes('/wiki/source/')) await page.locator('.wk-entry[data-entry="'+route.split('/').at(-1)+'"]').waitFor();
+    else await page.locator('main h1').first().waitFor();
+    const hosts=await page.locator('img').evaluateAll(imgs => imgs.flatMap(img => [img.currentSrc,img.src]).filter(url => /^https?:/.test(url) && new URL(url).origin!==location.origin));
+    expect(hosts,route).toEqual([]);
+  }
+  expect([...external]).toEqual([]);
 });

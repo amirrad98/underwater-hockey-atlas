@@ -78,3 +78,10 @@ Anton, Archivo and Archivo Black (supplied with the UNBC TimberWhales brand kit)
 6. Regenerate content, run build/type/lint/content tests, and review navigation and mobile/keyboard behavior. Restricted sources may be cataloged; their bodies are not automatically licensed for republication.
 
 Five major sources have incomplete access. Four are paid coaching or refereeing books with public retail descriptions. The historical French procedures volume is unavailable in full. Its 47-page October 2026 successor is identified separately in Evidence. Document and collection extents are listed in [the extent register](evidence/source-extents.json).
+
+<!-- source-media-rights -->
+## Source photographs and films
+
+The source-media inventory covers 241 entries. On their source pages, 386 click-to-load player placements and 59 publisher watch cards accompany the reading. The atlas adds 7 Commons images (587,104 bytes in total) under CC BY-SA 3.0, CC BY-SA 4.0, Public domain. It also displays 39 already-permitted club stills on their source entries. The ledger records 1,516 image occurrences retained solely at their publishers because reuse rights could not be established. Counts are by source occurrence unless explicitly described as files.
+
+Chromium inspected 211 original or equivalent source bodies. Another 29 remained unavailable after retries. The historical French procedures volume could only be checked in its successor edition. These gaps remain open. [Image rights register](../public/media/RIGHTS.md) · [Source-by-source ledger](../docs/evidence/media-inventory.json)

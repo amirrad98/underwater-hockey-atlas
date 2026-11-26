@@ -65,3 +65,9 @@ Learn the game groups introductions, first sessions, beginner FAQs and introduct
 - history-science — History and development, Research studies.
 
 The Brazilian federation’s CBPDS introduction belongs in Game introductions because it teaches the objective, six-player game and basic kit. Stirling’s FAQ belongs in First sessions and courses because it follows a newcomer from the swimming warm-up to a game and explains loan gear and trial sessions. Its glove-making video is supplementary. The Australian safety FAQ also belongs in First sessions and courses, where a newcomer can find its advice on goggles, supervision and breathing between turns. Its source page retains the safety notice.
+
+### Match broadcasts and large video collections
+
+Keep the individual programmes on Match broadcasts. A reader can search for a court, city or team across several publishers and open the recording directly. An index of source pages would require knowing which publisher carried the event. The complete source lists continue to serve readers who arrive from a federation, club or broadcaster entry.
+
+For collections with 24 or more programmes, show counted event or season disclosures. Begin with the lists closed. A title search reveals the matching programmes in context. Within a group, place recordings with an editorial description before title-only listings, retaining the source order within each set.

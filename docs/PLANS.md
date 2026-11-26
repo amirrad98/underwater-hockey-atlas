@@ -316,3 +316,5 @@ G1 remediation must also explain the prohibited action on the corner, free-arm, 
 M1-1 archive review must resolve lazy-image paths against each original publisher URL, inspect inline backgrounds, exclude repeated decorative branding and verify the regulations photographs and storefront covers individually.
 
 M1-2 chapter summaries must preserve the original timestamp boundary, distinguish simultaneous fixtures and identify panel discussion as discussion. Verify these against the provider’s original chapter lines.
+
+Round-two milestone review is complete. Reports 60–71 cover M1-1 through M1-5 and G1 through G4. Independent final review and validation of the committed candidate follow. Two source bodies remain owner decisions under the round-two exception.

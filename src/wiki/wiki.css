@@ -629,3 +629,8 @@ header .site-switch a[aria-current] {
 @container (width < 401px) {
   .wk-diagram-hint { display: block; margin: 0 0 .4rem; font-size: .875rem; }
 }
+
+.wk-page-media { width: min(100%, 76rem); margin: 2rem auto; overflow-wrap: anywhere; }
+.wk-page-media .wk-video { margin: 1rem 0; }
+.wk-media-filter { display: grid; gap: .4rem; max-width: 32rem; }
+.wk-media-filter input { padding: .65rem; font: inherit; }

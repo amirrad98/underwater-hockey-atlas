@@ -1,0 +1,30 @@
+"""Project only approved presentation fields from the offline evidence ledger."""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def project():
+    rows = json.loads((ROOT/'docs/evidence/media-inventory.json').read_text())
+    pages = {}
+    records = {}
+    for row in rows:
+        source_route = '#/atlas/wiki/source/' + row['id']
+        for item in row['media']:
+            if item['decision'] not in {'embed', 'watch card', 'added'}:
+                continue
+            card = {k: item[k] for k in ('type','provider','title','subject','url','embedUrl','file',
+                    'alt','width','height','licence','licenceUrl','changes','credit') if k in item}
+            key = str(len(records))
+            records[key] = card
+            for route in [source_route, *[p['route'] for p in item.get('placements',[])]]:
+                keys = pages.setdefault(route, [])
+                identity = card.get('embedUrl',card['url'])
+                if all(records[k].get('embedUrl',records[k]['url']) != identity for k in keys):
+                    keys.append(key)
+    return {'records':records, 'pages':pages}
+
+
+if __name__=='__main__':
+    (ROOT/'src/wiki/media-pages.json').write_text(json.dumps(project(),ensure_ascii=False,separators=(',',':'))+'\n')

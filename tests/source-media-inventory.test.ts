@@ -34,3 +34,22 @@ test('publisher review strips parked-domain trackers and excludes cross-sport pr
   assert.ok(!row('fvas-course').media.some(m => /cabecerafvas|bannerpescadores|calendario2026/.test(m.url)));
   assert.ok(row('fvas-course').media.some(m => /curso-intro-hockeysub/.test(m.url)));
 });
+
+test('every inventoried player has an exact privacy-enhanced host and matching provider identity', () => {
+  for (const r of reviews) {
+    for (const m of r.media.filter(m => m.decision === 'embed')) {
+      const player = new URL((m as Asset & {embedUrl: string}).embedUrl);
+      const watch = new URL(m.url);
+      if (player.origin === 'https://www.youtube-nocookie.com') {
+        assert.match(player.pathname,/^\/embed\/[\w-]{11}$/);
+        assert.equal(watch.hostname, 'www.youtube.com');
+        assert.equal(watch.searchParams.get('v'), player.pathname.split('/').pop());
+      } else {
+        assert.equal(player.origin, 'https://player.vimeo.com');
+        assert.match(player.pathname,/^\/video\/\d+$/);
+        assert.equal(watch.origin,'https://vimeo.com');
+        assert.equal('/video'+watch.pathname,player.pathname);
+      }
+    }
+  }
+});

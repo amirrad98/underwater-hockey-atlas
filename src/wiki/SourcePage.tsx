@@ -1,6 +1,7 @@
+import PageMedia from './PageMedia';
 import { readingDate } from './date';
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { BookOpen, ClipboardList, ExternalLink, Play } from 'lucide-react';
+import { BookOpen, ClipboardList, ExternalLink } from 'lucide-react';
 import { articles } from '../data';
 import { wikiCatalog } from './catalog';
 import { loadEntry, type Entry } from './entries';
@@ -15,46 +16,6 @@ import { taxonomy } from './taxonomy';
 const EvidenceRecords = lazy(() =>
   import('./ResearchView').then((m) => ({ default: m.EvidenceRecords })),
 );
-type Player = NonNullable<Entry['embeds']>[number];
-function Media({ video }: { video: Player }) {
-  const [active, setActive] = useState(false);
-  const [online, setOnline] = useState(navigator.onLine);
-  useEffect(() => {
-    const update = () => {
-      setOnline(navigator.onLine);
-      if (!navigator.onLine) setActive(false);
-    };
-    addEventListener('online', update);
-    addEventListener('offline', update);
-    return () => {
-      removeEventListener('online', update);
-      removeEventListener('offline', update);
-    };
-  }, []);
-  return (
-    <div className="wk-video">
-      <h3>{video.title}</h3>
-      <p>{video.summary}</p>
-      {active && online ? (
-        <iframe
-          src={video.embedUrl}
-          title={video.title}
-          allowFullScreen
-          referrerPolicy="strict-origin-when-cross-origin"
-        />
-      ) : (
-        <button disabled={!online} onClick={() => setActive(true)}>
-          <Play size={16} />{' '}
-          {online ? 'Load video' : 'Video requires a connection'}
-        </button>
-      )}
-      <a href={video.watchUrl} target="_blank" rel="noreferrer">
-        Watch on {video.provider === 'youtube' ? 'YouTube' : 'Vimeo'}{' '}
-        <ExternalLink size={14} />
-      </a>
-    </div>
-  );
-}
 function rememberedView() {
   try {
     return localStorage.getItem('wiki-source-view') === 'evidence'
@@ -234,14 +195,7 @@ export default function SourcePage({
                 </cite>
               </blockquote>
             ))}
-            {entry.embeds?.length && (
-              <section>
-                <h2>Video</h2>
-                {entry.embeds.map((v) => (
-                  <Media key={v.embedUrl} video={v} />
-                ))}
-              </section>
-            )}
+            <PageMedia route={entryHref(id)} />
           </article>
         </>
       ) : (

@@ -390,3 +390,7 @@ The two outstanding source decisions are whether to supply the BOA introductory 
 Report 67 identified relative lazy-image URLs and omitted inline backgrounds. The three CMAS rules photographs, the Core detail and the MyOctopush cover were visually checked. The BentFish splat is repeated branding.
 
 Report 68 passed the revised plan and archive review at gates 3–6. Of 30 gaps, 27 now have archived originals and one has the official NCBI equivalent. BOA and SA Underwater Sports Gear remain owner decisions. Progress screenshots 100 went to the owner’s progress thread.
+
+Report 69 found six chapter-summary errors. Three absorbed the timestamp from the previous line, two merged simultaneous fixtures and one presented a panel discussion as a scheduled match. Each corrected summary has the supporting original chapter lines in the description evidence.
+
+Report 70 passed M1-2 and closed all six chapter findings. Of 354 distinct player programmes, 352 returned public descriptions (including empty descriptions) and two have publisher-backed playback notices. Empty or boilerplate evidence supports each of the 137 title-only programmes.

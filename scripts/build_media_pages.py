@@ -33,6 +33,8 @@ def project():
                     "subject",
                     "url",
                     "embedUrl",
+                    "titleOnly",
+                    "playbackNote",
                     "file",
                     "alt",
                     "width",

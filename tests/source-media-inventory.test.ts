@@ -120,3 +120,47 @@ test('archived photographs retain original publisher URLs and substantive backgr
   }
   assert.ok(!row('bentfish').media.some(m => /splatt/.test(m.url)));
 });
+
+test('programme descriptions support every summary and each title-only label', () => {
+  const reviewsById: Record<string,{providerUrl:string;summary:string;titleOnly:boolean;descriptionKind:string;descriptionExcerpt:string;reason?:string}> =
+    JSON.parse(readFileSync('docs/evidence/video-descriptions.json','utf8'));
+  const shipped: Record<string,{type:string;url:string;embedUrl?:string;titleOnly?:boolean;subject:string}> =
+    JSON.parse(readFileSync('src/wiki/media-pages.json','utf8')).records;
+  const checked = new Set<string>();
+  const programmes = new Map<string,string>();
+  for (const video of Object.values(shipped).filter(m => m.type === 'video')) {
+    const identity = video.embedUrl ?? video.url;
+    if (video.embedUrl) {
+      const id = new URL(video.embedUrl).pathname.split('/').pop()!;
+      const evidence = reviewsById[id];
+      assert.ok(evidence, id);
+      assert.equal(video.subject,evidence.summary,id);
+      assert.equal(video.titleOnly,evidence.titleOnly,id);
+      if (video.titleOnly) {
+        assert.ok(['empty','boilerplate'].includes(evidence.descriptionKind),id);
+        assert.ok(evidence.reason,id);
+        assert.equal(evidence.descriptionExcerpt.trim().length === 0, evidence.descriptionKind === 'empty',id);
+      }
+      checked.add(id);
+    }
+    assert.equal(programmes.get(video.subject) ?? identity, identity, video.subject);
+    programmes.set(video.subject,identity);
+  }
+  assert.deepEqual([...checked].sort(), Object.keys(reviewsById).sort());
+  for (const [id,detail] of Object.entries({
+    MTIWlqqpIKw:/direction/, AhpAhXNYsPs:/two years/, SKtATRlnhfA:/15 May 2018/,
+    '58n0ltknukw':/4.5-metre/, '77cvG8BWt5w':/Singapore/,
+  })) assert.match(reviewsById[id].summary,detail,id);
+});
+
+test('chapter summaries distinguish timing, parallel games and panel discussion', () => {
+  const descriptions: Record<string,{summary:string;descriptionExcerpt:string}> = JSON.parse(readFileSync('docs/evidence/video-descriptions.json','utf8'));
+  for (const [id,time,subject] of [
+    ['2QF68Nzl_PI','17:57','Le Chesnay'], ['YKcS92CZocU','01:15','7–0'],
+    ['6cmDGgV8RKM','09:50','Saint-Malo'], ['A__7FPGDEvM','25:28','panel debates'],
+    ['Rdgjsf-PpJA','00:59','two games'], ['vE3HM0Z5XLU','00:02:15','while'],
+  ]) {
+    assert.ok(descriptions[id].descriptionExcerpt.split('\n').some(l => l.trimStart().startsWith(time)),id);
+    assert.ok(descriptions[id].summary.includes(time) && descriptions[id].summary.includes(subject),id);
+  }
+});

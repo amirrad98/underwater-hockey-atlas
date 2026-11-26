@@ -314,3 +314,5 @@ Round one scored 85/100. The original rubric, pass threshold, hard caps, six def
 G1 remediation must also explain the prohibited action on the corner, free-arm, obstruction and illegal-stop cards using the local rulebook and federation teaching material, and retain the clause-specific destination.
 
 M1-1 archive review must resolve lazy-image paths against each original publisher URL, inspect inline backgrounds, exclude repeated decorative branding and verify the regulations photographs and storefront covers individually.
+
+M1-2 chapter summaries must preserve the original timestamp boundary, distinguish simultaneous fixtures and identify panel discussion as discussion. Verify these against the provider’s original chapter lines.

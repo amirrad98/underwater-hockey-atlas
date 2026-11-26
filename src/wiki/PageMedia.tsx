@@ -9,6 +9,8 @@ interface Video {
   url: string;
   provider: string;
   embedUrl?: string;
+  titleOnly?: boolean;
+  playbackNote?: string;
   clause?: string;
   clauseText?: string;
 }
@@ -61,7 +63,8 @@ function VideoCard({ video }: { video: Video }) {
   }, []);
   return <article className="wk-video" data-watch-url={video.url}>
     <h3>{video.title}</h3>
-    <p>{video.subject}</p>
+    <p>{video.titleOnly && <small>Title only · </small>}{video.subject}</p>
+    {video.playbackNote && <p>Provider status · {video.playbackNote}</p>}
     {video.embedUrl && (active && online
       ? <iframe src={video.embedUrl} title={video.title} allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
       : <button disabled={!online} onClick={() => setActive(true)}><Play size={16} /> {online ? 'Load video' : 'Video requires a connection'}</button>)}

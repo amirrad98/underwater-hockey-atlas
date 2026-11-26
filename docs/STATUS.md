@@ -421,3 +421,5 @@ Report 77 passed the historical corrections, both owner decisions and the amende
 Report 78 passed the full-guide summaries. It verified all 52 description hashes and chapter sequences, match counts including repeated commentary visits, and the published summaries.
 
 Report 79 passed all 15 rulebook references. Out-of-bounds now links to signal 13.1.25 and illegal advancement to foul 16.3.5. Fourteen cards show the clause without an extra topic restatement. The fifteenth keeps the uploader’s gloving example.
+
+Report 80 passed neutral wording for all eight affected Chicago drills, including the shared flick recording. The guardian checked 66 presentations across 14 routes.

@@ -224,3 +224,16 @@ test('multi-match summaries describe the complete guide and identify representat
   assert.equal(records.ki5hJPPCJGI.matchCount, 35);
   assert.equal(records.hMOnqh1sh7A.matchCount, 29);
 });
+
+test('Chicago drills retain neutral descriptions on every occurrence of a shared programme', () => {
+  const drills = row('chicago-drills').media.filter(m => m.embedUrl);
+  assert.equal(drills.length, 10);
+  const titles = drills.map(m => m.title);
+  assert.ok(titles.includes('Star drill') && titles.includes('Introduction to the flick'));
+  for (const drill of drills) {
+    for (const m of reviews.flatMap(r => r.media).filter(m => m.embedUrl === drill.embedUrl)) {
+      assert.doesNotMatch(m.subject, /Atlantis|Chicago/i);
+      assert.equal(m.subject, drill.subject);
+    }
+  }
+});

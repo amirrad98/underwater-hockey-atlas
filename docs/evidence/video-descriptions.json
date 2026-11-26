@@ -5,7 +5,7 @@
     "providerTitle": "Flick - Introduction",
     "descriptionKind": "empty",
     "descriptionExcerpt": "",
-    "summary": "Atlantis pairs the demonstration with its account of leg drive, shoulder movement and wrist action during the release.",
+    "summary": "The flick brings together leg drive, shoulder movement and wrist action to lift the puck off the stick.",
     "titleOnly": false,
     "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "reason": "The provider returned an empty description."
@@ -90,7 +90,7 @@
     "providerTitle": "Curl - Standard",
     "descriptionKind": "empty",
     "descriptionExcerpt": "",
-    "summary": "Atlantis starts the standard curl by taking the puck toward the free-hand side. The torso and legs shield it during the turn. Look for space and a passing option before turning back into play.",
+    "summary": "Start a standard curl by taking the puck towards the free-hand side. The torso and legs shield it through the turn while the player looks for space or a pass.",
     "titleOnly": false,
     "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "reason": "The provider returned an empty description."
@@ -101,7 +101,7 @@
     "providerTitle": "Curl - Reverse",
     "descriptionKind": "empty",
     "descriptionExcerpt": "",
-    "summary": "Atlantis describes the reverse curl as turning toward the stick side. Bending the playing arm brings the puck around close to the body while the free shoulder drops toward the floor.",
+    "summary": "The reverse curl turns towards the stick side. Bending the playing arm keeps the puck close as the free shoulder drops towards the pool floor.",
     "titleOnly": false,
     "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "reason": "The provider returned an empty description."
@@ -122,7 +122,7 @@
     "providerTitle": "Star Drill A D V1",
     "descriptionKind": "boilerplate",
     "descriptionExcerpt": "Hydro UWH - http://hydrouwh.com/collections/resources\nCanAm UWH - http://www.canamuwhgear.com/category-s/1838.htm",
-    "summary": "In the Atlantis practice, the puck traces one edge of a star at a time beneath the torso. Join two edges once you can look up, then connect the whole pattern in both directions.",
+    "summary": "Trace one edge of a star beneath the torso. Once you can look up between touches, join two edges, then work through the pattern in both directions.",
     "titleOnly": false,
     "reason": "The description contains promotional or scheduling links, the series name, or channel credits without programme-specific detail.",
     "descriptionSha256": "62a3af21d065bf474ea6c4240aa46a53f094d8922f915e1ea7f9d785e6967362"
@@ -133,7 +133,7 @@
     "providerTitle": "Deep V - Stick Hand Side to Free Hand Side",
     "descriptionKind": "empty",
     "descriptionExcerpt": "",
-    "summary": "The Atlantis demonstration pairs a draw back toward the body with a change of exit angle. Its teaching notes describe catching the puck on the front of the stick as the chest rises.",
+    "summary": "In the stick-side deep V, the player draws the puck back towards the body to change its exit angle. As the chest rises, the front of the stick catches the puck.",
     "titleOnly": false,
     "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "reason": "The provider returned an empty description."
@@ -144,7 +144,7 @@
     "providerTitle": "Deep V - Free Hand Side to Stick Hand Side",
     "descriptionKind": "empty",
     "descriptionExcerpt": "",
-    "summary": "Atlantis shows the other deep V. The player draws the puck back at least to shoulder level, pivots toward the playing hand and pushes out along a new line. The notes also describe a low-body variation.",
+    "summary": "In the free-side deep V, the player draws the puck back to shoulder level, pivots towards the playing hand and pushes it along a new line.",
     "titleOnly": false,
     "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "reason": "The provider returned an empty description."
@@ -155,7 +155,7 @@
     "providerTitle": "Hockey drills",
     "descriptionKind": "empty",
     "descriptionExcerpt": "",
-    "summary": "For the tic-tac in this sequence, Atlantis describes lifting the stick over the puck to change the face in contact. A front-to-back change can catch a moving puck or set up the next pass.",
+    "summary": "During a tic-tac, lift the stick over the puck to change which face touches it. Switching from front to back can catch a moving puck or set up a pass.",
     "titleOnly": false,
     "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "reason": "The provider returned an empty description."
@@ -166,7 +166,7 @@
     "providerTitle": "Figure 6 - Free Hand Side to Stick Hand Side",
     "descriptionKind": "empty",
     "descriptionExcerpt": "",
-    "summary": "In the Atlantis figure six, the hook draws the puck toward the free shoulder and then across the chest. The arm extends to the playing side, where the torso turns to follow the puck.",
+    "summary": "For the figure six, the hook draws the puck towards the free shoulder and across the chest. The playing arm extends to the stick side and the torso follows.",
     "titleOnly": false,
     "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "reason": "The provider returned an empty description."

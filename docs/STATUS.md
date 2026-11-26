@@ -431,3 +431,5 @@ Report 82 passed the revised season labels and rules topic groups. At 390 px the
 Final review found a second form of the first-chapter problem. The 52 template corrections from report 78 stand. Other broadcasts described a single opening score or a chapter showing two simultaneous games. These need full-guide summaries too. The original timing and rule accuracy checks still apply.
 
 Report 83 returned FAIL only for A83-1. Fifteen more match guides need the full-programme treatment, in addition to the 52 verified in report 78. Report 84 passed the revised plan and preflight after checking the availability of all 170 substantive provider descriptions.
+
+Report 85 passed A83-1. Screening all 170 substantive provider descriptions found 67 multi-match guides in total. Each now covers the full recording, including the 15 additional feeds. Two court-switching guides distinguish the minimum confirmed match count from repeated or contradictory chapter labels. All six remediation checks passed.

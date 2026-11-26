@@ -2275,10 +2275,11 @@
     "checkedAt": "2026-11-26T07:41:15.227323+00:00",
     "providerTitle": "[UWH - Jour 2] FFESSM - Championnats de France Hockey Subaquatique - Minimes / Juniors - Hyères",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "0:04 Hyeres 2-1 Rennes/Pontivy\n27:20 Comb/Nantes 0-5 Moir/Tho\n53:10 Cla/Ches 1-1 Fontenay\n1:23:38 Neuilly 5-2 Quimp/Doua\n1:51:23 Le Chesnay 0-10 Hyeres\n2:07:07 Moirans 1-0 Thonon/Hyeres\n2:17:49 Lagny 1-2 Le Puy\n2:36:10 Ren/pont 3-0 Com/Nan",
-    "summary": "The match list records Hyeres against Rennes/Pontivy at 0:04, with a score of 2–1.",
+    "descriptionExcerpt": "0:04 Hyeres 2-1 Rennes/Pontivy\n27:20 Comb/Nantes 0-5 Moir/Tho\n53:10 Cla/Ches 1-1 Fontenay\n1:23:38 Neuilly 5-2 Quimp/Doua\n1:51:23 Le Chesnay 0-10 Hyeres\n2:07:07 Moirans 1-0 Thonon/Hyeres\n2:17:49 Lagny 1-2 Le Puy\n2:36:10 Ren/pont 3-0 Com/Nan\n2:44:52 Rennes 1-10 Pont/Brest\n3:07:55 Clam/Ches 3-0 Mulh/NF\n3:14:45 Neuilly 1-1 Roch/Enc\n3:46:49 Lagny 1-2 Ren/Ponti\n4:14:31 Lilli/Corbie 4-1 Hyeres\n4:40:56 Neuilly 2-0 Mul/NM\n5:11:15 La Roch/Est 5-1 Moir/Thon\n5:23:35 Le Chesnay 1-2 Pessac\n5:49:23 Lagny 1-1 Pont/Brest\n6:01:00 Moir/Thon 2-1 Clam/Ches\n6:09:21 Quim/Doua 2-1 Mulh/NM\n6:37:44 Neuilly Fontenay -1-2\n7:03:30 Cla/Ches 1-0 Roch/Bon\n7:26:54 Moir/Thon 0-1 Comb/Nan\n8:35:00 Lille/Cor 0-1 Rennes",
+    "summary": "Day two of the French Minimes and Juniors championships in Hyères lists 23 matches. Hyères v Rennes/Pontivy opens the schedule at 2–1, followed later by Le Chesnay v Pessac and Lille/Corbie v Rennes.",
     "titleOnly": false,
-    "descriptionSha256": "2989c13d4b794953c2a18b66a988fd2a82b234eed1f094276bfd50b9020d3b15"
+    "descriptionSha256": "2989c13d4b794953c2a18b66a988fd2a82b234eed1f094276bfd50b9020d3b15",
+    "matchCount": 23
   },
   "cKeHOwMfRuE": {
     "providerUrl": "https://www.youtube.com/watch?v=cKeHOwMfRuE",
@@ -2296,10 +2297,11 @@
     "checkedAt": "2026-11-26T07:41:15.705143+00:00",
     "providerTitle": "[TDL - Jour 2] Ligue des Opens More-Sport UWH - Saison 3 - Etape Finale - 6x6 - Sarcelles",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 Début du Live\n03:19 Les Sirène Argentées 0-2 Galettes Fricadelles\n26:41 Squale Team  0-0 Ermont\n45:12 Hyères 0-1 La Rochelle\n52:08 U24 Homme 1-3 Spain U24\n19:40 Clamart 1-6 Dinan\n01:46:30 Estoril Praia 0-2 Moirans\n02:08:07 Squale Team 1-7 Lagny",
-    "summary": "The match list records Les Sirène Argentées against Galettes Fricadelles at 03:19, with a score of 0–2.",
+    "descriptionExcerpt": "00:00 Début du Live\n03:19 Les Sirène Argentées 0-2 Galettes Fricadelles\n26:41 Squale Team  0-0 Ermont\n45:12 Hyères 0-1 La Rochelle\n52:08 U24 Homme 1-3 Spain U24\n19:40 Clamart 1-6 Dinan\n01:46:30  Estoril Praia 0-2 Moirans\n02:08:07 Squale Team 1-7 Lagny\n02:33:21 Ermont 1-4 Le Chesnay\n02:57:38 Hauts De France 0-15 U24 Girls\n03:21:23 Hope 4-3 Dinan F\n03:45:10 Salpicon Con Chorizo 0-1 U24 Homme\n04:12:16 Pessac 3-2 Clamart\n04:37:53 Fontenay  0-1 Dinan\n05:00:00 Challenge 1v1\n05:21:57 Les Redoutables 2-6 U24 Girls\n05:48:00 West Wickham 2-4 U24 Homme\n06:13:26 Les Sirènes Argentées 4-2 Lagny\n06:36:00  les Bleuettes U19F 0-3 Fontenay / Chesnay\n07:00:00 Pontoise 1-0 Pessac\n07:25:20 La Rochelle 1-2 Ermont\n08:02:35 Hope 2-5 U24 Girls\n08:33:31 Roazhon 0-4 Dinan\n09:10:08 Podium",
+    "summary": "Day two of the season-three French Open League final in Sarcelles has 21 matches and a separate one-on-one challenge. The results run from Les Sirènes Argentées v Galettes Fricadelles through HOPE v U24 Girls to Roazhon v Dinan.",
     "titleOnly": false,
-    "descriptionSha256": "ed1929a1b997169093f491c3b1b933995405f3bfd8367758a7c3ff8a68fc4c08"
+    "descriptionSha256": "ed1929a1b997169093f491c3b1b933995405f3bfd8367758a7c3ff8a68fc4c08",
+    "matchCount": 21
   },
   "dOGJ_5Eg9PU": {
     "providerUrl": "https://www.youtube.com/watch?v=dOGJ_5Eg9PU",
@@ -2317,10 +2319,12 @@
     "checkedAt": "2026-11-26T07:41:16.544263+00:00",
     "providerTitle": "[TDL - Jour 1] Ligue des Opens More-Sport UWH - Saison 3 - Etape Finale - 6x6 - Sarcelles",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 Début du Live\n12:30 Le Chesnay 1-1 Squale Team\n24:30 U24Homme 2-1 Dinan\n37:20 Pessac 4-1 Clamart\n50:29 Pontoise 0-0 Roazhon\n01:04:23 U24 Girls 3-1 Les Redoutables\n01:16:23 Dinan F 4-0 Les Bleuettes U19F\n01:29:22 Les Sirènes Argentées 0-1 La Rochelle",
-    "summary": "The match list records Le Chesnay against Squale Team at 12:30, with a score of 1–1.",
+    "descriptionExcerpt": "00:00 Début du Live\n12:30 Le Chesnay 1-1 Squale Team\n24:30 U24Homme 2-1 Dinan\n37:20 Pessac 4-1 Clamart\n50:29 Pontoise 0-0 Roazhon\n01:04:23 U24 Girls 3-1 Les Redoutables\n01:16:23 Dinan F 4-0 Les Bleuettes U19F\n01:29:22 Les Sirènes Argentées 0-1 La Rochelle\n01:42:23 Ermont  0-0 Le Chesnay\n01:55:35 U24 Homme 0-2 Fontenay\n02:09:30 Pessac 2-0  Roazhon\n02:21:36 Clamart Estoril Praia\n02:34:40 Hope 1-6 U24 Girls\n02:46:45 Hauts de France 2-2 Lagny Girls and Co\n03:00:42 Squale Team 0-3 Ermont\n03:13:30 Langy 0-0 Les Sirènes Argentées\n03:57:30 Spain U24 0-2 Dinan\n04:09:30 Fontenay Salpicon Con Chorizo\n04:22:30 Moirans 3-0 Clamart\n04:36:30 Lagny Girls and Co 0-4 Les Bleuettes U19F\n04:48:30  U24 Girls 3-0 Dinan F\n05:01:30 Hyères 0-3 Le Chesnay\n05:14:30 Lagny 0-1 Ermont\n05:27:30 Hauts de France 0-5 Fontenay / Chesnay\n05:40:35 Squale Nigthmare 7-0 Lagny Girls and Co\n05:53:36 Ermont 2-0  Galettes Fricadelles\n06:06:37 Squale Team 1-5 La Rochelle\n06:20:26 Squale Nigthmare 3-0 Les Bleuettes U19F\n06:32:30 Dinan F 2-0 Hope\n06:46:21 West Wickham 0-1 Spain U24\n06:59:41 Dinan 1-1 Fontenay\n07:12:50 Estoril Praia 0-0 Pontoise\n07:25:38 Fontenay / Chesnay 1-0 Hope\n07:39:22 Challenge 1v1\n07:56:30 Les Bleuettes U19F 0-5 U24 Girls\n08:12:30 Les Sirènes Argentées 0-3 Le Chesnay\n08:24:20 Hyères 0-3 Ermont\n08:41:57 Spain U24 0-3 U24 Homme\n08:54:50 Fontenay 0-0 West Wickham\n09:08:36 Roazhon 0-0 Moirans\n09:21:46 Squale Nightmare 0-2 Fontenay / Chesnay\n09:35:00 Les Redoutables 0-3 Hope\n09:48:30 Squale Team 2-3 Lagny\n10:00:43 Le Chesnay Galettes Fricadelles\n10:15:29  Lagny Girls and Co 0-6 Hope\n10:28:40 Fontenay/ Chesnay 0-5 U24 Girls\n10:43:06  Roazhon 2-2 Fontenay\n11:08:43  Clamart 2-1  U24 Homme\n11:33:13 Estoril Praia 2-0 Salpicon Con Chorizo",
+    "summary": "The opening day of the season-three French Open League final in Sarcelles lists 47 matches, including Le Chesnay v Squale Team, Ermont v Galettes Fricadelles and Estoril Praia v Salpicon Con Chorizo. The guide gives scores for 44 pairings and names the teams for three more.",
     "titleOnly": false,
-    "descriptionSha256": "ff881988cf2e435e8af3e2ed2e2fc860b47331674b44bfa4836727b7e7f18d3c"
+    "descriptionSha256": "ff881988cf2e435e8af3e2ed2e2fc860b47331674b44bfa4836727b7e7f18d3c",
+    "matchCount": 47,
+    "matchCountBasis": "44 scored pairings plus three named pairings without scores, excluding the opening and one-on-one challenge."
   },
   "uq61hE8paKU": {
     "providerUrl": "https://www.youtube.com/watch?v=uq61hE8paKU",
@@ -2338,20 +2342,22 @@
     "checkedAt": "2026-11-26T07:41:16.801501+00:00",
     "providerTitle": "[T2A -Jour 2] Ligue des Opens More-Sport UWH - Saison 3 - Etape 4 - 6x6 - Clermont T2A",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00\n01:15  Pessac B 7-0 Lyon\n21:40  Hyènes 2-3 Moirans Legend\n52:07  Moirans A 4-1 Clamart",
-    "summary": "At 01:15 the match list gives Pessac B a 7–0 result against Lyon.",
+    "descriptionExcerpt": "00:00\n01:15  Pessac B 7-0 Lyon\n21:40  Hyènes 2-3 Moirans Legend\n52:07  Moirans A 4-1 Clamart\n01:13:24  Dinan 3-1 Pontoise\n01:41:15  Moirans C 0-1 Neuilly / Clamart\n02:02:04  Saint-Malo 8-0 U19F EDF\n02:22:42  Lagny 3-2 Pessac B\n02:46:15 Pessac A 0-1 Moirans A\n03:06:56  Fontenay / Chensay 3-2 Moirans C\n03:34:37 Ermont 1-0 Vulcains\n03:55:08  Fontenay 2-1 U24M EDF\n04:16:00  Moirans C 4-0 U19F EDF\n04:36:49  Challenge More-Sport UWh 1V1\n04:42:55  Saint-Malo 4-0 Fontenay / Chesnay\n05:10:03  Estoril Praia 3-0 Clamart\n05:32:13  Moirans A 0-1 Pontoise\n05:53:52  Moirans Legend 0-3 Vulcains\n06:15:55  Dinan 2-1 U24M EDF\n06:38:54  Ermont 2-1 Le Chesnay\n07:03:14  Saint-Malo 0-3 U24F EDF\n07:24:42  Fontenay 0-1 Roazhon",
+    "summary": "Day two of the French Open League’s season-three Clermont stop covers 20 matches. Pessac B v Lyon ends 7–0 in the chapter at 01:15, followed later by Moirans A v Pontoise and Fontenay v Roazhon.",
     "titleOnly": false,
-    "descriptionSha256": "457a981e7ca0479fd3e46419d49255c226d9e469fc747267fca0b4807bfa95aa"
+    "descriptionSha256": "457a981e7ca0479fd3e46419d49255c226d9e469fc747267fca0b4807bfa95aa",
+    "matchCount": 20
   },
   "6cmDGgV8RKM": {
     "providerUrl": "https://www.youtube.com/watch?v=6cmDGgV8RKM",
     "checkedAt": "2026-11-26T07:41:17.251054+00:00",
     "providerTitle": "[TDA -Jour 1]  Ligue des Opens More-Sport UWH - Saison 3 - Etape 4 - 6x6 - Clermont T2A",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00\n09:50 Saint- Malo 3-2 U24F EDF\n25:42 Fontenay 3-1 Pessac A\n38:55 Roahzon 2-1 Pontoise",
-    "summary": "The first listed game starts at 09:50, with Saint-Malo beating France’s under-24 women 3–2.",
+    "descriptionExcerpt": "00:00\n09:50 Saint- Malo 3-2 U24F EDF\n25:42 Fontenay 3-1 Pessac A\n38:55 Roahzon 2-1 Pontoise\n51:23 Pessac B 0-2 Lagny\n01:02:35 Le Chesnay 1-1 Ermont\n01:16:29 Moirans C 2-0 Fontenay/ Chesnay\n01:24:20 Estoril Praia 1-1 Dinan\n01:37:42 Clamart 0-4 Fontenay\n01:50:36 Ermont 1-0 Moirans Legend\n02:03:14 Piranha 1-1 Pessac B\n02:14:58 Neuilly / Clamart 0-5 Saint-Malo\n02:31:00 Pontoise 0-2 Pessac A\n02:43:48 U24M EDF 1-0 Estoril Praia\n02:56:49 Ermont 3-0 Lagny\n03:10:33 Vulcains 5-0 Lyon\n03:23:14 Moirans C 0-7 U24F EDF\n03:40:34 U19F EDF 2-2 Clermasse\n03:57:52 Challenge More-sport UWh 1V1\n04:15:20 Fontenay 2-0 Estoril Praia\n04:34:45 Clamart 0-3 U24M EDF\n04:47:53 Pessac B 6- 0 Lyon\n05:00:41 Le Chesnay 1-2 Hyères\n05:14:01 Fontenay / Chensay 3-0 Clermasse\n05:30:17 Estoril Praia 0-2 Roazhon\n05:44:37 Moirans A 0-1 U24M EDF\n05:57:56 Piranha 1-4 Lagny\n06:10:36 Ermont 2-0 Pessac B\n06:20:14 Moirans C 4-0 U19F EDF\n06:39:31 Dinan 0-1 Fontenay\n06:51:45 Pontoise 1-0 Estoril Praia\n07:04:31 Hyènes 0-0 Pessac b\n07:18:07 Ermont 5-0 Lyon\n07:30:40 U24F EDF 7-0 Clermasse\n07:47:37 Fontenay 3-1 U24M EDF\n07:59:25 Moirans A 1-3 Roazhon\n08:13:47 Moirans Legend 1-1 Le Chesnay\n08:26:21 Pessac B 0-4 Vulcains\n08:40:20 Saint Malo 0-1 Fontenay / Chesnay\n08:56:34 Pontoise 0-0 U24M EDF\n09:10:21 Roazhon 0-1 Fontenay\n09:23:37 Moirans Legends 1-2 Hyères\n09:34:43 Le Chesney 5-0 Pessac B\n09:48:23 Fontenay/ Chesnay 0-6 U24F EDF\n10:05:16 Pessac A 1-0 Estoril Praia\n10:17:15 U24M EDF 0-1 Roazhon\n10:30:16 Piranha 0-0 Moiran's Legend\n10:43:07 Vulcains 1-2 Le Chesnay\n10:55:28 Saint- Malo 1-0 Moirans C",
+    "summary": "Day one of the season-three French Open League meet in Clermont lists 47 matches plus a one-on-one challenge. Saint-Malo v France’s under-24 women opens the results at 09:50 with a 3–2 win for Saint-Malo, and later fixtures include Moirans A v France’s under-24 men and Vulcains v Le Chesnay.",
     "titleOnly": false,
-    "descriptionSha256": "b68703688a7edeff2e00848ba515df0f0add7b57f33d7d80913613d88b2dfdf7"
+    "descriptionSha256": "b68703688a7edeff2e00848ba515df0f0add7b57f33d7d80913613d88b2dfdf7",
+    "matchCount": 47
   },
   "NoSqIlCGCAI": {
     "providerUrl": "https://www.youtube.com/watch?v=NoSqIlCGCAI",
@@ -2372,20 +2378,22 @@
     "checkedAt": "2026-11-26T07:41:17.578884+00:00",
     "providerTitle": "[T2T - Jour 1] Ligue des Opens More-Sport UWH - Saison 3 - Etape 3 - 6x6 - La Rochelle T2T",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 ROAZHON UWH 3-1 PESSAC\n13:00 LES REDOUTABLES 5-1 LA ROCHELLE F\n38:19 LA ROCHELLE 5-0 SQUALE TEAM\n01:04:09 FRANCE U24 2-1 NANTES\n01:29:50 DINAN 3-0 LES BLEUETTES\n01:56:38 LES SIRENES ARGENTEES 3-0 PIRANHAS DE LA GARONNE\n02:24:19 PONTOISE 2-1 PESSAC\n02:49:06 FONTENAY / CHESNAY 4-0 PESSAC F",
-    "summary": "The match list records ROAZHON UWH against PESSAC at 00:00, with a score of 3–1.",
+    "descriptionExcerpt": "00:00   ROAZHON UWH 3-1 PESSAC\n13:00  LES REDOUTABLES 5-1 LA ROCHELLE F\n38:19 LA ROCHELLE 5-0 SQUALE TEAM\n01:04:09 FRANCE U24 2-1 NANTES\n01:29:50 DINAN 3-0 LES BLEUETTES\n01:56:38 LES SIRENES ARGENTEES 3-0 PIRANHAS DE LA GARONNE\n02:24:19 PONTOISE 2-1 PESSAC\n02:49:06 FONTENAY / CHESNAY 4-0 PESSAC F\n03:29:00 PESSAC 2 4-2  LYONFIRE\n03:43:20 DINAN 0-5 ROAZHON UWH\n04:08:41 LILLE 1-5  LES REDOUTABLES\n04:34:05 LA ROCHELLE 4-1 ERMONT\n05:05:53 FINALE CHALLENGE 1X1 MORE SPORT\n05:14:00 PESSAC 2-1 PIRANHAS DE LA GARONNE\n05:50:02 NANTES  0-4  PONTOISE\n06:15:59 FONTENAY / CHESNAY 3-0 LES BLEUETTES\n06:44:15 LES SIRENES ARGENTEES 2-3 LA ROCHELLE\n07:10:30 FONTENAY 3-2 ROAZHON UWH\n07:40:15 U24 GIRLS 7-1 LES REDOUTABLES",
+    "summary": "The first day of the season-three French Open League stop in La Rochelle lists 18 matches and a one-on-one final. Roazhon v Pessac finishes 3–1, with Dinan v Roazhon and U24 Girls v Les Redoutables further down the schedule.",
     "titleOnly": false,
-    "descriptionSha256": "cd8939c1f8fbe35b5dc08d983f7f73d2301e9696f7c068777e9890b527d366cd"
+    "descriptionSha256": "cd8939c1f8fbe35b5dc08d983f7f73d2301e9696f7c068777e9890b527d366cd",
+    "matchCount": 18
   },
   "GZRyRtvhpY4": {
     "providerUrl": "https://www.youtube.com/watch?v=GZRyRtvhpY4",
     "checkedAt": "2026-11-26T07:41:18.112743+00:00",
     "providerTitle": "[T2T - Jour 2] Ligue des Opens More-Sport UWH - Saison 3 - Etape 3 - 6x6 - La Rochelle T2T",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 ROAZHON UWH 0-1 PONTOISE\n06:57 SQUALE TEAM 0-2 PIRANHAS DE LA GARONNE\n21:15 LA ROCHELLE F 3-0 PESSAC F\n33:17 SPAIN U24 0-3 DINAN\n47:13 LA ROCHELLE 2 0-5 LES SIRENES ARGENTEES\n01:01:01 U24 GIRLS 5-0 DINAN F\n01:14:37 FONTENAY 1-0 ROAZHON UWH\n01:27:03 ERMONT 4-1 SQUALE TEAM",
-    "summary": "The match list records ROAZHON UWH against PONTOISE at 00:00, with a score of 0–1.",
+    "descriptionExcerpt": "00:00 ROAZHON UWH 0-1 PONTOISE\n06:57 SQUALE TEAM 0-2 PIRANHAS DE LA GARONNE\n21:15 LA ROCHELLE F 3-0 PESSAC F\n33:17 SPAIN U24 0-3 DINAN\n47:13 LA ROCHELLE 2 0-5 LES SIRENES ARGENTEES\n01:01:01 U24 GIRLS 5-0 DINAN F\n01:14:37 FONTENAY 1-0 ROAZHON UWH\n01:27:03 ERMONT 4-1 SQUALE TEAM\n01:33:18 FONTENAY / CHESNAY 3-2 LES BLEUETTES\n01:43:04 PESSAC 2-0 SPAIN U24\n01:56:10 PESSAC 2 5-0 LA ROCHELLE 2\n02:09:11 LAGNY Girls & Co 2-3 PESSAC F\n02:22:05 FONTENAY 2-1 FRANCE U24\n02:35:03 SQUALE TEAM 0-3 LA ROCHELLE 1\n02:49:06 LA ROCHELLE F 2-2 LILLE\n03:02:14 PONTOISE 3-1 DINAN\n03:15:46 ERMONT 4-0  LYONFIRE\n03:27:05 DINAN F 0-3 LES REDOUTABLES\n03:41:19 ROAZHON UWH 4-1 FRANCE U24\n03:56:15 PIRANHAS DE LA GARONNE 0-2 LES SIRENES ARGENTEES\n04:09:01 LA ROCHELLE F 4-1 LAGNY Girls & Co\n04:21:57 PONTOISE 1-1 SPAIN U24\n04:34:33 ERMONT 0-1 LA ROCHELLE 1\n04:49:23 DINAN F 3-0 LES BLEUETTES\n05:03:19 ROAZHON UWH 1-1 DINAN\n05:15:14 SQUALE TEAM 2-0 LYONFIRE\n05:28:15 LES BLEUETTES 3-1 LILLE\n05:41:22 FONTENAY 2-0 SPAIN U24\n05:53:45 LYONFIRE 0-4 LA ROCHELLE 1\n06:08:23 CHALLENGE 1X1 MORE SPORT UWH\n06:33:24  FONTENAY / CHESNAY 4-1 LA ROCHELLE F\n06:46:42  FRANCE U24 1-0 DINAN\n06:59:55 PIRANHAS DE LA GARONNE 6-0 LA ROCHELLE 2\n07:12:58 LES BLEUETTES 1-4 LES REDOUTABLES\n07:25:05 PONTOISE 2 -0  PESSAC\n07:39:01 LAGNY 2-1 LA ROCHELLE 1\n07:48:27 FRANCE U24 1-0 SPAIN U24\n08:01:17 PIRANHAS DE LA GARONNE 0-1 LAGNY\n08:13:15 DINAN F 4-0 LA ROCHELLE F\n08:26:30 FONTENAY 2-0 PONTOISE\n08:35:15 LYONFIRE 0-5 LES SIRENES ARGENTEES\n08:53:15 PESSAC F 0-2 LILLE\n09:05:52 LES SIRENES ARGENTEES 0-1 LA ROCHELLE 1\n09:17:01 LES BLEUETTES 5-0 LA ROCHELLE F\n09:30:52 LYONFIRE 1-1 LA ROCHELLE 2\n09:44:02 LES REDOUTABLES 5-0 PESSAC F\n09:56:15 PESSAC 2 0-1 LES SIRENES ARGENTEES\n10:09:59 U24 GIRLS 4-0 FONTENAY / CHESNAY\n10:21:23 SQUALE TEAM 1-3 LAGNY",
+    "summary": "The second day of the season-three French Open League stop in La Rochelle covers 48 matches. The results include Roazhon v Pontoise (0–1), Roazhon v Dinan (1–1) and Squale Team v Lagny (1–3).",
     "titleOnly": false,
-    "descriptionSha256": "170aa2996a0d6ca368b2f7597f9e8df857e55fe9b6866219ed61ed33da75428a"
+    "descriptionSha256": "170aa2996a0d6ca368b2f7597f9e8df857e55fe9b6866219ed61ed33da75428a",
+    "matchCount": 48
   },
   "Vl8S7sxlRfw": {
     "providerUrl": "https://www.youtube.com/watch?v=Vl8S7sxlRfw",
@@ -2414,10 +2422,11 @@
     "checkedAt": "2026-11-26T07:41:18.814895+00:00",
     "providerTitle": "[TDV - Jour 1] Ligue des Opens More-Sport UWH - Saison 3 - Etape 2 - 6x6 - Le Puy en Velay TDV",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "0:00\n17:57 Les Redoutables vs Le Chesnay\n41:20 Pessac 2 vs La Rochelle \n1:06:17 Dinan vs Lagny Girls&Co",
-    "summary": "Les Redoutables meet Le Chesnay at 17:57. The schedule then moves to Pessac 2 against La Rochelle.",
+    "descriptionExcerpt": "0:00\n17:57 Les Redoutables vs Le Chesnay\n41:20 Pessac 2 vs La Rochelle\n1:06:17 Dinan vs Lagny Girls&Co\n1:31:14 Squale Team vs Vulcains\n1:56:55 Lagny vs Hyères\n2:20:22 Pessac 2 vs Piranhas de la Garonne\n2:43:16 U24 Girls vs Squale Nightmare\n3:06:00 Squale Team vs Estoril Praia\n3:28:57 La Rochelle vs Lagny\n3:52:46 Moirans vs Sirenas Malas\n4:17:21 Vulcains vs Clamart\n4:40:39 LyononFire vs Vulcains Déchesnay\n5:06:06 Dark Raoul vs Moiran's Legend\n5:29:54 Les Redoutables vs Dinan\n5:53:16 Squale Team vs Pessac\n6:17:25 Okeanos vs LyononFire\n6:42:04 U24 Girls vs Sirenas Malas\n7:05:18 Challenge 1v1\n7:30:50 Vulcains Déchesnay vs Moiran's Legend\n7:54:08 Estoril Praia vs Clamart\n8:18:56 Dark Raoul vs LyonFire\n8:43:58 Dinan vs U24 Girls\n9:08:00 Les Redoutables vs Moirans F\n9:30:34 Okeanos vs Vulcains Déchesnay\n9:55:01 Squale Team vs Moirans\n10:19:12 Pessac vs Clamart\n10:42:59 Hyères vs Okeanos\n11:06:32 Piranhas de la Garonne vs Dark Raoul",
+    "summary": "The season-three French Open League guide for opening day in Le Puy-en-Velay lists 27 matches alongside a one-on-one challenge. Les Redoutables v Le Chesnay starts at 17:57, with Pessac 2 v La Rochelle early in the programme and Piranhas de la Garonne v Dark Raoul at the end.",
     "titleOnly": false,
-    "descriptionSha256": "0e7e017662982ed2062f4bd6e348a5e9a8f04ef7d4e7a0091e2c2486a6d8d25e"
+    "descriptionSha256": "0e7e017662982ed2062f4bd6e348a5e9a8f04ef7d4e7a0091e2c2486a6d8d25e",
+    "matchCount": 27
   },
   "PM-UVg1Ic5Y": {
     "providerUrl": "https://www.youtube.com/watch?v=PM-UVg1Ic5Y",
@@ -2639,20 +2648,22 @@
     "checkedAt": "2026-11-26T07:41:24.385434+00:00",
     "providerTitle": "Championnat de France Benjamins / Cadets 2023 - Jour 2 - Les phases finales !",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "0:00 Intro\n6:22 Combourg vs Neuilly (Cadet)\n26:33 Pessac vs AURA (Cadet)\n50:29 Lagny vs Pontivy/Quimper (Cadet)\n1:12:20 Fontenay vs Pontoise (Cadet)\n1:34:16 Hyères vs La Rochelle/St Astier (Cadet)\n1:56:26 Lille/Corbie vs Rennes (Cadet)\n2:19:13 Le Chesnay vs Pontivy/Quimper (Cadet)",
-    "summary": "The second day brings the Benjamins and Cadets divisions of the 2023 French championship into their final stages.",
+    "descriptionExcerpt": "0:00 Intro\n6:22 Combourg vs Neuilly (Cadet)\n26:33 Pessac vs AURA (Cadet)\n50:29 Lagny vs Pontivy/Quimper (Cadet)\n1:12:20 Fontenay vs Pontoise (Cadet)\n1:34:16 Hyères vs La Rochelle/St Astier (Cadet)\n1:56:26 Lille/Corbie vs Rennes (Cadet)\n2:19:13 Le Chesnay vs Pontivy/Quimper (Cadet)\n2:40:38 Lagny vs Fontenay (Cadet)\n3:04:51 Hyères vs Rennes (Cadet)\n3:28:16 Pontivy/Quimper vs Pontoise (Cadet)\n3:51:50 Lille/Corbie vs La Rochelle/St Astier (Cadet)\n4:16:28 Combourg vs Pontoise (Benjamin)\n4:21:07 La Rochelle/St Astier vs Pessac (Benjamin)\n4:42:13 Rennes vs Le Puy-en-Velay (Benjamin)\n5:03:20 Hyères vs Pessac (Benjamin)\n5:30:46 Rennes vs Mulhouse (Benjamin)\n5:48:42 1er Demi-finale Cadet : Combourg vs Rennes\n6:07:55 2e Demi-finale Cadet : AURA vs Lille/Corbie\n6:29:13 Fontenay vs Hyères (Cadet)\n6:50:25 Lagny vs Pessac (Cadet)\n7:01:17 Petite finale Benjamin : Pessac vs Lagny\n7:14:44 Finale du Chpt de France Benjamin : Hyères vs Strasbourg\n7:41:45 Petite finale Cadet : Rennes vs AURA\n8:03:10 Finale du Chpt de France Cadet : Combourg vs Lille/Corbie\n8:30:20 Outro",
+    "summary": "The final day of the 2023 French Benjamins and Cadets championships covers 24 matches. Combourg v Neuilly opens the Cadets coverage, La Rochelle/St Astier v Pessac appears in the Benjamins schedule, and Combourg v Lille/Corbie closes the Cadets final.",
     "titleOnly": false,
-    "descriptionSha256": "dad8d7598b3f178944a3093419609b099570d95f74de19ad85834f7358e56419"
+    "descriptionSha256": "dad8d7598b3f178944a3093419609b099570d95f74de19ad85834f7358e56419",
+    "matchCount": 24
   },
   "fjqcTXbIdW0": {
     "providerUrl": "https://www.youtube.com/watch?v=fjqcTXbIdW0",
     "checkedAt": "2026-11-26T07:41:24.194067+00:00",
     "providerTitle": "Championnat de France Benjamins / Cadets 2023",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "0:00 Le Chesnay vs Hyères (Cadet)\n12:45 Combourg vs Lagny (Cadet)\n33:05 Lille/Corbie vs Neuilly (Cadet)\n55:03 Fontenay vs AURA (Cadet)\n1:19:18 Pontoise vs Rennes (Cadet)\n1:40:19 Pontivy/Quimper vs Neuilly (Cadet)\n2:02:08 Hyères vs Lagny (Cadet)\n2:24:15 La Rochelle/St Astier vs AURA (Cadet)",
-    "summary": "Cergy-Pontoise hosts the 2023 French championship for the Benjamins and Cadets divisions.",
+    "descriptionExcerpt": "0:00 Le Chesnay vs Hyères (Cadet)\n12:45 Combourg vs Lagny (Cadet)\n33:05 Lille/Corbie vs Neuilly (Cadet)\n55:03 Fontenay vs AURA (Cadet)\n1:19:18 Pontoise vs Rennes (Cadet)\n1:40:19 Pontivy/Quimper vs Neuilly (Cadet)\n2:02:08 Hyères vs Lagny (Cadet)\n2:24:15 La Rochelle/St Astier vs AURA (Cadet)\n2:44:00 Le Chesnay vs Combourg (Cadet)\n3:04:25 Pessac vs Rennes (Cadet)\n3:26:37 Lille/Corbie vs Pontivy/Quimper (Cadet)\n3:46:39 Lagny vs Le Chesnay (Cadet)\n4:07:36 Combourg vs Hyères (Cadet)\n4:29:03 Fontenay vs La Rochelle/St Astier (Cadet)\n4:50:34 Pontoise vs Pessac (Cadet)\n5:13:35 Hyères vs Neuilly (Cadet)\n5:42:22 Combourg vs Lille/Corbie (Cadet)\n6:04:24 La Rochelle/St Astier vs Pessac (Cadet)\n6:26:08 AURA vs Rennes (Cadet)\n6:46:02 Pontivy/Quimper vs Fontenay (Cadet)\n7:12:26 Hyères vs La Rochelle/St Astier (Benjamin)\n7:16:45 Strasbourg vs Pessac (Benjamin)\n7:37:36 Rennes vs Corbie/Compiègne (Benjamin)\n7:56:30 Combourg vs Le Chesnay (Benjamin)\n8:18:04 Mulhouse vs La Rochelle/St Astier (Benjamin)\n8:38:55 Lagny vs Pessac (Benjamin)\n8:59:40 Outro",
+    "summary": "The 2023 French Benjamins and Cadets championships feed from Cergy-Pontoise lists 26 matches. The guide includes Le Chesnay v Hyères and Fontenay v La Rochelle/St Astier in Cadets, then Mulhouse v La Rochelle/St Astier and Lagny v Pessac in Benjamins.",
     "titleOnly": false,
-    "descriptionSha256": "94dbec9b83206f79e0c0c5f1c184597121a30e222e2b3d738b00918e1dfbe2ff"
+    "descriptionSha256": "94dbec9b83206f79e0c0c5f1c184597121a30e222e2b3d738b00918e1dfbe2ff",
+    "matchCount": 26
   },
   "t6ecAFVhZEY": {
     "providerUrl": "https://www.youtube.com/watch?v=t6ecAFVhZEY",
@@ -3019,28 +3030,30 @@
     "checkedAt": "2026-11-26T07:41:31.748918+00:00",
     "providerTitle": "[COURT 1] International Tournament of Moulhouse",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "0:00:00 U17 W FR vs U17 W GB1\n0:41:50 U17 M FR vs U17 M GB\n1:18:00 PAUSE LIVE\n1:25:30 U20 W GB vs U20 W FR\n2:10:06 U22 W GB vs U22 W FR\n2:46:15 PAUSE LIVE\n2:55:00 U17 W GB2 vs U17 W FR\n3:40:35 U17 M GB vs U17 M FR",
-    "summary": "The first-court guide opens with France’s under-17 women against Great Britain’s first team, followed by the under-17 men at 41:50.",
+    "descriptionExcerpt": "0:00:00 U17 W FR vs U17 W GB1\n0:41:50 U17 M FR vs U17 M GB\n1:18:00 PAUSE LIVE\n1:25:30 U20 W GB vs U20 W FR\n2:10:06 U22 W GB vs U22 W FR\n2:46:15 PAUSE LIVE\n2:55:00 U17 W GB2 vs U17 W FR\n3:40:35 U17 M GB vs U17 M FR\n4:19:10 PAUSE LIVE\n4:25:25 U22 W FR vs U20 W GB\n5:10:00 U22 W GB vs U20 W FR\n5:46:25 PAUSE LIVE\n5:54:50 U17 W GB1 vs U17 W GB2\n6:40:20 U17 M FR vs U17 M GB\n7:16:40 PAUSE LIVE\n7:25:00 U20 W GB vs U22 W GB\n8:11:40 U20 W FR vs U22 W FR\n8:51:10 PAUSE LIVE\n8:55:30 U17 W FR vs U17 W GB1",
+    "summary": "Court 1 at the Mulhouse international tournament lists 13 matches. France v Great Britain features in the under-17 men’s and women’s games, while the guide also includes France U22 v Great Britain U20 and France U20 v France U22 in the women’s programme.",
     "titleOnly": false,
-    "descriptionSha256": "72dcca7ace4808ea404e4e3121e177bfe2fd074a7755bd393b28efa4d284305d"
+    "descriptionSha256": "72dcca7ace4808ea404e4e3121e177bfe2fd074a7755bd393b28efa4d284305d",
+    "matchCount": 13
   },
   "qQMiKxDiDTw": {
     "providerUrl": "https://www.youtube.com/watch?v=qQMiKxDiDTw",
     "checkedAt": "2026-11-26T07:41:32.308031+00:00",
     "providerTitle": "[COURT 2] Day 1 - International Tournament of Mulhouse",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "0:00:00 U17 W FR vs U17 W GB1\n0:05:29 U20 M FR vs U20 M GB\n0:45:10 U22 M GB vs U22 M FR\n1:21:15 PAUSE LIVE\n2:14:39 U20 M GB vs GRAND EST\n3:00:20 U20 M FR vs U22 M GB\n3:38:00 PAUSE LIVE\n4:30:05 GRAND EST vs U20 M FR",
-    "summary": "On the second court in Mulhouse the first-day schedule places the French and British under-20 men at 5:29.",
+    "descriptionExcerpt": "0:00:00 U17 W FR vs U17 W GB1\n0:05:29 U20 M FR vs U20 M GB\n0:45:10 U22 M GB vs U22 M FR\n1:21:15 PAUSE LIVE\n2:14:39 U20 M GB vs GRAND EST\n3:00:20 U20 M FR vs U22 M GB\n3:38:00 PAUSE LIVE\n4:30:05 GRAND EST vs U20 M FR\n5:04:40 PAUSE LIVE\n5:14:40 U20 M GB vs U22 M FR\n5:48:00 PAUSE LIVE\n6:00:10 U22 M GB vs GRAND EST\n6:38:15 PAUSE LIVE\n7:29:45 U22 M FR vs U20 M FR\n8:14:45 U22 M GB vs U20 M GB\n8:59:00 GRAND EST vs U22 M FR",
+    "summary": "The court 2 guide from opening day in Mulhouse names 11 matches. France U20 v Great Britain U20 starts the men’s sequence at 5:29, with Grand Est v France U20 and Great Britain U22 v Great Britain U20 later in the programme.",
     "titleOnly": false,
-    "descriptionSha256": "c3093cacd90ac6fe21bca05c061abb19ba4c0d05962154c7fa9c7ffee66e5b30"
+    "descriptionSha256": "c3093cacd90ac6fe21bca05c061abb19ba4c0d05962154c7fa9c7ffee66e5b30",
+    "matchCount": 11
   },
   "A__7FPGDEvM": {
     "providerUrl": "https://www.youtube.com/watch?v=A__7FPGDEvM",
     "checkedAt": "2026-11-26T07:41:32.448087+00:00",
     "providerTitle": "On Avoine - L'Émission qui ne manque pas d'air ! : Le débrief de la D1 2021-2022",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 Décompte \n4:43 : Introduction \n7:23 : Les actus du week-end\n8:29 : Première période (D1 Masculine) \n25:28 : La petite finale Fontenay - Pontoise : le match de la compétition ?",
-    "summary": "At 25:28 the panel debates whether the Fontenay–Pontoise bronze-medal game was the standout match of the competition.",
+    "descriptionExcerpt": "00:00 Décompte\n4:43 : Introduction\n7:23 : Les actus du week-end\n8:29 : Première période (D1 Masculine)\n8:49 : Rennes, le cœur du champion\n17:49 : Dinan, invincible ... jusqu'à la finale\n25:28 : La petite finale Fontenay - Pontoise : le match de la compétition ?\n34:43 : Le flop de Maxime Piaser : Moirans\n40:26 : Le top de Maxime Piaser : Les ailiers\n43:37 : Le flop de Rodolphe : Dinan, la peur de gagner ?\n46:27 : L'autre flop de Rodolphe : La défaite de Clamart en barrage\n48:07 : Le flop de Stéphane et et Cécile : La D1 plutôt à l'Ascension ?\n51:56 : La proposition de Maxime Piaser : Une D1M séparée d'une D1F ?\n57:47 : PUB\n59:06 : Deuxième période (D1 Féminine)\n1:00:38 : Pontoise : une victoire sans contestation\n1:04:40 : L'homogénéité du niveau féminin\n1:06:16 : Top Rodolphe : Rennes\n1:11:38 : La dynastie de Pontoise\n1:15:49 : Le Chesnay : les raisons de la défaite en demi-finale selon coach Max\n1:18:32 : Hyères, la bonne surprise\n1:22:04 : HOPE : une équipe physique\n1:25:52 : Moirans : sept pour tous, tous pour un !\n1:29:32 : Dinan : une jeune équipe prometteuse\n1:31:13 : Le hockey féminin a t-il passé un cap niveau technique ?\n1:32:45 : Un top 8 féminin parti pour s'installer ?\n1:35:38 : Le flop de Cécile : Les 1/4 de finale féminin joués le dimanche soir\n1:37:22 : Le flop de Stéphane : 3 arbitres en 1/4 de finale féminin\n1:38:40 : Débat sur la règle de l'avantage\n1:46:11 : La polémique suite à la demi-finale Rennes F vs Le Chesnay F (recontextualisation)\n1:51:17 : Débat sur le rôle de la commission et propositions d'évolution",
+    "summary": "On Avoine reviews the 2021–22 French Division 1 season, from Rennes and Dinan in the men’s competition to Pontoise’s win in the women’s. At 25:28 the panel debates the Fontenay–Pontoise bronze-medal game, before discussing refereeing, advantage and the commission’s role.",
     "titleOnly": false,
     "descriptionSha256": "8771ec5266d904b86eef414ea0aa2ea0d851233d6fefb160558e891924dbb47a"
   },
@@ -3049,10 +3062,12 @@
     "checkedAt": "2026-11-26T07:41:32.597538+00:00",
     "providerTitle": "Jour 3 - [COMMENTAIRES] Championnats de France D1M & D1F 2022",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 OUVERTURE DU LIVE\n00:59 CLERMONT VS LECHESNAY / PESSAC VS DINAN \n1:39 PESSAC VS DINAN \n19:13 NANTES VS LE PUY / PONTOISE VS MOIRANS ",
-    "summary": "The 00:59 chapter lists two games together. Clermont meets Le Chesnay while Pessac plays Dinan.",
+    "descriptionExcerpt": "00:00 OUVERTURE DU LIVE\n00:59 CLERMONT VS LECHESNAY / PESSAC VS DINAN\n1:39 PESSAC VS DINAN\n19:13 NANTES VS LE PUY / PONTOISE VS MOIRANS\n20:30 PONTOISE VS MOIRANS\n48:22 HOPE VS SAINTES / FRANCONVILLE VS FONTENAY\n49:32 FRANCONVILLE VS FONTENAY\n1:00:15 HOPE VS SAINTES / FRANCONVILLE VS FONTENAY\n1:04:23  FRANCONVILLE VS FONTENAY\n1:18:22 MORLAIX VS CLAMART / DIDEROT VS RENNES\n1:20:16 DIDEROT VS RENNES\n1:31:32 MORLAIX VS CLAMART / DIDEROT VS RENNES\n1:36:26  DIDEROT VS RENNES\n1:45:59 MORLAIX VS CLAMART / MOIRANS VS PESSAC\n1:49:19 MOIRANS VS PESSAC\n2:14:58 DIDEROT VS FRANCONVILLE\n2:29:14 FONTENAY F VS MOIRANS F\n2:43:04 HYERES F VS PONTOISE F\n2:44:46 PONTOISE VS DINAN\n3:13:15 RENNES VS FONTENAY\n3:28:27 RENNES F VS LE CHESNAY F\n3:43:25 PAUSE MATCH\n4:08:47 HOPE VS MORLAIX / LE PUY VS CLERMONT\n4:18:34 LE PUY VS CLERMONT\n4:23:08  HOPE VS MORLAIX / LE PUY VS CLERMONT\n4:23:04 LE PUY VS CLERMONT\n4:51:57 SAINTES VS CLAMART / PESSAC VS DIDEROT\n4:56:04 PESSAC VS DIDEROT\n4:18:57 LE CHESNAY VS NANTES\n5:50:35 FRANCONVILLE VS MOIRANS\n6:09:58 HOPE VS FONTENAY / FRANCONVILLE VS MOIRANS\n6:11:18 MOIRANS VS CLERMONT\n6:13:40 FRANCONVILLE VS MOIRANS\n6:23:31 HOPE VS SAINTES / SAINTES VS NANTES\n6:35:54 SAINTES VS NANTES\n6:23:31 HOPE VS NANTES / SAINTES VS NANTES\n6:48:17 FINALE : PONTOISE F VS RENNES F\n7:16:10 FONTENAY VS PONTOISE / HOPE VS LE PUY\n7:16:54 FONTENAY VS PONTOISE\n7:22:19 CLAMART VS LE CHESNAY\n7:33:30 FONTENAY VS PONTOISE\n7:35:14 CLAMART VS LE CHESNAY\n7:43:00 FONTENAY VS PONTOISE\n7:51:25 FINALE : DINAN VS RENNES\n8:26:00 Préparation Remise\n9:05:40 Cérémonie",
+    "summary": "Day-three commentary from the 2022 French Division 1 championships identifies at least 29 matches. At 00:59 the two games are Clermont v Le Chesnay and Pessac v Dinan. The feed reaches Pontoise v Rennes in the women’s final and Dinan v Rennes in the men’s final.",
     "titleOnly": false,
-    "descriptionSha256": "355944d0f51d9080e4ef662131c69d59773ec42ba834e265ebc081e83d998790"
+    "descriptionSha256": "355944d0f51d9080e4ef662131c69d59773ec42ba834e265ebc081e83d998790",
+    "matchCount": 29,
+    "matchCountBasis": "Lower bound of 29 identifiable team pairings. The commentary repeatedly switches court and gives conflicting HOPE fixture labels at 6:23:31. A disputed thirtieth pairing is excluded."
   },
   "dqtUg8RZV8k": {
     "providerUrl": "https://www.youtube.com/watch?v=dqtUg8RZV8k",
@@ -3081,13 +3096,15 @@
     "checkedAt": "2026-11-26T07:41:33.328831+00:00",
     "providerTitle": "Jour 2 - [COMMENTAIRES] Championnats de France D1M & D1F 2022",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00:00 OUVERTURE DU LIVE\n00:02:15 PONTOISE F VS MOIRANS F / PONTOISE M VS RENNES M\n00:16:50 PONTOISE M VS RENNES M\n00:29:30 PONTOISE F VS MOIRANS F",
-    "summary": "At 00:02:15 the women of Pontoise meet Moirans while the Pontoise men play Rennes.",
+    "descriptionExcerpt": "00:00:00 OUVERTURE DU LIVE\n00:02:15 PONTOISE F VS MOIRANS F / PONTOISE M VS RENNES M\n00:16:50 PONTOISE M VS RENNES M\n00:29:30 PONTOISE F VS MOIRANS F\n00:31:00 RENNES F VS LE CHESNAY F\n00:43:40 DIDEROT XII M VS MOIRANS M\n00:54:35 RENNES F VS LE CHESNAY F\n01:02:25 DINAN M VS FRANCONVILLE M\n01:09:10 FONTENAY F VS HOPE F\n01:11:07 FONTENAY F VS HOPE F / DINAN M VS FRANCONVILLE M\n01:12:15 DINAN M VS FRANCONVILLE M\n01:29:35 FONTENAY M VS LE CHESNAY M\n01:12:15 HYERES F VS DINAN F / FONTENAY M VS LE CHESNAY M\n01:32:45 FONTENAY M VS LE CHESNAY M\n01:41:00 HYERES F VS DINAN F\n01:43:13 FONTENAY M VS LE CHESNAY M\n01:44:30 HYERES F VS DINAN F / FONTENAY M VS LE CHESNAY M\n01:45:00 HYERES F VS DINAN F\n02:01:01 CLERMONT FERRAND M VS NANTES M\n02:04:10 PESSAC F VS HOPE F\n02:32:55 SAINTES M VS CLAMART M\n02:44:56 LE PUY EN VELAY M VS MORLAIX M / SAINTES M VS CLAMART M\n02:46:12 SAINTES M VS CLAMART M\n02:50:45 LE PUY EN VELAY M VS MORLAIX M / SAINTES M VS CLAMART M\n02:51:10 SAINTES M VS CLAMART M\n02:54:11 LE PUY EN VELAY M VS MORLAIX M\n03:01:47 RENNES M VS DIDEROT XXI M\n03:13:13 MOIRANS F VS LE CHESNAY F\n03:15:03 RENNES M VS DIDEROT XII M\n03:17:43 MOIRANS F VS LE CHESNAY F\n03:28:50 MOIRANS M VS DINAN M\n03:41:20 PONTOISE F VS FONTENAY F / MOIRANS M VS DINAN M\n03:41:55 MOIRANS M VS DINAN M\n03:58:39 FRANCONVILLE M VS FONTENAY M\n04:27:25 DINAN M VS RENNES M / PONTOISE M VS LE CHESNAY M\n04:28:32 PONTOISE M VS LE CHESNAY M\n04:30:12 HOPE F VS HYERES F\n04:58:41 DINAN M VS RENNES M\n04:59:12 DINAN M VS RENNES M / HOPE M VS CLAMART M\n04:59:32 HOPE M VS CLAMART M\n05:15:17 MORLAIX M VS SAINTES M / HOPE M VS CLAMART M\n05:15:58 HOPE M VS CLAMART M\n05:24:28 MORLAIX M VS SAINTES M\n05:29:55 PAUSE LIVE\n05:49:30 PESSAC M VS CLERMONT FERRAND M\n05:56:50 NANTES M VS LE PUY EN VELAY M\n06:19:05 DINAN F VS PONTOISE F / DIDEROT XII M VS DINAN M\n06:21:46 DIDEROT XII M VS DINAN M\n06:30:10 PAUSE LIVE\n06:31:35 DINAN F VS PONTOISE F\n06:32:55 DIDEROT XII M VS DINAN M\n06:47:15 RENNES M VS FRANCONVILLE M\n07:16:25 RENNES F VS FONTENAY F / LE CHESNAY M VS MOIRANS M\n07:17:10 LE CHESNAY M VS MOIRANS M\n07:29:40 MOIRANS F VS HOPE F\n07:31:18 LE CHESNAY M VS MOIRANS M\n07:44:02 MOIRANS F VS HOPE F / PAUSE\n07:44:05 MOIRANS F VS HOPE F / FONTENAY M VS PONTOISE M\n07:47:00 MOIRANS F VS HOPE F / PAUSE\n07:53:40 HYERES F VS LE CHESNAY F\n08:19:50 MORLAIX M VS PESSAC M\n08:27:40 HOPE M VS NANTES M\n08:33:17 MORLAIX M VS PESSAC M\n08:37:54 HOPE M VS NANTES M\n08:50:45 LE PUY EN VELAY M VS CLAMART M\n09:09:45 LE PUY EN VELAY M VS CLAMART M / SAINTES M VS CLERMONT FERRAND M\n09:16:15 LE PUY EN VELAY M VS CLAMART M / LE CHESNAY M VS RENNES M\n09:16:30 LE CHESNAY M VS RENNES M\n09:44:20 MOIRANS M VS FRANCONVILLE M\n09:47:54 HYERES F VS HOPE F\n10:22:55 MOIRANS F VS LE CHESNAY F\n10:34:50 DIDEROT XII M VS FONTENAY M\n10:36:35 MOIRANS F VS LE CHESNAY F\n10:49:40 FONTENAY F VS RENNES F\n11:02:14 PONTOISE M VS DINAN M\n11:08:55 CLAMART M VS DIDEROT XII M\n11:20:20 PESSAC M VS LE CHESNAY M / CLAMART M VS DIDEROT XII M\n11:21:50 CLAMART M VS DIDEROT XII M\n11:37:15 PESSAC M VS LE CHESNAY M",
+    "summary": "Day-two commentary from the 2022 French Division 1 championships covers at least 42 matches across two courts. At 00:02:15 the women play Pontoise v Moirans while the men play Pontoise v Rennes. Later chapters include the men’s Clamart v Diderot XII and Pessac v Le Chesnay.",
     "titleOnly": false,
     "descriptionSha256": "22df544342abc5b7d179b8ad76ba68b4c7e423ae0eddea50fd6aace294412936",
     "durationSeconds": 42660,
     "published": "2022-06-05",
-    "publicationDate": "2022-06-05"
+    "publicationDate": "2022-06-05",
+    "matchCount": 42,
+    "matchCountBasis": "Lower bound of 42 distinct team pairings after normalizing Diderot XII/XXI. Repeated visits to the same opponents may include later rematches."
   },
   "Ywc-BPSd0CQ": {
     "providerUrl": "https://www.youtube.com/watch?v=Ywc-BPSd0CQ",
@@ -3293,8 +3310,8 @@
     "checkedAt": "2026-11-26T15:30:21.008623+00:00",
     "providerTitle": "On Avoine - L'Émission qui ne manque pas d'air ! - Le débrief de la UWH League !",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 Générique\n04:49 Introduction\n06:00 Générique première période\n06:16 Débrief de la poule C\n20:47 Débrief de la poule B\n34:59 Débrief de la poule A\n48:40 Pub\n49:58 Lancement deuxième période",
-    "summary": "The hockey panel starts its review of pool C at 6:16.",
+    "descriptionExcerpt": "00:00 : Générique\n04:49 : Introduction\n06:00 : Générique première période\n06:16 : Débrief de la poule C\n20:47 : Débrief de la poule B\n34:59 : Débrief de la poule A\n48:40 : Pub\n49:58 : Lancement deuxième période\n50:42 : Les Tops et les Flops de la UWH League\n50:49 : Flop Rodolphe : Ne pas avoir vu Rennes et Pontoise\n52:03 : Flop Rodolphe : On veut plus de morts subites !\n53:03 : Flop Frantz : Les deux dernières minutes du match où on n'arrête pas le chrono\n58:58 : Flop Frantz : L'étape de Saint-Malo\n1:01:33 : Flop Frantz : Ne pas avoir réussi à attirer les équipes de D3, de D2 ...\n1:03:19 : Flop Stéphane : Le bémol des équipes de France\n1:08:49 : Top Frantz : On a gardé l'esprit de base de la compétition\n1:10:24 : Flop Stéphane : Il manque un Fun Tournament !\n1:15:20 : Top Cécile : Ça va augmenter le niveau de jeu de la D1\n1:17:01: Top collectif : les 1 contre 1 mais format des finales compliqués pour les filles\n1:22:41 : Top Frantz : La perf du staff' more-sport ! (merci patron)\n1:25:28 : Les top collectifs de tout le monde\n1:26:27 : Générique",
+    "summary": "The On Avoine panel reviews the UWH League pool by pool. Its season verdict takes in sudden death, the last two minutes of play, the Saint-Malo stop and the format of the one-on-one finals.",
     "titleOnly": false,
     "descriptionSha256": "51f040016fea344e971c846f5045f08cc06510119b6e8339a63fc85a0bb54312"
   },
@@ -3640,18 +3657,19 @@
     "checkedAt": "2026-11-26T07:41:43.119428+00:00",
     "providerTitle": "French Open League - Le Puy-en-Velay",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 OCCITAN WARRIORS VS LA ROCHELLE\n10:55 LYONSOTS VS FRANCE ELITE\n25:30 PESSAC VS SAINTES\n42:20 LE PUY VS TEAM MORE-SPORT\n58:48 NEUILLY VS CLERMONT\n1:13:08 PESSAC VS DIDEROT\n1:30:26 OCCITAN WARRIORS VS FRANCE ELITE\n1:46:06 LA ROCHELLE VS LE PUY",
-    "summary": "The first day of the 2021 French Open League stop takes place at Le Puy-en-Velay.",
+    "descriptionExcerpt": "00:00 OCCITAN WARRIORS VS LA ROCHELLE\n10:55 LYONSOTS VS FRANCE ELITE\n25:30 PESSAC VS SAINTES\n42:20 LE PUY VS TEAM MORE-SPORT\n58:48 NEUILLY VS CLERMONT\n1:13:08 PESSAC VS DIDEROT\n1:30:26 OCCITAN WARRIORS VS FRANCE ELITE\n1:46:06 LA ROCHELLE VS LE PUY\n2:01:09 MOIRANS VS FONTENAY\n2:19:03 LYONSOTS VS CLERMONT\n2:34:15 TEAM MORE-SPORT VS NEUILLY\n2:49:38 DINAN VS FONTENAY\n3:07:20 LA ROCHELLE VS FRANCE ELITE\n3:22:41 OCCITAN WARRIORS VS CLERMONT\n3:38:04 PESSAC VS FONTENAY\n3:57:33 LE PUY VS NEUILLY\n4:11:23 LYONSOTS VS TEAM MORE-SPORT\n4:27:33 DINAN VS FRANCONVILLE\n4:44:31 LA ROCHELLE VS CLERMONT\n4:58:21 FRANCE ELITE VS LE PUY\n5:14:40 1V1\n5:26:00 OCCITAN WARRIORS VS TEAM MORE-SPORT\n5:47:45 LYONSOTS VS NEUILLY\n6:08:28 1V1\n6:20:03 FRANCE ELITE VS CLERMONT\n6:38:22 LA ROCHELLE VS TEAM MORE-SPORT\n6:51:07 1V1\n7:04:22 LYONSOTS VS LE PUY\n7:22:01 OCCITAN WARRIORS VS NEUILLY\n7:37:01 FRANCE ELITE VS TEAM MORE-SPORT\n7:51:35 LE PUY VS CLERMONT\n8:06:20 LA ROCHELLE VS NEUILLY\n8:22:21 LYONSOTS VS OCCITAN WARRIORS",
+    "summary": "The French Open League feed from Le Puy-en-Velay lists 30 matches plus three one-on-one chapters. The opening pairing is Occitan Warriors v La Rochelle. Other fixtures include Dinan v Franconville and Lyonsots v Occitan Warriors.",
     "titleOnly": false,
-    "descriptionSha256": "76efa673161f8c82f0f7b16855ede9358ba6527ec01363489d6d83774d417efb"
+    "descriptionSha256": "76efa673161f8c82f0f7b16855ede9358ba6527ec01363489d6d83774d417efb",
+    "matchCount": 30
   },
   "BOvhGs4LpzU": {
     "providerUrl": "https://www.youtube.com/watch?v=BOvhGs4LpzU",
     "checkedAt": "2026-11-26T15:30:24.454527+00:00",
     "providerTitle": "UWH LEAGUE Q&A",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 Count\n09:12 Intro\n10:35 When, where and how can I play UWH ?\n11:40 The French circuit\n17:26 National Leagues\n18:22 Who can play the French circuit ?\n19:35 Next season schedule\n20:43 European Tour",
-    "summary": "The league’s English-language question session covers where newcomers can play and how to join in.",
+    "descriptionExcerpt": "00:00 Count\n09:12 Intro\n10:35 When, where and how can I play UWH ?\n11:40 The French circuit\n17:26 National Leagues\n18:22 Who can play the French circuit ?\n19:35 Next season schedule\n20:43 European Tour\n24:15 Theme Tournaments\n25:51 The British circuit\n26:55 The Iberian circuit\n28:45 Where do we play in Asia ?\n29:40 Participation fees\n34:55 The referees\n38:45 Team system\n42:30 We want to play more !\n43:35 Outro",
+    "summary": "The English-language league Q&A covers how teams can enter the French, British and Iberian circuits, where hockey is played in Asia and how the European Tour fits in. The closing questions address fees, referees and the team system.",
     "titleOnly": false,
     "descriptionSha256": "82a00df3323b1ff3f2e81cc2a75776835611df2134c469bcdbda6ef1c3781054",
     "durationSeconds": 2761,
@@ -3663,8 +3681,8 @@
     "checkedAt": "2026-11-26T07:41:43.619643+00:00",
     "providerTitle": "UWH LEAGUE Q&A",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "0:00:00 Décompte\n0:09:37 Intro\n0:11:02 La UWH League c'est quoi ?\n0:11:48 Le circuit français\n0:19:57 Le circuit anglais\n0:22:30 Le circuit ibérique\n0:24:20 Les Français peuvent-ils aller jouer en Angleterre ou dans les autres pays ?\n0:25:40 La Pro League",
-    "summary": "The French Q&A introduces the league project and explains how the French, English and Iberian circuits fit together.",
+    "descriptionExcerpt": "0:00:00 Décompte\n0:09:37 Intro\n0:11:02 La UWH League c'est quoi ?\n0:11:48 Le circuit français\n0:19:57 Le circuit anglais\n0:22:30 Le circuit ibérique\n0:24:20 Les Français peuvent-ils aller jouer en Angleterre ou dans les autres pays ?\n0:25:40 La Pro League\n0:27:15 L'European Tour\n0:33:08 Rappel participation des équipes\n0:34:25 Les Theme Tournament\n0:39:00 Dans quelle mesure des équipes étrangères peuvent-elle participer ?\n0:39:35 La plateforme de la UWH League\n0:41:07 La médiatisation de la UWH League\n0:42:00 La participation financière\n0:44:50 Particularité pour une seule compétition\n0:46:10 Subtilité par pays\n0:49:20 Les arbitres\n0:56:07 Inscription des arbitres\n0:57:30 Formation arbitres ?\n1:01:20 Point sur les équipes\n1:02:15 Retour sur les Theme Tournament\n1:05:00 Retour sur la plateforme\n1:07:05 Outro",
+    "summary": "The French-language Q&A describes the European circuits and eligibility for visiting teams. The organisers also explain the league platform, participation costs, referee registration and training.",
     "titleOnly": false,
     "descriptionSha256": "9d3532a5879a34285f60a58d3c75c0866a714e52e0748961f03d1c1967add3ba",
     "durationSeconds": 4082,
@@ -3676,8 +3694,8 @@
     "checkedAt": "2026-11-26T15:30:25.279406+00:00",
     "providerTitle": "UWH LEAGUE Q&A",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "0:00:00 Intro\n0:11:20 Génèse du projet\n0:20:40 Challenge à points\n0:22:35 Peut-on créer nos équipes en dehors de nos clubs respectifs ?\n0:23:55 Cette ligue peut-elle être jouée en parallèle des championnats nationaux ?\n0:25:10 L'obligation de s'inscrire à 3 tournois minimum, ne va-t-elle pas limiter le nombre d'équipes qui participe ?\n0:27:17 Pour le challenge à point, faut-il obligatoirement participer avec la même équipe aux 3 tournois ?\n0:29:00 Inscription à la UWH League",
-    "summary": "The organisers discuss the origins of the league project and how its points challenge works.",
+    "descriptionExcerpt": "0:00:00 Intro\n0:11:20 Génèse du projet\n0:20:40 Challenge à points\n0:22:35 Peut-on créer nos équipes en dehors de nos clubs respectifs ?\n0:23:55 Cette ligue peut-elle être jouée en parallèle des championnats nationaux ?\n0:25:10 L'obligation de s'inscrire à 3 tournois minimum, ne va-t-elle pas limiter le nombre d'équipes qui participe ?\n0:27:17 Pour le challenge à point, faut-il obligatoirement participer avec la même équipe aux 3 tournois ?\n0:29:00 Inscription à la UWH League\n0:30:15 Spécificité pour la ligue française\n0:34:35 Avez-vous contacté des tournois étrangers pours participer au challenge a points ?\n0:36:03 Donc il n'y a plus de frais d'inscription par équipes aux tournois ?\n0:39:20 Est-il possible de jouer dans deux équipes en même temps sur le même tournoi ?\n0:41:17 Contactez vous les deux meilleures équipes des autres pays d'Europe pour participer aux tournois d'Europe ?\n0:43:15 Quel est le prix d'inscription ?\n0:47:00 Quel âge faut-il avoir pour s'inscrire ?\n0:48:41 Pourquoi faut-il que le manageur soit majeur ?\n0:49:20 Explication des poules sur chaque compétitions\n0:51:30 Qu'en est-il du prize pool ? Est-il attribué seulement lors de la Pro League ?\n0:53:44 Donc c'est 150€ pour participer à toutes les compétitions de la saison ?\n0:55:20 Peut-on jouer dans une équipe différente à chaque tournoi ?\n0:57:00 Retransmission des étapes en direct\n0:58:00 Une équipe qui participe à toutes les étapes peut elle gagner tous les prize pool ?\n0:59:57 A combien s'élève le prize pool ?\n1:01:10 Les étapes regroupant les deux challenges (ligue française) n'auront donc pas de prize pool ?\n1:03:00 Peut-on faire seulement un tournoi amical sans ligue ?\n1:04:35 Point sur la plateforme\n1:07:15 Comment fonctionne le parrainage ?\n1:09:45 Pensez vous que des joueurs plus jeunes ont les moyens de payer autant pour un theme tournament ?\n1:11:11 Les joueurs parrainés n'ont pas de réduction sur la licence ?\n1:11:45 Activités annexe durant les tournois et tournois à thème\n1:13:00 Retour sur le coût d'inscription à un tournois unique\n1:14:40 A quand l'ouverture des inscriptions ?\n1:21:41 Prévoyez-vous un match entre arbitres le soir à la fin du tournoi ?\n1:17:34 Comment se déroule l'hébergement des équipes ?\n1:18:40 Point sur les arbitres\n1:22:34 Est-il possible coacher ET d'arbitrer ?\n1:23:29 Coûts de déplacement, d'hébergement et rémunération des arbitres\n1:24:40 Comment sont gérées la gestion et l'organisation de l'arbitrage ?\n1:26:43 Y'aura t-il des tablettes à la place des feuilles de matchs ?\n1:28:44 Performance et statistiques\n1:29:43 L'inscription des arbitre se fera-telle aussi sur la plateforme d'inscription des équipes ?\n1:30:31 Y'aura-t-il un objectif pour aider à la formation et à la progression de nos arbitrages ?\n1:32:15 Y'aura-il des grosses soirées à la fin des tournois ?\n1:32:52 Comment peut-on proposer des piscines pour un tournoi a thème ?\n1:34:30 La fédération ne va-t-elle pas vous mettre des bâtons dans les roues ?\n1:37:00 Précision sur les piscines\n1:38:30 Les partenaires\n1:41:10 Y'aura-t-il des spidercam dans les piscines ?\n1:42:57 Y'aura-t-il un commissaire de compétition ?\n1:43:39 Y'aura-t-il une chaîne ou retrouver les match de la league ?\n1:43:49 Combien y'aura-t-il d'arbitres par compétitions ?\n1:45:00 Y'aura-t-il des buts et des murs immobiles ?\n1:46:15 Outro",
+    "summary": "The organisers explain the league’s origins and points challenge, then take questions on entering teams across clubs, national championship schedules, broadcast coverage and prize pools. The discussion also covers travel, accommodation and referee costs.",
     "titleOnly": false,
     "descriptionSha256": "9ce704073ba019ba84e1f0a705d482b08a52f80985fa2704f550b121e2299f1e",
     "durationSeconds": 6484,
@@ -3690,7 +3708,7 @@
     "providerTitle": "FLICKBACK #2 - France vs Australie - Québec 2018 Finale Master",
     "descriptionKind": "substantive",
     "descriptionExcerpt": "0:00 Introduction\n10:26 Début du match\n34:27 Mi temps interview Max\n52:00 Deuxième période\n1:10 Remise de la Coupe",
-    "summary": "The FLICKBACK panel revisits France against Australia in Québec and invites the audience to join the hockey discussion.",
+    "summary": "FLICKBACK revisits the 2018 Québec masters final between France and Australia. The programme breaks for a half-time interview with Max, then returns for the second period and trophy presentation.",
     "titleOnly": false,
     "descriptionSha256": "e090b41910a0335bb1827abf253ee23437ecd732058d1e5bd0c096e5daf8bd35"
   },
@@ -3710,7 +3728,7 @@
     "providerTitle": "FLICKBACK #1 - France vs New Zealand - Eger 2013 Finale",
     "descriptionKind": "substantive",
     "descriptionExcerpt": "00:00 Début\n4:43 Générique et introduction\n7:19 Présentation des équipes et du match\n21:54 Début du match\n39:56 Mi-temps\n52:07 Deuxième période\n1:11:13 Célébrations et débrief",
-    "summary": "The presenters introduce the teams before revisiting the France–New Zealand final played in Eger in 2013.",
+    "summary": "FLICKBACK introduces the teams in the 2013 Eger final between France and New Zealand, then revisits both periods of play. The closing chapter follows the celebrations and debrief.",
     "titleOnly": false,
     "descriptionSha256": "d116130f05f178dd25a24eab34e35efd374437ac6efbfccd1be8512577adb3ed"
   },
@@ -3719,8 +3737,8 @@
     "checkedAt": "2026-11-26T15:30:25.732421+00:00",
     "providerTitle": "On Avoine #1 - L'Émission qui ne manque pas d'air !",
     "descriptionKind": "substantive",
-    "descriptionExcerpt": "00:00 L'échauffement\n07:16 Introduction\n09:40 (1ère période) Coupe du monde de Hockey Subaquatique\n42:37 La Question\n43:24 Mi-temps\n45:30 Reprise\n48:26 L'actu Hockey\n1:10:26 Puck Me",
-    "summary": "The first On Avoine programme invites viewers into a live hockey discussion, with a warm-up before its opening segment.",
+    "descriptionExcerpt": "00:00 - L'échauffement\n07:16 - Introduction\n09:40 - (1ère période) Coupe du monde de Hockey Subaquatique\n42:37 - La Question\n43:24 - Mi-temps\n45:30 - Reprise\n48:26 - L'actu Hockey\n1:10:26 - Puck Me",
+    "summary": "The first On Avoine programme opens with a warm-up and a discussion of the Underwater Hockey World Cup. After the break the presenters turn to hockey news and the closing Puck Me segment.",
     "titleOnly": false,
     "descriptionSha256": "cf8a097bc895cc0828b459188824bc3b1055f025a4069464ef551f5648793cfb"
   },

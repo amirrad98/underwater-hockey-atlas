@@ -215,7 +215,24 @@ test('multi-match summaries describe the complete guide and identify representat
   const records: Record<string, {summary:string;descriptionExcerpt:string;matchCount?:number}> =
     JSON.parse(readFileSync('docs/evidence/video-descriptions.json','utf8'));
   const guides = Object.values(records).filter(r => r.matchCount !== undefined);
-  assert.equal(guides.length, 52);
+  const additionalIds = [
+    'pk-mESgihzQ','jJ17yS4yY1k','3YrqoLxsx7w','YKcS92CZocU','6cmDGgV8RKM','KPVlkCYtrQE','GZRyRtvhpY4',
+    '2QF68Nzl_PI','huT8sRdHuz4','fjqcTXbIdW0','2AwUEcmgxiE','qQMiKxDiDTw','Rdgjsf-PpJA','vE3HM0Z5XLU','ehzjD6ifj0c',
+  ];
+  assert.equal(Object.entries(records).filter(([id,r]) => r.matchCount && !additionalIds.includes(id)).length, 52);
+  assert.equal(guides.length, 67);
+  for (const id of additionalIds) assert.ok(records[id].matchCount, id);
+  for (const r of Object.values(records)) {
+    const matches = r.descriptionExcerpt?.split('\n').filter(l =>
+      /^\d{1,2}:/.test(l) && /\bvs\b|\b\d+[-–]\d+\b|\s[-–]\s/i.test(l)) ?? [];
+    if (matches.length >= 3 && !/panel|Q&A|FLICKBACK|On Avoine/.test(r.summary)) assert.ok(r.matchCount, r.summary);
+    assert.doesNotMatch(r.summary, /^The (?:match list records|first listed game starts)/);
+  }
+  assert.equal(records['3YrqoLxsx7w'].matchCount, 47);
+  assert.match(records['Rdgjsf-PpJA'].summary, /at least 29 matches/);
+  assert.match(records['vE3HM0Z5XLU'].summary, /at least 42 matches/);
+  assert.match(records['A__7FPGDEvM'].summary, /women’s.*25:28.*panel debates.*advantage/);
+  assert.match(records['sPp0SA2_Jco'].summary, /pool by pool.*sudden death/);
   for (const r of Object.values(records)) assert.doesNotMatch(r.summary, /broadcast guide lists|^At [\d:]+, (?:the|this) (?:broadcast|guide|schedule)/i);
   for (const r of guides) {
     assert.ok(r.matchCount! >= 3 && r.descriptionExcerpt.split('\n').length >= r.matchCount!);

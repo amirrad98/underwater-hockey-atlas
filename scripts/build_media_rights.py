@@ -18,7 +18,12 @@ summary = (
     f"The atlas adds {len(added)} Commons images ({size:,} bytes in total) under {licences}. It also displays {len(club)} already-permitted club stills on their source entries. "
     f"The ledger records {refused:,} image occurrences retained solely at their publishers because reuse rights could not be established. Counts are by source occurrence unless explicitly described as files."
 )
-access = "Chromium inspected 211 original or equivalent source bodies. Another 29 remained unavailable after retries. The historical French procedures volume could only be checked in its successor edition. These gaps remain open."
+direct = sum(any(a["result"] in {"HTML","PDF"} and a["url"].rstrip("/") == row["source"].rstrip("/")
+                 for a in row["attempts"]) for row in rows if row["inspection"] != "access gap")
+missing = [row["id"] for row in rows if row["inspection"] == "access gap"]
+access = (f"Chromium reviewed {direct} entries at the catalogued URL and {len(rows)-len(missing)-direct} through redirects, "
+          f"archived publications or publisher equivalents. Two original bodies remain unavailable: {', '.join(missing)}. "
+          "Round two recovered 27 archived originals and one NCBI equivalent.")
 rights = [
     "# Source media rights",
     "",

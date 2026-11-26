@@ -136,7 +136,7 @@
   {
     "id": "act-facility",
     "source": "https://www.lakesideleisure.com.au/contact/getting-here/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.lakesideleisure.com.au/contact/getting-here/",
@@ -165,9 +165,38 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "Error 403 Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.lakesideleisure.com.au%2Fcontact%2Fgetting-here%2F",
+        "checkedAt": "2026-11-26T07:40:26.233728+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.lakesideleisure.com.au%2Fcontact%2Fgetting-here%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.lakesideleisure.com.au/contact/getting-here/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260417153913/https://www.lakesideleisure.com.au/contact/getting-here/\", \"timestamp\": \"20260417153913\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.lakesideleisure.com.au%2Fcontact%2Fgetting-here%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:26.724715+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.lakesideleisure.com.au%2Fcontact%2Fgetting-here%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"au,com,lakesideleisure)/contact/getting-here\", \"20260114171042\", \"https://www.lakesideleisure.com.au/contact/getting-here/\", \"text/html\", \"200\", \"CUKNJOJHL67IXS6YGRRG3MVSHQBAEA3L\", \"38174\"], [\"au,com,lakesideleisure)/contact/getting-here\", \"20260417153913\", \"https://www.lakesideleisure.com.au/contact/getting-here/\", \"text/html\", \"200\", \"C3DJM2P4W2E5MO2J6V56KI7GRRDNLRXJ\", \"41553\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260417153913id_/https://www.lakesideleisure.com.au/contact/getting-here/",
+        "checkedAt": "2026-11-26T07:40:27.588970+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260417153913id_/https://www.lakesideleisure.com.au/contact/getting-here/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "ea2e9e7426acced28fd3797f30967f7546aa132c171615d485fa3632a9aa1f88",
+        "snapshot": "20260417153913",
+        "evidence": "Getting Here - Lakeside Leisure Centre (ACT)"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 5,
     "media": []
   },
   {
@@ -1208,7 +1237,7 @@
   {
     "id": "bentfish",
     "source": "https://www.bentfishdesign.com/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.bentfishdesign.com/",
@@ -1237,10 +1266,49 @@
         "http": 200,
         "result": "unavailable",
         "evidence": "unavailable"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.bentfishdesign.com%2F",
+        "checkedAt": "2026-11-26T07:40:26.191789+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.bentfishdesign.com%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.bentfishdesign.com/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20241130123723/https://bentfishdesign.com/\", \"timestamp\": \"20241130123723\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.bentfishdesign.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:26.522601+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.bentfishdesign.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"com,bentfishdesign)/\", \"20240229075556\", \"https://bentfishdesign.com/\", \"text/html\", \"200\", \"S4WJWDOPT6ZFA4UUIM7YR2G6ZDKHZSTZ\", \"7183\"], [\"com,bentfishdesign)/\", \"20240302071513\", \"https://bentfishdesign.com/\", \"text/html\", \"200\", \"S4WJWDOPT6ZFA4UUIM7YR2G6ZDKHZSTZ\", \"7220\"], [\"com,bentfishdesign)/\", \"20240611014441\", \"https://bentfishdesign.com/\", \"text/html\", \"200\", \"CRK45P53EZLVNZ57WB6KGJRTLBQ75QQJ\", \"12188\"], [\"com,bentfishdesign)/\", \"20240714165555\", \"https://bentfishdesign.com/\", \"text/html\", \"200\", \"NJUATXFVJ4K7H3NN5FHQZYQDDDMQEGXB\", \"5433\"], [\"com,bentfishdesign)/\", \"20241130123723\", \"https://bentfishdesign.com/\", \"text/html\", \"200\", \"26EOWPTJUQQKVSRBXBJYESSLGIXWCLNK\", \"12154\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20241130123723id_/https://bentfishdesign.com/",
+        "checkedAt": "2026-11-26T07:40:27.824380+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20241130123723id_/https://bentfishdesign.com/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "aa8af726e2d075e9562260925241ac03f63ed9899c53d981f9a765437ac9dc5a",
+        "snapshot": "20241130123723",
+        "evidence": "BentFish Armoury – CHOOSE YOUR WEAPON!!"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 2,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://bentfishdesign.com/wp-content/uploads/2018/11/choose.jpg",
+        "provider": "Bentfish Design UK",
+        "title": "BentFish Armoury storefront artwork",
+        "subject": "BentFish Armoury storefront artwork",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "berlin-technique",
@@ -1859,10 +1927,37 @@
         "http": 200,
         "result": "unavailable",
         "evidence": "Login | The British Octopush Association"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.gbuwh.co.uk%2Fpage%2Fintroductory-training-course",
+        "checkedAt": "2026-11-26T07:40:26.499186+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.gbuwh.co.uk%2Fpage%2Fintroductory-training-course",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.gbuwh.co.uk/page/introductory-training-course\", \"archived_snapshots\": {}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.gbuwh.co.uk%2Fpage%2Fintroductory-training-course&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:27.441727+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.gbuwh.co.uk%2Fpage%2Fintroductory-training-course&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[]",
+        "round": 2
+      },
+      {
+        "url": "https://www.gbuwh.co.uk/page/coaching",
+        "checkedAt": "2026-11-26T07:40:28.809450+00:00",
+        "http": 200,
+        "finalUrl": "https://www.gbuwh.co.uk/page/coaching",
+        "result": "Retrieved for identity review",
+        "round": 2
       }
     ],
     "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "media": [],
+    "accessDecision": "Publisher directs readers to member sign-in. The public coaching scheme describes qualifications but does not contain this course."
   },
   {
     "id": "boa-posters",
@@ -5975,7 +6070,7 @@
   {
     "id": "cmas-africa",
     "source": "https://www.cmas.org/national-federations/africa.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/national-federations/africa.html",
@@ -6004,15 +6099,44 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Fafrica.html",
+        "checkedAt": "2026-11-26T07:40:27.990734+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Fafrica.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/national-federations/africa.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20261013125823/https://www.cmas.org/national-federations/africa.html\", \"timestamp\": \"20261013125823\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Fafrica.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:30.596533+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Fafrica.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmas)/national-federations/africa.html\", \"20260414155102\", \"https://www.cmas.org/national-federations/africa.html\", \"text/html\", \"200\", \"BJHEQQSXD3YKGCN64DGX6QZJRVG2XZUQ\", \"11523\"], [\"org,cmas)/national-federations/africa.html\", \"20260721201019\", \"https://www.cmas.org/national-federations/africa.html\", \"text/html\", \"200\", \"34IEFDHGYF5RTZX5LNYCD3SVQIFP5YGQ\", \"11520\"], [\"org,cmas)/national-federations/africa.html\", \"20260803123239\", \"https://www.cmas.org/national-federations/africa.html\", \"text/html\", \"200\", \"ECCGFKEDHALV4CS4PALEDTHBFNZGDAZE\", \"12450\"], [\"org,cmas)/national-federations/africa.html\", \"20261003223302\", \"https://www.cmas.org/national-federations/africa.html\", \"text/html\", \"200\", \"O5HQANX3ZEERI753L4D3EDZSIOOLZAGB\", \"12353\"], [\"org,cmas)/national-federations/africa.html\", \"20261013125823\", \"https://www.cmas.org/national-federations/africa.html\", \"text/html\", \"200\", \"35RQDM2DR4IUDMGZRDOSIAHBDN7MPQV2\", \"12354\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20261013125823id_/https://www.cmas.org/national-federations/africa.html",
+        "checkedAt": "2026-11-26T07:40:31.783642+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20261013125823id_/https://www.cmas.org/national-federations/africa.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "a76e9ae29c61c5692807a39a613747aaea07406dc1b59f4592e98411dbd0ad75",
+        "snapshot": "20261013125823",
+        "evidence": "AFRICA"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 14,
     "media": []
   },
   {
     "id": "cmas-america-2024",
     "source": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
@@ -6041,15 +6165,99 @@
         "http": 503,
         "result": "unavailable",
         "evidence": "CMAS Zona América"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmasamerica.org%2Fi-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia%2F",
+        "checkedAt": "2026-11-26T07:40:28.593113+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmasamerica.org%2Fi-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260609213222/https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/\", \"timestamp\": \"20260609213222\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmasamerica.org%2Fi-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:29.695560+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmasamerica.org%2Fi-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmasamerica)/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia\", \"20250427204337\", \"https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/\", \"text/html\", \"200\", \"BTXDAZNMQ2SAAO5KACOFSQZK6PQAPSQ6\", \"28881\"], [\"org,cmasamerica)/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia\", \"20250804101253\", \"https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/\", \"text/html\", \"200\", \"AFNPOHX4F2KOWQBBJ56K6AN7324LXY7P\", \"29866\"], [\"org,cmasamerica)/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia\", \"20251109224537\", \"https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/\", \"text/html\", \"200\", \"6G3OGBKRDQN4T33ZHKSYFTR73DVAJOGK\", \"29443\"], [\"org,cmasamerica)/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia\", \"20260313235948\", \"https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/\", \"text/html\", \"200\", \"225W57BVIMDMRG3AYSV3GAGO32QUQZEB\", \"30410\"], [\"org,cmasamerica)/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia\", \"20260609213222\", \"https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/\", \"text/html\", \"200\", \"XSBF3OQIS4WFQ37KB4G6O77SOBBEZMKF\", \"30855\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260609213222id_/https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
+        "checkedAt": "2026-11-26T07:40:32.015575+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260609213222id_/https://www.cmasamerica.org/i-copa-cmas-america-de-clubes-de-hockey-subacuatico-2024-medellin-colombia/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "626430ce3296fd1e005aa6c5d5b8d4ceb6f96c2a21f791084729240d4c91aebb",
+        "snapshot": "20260609213222",
+        "evidence": "I Copa CMAS América de Clubes de Hockey Subacuático 2024. Medellín, Colombia – Resultados 🇨🇴 – Confederación Mundial de Actividades Subacuáticas Zona América"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 26,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://www.cmasamerica.org/wp-content/uploads/2024/03/1racopahockeysub-logo.jpg",
+        "provider": "CMAS Zona América / FEDECAS",
+        "title": "First Americas club cup emblem",
+        "subject": "First Americas club cup emblem",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmasamerica.org/wp-content/uploads/2024/09/copa-america-hockeysub-resultados.jpg",
+        "provider": "CMAS Zona América / FEDECAS",
+        "title": "Medellín club cup results",
+        "subject": "Medellín club cup results",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmasamerica.org/wp-content/uploads/2024/09/copa-america-hockeysub-masculino.jpg",
+        "provider": "CMAS Zona América / FEDECAS",
+        "title": "Men’s club cup standings",
+        "subject": "Men’s club cup standings",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmasamerica.org/wp-content/uploads/2024/09/copa-america-hockeysub-femenino.jpg",
+        "provider": "CMAS Zona América / FEDECAS",
+        "title": "Women’s club cup standings",
+        "subject": "Women’s club cup standings",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmasamerica.org/wp-content/uploads/2024/03/1racopaamericahockeysub.jpg",
+        "provider": "CMAS Zona América / FEDECAS",
+        "title": "Medellín club cup event announcement",
+        "subject": "Medellín club cup event announcement",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmasamerica.org/wp-content/uploads/2018/06/uwhworlds2018-768x469.jpg",
+        "provider": "CMAS Zona América / FEDECAS",
+        "title": "2018 Quebec world championship coverage",
+        "subject": "2018 Quebec world championship coverage",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "cmas-america",
     "source": "https://www.cmas.org/national-federations/america.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/national-federations/america.html",
@@ -6078,9 +6286,38 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Famerica.html",
+        "checkedAt": "2026-11-26T07:40:29.240387+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Famerica.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/national-federations/america.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20261013104245/https://www.cmas.org/national-federations/america.html\", \"timestamp\": \"20261013104245\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Famerica.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:29.606317+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Famerica.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmas)/national-federations/america.html\", \"20250913174504\", \"https://www.cmas.org/national-federations/america.html\", \"text/html\", \"200\", \"3MBLZHIXLUFB3FREIOPFLEVGFAMXV4SB\", \"11570\"], [\"org,cmas)/national-federations/america.html\", \"20251103031633\", \"https://www.cmas.org/national-federations/america.html\", \"text/html\", \"200\", \"WF26UN7Q32LXY65JRG5X6DK6AKV2EIO4\", \"12476\"], [\"org,cmas)/national-federations/america.html\", \"20260122201954\", \"https://www.cmas.org/national-federations/america.html\", \"text/html\", \"200\", \"3SMZRUDB5Q73G7HRXIOKYAJTQLNKMH7E\", \"11662\"], [\"org,cmas)/national-federations/america.html\", \"20260514015211\", \"https://www.cmas.org/national-federations/america.html\", \"text/html\", \"200\", \"QMQD7UUZOGNWEI46TWKZDTUMY2DYP2AY\", \"11615\"], [\"org,cmas)/national-federations/america.html\", \"20261013104245\", \"https://www.cmas.org/national-federations/america.html\", \"text/html\", \"200\", \"XG2CEJH6XYW6JNP7SKAJ7FUWKBYCVU37\", \"13690\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20261013104245id_/https://www.cmas.org/national-federations/america.html",
+        "checkedAt": "2026-11-26T07:40:31.669021+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20261013104245id_/https://www.cmas.org/national-federations/america.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "558431174a6c19595d1bcfdd74512baf97bd4e20b006654daef872310de9c3b2",
+        "snapshot": "20261013104245",
+        "evidence": "AMERICA"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 20,
     "media": []
   },
   {
@@ -6117,7 +6354,7 @@
   {
     "id": "cmas-asia",
     "source": "https://www.cmas.org/national-federations/asia.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/national-federations/asia.html",
@@ -6146,15 +6383,44 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Fasia.html",
+        "checkedAt": "2026-11-26T07:40:33.883736+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Fasia.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/national-federations/asia.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20261013213001/https://www.cmas.org/national-federations/asia.html\", \"timestamp\": \"20261013213001\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Fasia.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:36.172859+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Fasia.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmas)/national-federations/asia.html\", \"20251028030210\", \"https://www.cmas.org/national-federations/asia.html\", \"text/html\", \"200\", \"XIFLWGPWY6H2TYAJVNJZUW7VOQVRAO6H\", \"13354\"], [\"org,cmas)/national-federations/asia.html\", \"20260115140849\", \"https://www.cmas.org/national-federations/asia.html\", \"text/html\", \"200\", \"53AYAYGN7ABAC4Z552KCOGE6B2RJ5S3V\", \"12508\"], [\"org,cmas)/national-federations/asia.html\", \"20260420182218\", \"https://www.cmas.org/national-federations/asia.html\", \"text/html\", \"200\", \"AKGTUPGT6RH2ZTAOL42TWCNLCBZW37NL\", \"12507\"], [\"org,cmas)/national-federations/asia.html\", \"20260721191051\", \"https://www.cmas.org/national-federations/asia.html\", \"text/html\", \"200\", \"5EBEP2INR6NRGGPVY345AIJZOGN2OYKP\", \"12603\"], [\"org,cmas)/national-federations/asia.html\", \"20261013213001\", \"https://www.cmas.org/national-federations/asia.html\", \"text/html\", \"200\", \"LOAFRSZY47PFDJFJVDV56IAQWRCLJAT6\", \"14461\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20261013213001id_/https://www.cmas.org/national-federations/asia.html",
+        "checkedAt": "2026-11-26T07:41:37.501386+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20261013213001id_/https://www.cmas.org/national-federations/asia.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "6af4b2ea2117f522d532df262d4d468356b21c1689f580217b89e64589e22825",
+        "snapshot": "20261013213001",
+        "evidence": "ASIA"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 34,
     "media": []
   },
   {
     "id": "cmas-calendar",
     "source": "https://www.cmas.org/hockey/calendar.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/hockey/calendar.html",
@@ -6183,10 +6449,49 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fcalendar.html",
+        "checkedAt": "2026-11-26T07:40:32.522780+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fcalendar.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/hockey/calendar.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260921000004/https://www.cmas.org/hockey/calendar.html\", \"timestamp\": \"20260921000004\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fcalendar.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:33.006188+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fcalendar.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmas)/hockey/calendar.html\", \"20250710210010\", \"https://www.cmas.org/hockey/calendar.html\", \"text/html\", \"200\", \"QDE3XZISMAWHL5XGN43XAIDJXISH4PMP\", \"19901\"], [\"org,cmas)/hockey/calendar.html\", \"20251206040557\", \"https://www.cmas.org/hockey/calendar.html\", \"text/html\", \"200\", \"2OLJVPG4HHRK4TV3FNUBZJ2VIXGA3LFC\", \"19770\"], [\"org,cmas)/hockey/calendar.html\", \"20260420195825\", \"https://www.cmas.org/hockey/calendar.html\", \"text/html\", \"200\", \"2TVBBGA36XCTHMJPIB4N2QIEHEEU335Q\", \"19930\"], [\"org,cmas)/hockey/calendar.html\", \"20260807122056\", \"https://www.cmas.org/hockey/calendar.html\", \"text/html\", \"200\", \"IZGP37YW6PBEWG2FL2YRM2NP7NNO6GY2\", \"20379\"], [\"org,cmas)/hockey/calendar.html\", \"20260921000004\", \"https://www.cmas.org/hockey/calendar.html\", \"text/html\", \"200\", \"BZUJFFXLMZXGYZPL3TXAWLENVYIML34L\", \"22631\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260921000004id_/https://www.cmas.org/hockey/calendar.html",
+        "checkedAt": "2026-11-26T07:40:34.302079+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260921000004id_/https://www.cmas.org/hockey/calendar.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "737c0b00dde3d78e4c6035298f3bca6039fa95a6448d0329b0bdd0e1a680a835",
+        "snapshot": "20260921000004",
+        "evidence": "CALENDAR"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 11,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/media/com_eventbooking/images/thumbs/Linda Stephen/2027_cmas_worlds_france_elite_(1).png",
+        "provider": "CMAS",
+        "title": "2027 elite underwater hockey world championship notice",
+        "subject": "2027 elite underwater hockey world championship notice",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "cmas-citizenship-2025",
@@ -6346,7 +6651,7 @@
   {
     "id": "cmas-clean-sport",
     "source": "https://www.cmas.org/clean-sport/antidoping-fight.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/clean-sport/antidoping-fight.html",
@@ -6375,10 +6680,160 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fclean-sport%2Fantidoping-fight.html",
+        "checkedAt": "2026-11-26T07:40:32.584809+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fclean-sport%2Fantidoping-fight.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/clean-sport/antidoping-fight.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260721200332/https://www.cmas.org/clean-sport/antidoping-fight.html\", \"timestamp\": \"20260721200332\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fclean-sport%2Fantidoping-fight.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:33.007493+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fclean-sport%2Fantidoping-fight.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmas)/clean-sport/antidoping-fight.html\", \"20260206072031\", \"https://www.cmas.org/clean-sport/antidoping-fight.html\", \"text/html\", \"200\", \"4HBMUTXBS33RWYG56RF475YRTSFZK3RX\", \"28967\"], [\"org,cmas)/clean-sport/antidoping-fight.html\", \"20260311013858\", \"https://www.cmas.org/clean-sport/antidoping-fight.html\", \"text/html\", \"200\", \"3Q5JFHCIYJOG7PEEOV66AFRCIZZH7D7V\", \"29047\"], [\"org,cmas)/clean-sport/antidoping-fight.html\", \"20260311171555\", \"https://www.cmas.org/clean-sport/antidoping-fight.html\", \"text/html\", \"200\", \"7QCO2JJO76MUVRDLYBHDBIHDLUAIXGJQ\", \"29038\"], [\"org,cmas)/clean-sport/antidoping-fight.html\", \"20260420191452\", \"https://www.cmas.org/clean-sport/antidoping-fight.html\", \"text/html\", \"200\", \"5EYRACOOMOXLW5UCI4NBQ4UGRLNKWZDB\", \"30631\"], [\"org,cmas)/clean-sport/antidoping-fight.html\", \"20260721200332\", \"https://www.cmas.org/clean-sport/antidoping-fight.html\", \"text/html\", \"200\", \"V5USTNSUBG6CKM3W5ZQ2NTDV3XW2TJ3J\", \"25878\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260721200332id_/https://www.cmas.org/clean-sport/antidoping-fight.html",
+        "checkedAt": "2026-11-26T07:40:33.569219+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260721200332id_/https://www.cmas.org/clean-sport/antidoping-fight.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "27ebc99ea18bd8567793df5ecd5377d0b08f2ae9f8fabf1358d29d9143938c3f",
+        "snapshot": "20260721200332",
+        "evidence": "ANTIDOPING FIGHT - Blog"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 3,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/2023/08/07/wasa-reveal.webp",
+        "provider": "CMAS",
+        "title": "ITA Reveal reporting service",
+        "subject": "ITA Reveal reporting service",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/cmas_articles/486/b2ap3_large_CMAS_IFs-series_2026_2_addtitional.jpg",
+        "provider": "CMAS",
+        "title": "CMAS clean sport education series",
+        "subject": "CMAS clean sport education series",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/cmas_articles/499/b2ap3_large_ITA_Webinar-posts_2026_07_5.jpg",
+        "provider": "CMAS",
+        "title": "July ITA webinar announcement",
+        "subject": "July ITA webinar announcement",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/cmas_articles/84/b2ap3_large_CMAS_Anti-Doping-Activities-Infographic-2025.jpg",
+        "provider": "CMAS",
+        "title": "CMAS anti-doping activity infographic",
+        "subject": "CMAS anti-doping activity infographic",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "video",
+        "provider": "YouTube",
+        "url": "https://www.youtube.com/watch?v=UmTpHy9oJc8",
+        "title": "ADAMS 3.0 whereabouts module",
+        "subject": "WADA introduces the whereabouts module in its ADAMS athlete-management system.",
+        "licence": "External playback on publisher’s service",
+        "decision": "embed",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/UmTpHy9oJc8",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/safeguarding-and-clean-sport",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          },
+          {
+            "route": "#/atlas/wiki/category/safety-health",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          },
+          {
+            "route": "#/atlas/wiki/source/cmas-clean-education",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          },
+          {
+            "route": "#/atlas/wiki/source/cmas-antidoping-2026",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          }
+        ]
+      },
+      {
+        "type": "video",
+        "provider": "YouTube",
+        "url": "https://www.youtube.com/watch?v=sWhudwnE3Fg",
+        "title": "WADA doping control video",
+        "subject": "WADA introduces athletes to doping control in this film linked by the federation.",
+        "licence": "External playback on publisher’s service",
+        "decision": "embed",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/sWhudwnE3Fg",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/safeguarding-and-clean-sport",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          },
+          {
+            "route": "#/atlas/wiki/category/safety-health",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          },
+          {
+            "route": "#/atlas/wiki/source/cmas-clean-education",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          },
+          {
+            "route": "#/atlas/wiki/source/cmas-antidoping-2026",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          }
+        ]
+      },
+      {
+        "type": "video",
+        "provider": "YouTube",
+        "url": "https://www.youtube.com/watch?v=94LQnX9uHdE",
+        "title": "Register for WADA e-learning",
+        "subject": "The federation links this walkthrough for athletes creating a WADA e-learning account.",
+        "licence": "External playback on publisher’s service",
+        "decision": "embed",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/94LQnX9uHdE",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/safeguarding-and-clean-sport",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          },
+          {
+            "route": "#/atlas/wiki/category/safety-health",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          },
+          {
+            "route": "#/atlas/wiki/source/cmas-clean-education",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          },
+          {
+            "route": "#/atlas/wiki/source/cmas-antidoping-2026",
+            "reason": "CMAS uses this film to explain its anti-doping programme to athletes."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "cmas-concussion",
@@ -6655,7 +7110,7 @@
   {
     "id": "cmas-europe",
     "source": "https://www.cmas.org/national-federations/europe.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/national-federations/europe.html",
@@ -6684,9 +7139,38 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Feurope.html",
+        "checkedAt": "2026-11-26T07:40:34.115052+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Feurope.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/national-federations/europe.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20261014004832/https://www.cmas.org/national-federations/europe.html\", \"timestamp\": \"20261014004832\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Feurope.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:34.606234+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Feurope.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmas)/national-federations/europe.html\", \"20251025112242\", \"https://www.cmas.org/national-federations/europe.html\", \"text/html\", \"200\", \"GDU3QUJDLA2MYTQKHNDY4Z7C2OF3NMNZ\", \"14732\"], [\"org,cmas)/national-federations/europe.html\", \"20251212134551\", \"https://www.cmas.org/national-federations/europe.html\", \"text/html\", \"200\", \"YJMFAH2WLHWAIKTET5ENVC6HPNUH7ETG\", \"13770\"], [\"org,cmas)/national-federations/europe.html\", \"20260308010208\", \"https://www.cmas.org/national-federations/europe.html\", \"text/html\", \"200\", \"TPCPZ7N4WLEMAIVKMEVSWCW5OYSUTTU3\", \"13650\"], [\"org,cmas)/national-federations/europe.html\", \"20260610005226\", \"https://www.cmas.org/national-federations/europe.html\", \"text/html\", \"200\", \"VCBCVMJUWYA7WQW6UOXTPTGBR3LZPQL4\", \"13650\"], [\"org,cmas)/national-federations/europe.html\", \"20261014004832\", \"https://www.cmas.org/national-federations/europe.html\", \"text/html\", \"200\", \"KYGTJRYOBYB5KIU4DDGNDXG3MT4DUQXM\", \"15923\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20261014004832id_/https://www.cmas.org/national-federations/europe.html",
+        "checkedAt": "2026-11-26T07:40:35.668298+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20261014004832id_/https://www.cmas.org/national-federations/europe.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "33156652e6f8c8cf18155da2a46582db89778523c1fa27789ea3fd860522e0d5",
+        "snapshot": "20261014004832",
+        "evidence": "EUROPE"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 56,
     "media": []
   },
   {
@@ -6875,7 +7359,7 @@
   {
     "id": "cmas-hockey",
     "source": "https://www.cmas.org/hockey/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/hockey/",
@@ -6904,10 +7388,262 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2F",
+        "checkedAt": "2026-11-26T07:40:35.668421+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/hockey/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260905012746/https://www.cmas.org/hockey\", \"timestamp\": \"20260905012746\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:37.514594+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmas)/hockey\", \"20260213073233\", \"https://www.cmas.org/hockey\", \"text/html\", \"200\", \"FANCJQRS4Z3LEZCADKEP7AD3L6HESJFC\", \"21447\"], [\"org,cmas)/hockey\", \"20260514013748\", \"https://www.cmas.org/hockey\", \"text/html\", \"200\", \"YSNQM3NJAFILKINCZQ6DA2WJLDMA63EF\", \"21445\"], [\"org,cmas)/hockey\", \"20260721165323\", \"https://www.cmas.org/hockey\", \"text/html\", \"200\", \"7LDNXXFKFU6F7X66L2TKDNEVVM45Q25H\", \"20979\"], [\"org,cmas)/hockey\", \"20260721190641\", \"https://www.cmas.org/hockey/\", \"text/html\", \"200\", \"A4OFHSAT2JCQ6DWBDATOGYXEIHOANGTV\", \"20954\"], [\"org,cmas)/hockey\", \"20260905012746\", \"https://www.cmas.org/hockey\", \"text/html\", \"200\", \"BLTMCNAC4SHMH2SZXZAELH2LJIXEYSVV\", \"23241\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260905012746id_/https://www.cmas.org/hockey",
+        "checkedAt": "2026-11-26T07:41:39.108811+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260905012746id_/https://www.cmas.org/hockey",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "ca81f05ef55be3bbfa7d032a58572485d5abdbaec8f3ce2a093f9148e9876d08",
+        "snapshot": "20260905012746",
+        "evidence": "HOCKEY"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 11,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/hockey-slide-4.webp",
+        "provider": "CMAS",
+        "title": "CMAS underwater hockey homepage gallery photograph 1",
+        "subject": "CMAS underwater hockey homepage gallery photograph 1",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/hockey-slide-1.webp",
+        "provider": "CMAS",
+        "title": "CMAS underwater hockey homepage gallery photograph 2",
+        "subject": "CMAS underwater hockey homepage gallery photograph 2",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/hockey-slide-3.webp",
+        "provider": "CMAS",
+        "title": "CMAS underwater hockey homepage gallery photograph 3",
+        "subject": "CMAS underwater hockey homepage gallery photograph 3",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/hockey-slide-5.webp",
+        "provider": "CMAS",
+        "title": "CMAS underwater hockey homepage gallery photograph 4",
+        "subject": "CMAS underwater hockey homepage gallery photograph 4",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/hockey-slide-6.webp",
+        "provider": "CMAS",
+        "title": "CMAS underwater hockey homepage gallery photograph 5",
+        "subject": "CMAS underwater hockey homepage gallery photograph 5",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/media/com_eventbooking/images/thumbs/Linda Stephen/screenshot_2025-07-07_134350.png",
+        "provider": "CMAS",
+        "title": "Breda Argonauta underwater hockey tournament notice",
+        "subject": "Breda Argonauta underwater hockey tournament notice",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/media/com_eventbooking/images/thumbs/Linda Stephen/2027_cmas_worlds_france_elite_(1).png",
+        "provider": "CMAS",
+        "title": "2027 elite world championship notice",
+        "subject": "2027 elite world championship notice",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/cmas_articles/471/b2ap3_thumbnail_imag_20260202-165918_1.jpeg",
+        "provider": "CMAS",
+        "title": "CMAS Underwater Hockey Newsletter Vol. 2. No. 2 | December 2025",
+        "subject": "CMAS Underwater Hockey Newsletter Vol. 2. No. 2 | December 2025",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/cmas_articles/364/b2ap3_thumbnail_Untitled-design-1_20250316-180939_1.png",
+        "provider": "CMAS",
+        "title": "CMAS Underwater Hockey Newsletter  Vol. 2  No. 1 | March 2025",
+        "subject": "CMAS Underwater Hockey Newsletter  Vol. 2  No. 1 | March 2025",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/cmas_articles/349/b2ap3_thumbnail_Green-Blue-Simple-Christmas-Day-Banner-Landscape.png",
+        "provider": "CMAS",
+        "title": "Festive Season Greetings from the CMAS Underwater Hockey Commission",
+        "subject": "Festive Season Greetings from the CMAS Underwater Hockey Commission",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/cmas_articles/338/b2ap3_thumbnail_Untitled-design-1_20241127-183447_1.png",
+        "provider": "CMAS",
+        "title": "CMAS Underwater Hockey Newsletter  Vol. 1  No. 3 | November 2024",
+        "subject": "CMAS Underwater Hockey Newsletter  Vol. 1  No. 3 | November 2024",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/components/com_eventgallery/helpers/image.php?&width=1600&folder=2026CMASAsianChampionshipUnderwaterHockeyDay4&file=378688_0.jpg",
+        "provider": "CMAS",
+        "title": "2026, CMAS Asian Championship Underwater Hockey, Day 4",
+        "subject": "2026, CMAS Asian Championship Underwater Hockey, Day 4",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/components/com_eventgallery/helpers/image.php?&width=1600&folder=2026CMASAsianChampionshipUnderwaterHockeyDay3&file=377710_0.jpg",
+        "provider": "CMAS",
+        "title": "2026, CMAS Asian Championship  Underwater Hockey, Day 3",
+        "subject": "2026, CMAS Asian Championship  Underwater Hockey, Day 3",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/components/com_eventgallery/helpers/image.php?&width=1600&folder=2026CMASWorldChampionshipUnderwaterHockeyAgeGroupDay8&file=DSC01203.jpg",
+        "provider": "CMAS",
+        "title": "2026, CMAS World Championship Underwater Hockey Age Group, Day 8",
+        "subject": "2026, CMAS World Championship Underwater Hockey Age Group, Day 8",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/components/com_eventgallery/helpers/image.php?&width=1600&folder=2026CMASWorldChampionshipUnderwaterHockeyAgeGroupDay7&file=DSC06429.jpg",
+        "provider": "CMAS",
+        "title": "2026, CMAS World Championship Underwater Hockey Age Group, Day 7",
+        "subject": "2026, CMAS World Championship Underwater Hockey Age Group, Day 7",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/components/com_eventgallery/helpers/image.php?&width=1600&folder=2026CMASWorldChampionshipUnderwaterHockeyAgeGroupDay5&file=DSC00350.jpg",
+        "provider": "CMAS",
+        "title": "2026, CMAS World Championship Underwater Hockey, Age Group, Day 5",
+        "subject": "2026, CMAS World Championship Underwater Hockey, Age Group, Day 5",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/components/com_eventgallery/helpers/image.php?&width=1600&folder=2026CMASWorldChampionshipUnderwaterHockeyAgeGroupDay4&file=DSC00331.jpg",
+        "provider": "CMAS",
+        "title": "2026, CMAS World Championship Underwater Hockey, Age Group, Day 4",
+        "subject": "2026, CMAS World Championship Underwater Hockey, Age Group, Day 4",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/media/com_allvideoshare/videos/2026-07/hokey.jpg",
+        "provider": "CMAS",
+        "title": "Shared cover for the Asian Championship court broadcasts",
+        "subject": "Shared cover for the Asian Championship court broadcasts",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "video",
+        "provider": "CMAS TV",
+        "url": "https://tv.cmas.org/sportitem/6a60d60aac66fc321d9e6988",
+        "title": "REPLAY 7 - 8 Aug 26 Underwater Hockey - Court 2 Day 4",
+        "subject": "CMAS lists this court replay in its 2026 Asian Championship schedule. Playback may require an account.",
+        "licence": "External playback on publisher’s service",
+        "decision": "watch card",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/category/competition/match-broadcasts",
+            "reason": "The competition collection covers match broadcasts, court feeds and broadcaster programmes."
+          },
+          {
+            "route": "#/atlas/wiki/source/asia-2026",
+            "reason": "This is a replay of the 2026 Asian championship covered by this source."
+          }
+        ],
+        "sourceLink": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-2.html"
+      },
+      {
+        "type": "video",
+        "provider": "CMAS TV",
+        "url": "https://tv.cmas.org/sportitem/6a60d558ac66fc321d9e6608",
+        "title": "REPLAY 7 - 8 Aug 26 Underwater Hockey - Court 1 Day 4",
+        "subject": "CMAS lists this court replay in its 2026 Asian Championship schedule. Playback may require an account.",
+        "licence": "External playback on publisher’s service",
+        "decision": "watch card",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/category/competition/match-broadcasts",
+            "reason": "The competition collection covers match broadcasts, court feeds and broadcaster programmes."
+          },
+          {
+            "route": "#/atlas/wiki/source/asia-2026",
+            "reason": "This is a replay of the 2026 Asian championship covered by this source."
+          }
+        ],
+        "sourceLink": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-4-court-1.html"
+      },
+      {
+        "type": "video",
+        "provider": "CMAS TV",
+        "url": "https://tv.cmas.org/sportitem/6a60d4ffed07bfec071d8090",
+        "title": "REPLAY 6 - 7 Aug 26 Underwater Hockey - Court 2 Day 3",
+        "subject": "CMAS lists this court replay in its 2026 Asian Championship schedule. Playback may require an account.",
+        "licence": "External playback on publisher’s service",
+        "decision": "watch card",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/category/competition/match-broadcasts",
+            "reason": "The competition collection covers match broadcasts, court feeds and broadcaster programmes."
+          },
+          {
+            "route": "#/atlas/wiki/source/asia-2026",
+            "reason": "This is a replay of the 2026 Asian championship covered by this source."
+          }
+        ],
+        "sourceLink": "https://www.cmas.org/livestream/video/2026-cmas-asian-championship-underwater-hockey-day-3-court-2.html"
+      }
+    ]
   },
   {
     "id": "cmas-internal-2024",
@@ -6968,7 +7704,7 @@
   {
     "id": "cmas-oceania",
     "source": "https://www.cmas.org/national-federations/oceania.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/national-federations/oceania.html",
@@ -6997,9 +7733,38 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Foceania.html",
+        "checkedAt": "2026-11-26T07:40:36.148850+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Foceania.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/national-federations/oceania.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20261013111554/https://www.cmas.org/national-federations/oceania.html\", \"timestamp\": \"20261013111554\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Foceania.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:36.395274+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fnational-federations%2Foceania.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmas)/national-federations/oceania.html\", \"20250827112142\", \"https://www.cmas.org/national-federations/oceania.html\", \"text/html\", \"200\", \"CLSW6ERIEFEWSLAJ2YUFXU2NDB2CTLS2\", \"8074\"], [\"org,cmas)/national-federations/oceania.html\", \"20260115140147\", \"https://www.cmas.org/national-federations/oceania.html\", \"text/html\", \"200\", \"A2HZPPHUPSC2FOZ2BECVOHWC6APYKJXB\", \"9476\"], [\"org,cmas)/national-federations/oceania.html\", \"20260420181144\", \"https://www.cmas.org/national-federations/oceania.html\", \"text/html\", \"200\", \"5QIARWDHXTQZG5I24OA67QJISNNY37W3\", \"9469\"], [\"org,cmas)/national-federations/oceania.html\", \"20260721190156\", \"https://www.cmas.org/national-federations/oceania.html\", \"text/html\", \"200\", \"APNDVCVWCC7OUXI67YIZ2UOCE3R7RQXC\", \"9468\"], [\"org,cmas)/national-federations/oceania.html\", \"20261013111554\", \"https://www.cmas.org/national-federations/oceania.html\", \"text/html\", \"200\", \"4H3VH4S4IKGAOXKJKBFIM7JXGFQHHVHZ\", \"11537\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20261013111554id_/https://www.cmas.org/national-federations/oceania.html",
+        "checkedAt": "2026-11-26T07:41:40.690977+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20261013111554id_/https://www.cmas.org/national-federations/oceania.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "8ea739621dbc77912bf4458fb657a3cb0594fb0a4eee66f627142d9e8ba6ca05",
+        "snapshot": "20261013111554",
+        "evidence": "OCEANIA"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 5,
     "media": []
   },
   {
@@ -7196,7 +7961,7 @@
   {
     "id": "cmas-regulations",
     "source": "https://www.cmas.org/hockey/how-to-regulations.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/hockey/how-to-regulations.html",
@@ -7225,15 +7990,71 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fhow-to-regulations.html",
+        "checkedAt": "2026-11-26T07:40:36.523025+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fhow-to-regulations.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/hockey/how-to-regulations.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20261012041624/https://www.cmas.org/hockey/how-to-regulations.html\", \"timestamp\": \"20261012041624\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fhow-to-regulations.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:36.576082+00:00",
+        "http": 0,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fhow-to-regulations.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index unavailable",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20261012041624id_/https://www.cmas.org/hockey/how-to-regulations.html",
+        "checkedAt": "2026-11-26T07:41:42.212722+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20261012041624id_/https://www.cmas.org/hockey/how-to-regulations.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "88d723a6629a43453934cd195a21750f4d7554db37c598af368df1464d84ef6e",
+        "snapshot": "20261012041624",
+        "evidence": "HOW TO/REGULATIONS"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 11,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/2023/03/22/hockey_regulations.webp",
+        "provider": "CMAS",
+        "title": "A cap-wearing player surfaces near the pool edge",
+        "subject": "A cap-wearing player surfaces near the pool edge",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/2023/03/22/hockey_how_it_work.webp",
+        "provider": "CMAS",
+        "title": "Two players reach along the pool floor towards a pink puck",
+        "subject": "Two players reach along the pool floor towards a pink puck",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://www.cmas.org/images/2023/03/22/hockey_how_it_work_2.webp",
+        "provider": "CMAS",
+        "title": "Players wearing fins and caps beside the pool wall",
+        "subject": "Players wearing fins and caps beside the pool wall",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "cmas-results",
     "source": "https://www.cmas.org/hockey/results.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.cmas.org/hockey/results.html",
@@ -7262,9 +8083,38 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403: Access Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fresults.html",
+        "checkedAt": "2026-11-26T07:40:37.968728+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fresults.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.cmas.org/hockey/results.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260807104720/https://www.cmas.org/hockey/results.html\", \"timestamp\": \"20260807104720\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fresults.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:47:57.687327+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cmas.org%2Fhockey%2Fresults.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"org,cmas)/hockey/results.html\", \"20250805100958\", \"https://www.cmas.org/hockey/results.html\", \"text/html\", \"200\", \"IYXCN5FXQ5SNND3QAMURRG6OVODBHPUH\", \"18111\"], [\"org,cmas)/hockey/results.html\", \"20251029070135\", \"https://www.cmas.org/hockey/results.html\", \"text/html\", \"200\", \"ESCTXUBTWXZ7KHTFWAMRNA55HL3FKR6Z\", \"14317\"], [\"org,cmas)/hockey/results.html\", \"20251111011815\", \"https://www.cmas.org/hockey/results.html\", \"text/html\", \"200\", \"UUQZQCFHZXPYTWRPXAE4QHYY2MFWTBU4\", \"18708\"], [\"org,cmas)/hockey/results.html\", \"20260414144844\", \"https://www.cmas.org/hockey/results.html\", \"text/html\", \"200\", \"MQKTX4TEQS2DAXAUPO64J4JMPOCQ3343\", \"18747\"], [\"org,cmas)/hockey/results.html\", \"20260807104720\", \"https://www.cmas.org/hockey/results.html\", \"text/html\", \"200\", \"7NZU6U6NZUHGKB4B3MSGA253VBLJLXMO\", \"18379\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260807104720id_/https://www.cmas.org/hockey/results.html",
+        "checkedAt": "2026-11-26T07:41:44.176909+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260807104720id_/https://www.cmas.org/hockey/results.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "ab310c4a871ab53acdea9fe82c219f8de3cb79b92851abd815f6f265f1afed18",
+        "snapshot": "20260807104720",
+        "evidence": "RESULTS"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 11,
     "media": []
   },
   {
@@ -8123,7 +8973,7 @@
   {
     "id": "core-pucks",
     "source": "https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://coreuwhgear.com/product/6x-underwater-hockey-puck/",
@@ -8152,10 +9002,137 @@
         "http": 404,
         "result": "unavailable",
         "evidence": "Page not found – Core UWH Gear"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fcoreuwhgear.com%2Fen%2Fproduct%2F6x-underwater-hockey-puck%2F",
+        "checkedAt": "2026-11-26T07:40:37.198093+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fcoreuwhgear.com%2Fen%2Fproduct%2F6x-underwater-hockey-puck%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20251214013724/https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/\", \"timestamp\": \"20251214013724\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcoreuwhgear.com%2Fen%2Fproduct%2F6x-underwater-hockey-puck%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:37.257378+00:00",
+        "http": 0,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcoreuwhgear.com%2Fen%2Fproduct%2F6x-underwater-hockey-puck%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index unavailable",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20251214013724id_/https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
+        "checkedAt": "2026-11-26T07:41:45.717011+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20251214013724id_/https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
+        "result": "Retrieved for identity review",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20240909151036id_/https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
+        "checkedAt": "2026-11-26T07:41:47.276662+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20240909151036id_/https://coreuwhgear.com/en/product/6x-underwater-hockey-puck/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "1167944c34ceb64d4df88d23522d40d745a5591c102bdb00f0c67f10fcfddb0b",
+        "snapshot": "20240909151036",
+        "evidence": "6x Underwater Hockey Puck - Core UWH Gear"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 5,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2024/01/underwater-hockey-puck.jpg",
+        "provider": "Core UWH Gear",
+        "title": "Core Underwater Hockey Puck",
+        "subject": "Core Underwater Hockey Puck",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2024/01/underwater-hockey-puck-2.jpg",
+        "provider": "Core UWH Gear",
+        "title": "UWH Puck",
+        "subject": "UWH Puck",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2024/01/underwater-hockey-puck-1.jpg",
+        "provider": "Core UWH Gear",
+        "title": "Underwater Hockey Puck",
+        "subject": "Underwater Hockey Puck",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2024/05/P7-290-uwh-stick-324x324.jpg",
+        "provider": "Core UWH Gear",
+        "title": "Underwater Hockey Stick",
+        "subject": "Underwater Hockey Stick",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2024/05/Underwater-Hockey-Sticks.jpg",
+        "provider": "Core UWH Gear",
+        "title": "Underwater Hockey Sticks",
+        "subject": "Underwater Hockey Sticks",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2024/05/Alien-285-classic-uwh-stick-324x324.jpg",
+        "provider": "Core UWH Gear",
+        "title": "Alien 285 classic uwh stick",
+        "subject": "Alien 285 classic uwh stick",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2024/05/Classic-Alien-285-3.jpg",
+        "provider": "Core UWH Gear",
+        "title": "Classic Alien 285 UWH sticks",
+        "subject": "Classic Alien 285 UWH sticks",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2020/02/M-Type-UWH-Stick-1-324x324.jpg",
+        "provider": "Core UWH Gear",
+        "title": "M-Type-UWH-Stick",
+        "subject": "M-Type-UWH-Stick",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2020/02/M-Type-UWH-Stick-2-324x324.jpg",
+        "provider": "Core UWH Gear",
+        "title": "Second view of the Soft M-Type stick",
+        "subject": "Second view of the Soft M-Type stick",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://coreuwhgear.com/wp-content/uploads/2020/11/coreuwh1950a.jpg",
+        "provider": "Core UWH Gear",
+        "title": "Detail of the embossed Core equipment branding",
+        "subject": "Detail of the embossed Core equipment branding",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "core-shipping",
@@ -9096,7 +10073,7 @@
   {
     "id": "excluded-1",
     "source": "https://myoctopush.com/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://myoctopush.com/",
@@ -9125,15 +10102,170 @@
         "http": null,
         "result": "unavailable",
         "evidence": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://myoctopush.com/"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fmyoctopush.com%2F",
+        "checkedAt": "2026-11-26T07:40:38.525637+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fmyoctopush.com%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://myoctopush.com/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20250712105742/http://myoctopush.com/\", \"timestamp\": \"20250712105742\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fmyoctopush.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:47:50.893797+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fmyoctopush.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"com,myoctopush)/\", \"20250302111406\", \"http://myoctopush.com/\", \"text/html\", \"200\", \"7HMQKXUYPBZDUEQGHND5JINF6WGD5MPJ\", \"540\"], [\"com,myoctopush)/\", \"20250302111406\", \"https://myoctopush.com/\", \"text/html\", \"200\", \"7HMQKXUYPBZDUEQGHND5JINF6WGD5MPJ\", \"539\"], [\"com,myoctopush)/\", \"20250303040929\", \"https://www.myoctopush.com/\", \"text/html\", \"200\", \"7HMQKXUYPBZDUEQGHND5JINF6WGD5MPJ\", \"538\"], [\"com,myoctopush)/\", \"20250303041450\", \"http://www.myoctopush.com/\", \"text/html\", \"200\", \"7HMQKXUYPBZDUEQGHND5JINF6WGD5MPJ\", \"547\"], [\"com,myoctopush)/\", \"20250712105742\", \"http://myoctopush.com/\", \"text/html\", \"200\", \"HSNMVTVCXVX3LJYKSEXP4FYT4EE5AU7Q\", \"2311\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20250712105742id_/http://myoctopush.com/",
+        "checkedAt": "2026-11-26T07:41:49.750970+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20250712105742id_/http://myoctopush.com/",
+        "result": "Retrieved for identity review",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20220328203735id_/https://myoctopush.com/",
+        "checkedAt": "2026-11-26T07:41:51.363873+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20220328203735id_/https://myoctopush.com/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "59ba60dcb68dc3e962fc76f42ea8d561f29bb76b1519cd1ea84cc8491c36d4c1",
+        "snapshot": "20220328203735",
+        "evidence": "MyOctopush - Underwater Hockey Clothing"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 14,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/Royalblue2_345x345@2x.png?v=1593380369",
+        "provider": "My Octopush",
+        "title": "Royal blue Evolution shirt",
+        "subject": "Royal blue Evolution shirt",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/Peachface2_345x345@2x.png?v=1593380334",
+        "provider": "My Octopush",
+        "title": "Peach Evolution shirt",
+        "subject": "Peach Evolution shirt",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/Athleticgrey2_345x345@2x.png?v=1593380306",
+        "provider": "My Octopush",
+        "title": "Grey Evolution shirt",
+        "subject": "Grey Evolution shirt",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/RoundedneckPinkWoman_345x345@2x.png?v=1602553568",
+        "provider": "My Octopush",
+        "title": "Pink Statue of Liberty shirt",
+        "subject": "Pink Statue of Liberty shirt",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/LibertyStatueRedUnisex_345x345@2x.png?v=1602552872",
+        "provider": "My Octopush",
+        "title": "Red Statue of Liberty shirt",
+        "subject": "Red Statue of Liberty shirt",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/Octopush_345x345@2x.png?v=1593380220",
+        "provider": "My Octopush",
+        "title": "Octopush shirt",
+        "subject": "Octopush shirt",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/500BHXC8-1_250x250@2x.png?v=1634958410",
+        "provider": "My Octopush",
+        "title": "Breier C8 fins",
+        "subject": "Breier C8 fins",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/500BHXSG-1_250x250@2x.jpg?v=1634957525",
+        "provider": "My Octopush",
+        "title": "Breier SG fins",
+        "subject": "Breier SG fins",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/500BHXC5-1_250x250@2x.png?v=1634958057",
+        "provider": "My Octopush",
+        "title": "Breier C5 fins",
+        "subject": "Breier C5 fins",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/products/500BHXEG-1_250x250@2x.png?v=1634954868",
+        "provider": "My Octopush",
+        "title": "Breier EG fins",
+        "subject": "Breier EG fins",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/files/give_back_1170502024-1080x627_600x600@2x.jpg?v=1591559663",
+        "provider": "My Octopush",
+        "title": "MyOctopush fundraising illustration",
+        "subject": "MyOctopush fundraising illustration",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/files/Idea_1_600x600@2x.png?v=1591563428",
+        "provider": "My Octopush",
+        "title": "MyOctopush design submission illustration",
+        "subject": "MyOctopush design submission illustration",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn.shopify.com/s/files/1/0346/4282/1251/files/Screen_Shot_2020-06-29_at_9.51.07_PM_2048x.png?v=1593481917",
+        "provider": "My Octopush",
+        "title": "Model wearing a blue underwater hockey evolution shirt",
+        "subject": "Model wearing a blue underwater hockey evolution shirt",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "excluded-2",
     "source": "https://www.bentfishusa.com/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.bentfishusa.com/",
@@ -9162,15 +10294,125 @@
         "http": null,
         "result": "unavailable",
         "evidence": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.bentfishusa.com/"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.bentfishusa.com%2F",
+        "checkedAt": "2026-11-26T07:40:38.067884+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.bentfishusa.com%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.bentfishusa.com/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20240531151858/https://bentfishusa.com/\", \"timestamp\": \"20240531151858\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.bentfishusa.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:20.508751+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.bentfishusa.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"com,bentfishusa)/\", \"20210620162023\", \"http://bentfishusa.com/\", \"text/html\", \"200\", \"XD3NVB5NHWUAJNDWLKRG3MAF527ABRHW\", \"7330\"], [\"com,bentfishusa)/\", \"20210620162023\", \"http://bentfishusa.com/\", \"text/html\", \"200\", \"XD3NVB5NHWUAJNDWLKRG3MAF527ABRHW\", \"7330\"], [\"com,bentfishusa)/\", \"20211208042646\", \"https://bentfishusa.com/\", \"text/html\", \"200\", \"YWYQAHXVPQYO5IOAD6MYHK4B3XB4J332\", \"7318\"], [\"com,bentfishusa)/\", \"20220212140344\", \"https://www.bentfishusa.com/\", \"text/html\", \"200\", \"DVC672ULHQ3S53UJ7XMILGY5JJOPVOPM\", \"7355\"], [\"com,bentfishusa)/\", \"20240531151858\", \"https://bentfishusa.com/\", \"text/html\", \"200\", \"7HMQKXUYPBZDUEQGHND5JINF6WGD5MPJ\", \"553\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20240531151858id_/https://bentfishusa.com/",
+        "checkedAt": "2026-11-26T07:41:53.018939+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20240531151858id_/https://bentfishusa.com/",
+        "result": "Retrieved for identity review",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20200807092342id_/http://www.bentfishusa.com:80/",
+        "checkedAt": "2026-11-26T07:41:55.519523+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20200807092342id_/http://www.bentfishusa.com:80/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "4ab4b25da6579c3509f441425f232543485a04f1982a805c176f976668c36228",
+        "snapshot": "20200807092342",
+        "evidence": "BentFishUSA"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 20,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://cdn2.bigcommerce.com/server2200/km6f4my/products/90/images/17/SEG_Comparison_150x90__15815.1377462919.178.178.png?c=2",
+        "provider": "Bentfish USA",
+        "title": "SEG mouthguard",
+        "subject": "SEG mouthguard",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn2.bigcommerce.com/server2200/km6f4my/products/94/images/20/BigBore__28412.1378333467.178.178.png?c=2",
+        "provider": "Bentfish USA",
+        "title": "Big Boar Snorkle",
+        "subject": "Big Boar Snorkle",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn2.bigcommerce.com/server2200/km6f4my/products/97/images/28/microbigboarSEG_450x270__11232.1380853861.178.178.png?c=2",
+        "provider": "Bentfish USA",
+        "title": "Seal mask, Big Boar combo",
+        "subject": "Seal mask, Big Boar combo",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn2.bigcommerce.com/server2200/km6f4my/products/118/images/36/piros___45793.1553867279.178.178.gif?c=2",
+        "provider": "Bentfish USA",
+        "title": "Murana Fins",
+        "subject": "Murana Fins",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn2.bigcommerce.com/server2200/km6f4my/products/106/images/32/500SMC8__91110.1393024236.178.178.png?c=2",
+        "provider": "Bentfish USA",
+        "title": "BREIER FINS",
+        "subject": "BREIER FINS",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn2.bigcommerce.com/server2200/km6f4my/products/105/images/30/Scalpel_Promo_450x270__87612.1393022980.178.178.png?c=2",
+        "provider": "Bentfish USA",
+        "title": "Scalpel",
+        "subject": "Scalpel",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn2.bigcommerce.com/server2200/km6f4my/products/104/images/31/TapperPres_150x90__90481.1393023060.178.178.png?c=2",
+        "provider": "Bentfish USA",
+        "title": "Tapper Right Hand Hard",
+        "subject": "Tapper Right Hand Hard",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://cdn2.bigcommerce.com/server2200/km6f4my/products/103/images/29/KRAKEN1_450x270__92413.1393021307.178.178.png?c=2",
+        "provider": "Bentfish USA",
+        "title": "Kracken",
+        "subject": "Kracken",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "excluded-3",
     "source": "https://www.hockeysub.com/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.hockeysub.com/",
@@ -9199,10 +10441,75 @@
         "http": null,
         "result": "unavailable",
         "evidence": "Error: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.hockeysub.com/"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.hockeysub.com%2F",
+        "checkedAt": "2026-11-26T07:40:38.587424+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.hockeysub.com%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.hockeysub.com/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20250123071002/https://www.hockeysub.com/\", \"timestamp\": \"20250123071002\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.hockeysub.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:18.092528+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.hockeysub.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"com,hockeysub)/\", \"20140919082928\", \"http://www.hockeysub.com:80/\", \"text/html\", \"200\", \"BQB6QTXSN22KE5E62BGBC67DC6SEIZSA\", \"8479\"], [\"com,hockeysub)/\", \"20141001164833\", \"http://www.hockeysub.com:80/\", \"text/html\", \"200\", \"X4WXHJDFKKOXBMENZ5WGOZV3362TFIFL\", \"8642\"], [\"com,hockeysub)/\", \"20150225000712\", \"http://www.hockeysub.com:80/\", \"text/html\", \"200\", \"MFAJ3VAOI3BLUPVC5C2K2UBOJPJ5ONC3\", \"8430\"], [\"com,hockeysub)/\", \"20150517051607\", \"http://www.hockeysub.com:80/\", \"text/html\", \"200\", \"O42SE6VAO4RKWNJMZTI6PMK3MIADDDJA\", \"8264\"], [\"com,hockeysub)/\", \"20250123071002\", \"https://www.hockeysub.com/\", \"text/html\", \"200\", \"JS3PTTATJ5GVIWP373MIFWV4KBNW2OX3\", \"1253\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20250123071002id_/https://www.hockeysub.com/",
+        "checkedAt": "2026-11-26T07:41:57.120165+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20250123071002id_/https://www.hockeysub.com/",
+        "result": "Retrieved for identity review",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20150517051607id_/http://www.hockeysub.com:80/",
+        "checkedAt": "2026-11-26T07:41:58.992674+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20150517051607id_/http://www.hockeysub.com:80/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "2c550d5df9508058baf5a70ba5adc036f9ce8d173f250ed34a7ca5ba10cb4dad",
+        "snapshot": "20150517051607",
+        "evidence": "Home Page FR."
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 16,
+    "media": [
+      {
+        "type": "image",
+        "url": "http://www.hockeysub.com/media/upload/image/fremenp(2).jpg",
+        "provider": "Hockeysub",
+        "title": "French world champions feature",
+        "subject": "French world champions feature",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "http://www.hockeysub.com/media/upload/image/form1.jpg",
+        "provider": "Hockeysub",
+        "title": "HockeySub demonstration and training announcement",
+        "subject": "HockeySub demonstration and training announcement",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "http://www.hockeysub.com/media/upload/image/petitsacwb.jpg",
+        "provider": "Hockeysub",
+        "title": "Underwater hockey training bag",
+        "subject": "Underwater hockey training bag",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "excluded-4",
@@ -9252,10 +10559,37 @@
         "http": null,
         "result": "unavailable",
         "evidence": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://sausgear.com/"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fsausgear.com%2F",
+        "checkedAt": "2026-11-26T07:40:38.967962+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fsausgear.com%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://sausgear.com/\", \"archived_snapshots\": {}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsausgear.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:47:49.414419+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsausgear.com%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[]",
+        "round": 2
+      },
+      {
+        "url": "https://www.sausgear.com/",
+        "checkedAt": "2026-11-26T07:40:39.063804+00:00",
+        "http": 0,
+        "finalUrl": "https://www.sausgear.com/",
+        "result": "Unavailable",
+        "round": 2
       }
     ],
     "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "media": [],
+    "accessDecision": "No snapshot for the supplier domain. The www publisher address failed as well. The supplier directory identifies the former site but does not reproduce it."
   },
   {
     "id": "excluded-6",
@@ -10943,7 +12277,7 @@
   {
     "id": "ffessm-vol0",
     "source": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
-    "inspection": "original unavailable; successor inspected",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
@@ -10989,6 +12323,34 @@
         "result": "HTML",
         "evidence": "FFESSM",
         "edition": "Other federation page"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fhockeysub.ffessm.fr%2Fuploads%2Fmedia%2Fdocs%2F0001%2F13%2F1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+        "checkedAt": "2026-11-26T07:40:39.497520+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fhockeysub.ffessm.fr%2Fuploads%2Fmedia%2Fdocs%2F0001%2F13%2F1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20251216181828/https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf\", \"timestamp\": \"20251216181828\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhockeysub.ffessm.fr%2Fuploads%2Fmedia%2Fdocs%2F0001%2F13%2F1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:39.559753+00:00",
+        "http": 0,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhockeysub.ffessm.fr%2Fuploads%2Fmedia%2Fdocs%2F0001%2F13%2F1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index unavailable",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20251216181828id_/https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+        "checkedAt": "2026-11-26T07:42:01.099451+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20251216181828id_/https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "45f7e6d0c8f3cfc72b9fbffcf81d0c2b57ac93fe60b25bff63b4243f6aa15fd0",
+        "snapshot": "20251216181828",
+        "evidence": "French edition 13, September 2025, 46 pages"
       }
     ],
     "excludedDecorativeOrUnrelated": 2,
@@ -11044,6 +12406,60 @@
         "provider": "FFESSM, Commission Nationale de Hockey Subaquatique",
         "title": "FIGURE 3F Grille",
         "subject": "FIGURE 3F Grille",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf#page=32",
+        "provider": "FFESSM, Commission Nationale de Hockey Subaquatique",
+        "title": "Figure 3A Système de grilles (September 2025)",
+        "subject": "Figure 3A Système de grilles (September 2025)",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf#page=33",
+        "provider": "FFESSM, Commission Nationale de Hockey Subaquatique",
+        "title": "FIGURE 3B Grille du championnat de France 1 division masculine et féminine (September 2025)",
+        "subject": "FIGURE 3B Grille du championnat de France 1 division masculine et féminine (September 2025)",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf#page=34",
+        "provider": "FFESSM, Commission Nationale de Hockey Subaquatique",
+        "title": "FIGURE 3C Grille 59 (September 2025)",
+        "subject": "FIGURE 3C Grille 59 (September 2025)",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf#page=35",
+        "provider": "FFESSM, Commission Nationale de Hockey Subaquatique",
+        "title": "FIGURE 3D Grille 42 (September 2025)",
+        "subject": "FIGURE 3D Grille 42 (September 2025)",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf#page=36",
+        "provider": "FFESSM, Commission Nationale de Hockey Subaquatique",
+        "title": "FIGURE 3E Grille (September 2025)",
+        "subject": "FIGURE 3E Grille (September 2025)",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      },
+      {
+        "type": "image",
+        "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf#page=37",
+        "provider": "FFESSM, Commission Nationale de Hockey Subaquatique",
+        "title": "FIGURE 3F Grille (September 2025)",
+        "subject": "FIGURE 3F Grille (September 2025)",
         "licence": "No asset-specific reuse permission identified",
         "decision": "not reusable: all rights reserved / no licence found"
       }
@@ -11345,7 +12761,7 @@
   {
     "id": "fipsas-circular-2025-26",
     "source": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
@@ -11388,6 +12804,35 @@
         "http": 404,
         "result": "unavailable",
         "evidence": "404 Not Found"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Ffipsas.it%2Fwp-content%2Fuploads%2F2026%2F04%2FCircolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+        "checkedAt": "2026-11-26T07:40:40.218873+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Ffipsas.it%2Fwp-content%2Fuploads%2F2026%2F04%2FCircolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260813154754/https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf\", \"timestamp\": \"20260813154754\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffipsas.it%2Fwp-content%2Fuploads%2F2026%2F04%2FCircolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:05.099628+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffipsas.it%2Fwp-content%2Fuploads%2F2026%2F04%2FCircolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"it,fipsas)/wp-content/uploads/2026/04/circolare-normativa-attivita-subacquee-2025-26-fipsas.pdf\", \"20260813154754\", \"https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf\", \"application/pdf\", \"200\", \"DO4QL3JHB2MQYUKXNWJZAOGOIYR6UH5F\", \"1119017\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260813154754id_/https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+        "checkedAt": "2026-11-26T07:42:04.027423+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260813154754id_/https://fipsas.it/wp-content/uploads/2026/04/Circolare-Normativa-Attivita-Subacquee-2025-26-FIPSAS.pdf",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "df6d45b14cf59c3dd3d32c5c30e41c1914e0f932420a8545b6a69c3cc8c91271",
+        "snapshot": "20260813154754",
+        "evidence": "2025–26 FIPSAS circular, 120 pages; hockey section begins on page 85"
       }
     ],
     "excludedDecorativeOrUnrelated": 0,
@@ -11611,7 +13056,7 @@
   {
     "id": "flick-research",
     "source": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://pubmed.ncbi.nlm.nih.gov/39117311/",
@@ -11640,6 +13085,35 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F39117311%2F",
+        "checkedAt": "2026-11-26T07:40:44.235974+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F39117311%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://pubmed.ncbi.nlm.nih.gov/39117311/\", \"archived_snapshots\": {}, \"error\": {\"code\": \"timeout\", \"message\": \"client timeout at 5.0 seconds\"}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F39117311%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:47:59.292882+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F39117311%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"gov,nih,nlm,ncbi,pubmed)/39117311\", \"20250205173249\", \"https://pubmed.ncbi.nlm.nih.gov/39117311/\", \"text/html\", \"200\", \"4V4HEI5QONCRJP65SGIFLBH5FMBXLSCT\", \"24503\"], [\"gov,nih,nlm,ncbi,pubmed)/39117311\", \"20250907210814\", \"https://pubmed.ncbi.nlm.nih.gov/39117311/\", \"text/html\", \"200\", \"5S3SMJMLTD3AWPVTD6TBJX6ZOVWLR5V6\", \"5319\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20250907210814id_/https://pubmed.ncbi.nlm.nih.gov/39117311/",
+        "checkedAt": "2026-11-26T07:42:05.590554+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20250907210814id_/https://pubmed.ncbi.nlm.nih.gov/39117311/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "75cd3726da019da7a021078e74386103ffd648fdebab5528cef550a24675815b",
+        "snapshot": "20250907210814",
+        "evidence": "Describing the Flick Movement Kinematic Biomechanically and Investigating the Effect of Thrower's Ten Exercises in Underwater Hockey Players"
       }
     ],
     "excludedDecorativeOrUnrelated": 0,
@@ -12249,7 +13723,7 @@
   {
     "id": "greenway-geocode",
     "source": "https://www.latlong.net/place/greenway-australia-1380.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.latlong.net/place/greenway-australia-1380.html",
@@ -12278,9 +13752,37 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "Just a moment..."
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.latlong.net%2Fplace%2Fgreenway-australia-1380.html",
+        "checkedAt": "2026-11-26T07:40:44.549273+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.latlong.net%2Fplace%2Fgreenway-australia-1380.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.latlong.net/place/greenway-australia-1380.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260122105333/https://www.latlong.net/place/greenway-australia-1380.html\", \"timestamp\": \"20260122105333\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.latlong.net%2Fplace%2Fgreenway-australia-1380.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:40:44.609064+00:00",
+        "http": 0,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.latlong.net%2Fplace%2Fgreenway-australia-1380.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index unavailable",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260122105333id_/https://www.latlong.net/place/greenway-australia-1380.html",
+        "checkedAt": "2026-11-26T07:42:07.126923+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260122105333id_/https://www.latlong.net/place/greenway-australia-1380.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "359bd5745cb318bf241cd334d0173d92d3d15b50dacc7704e37f670c5fcbc6bf",
+        "snapshot": "20260122105333",
+        "evidence": "Where is Greenway, Australia on Map Lat Long Coordinates"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 2,
     "media": []
   },
   {
@@ -14296,7 +15798,7 @@
   {
     "id": "legacy-suppliers",
     "source": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
@@ -14325,9 +15827,38 @@
         "http": null,
         "result": "unavailable",
         "evidence": "Error: page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.reedconsulting.com/octopush/central/index-zsuppliers.html"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.reedconsulting.com%2Foctopush%2Fcentral%2Findex-zsuppliers.html",
+        "checkedAt": "2026-11-26T07:40:41.266185+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.reedconsulting.com%2Foctopush%2Fcentral%2Findex-zsuppliers.html",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.reedconsulting.com/octopush/central/index-zsuppliers.html\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20250317180407/http://www.reedconsulting.com/octopush/central/index-zsuppliers.html\", \"timestamp\": \"20250317180407\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.reedconsulting.com%2Foctopush%2Fcentral%2Findex-zsuppliers.html&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:25.584732+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.reedconsulting.com%2Foctopush%2Fcentral%2Findex-zsuppliers.html&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"com,reedconsulting)/octopush/central/index-zsuppliers.html\", \"20210510185824\", \"http://www.reedconsulting.com/octopush/central/index-zsuppliers.html\", \"text/html\", \"200\", \"UJGTFPPFXZ5DVFLJS3DEHO4RYIMVONWS\", \"4768\"], [\"com,reedconsulting)/octopush/central/index-zsuppliers.html\", \"20230204154332\", \"http://www.reedconsulting.com/octopush/central/index-zsuppliers.html\", \"text/html\", \"200\", \"5JTX4IK7IQ6ZFFWKAHZM3JN7J2AH2O3F\", \"5024\"], [\"com,reedconsulting)/octopush/central/index-zsuppliers.html\", \"20240304020118\", \"http://www.reedconsulting.com/octopush/central/index-zsuppliers.html\", \"text/html\", \"200\", \"54SI5JDNTGKBL4OVEVB7HTCAW3DZR4BG\", \"5020\"], [\"com,reedconsulting)/octopush/central/index-zsuppliers.html\", \"20241209134834\", \"http://www.reedconsulting.com/octopush/central/index-zsuppliers.html\", \"text/html\", \"200\", \"H6FTDPFUQVGTQOGCHLHK5SW6BRV6OY52\", \"5032\"], [\"com,reedconsulting)/octopush/central/index-zsuppliers.html\", \"20250317180407\", \"http://www.reedconsulting.com/octopush/central/index-zsuppliers.html\", \"text/html\", \"200\", \"H6FTDPFUQVGTQOGCHLHK5SW6BRV6OY52\", \"5026\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20250317180407id_/http://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+        "checkedAt": "2026-11-26T07:42:08.625536+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20250317180407id_/http://www.reedconsulting.com/octopush/central/index-zsuppliers.html",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "659c5318c5edac89266715070f8119b16d98d84818e6458570172f1ea29606f4",
+        "snapshot": "20250317180407",
+        "evidence": "Octopush Central Equipment Suppliers"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 218,
     "media": []
   },
   {
@@ -18272,7 +19803,7 @@
   {
     "id": "sa-gear",
     "source": "https://sauwh.com.au/article-what-gear",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://sauwh.com.au/article-what-gear",
@@ -18301,10 +19832,49 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403 Forbidden"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fsauwh.com.au%2Farticle-what-gear",
+        "checkedAt": "2026-11-26T07:40:42.668626+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fsauwh.com.au%2Farticle-what-gear",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://sauwh.com.au/article-what-gear\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20251112164915/https://sauwh.com.au/article-what-gear\", \"timestamp\": \"20251112164915\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsauwh.com.au%2Farticle-what-gear&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:23.524597+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsauwh.com.au%2Farticle-what-gear&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"au,com,sauwh)/article-what-gear\", \"20250305210303\", \"https://sauwh.com.au/article-what-gear\", \"text/html\", \"200\", \"XGVC4DICITXA6IJEJ23J2SHY6QFS7RTB\", \"14720\"], [\"au,com,sauwh)/article-what-gear\", \"20250312175125\", \"https://sauwh.com.au/article-what-gear\", \"text/html\", \"200\", \"26RXSG3Y6ODC56GO7OBCEOWD5RYD6KEX\", \"19398\"], [\"au,com,sauwh)/article-what-gear\", \"20250425000653\", \"https://sauwh.com.au/article-what-gear\", \"text/html\", \"200\", \"26RXSG3Y6ODC56GO7OBCEOWD5RYD6KEX\", \"19629\"], [\"au,com,sauwh)/article-what-gear\", \"20251105161620\", \"https://sauwh.com.au/article-what-gear\", \"text/html\", \"200\", \"JWBVQ7ZXLD2J4I4T2OVELNVGXTMMMO62\", \"19398\"], [\"au,com,sauwh)/article-what-gear\", \"20251112164915\", \"https://sauwh.com.au/article-what-gear\", \"text/html\", \"200\", \"JWBVQ7ZXLD2J4I4T2OVELNVGXTMMMO62\", \"19397\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20251112164915id_/https://sauwh.com.au/article-what-gear",
+        "checkedAt": "2026-11-26T07:42:10.396292+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20251112164915id_/https://sauwh.com.au/article-what-gear",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "25e3512f8c0c733fa208c9bf64605e6f81845d768756fe9e914386d7665b01f0",
+        "snapshot": "20251112164915",
+        "evidence": "Article What gear | SA Underwater Hockey"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 2,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://img1.wsimg.com/isteam/ip/0f9d2750-ca5e-4bb6-91be-ad0a9f269ee8/Mike%20in%20UWH%20gear%20numbered.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
+        "provider": "South Australian Underwater Hockey",
+        "title": "Mike wearing the numbered pieces of underwater hockey equipment",
+        "subject": "Mike wearing the numbered pieces of underwater hockey equipment",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "sauwh-clubs",
@@ -18417,7 +19987,7 @@
   {
     "id": "science-apnea",
     "source": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://pubmed.ncbi.nlm.nih.gov/18251437/",
@@ -18446,15 +20016,44 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F18251437%2F",
+        "checkedAt": "2026-11-26T07:40:43.500573+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F18251437%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://pubmed.ncbi.nlm.nih.gov/18251437/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20250205031222/https://pubmed.ncbi.nlm.nih.gov/18251437/\", \"timestamp\": \"20250205031222\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F18251437%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:10.386070+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F18251437%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"gov,nih,nlm,ncbi,pubmed)/18251437\", \"20220704230346\", \"https://pubmed.ncbi.nlm.nih.gov/18251437/\", \"text/html\", \"200\", \"TVYHBVGCCZA6FOQHBHJDZIKTJ2IQ4X2G\", \"25260\"], [\"gov,nih,nlm,ncbi,pubmed)/18251437\", \"20220704230347\", \"https://pubmed.ncbi.nlm.nih.gov/18251437/\", \"text/html\", \"200\", \"Z4VP76F77WS372S7ER2XYOH3RIW34JRT\", \"25366\"], [\"gov,nih,nlm,ncbi,pubmed)/18251437\", \"20230212030447\", \"https://pubmed.ncbi.nlm.nih.gov/18251437/\", \"text/html\", \"200\", \"OGJFHFJEMO744NJT57U7KSWVIULZFSAM\", \"5082\"], [\"gov,nih,nlm,ncbi,pubmed)/18251437\", \"20240515012108\", \"https://pubmed.ncbi.nlm.nih.gov/18251437/\", \"text/html\", \"200\", \"JE7HVVCBQFYHA4KFJDT3MMWVJ3LBLHVR\", \"21503\"], [\"gov,nih,nlm,ncbi,pubmed)/18251437\", \"20250205031222\", \"https://pubmed.ncbi.nlm.nih.gov/18251437/\", \"text/html\", \"200\", \"AHTIRQ4FST24NIBAC4AWL3X3Z27M7HJU\", \"24820\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20250205031222id_/https://pubmed.ncbi.nlm.nih.gov/18251437/",
+        "checkedAt": "2026-11-26T07:42:12.188273+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20250205031222id_/https://pubmed.ncbi.nlm.nih.gov/18251437/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "31a8cc05692e64f19ba5fd466042aad77fa9a7de9d3404f6355c7f30ab480aba",
+        "snapshot": "20250205031222",
+        "evidence": "Physiological responses to repeated apneas in underwater hockey players and controls - PubMed"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 5,
     "media": []
   },
   {
     "id": "science-co2",
     "source": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
-    "inspection": "access gap",
+    "inspection": "publisher equivalent inspected",
     "attempts": [
       {
         "url": "https://pubmed.ncbi.nlm.nih.gov/3120387/",
@@ -18483,6 +20082,42 @@
         "http": 403,
         "result": "unavailable",
         "evidence": "403"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F3120387%2F",
+        "checkedAt": "2026-11-26T07:40:45.094708+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F3120387%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://pubmed.ncbi.nlm.nih.gov/3120387/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260804170822/https://pubmed.ncbi.nlm.nih.gov/3120387/\", \"timestamp\": \"20260804170822\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F3120387%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:00.910664+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F3120387%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"gov,nih,nlm,ncbi,pubmed)/3120387\", \"20230313072316\", \"http://pubmed.ncbi.nlm.nih.gov/3120387/\", \"text/html\", \"200\", \"TXTRF2AP5YOD2GIGB5GECXUHXXN76A65\", \"20898\"], [\"gov,nih,nlm,ncbi,pubmed)/3120387\", \"20230313072459\", \"https://pubmed.ncbi.nlm.nih.gov/3120387/\", \"text/html\", \"200\", \"GR3IAXNC5VR4WSERDPCOZO3APZ63Z2PJ\", \"20894\"], [\"gov,nih,nlm,ncbi,pubmed)/3120387\", \"20250203032008\", \"https://pubmed.ncbi.nlm.nih.gov/3120387/\", \"text/html\", \"200\", \"72KQAYXFBPLOQXF3V2BJFKOMHUBPLEHP\", \"24195\"], [\"gov,nih,nlm,ncbi,pubmed)/3120387\", \"20250206052735\", \"https://pubmed.ncbi.nlm.nih.gov/3120387/\", \"text/html\", \"200\", \"7SSBO6JDTQLPY5PA75T7PBQVAVUWPBUD\", \"24316\"], [\"gov,nih,nlm,ncbi,pubmed)/3120387\", \"20260804170822\", \"https://pubmed.ncbi.nlm.nih.gov/3120387/\", \"text/html\", \"200\", \"732QXR3RAW3HW3HJYEMPOMGCYFKK5LVC\", \"9830\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260804170822id_/https://pubmed.ncbi.nlm.nih.gov/3120387/",
+        "checkedAt": "2026-11-26T07:44:10.752349+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20250206052735id_/https://pubmed.ncbi.nlm.nih.gov/3120387/",
+        "result": "Retrieved for identity review",
+        "round": 2
+      },
+      {
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=3120387&retmode=xml",
+        "checkedAt": "2026-11-26T07:40:45.667835+00:00",
+        "http": 200,
+        "finalUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=3120387&retmode=xml",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "0405e5a147117e0e0603bf6d5a10db3826e73e21c61e9cc8ab3338c5236f8716",
+        "evidence": "NCBI PubMed XML record PMID 3120387, Carbon dioxide response and breath-hold times in underwater hockey players"
       }
     ],
     "excludedDecorativeOrUnrelated": 0,
@@ -21052,7 +22687,7 @@
   {
     "id": "tssf-coaching",
     "source": "https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/",
@@ -21081,15 +22716,44 @@
         "http": 200,
         "result": "unavailable",
         "evidence": "Bot Verification"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.tssf.gov.tr%2Fsualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%25CC%2588r-eg%25CC%2586itim-programlari-ve-kursiyer-listesi%2F",
+        "checkedAt": "2026-11-26T07:40:44.629247+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.tssf.gov.tr%2Fsualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%25CC%2588r-eg%25CC%2586itim-programlari-ve-kursiyer-listesi%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260715155313/https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/\", \"timestamp\": \"20260715155313\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.tssf.gov.tr%2Fsualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%25CC%2588r-eg%25CC%2586itim-programlari-ve-kursiyer-listesi%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:13.965742+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.tssf.gov.tr%2Fsualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%25CC%2588r-eg%25CC%2586itim-programlari-ve-kursiyer-listesi%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"tr,gov,tssf)/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%cc%88r-eg%cc%86itim-programlari-ve-kursiyer-listesi\", \"20250521011321\", \"https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/\", \"text/html\", \"200\", \"4EC2E2WR6AXA6DVB7NVJCP3QBWGBPEE4\", \"29784\"], [\"tr,gov,tssf)/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%cc%88r-eg%cc%86itim-programlari-ve-kursiyer-listesi\", \"20250908205705\", \"https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/\", \"text/html\", \"200\", \"HFM7LVQJE54PC3ERAN7BZ3GS5LZJOBWB\", \"29934\"], [\"tr,gov,tssf)/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%cc%88r-eg%cc%86itim-programlari-ve-kursiyer-listesi\", \"20251216080428\", \"https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/\", \"text/html\", \"200\", \"CIDRTJPIAC4BY3QULNXTPGVROXIXHGOF\", \"30219\"], [\"tr,gov,tssf)/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%cc%88r-eg%cc%86itim-programlari-ve-kursiyer-listesi\", \"20260305072720\", \"https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/\", \"text/html\", \"200\", \"WSZTY3XHGPDLZF6HTWELJ7EEST2JKU43\", \"30208\"], [\"tr,gov,tssf)/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%cc%88r-eg%cc%86itim-programlari-ve-kursiyer-listesi\", \"20260715155313\", \"https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/\", \"text/html\", \"200\", \"M4Z77Y4EY22QQL2F74EQKCSVNWMF454E\", \"33685\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260715155313id_/https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/",
+        "checkedAt": "2026-11-26T07:44:13.966274+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260715155313id_/https://www.tssf.gov.tr/sualti-hokeyi-paletli-yuzme-serbest-dalis-antreno%CC%88r-eg%CC%86itim-programlari-ve-kursiyer-listesi/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "e61acb2f300ead99d1c4492779fe7b9606630cd5a304c67b3693c5e0e3061023",
+        "snapshot": "20260715155313",
+        "evidence": "Sualtı Hokeyi, Paletli Yüzme, Serbest Dalış Antrenör Eğitim Programları ve Kursiyer listesi – TÜRKİYE SUALTI SPORLARI FEDERASYONU"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
+    "excludedDecorativeOrUnrelated": 32,
     "media": []
   },
   {
     "id": "tssf-hockey",
     "source": "https://www.tssf.gov.tr/sualti-hokeyi/",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.tssf.gov.tr/sualti-hokeyi/",
@@ -21118,10 +22782,49 @@
         "http": 200,
         "result": "unavailable",
         "evidence": "Bot Verification"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.tssf.gov.tr%2Fsualti-hokeyi%2F",
+        "checkedAt": "2026-11-26T07:40:45.072103+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.tssf.gov.tr%2Fsualti-hokeyi%2F",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.tssf.gov.tr/sualti-hokeyi/\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20260906162905/https://www.tssf.gov.tr/sualti-hokeyi/\", \"timestamp\": \"20260906162905\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.tssf.gov.tr%2Fsualti-hokeyi%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:08.970865+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.tssf.gov.tr%2Fsualti-hokeyi%2F&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"tr,gov,tssf)/sualti-hokeyi\", \"20251110224743\", \"https://www.tssf.gov.tr/sualti-hokeyi/\", \"text/html\", \"200\", \"FFRQN3ISSTCVTXFK45VXFIBH4YWZ7YDB\", \"5562\"], [\"tr,gov,tssf)/sualti-hokeyi\", \"20260213102925\", \"https://www.tssf.gov.tr/sualti-hokeyi/\", \"text/html\", \"200\", \"H2FALRIMORV5GB2DKY4PENO6DQXUIBC7\", \"5517\"], [\"tr,gov,tssf)/sualti-hokeyi\", \"20260311065808\", \"https://www.tssf.gov.tr/sualti-hokeyi/\", \"text/html\", \"200\", \"XW5HEYUVL5YLMG732YKU4SR2C7ZAHQ74\", \"28564\"], [\"tr,gov,tssf)/sualti-hokeyi\", \"20260617162705\", \"https://www.tssf.gov.tr/sualti-hokeyi/\", \"text/html\", \"200\", \"3K6OYDRNZ3ZAGSV6ODEVDMU5LO2KZZ65\", \"31394\"], [\"tr,gov,tssf)/sualti-hokeyi\", \"20260906162905\", \"https://www.tssf.gov.tr/sualti-hokeyi/\", \"text/html\", \"200\", \"5P7W6WUUYYUHLNC3AB6COP3SG6ULUM7G\", \"32142\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20260906162905id_/https://www.tssf.gov.tr/sualti-hokeyi/",
+        "checkedAt": "2026-11-26T07:44:17.500559+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20260906162905id_/https://www.tssf.gov.tr/sualti-hokeyi/",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "8469152b1020267dcdf69928853430b6142a6d032fdc55692aad410cf00af333",
+        "snapshot": "20260906162905",
+        "evidence": "Sualtı Hokeyi – TÜRKİYE SUALTI SPORLARI FEDERASYONU"
       }
     ],
-    "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "excludedDecorativeOrUnrelated": 27,
+    "media": [
+      {
+        "type": "image",
+        "url": "http://tssf.gov.tr/wp-content/uploads/2016/07/sualti-hokeyi-01-225x300.jpg",
+        "provider": "Türkiye Sualtı Sporları Federasyonu",
+        "title": "Federation photograph illustrating its introduction to underwater hockey",
+        "subject": "Federation photograph illustrating its introduction to underwater hockey",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "tuha-beginners",
@@ -27980,7 +29683,7 @@
   {
     "id": "wa-junior-coaches",
     "source": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
-    "inspection": "access gap",
+    "inspection": "archived source inspected",
     "attempts": [
       {
         "url": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
@@ -28023,10 +29726,49 @@
         "http": null,
         "result": "unavailable",
         "evidence": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3"
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.waunderwaterhockey.com%2Fresources%2FCommittee_Member_documents%2FuwhWA%2520Coach%2520Guidelines%2520Junior%2520Teams%2520V2.3.pdf",
+        "checkedAt": "2026-11-26T07:40:45.356146+00:00",
+        "http": 200,
+        "finalUrl": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.waunderwaterhockey.com%2Fresources%2FCommittee_Member_documents%2FuwhWA%2520Coach%2520Guidelines%2520Junior%2520Teams%2520V2.3.pdf",
+        "result": "Archive index",
+        "evidence": "{\"url\": \"https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20240517174412/https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf\", \"timestamp\": \"20240517174412\"}}}",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.waunderwaterhockey.com%2Fresources%2FCommittee_Member_documents%2FuwhWA%2520Coach%2520Guidelines%2520Junior%2520Teams%2520V2.3.pdf&output=json&filter=statuscode%3A200&limit=-5",
+        "checkedAt": "2026-11-26T07:48:03.519597+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.waunderwaterhockey.com%2Fresources%2FCommittee_Member_documents%2FuwhWA%2520Coach%2520Guidelines%2520Junior%2520Teams%2520V2.3.pdf&output=json&filter=statuscode%3A200&limit=-5",
+        "result": "Archive index",
+        "evidence": "[[\"urlkey\", \"timestamp\", \"original\", \"mimetype\", \"statuscode\", \"digest\", \"length\"], [\"com,waunderwaterhockey)/resources/committee_member_documents/uwhwa%20coach%20guidelines%20junior%20teams%20v2.3.pdf\", \"20240424201056\", \"https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf\", \"application/pdf\", \"200\", \"QAFLVSYK6DNILECE47YJFHVZMQCEK5ZD\", \"393672\"], [\"com,waunderwaterhockey)/resources/committee_member_documents/uwhwa%20coach%20guidelines%20junior%20teams%20v2.3.pdf\", \"20240517174412\", \"https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf\", \"application/pdf\", \"200\", \"QAFLVSYK6DNILECE47YJFHVZMQCEK5ZD\", \"353508\"]]",
+        "round": 2
+      },
+      {
+        "url": "https://web.archive.org/web/20240517174412id_/https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+        "checkedAt": "2026-11-26T07:44:19.290767+00:00",
+        "http": 200,
+        "finalUrl": "https://web.archive.org/web/20240517174412id_/https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf",
+        "result": "equivalent body",
+        "round": 2,
+        "sha256": "bd7afddbc2d9ee01c7210e2f011339bc5b3616f92e17d259bd84e976e57439db",
+        "snapshot": "20240517174412",
+        "evidence": "UWHWA junior coach guidelines v2.3, 14 January 2024, 12 pages"
       }
     ],
     "excludedDecorativeOrUnrelated": 0,
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "https://www.waunderwaterhockey.com/resources/Committee_Member_documents/uwhWA%20Coach%20Guidelines%20Junior%20Teams%20V2.3.pdf#page=11",
+        "provider": "WA Underwater Hockey",
+        "title": "Coaching skills and knowledge pyramid",
+        "subject": "Coaching skills and knowledge pyramid",
+        "licence": "No asset-specific reuse permission identified",
+        "decision": "not reusable: all rights reserved / no licence found"
+      }
+    ]
   },
   {
     "id": "wada-list",

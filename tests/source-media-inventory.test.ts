@@ -13,8 +13,15 @@ test('inventory identifies every canonical source and distinguishes unavailable 
     assert.ok(r.attempts.length, r.id);
     for (const a of r.attempts.filter(a => a.result === 'PDF')) assert.match(a.sha256 ?? '', /^[0-9a-f]{64}$/);
   }
-  assert.match(row('ffessm-vol0').inspection, /original unavailable/);
-  assert.equal(row('excluded-1').inspection, 'access gap');
+  assert.match(row('ffessm-vol0').inspection, /archived source inspected/);
+  assert.ok(row('ffessm-vol0').media.some(m => m.url.includes('/0001/13/') && m.title.includes('September 2025')));
+  assert.ok(row('ffessm-vol0').media.some(m => m.url.includes('/0001/15/')));
+  assert.equal(row('excluded-1').inspection, 'archived source inspected');
+  assert.ok(row('excluded-1').media.some(m => m.title.includes('Breier')));
+  assert.deepEqual(reviews.filter(r => r.inspection === 'access gap').map(r => r.id), ['boa-intro','excluded-5']);
+  for (const r of reviews.filter(r => ['archived source inspected', 'publisher equivalent inspected'].includes(r.inspection))) {
+    assert.ok(r.attempts.some(a => a.result === 'equivalent body' && /^[0-9a-f]{64}$/.test(a.sha256 ?? '')),r.id);
+  }
 });
 
 test('source review includes hosted films and vector figures and excludes promotional chrome', () => {
@@ -102,4 +109,14 @@ test('YouTube is spelled consistently in the ledger and shipped records', () => 
     assert.ok(youtube.length);
     assert.ok(youtube.every(m => m.provider === 'YouTube'));
   }
+});
+
+test('archived photographs retain original publisher URLs and substantive backgrounds', () => {
+  for (const r of reviews.filter(r => r.inspection === 'archived source inspected')) {
+    for (const m of r.media) assert.match(m.url, /^https?:\/\//);
+  }
+  for (const name of ['hockey_regulations.webp','hockey_how_it_work.webp','hockey_how_it_work_2.webp']) {
+    assert.ok(row('cmas-regulations').media.some(m => m.url.endsWith(name) && m.decision.startsWith('not reusable')));
+  }
+  assert.ok(!row('bentfish').media.some(m => /splatt/.test(m.url)));
 });

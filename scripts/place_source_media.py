@@ -129,6 +129,10 @@ def apply_placements(rows):
                     "passing",
                     "team-support",
                 )
+        if "cmas-clean-sport" in origins:
+            place("CMAS uses this film to explain its anti-doping programme to athletes.",
+                  "wiki/safeguarding-and-clean-sport", "wiki/category/safety-health",
+                  "wiki/source/cmas-clean-education", "wiki/source/cmas-antidoping-2026")
         if "hydro-analysis" in origins:
             reason = "The coach uses submitted footage to review an actual player’s decisions."
             lesson(reason, "video-review", "coaching-pathways")

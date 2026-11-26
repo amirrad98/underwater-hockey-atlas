@@ -384,3 +384,9 @@ Report 64 passed G2 at gates 3–6 and verified YouTube names on desktop and mob
 Report 65 identified four referee cards whose rule lines needed a concrete explanation of the offence. The local rulebook now explains the second teammate’s responsibility in the corner, pushing off with the free arm, body obstruction and using the body or glove to stop a goal.
 
 Report 66 passed the revised plan and G1 gates 3–6. Fifteen of 21 referee programmes have clause links. The six broader programmes each have an editorial reason in scripts/referee_clauses.json.
+
+The two outstanding source decisions are whether to supply the BOA introductory course or retain its sign-in notice, and whether to supply an original catalogue for SA Underwater Sports Gear (sausgear.com) or retain its historical listing. The public BOA coaching scheme describes a different resource. Both Wayback indices were queried for each entry. The five club reels and eight club-site videos above remain an independent playback decision.
+
+Report 67 identified relative lazy-image URLs and omitted inline backgrounds. The three CMAS rules photographs, the Core detail and the MyOctopush cover were visually checked. The BentFish splat is repeated branding.
+
+Report 68 passed the revised plan and archive review at gates 3–6. Of 30 gaps, 27 now have archived originals and one has the official NCBI equivalent. BOA and SA Underwater Sports Gear remain owner decisions. Progress screenshots 100 went to the owner’s progress thread.

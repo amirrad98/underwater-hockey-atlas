@@ -290,3 +290,7 @@ For each part obtain independent preflight and implementation/completion/commit/
 Report 53 remediation requires a fresh identity comparison for source-hosted videos and exclusions, page-level PDF figures with component deduplication, checks against decorative supplier/club/book assets, and an explicit edition and digest for archived publications. Preserve each external gap and its retries. Validate all six commands and repeat the independent audit before marking Media A complete.
 
 For A54, review uncaptioned candidates using their surrounding publisher links and headings, identify editorial exclusions by source, and remove advertising redirect parameters. Test the FVAS, parked-domain and repeated-rendition examples.
+
+For A55, compare the remaining unlabeled images with the actual publisher renditions. Record observed subjects or identify expired image URLs. Exclude shop gift certificates and federation footer buttons.
+
+Check that archival “FLICKBACK” programmes appear with match broadcasts and have no unsupported flick-instruction placements. Verify the 2026 nationals reel on its event entry, the Manila Invitational in competition coverage and the Tasmanian promo with game introductions.

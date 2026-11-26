@@ -396,3 +396,7 @@ Report 69 found six chapter-summary errors. Three absorbed the timestamp from th
 Report 70 passed M1-2 and closed all six chapter findings. Of 354 distinct player programmes, 352 returned public descriptions (including empty descriptions) and two have publisher-backed playback notices. Empty or boilerplate evidence supports each of the 137 title-only programmes.
 
 Report 71 passed M1-5 and G4. With groups closed at 390 px, the Match broadcasts video section measures 1,764 px for 289 programmes and UWH NEWS measures 1,380 px for 232. Progress screenshots 101 and the counts were sent to the owner.
+
+During final review the guardian found that the French procedures article and extent register still described the September 2025 edition as unavailable and the current README and provenance repeated that claim. The November 26 archive inspection verified its 46 pages independently of the 47-page successor. The edition and current access statements require reconciliation.
+
+Report 72 returned FAIL for A72-1 after verifying all six commands on 020a068. Report 73 passed the amended reconciliation plan and implementation preflight.

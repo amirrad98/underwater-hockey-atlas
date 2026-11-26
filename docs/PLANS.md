@@ -318,3 +318,5 @@ M1-1 archive review must resolve lazy-image paths against each original publishe
 M1-2 chapter summaries must preserve the original timestamp boundary, distinguish simultaneous fixtures and identify panel discussion as discussion. Verify these against the provider’s original chapter lines.
 
 Round-two milestone review is complete. Reports 60–71 cover M1-1 through M1-5 and G1 through G4. Independent final review and validation of the committed candidate follow. Two source bodies remain owner decisions under the round-two exception.
+
+Reconcile the archived French procedures volume with the reading, source index, access and extent registers, README and provenance. Distinguish the September 2025 original (46 pages) from the October 2026 successor (47 pages), cite the original’s figures and verify both editions against the archive evidence.

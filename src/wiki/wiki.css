@@ -634,3 +634,4 @@ header .site-switch a[aria-current] {
 .wk-page-media .wk-video { margin: 1rem 0; }
 .wk-media-filter { display: grid; gap: .4rem; max-width: 32rem; }
 .wk-media-filter input { padding: .65rem; font: inherit; }
+main > .wk-page-media { padding: 0 clamp(1rem, 4vw, 3rem); box-sizing: border-box; }

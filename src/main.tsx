@@ -32,6 +32,7 @@ const CategoryTiles = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m
 const WikiSearch = React.lazy(()=>import("./wiki/Browse").then(m=>({default:m.WikiSearch})));
 import { earlierHref, earlierReferences } from "./wiki/earlier-references";
 const EarlierReference = React.lazy(()=>import("./wiki/EarlierReference"));
+const PageMedia = React.lazy(()=>import('./wiki/PageMedia'));
 const SourcePage = React.lazy(()=>import("./wiki/SourcePage"));
 const link = (id: string) => `#/atlas/wiki/${id}`;
 const clubNav = [
@@ -85,6 +86,8 @@ function App() {
   useEffect(() => {
     document.querySelector<HTMLElement>("main")?.focus({ preventScroll: true });
   }, [path]);
+  const collection = new URLSearchParams(hash.split("?")[1]).get("collection");
+  const mediaRoute = collection && path.startsWith("#/atlas/wiki/category/") ? path + "?collection=" + encodeURIComponent(collection) : path;
   const inAtlas = path === "#/atlas" || path.startsWith("#/atlas/");
   const atlasPath = inAtlas ? path.slice(8) : "";
   const [section, ...rest] = atlasPath.split("/");
@@ -184,6 +187,8 @@ function App() {
             <a href="#/atlas">UWH Wiki</a>
           </div>
         )}
+        {(inAtlas && !sub?.startsWith('source/') || ['#/about','#/join','#/gallery'].includes(path)) &&
+          <React.Suspense fallback={null}><PageMedia key={mediaRoute} route={mediaRoute} /></React.Suspense>}
       </main>
       </div>
       <footer>

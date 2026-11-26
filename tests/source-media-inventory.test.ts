@@ -53,3 +53,19 @@ test('every inventoried player has an exact privacy-enhanced host and matching p
     }
   }
 });
+
+test('refused photographs exclude shop gift certificates and federation footer buttons', () => {
+  const refused = reviews.flatMap(r => r.media.filter(m => m.decision.startsWith('not reusable')));
+  assert.ok(!refused.some(m => /footeryt|gift.certificate/i.test(m.title+' '+m.url)));
+});
+
+test('related video placements follow the programme subject', () => {
+  const routes = (a: Asset) => (a as Asset & {placements: {route: string}[]}).placements.map(p => p.route);
+  for (const m of row('uwhnews').media.filter(m => /^flickback/i.test(m.title))) {
+    assert.ok(!routes(m).includes('#/atlas/wiki/passing'));
+    assert.ok(routes(m).includes('#/atlas/wiki/category/competition/match-broadcasts'));
+  }
+  const nationals = row('nationals-2026-report').media.find(m => m.title === 'Canadian nationals 2026')!;
+  assert.ok(routes(nationals).includes('#/atlas/wiki/source/canada-nationals-2026'));
+  assert.ok(routes(row('tasmania').media.find(m => m.title.endsWith('Tasmania promo'))!).includes('#/atlas/wiki/start-here'));
+});

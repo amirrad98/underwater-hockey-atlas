@@ -34,3 +34,10 @@ test('each source and related page presents its inventoried players and watch li
   }
   expect(remote).toEqual([]);
 });
+
+test('collection media follows the selected collection with other query filters present', async ({page}) => {
+  await page.goto('/underwater-hockey-atlas/#/atlas/wiki/category/clubs?collection=club-activities&q=hockey');
+  await expect(page.locator('[data-watch-url="https://www.instagram.com/reel/DfQ9bdRB9Yd/"]')).toBeVisible();
+  await page.goto('/underwater-hockey-atlas/#/atlas/wiki/category/clubs?collection=club-open_questions');
+  await expect(page.locator('[data-watch-url="https://www.instagram.com/reel/DfQ9bdRB9Yd/"]')).toHaveCount(0);
+});

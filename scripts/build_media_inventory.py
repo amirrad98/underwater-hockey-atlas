@@ -138,6 +138,7 @@ def build(r):
         ('Back at practice','The club announces the return of practices and invites new members to try a session.'),
         ('Canadian nationals 2026','The team describes its second nationals appearance and reports scoring in every game.')]))
     pdf_labels=read(ROOT/'scripts/media_pdf_labels.json')
+    image_review=read(ROOT/'scripts/media_image_review.json')
     contexts=read(r/'context.json')
     rows=[]
     for f in sorted((ROOT/'content/entries').glob('*.json')):
@@ -182,7 +183,13 @@ def build(r):
                 if decorative(i,id) or not url.startswith('https://') and not url.startswith('http://'):
                     excluded+=1;continue
                 context=next((c for c in contexts.get(id,[]) if c['url'].split('?')[0]==url.split('?')[0]),{})
+                identity=url.split('?')[0]
                 context_title=publisher_context(id,url,context)
+                if identity in image_review:context_title=image_review[identity]
+                if re.search(r'footeryt|gift.certificate|gift voucher',url+' '+i['alt'],re.I):
+                    context_title=None
+                if url.split('?')[0].rstrip('/')==o['url'].split('?')[0].rstrip('/'):
+                    context_title=None
                 if context_title is None:
                     excluded+=1;continue
                 a=approved.get(url.split('/v1/')[0])
@@ -308,4 +315,7 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('observations',type=Path)
     args=parser.parse_args()
-    save(ROOT/'docs/evidence/media-inventory.json',build(args.observations))
+    from place_source_media import apply_placements
+    rows=build(args.observations)
+    apply_placements(rows)
+    save(ROOT/'docs/evidence/media-inventory.json',rows)

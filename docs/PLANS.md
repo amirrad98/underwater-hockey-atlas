@@ -294,3 +294,14 @@ For A54, review uncaptioned candidates using their surrounding publisher links a
 For A55, compare the remaining unlabeled images with the actual publisher renditions. Record observed subjects or identify expired image URLs. Exclude shop gift certificates and federation footer buttons.
 
 Check that archival “FLICKBACK” programmes appear with match broadcasts and have no unsupported flick-instruction placements. Verify the 2026 nationals reel on its event entry, the Manila Invitational in competition coverage and the Tasmanian promo with game introductions.
+
+### Source media round two
+
+Round one scored 85/100. The original rubric, pass threshold, hard caps, six default commands and initial JS budget remain in force. Repeat gates 1 and 2 before implementation, gates 3–6 for each changed scope and gates 7–8 for the committed candidate.
+
+- M1-1. For all 30 original access gaps record dated Wayback availability, CDX and official equivalent-copy investigations. Open recovered bodies in Chromium, establish identity and inspect substantive media, rights and every related placement. List precisely the remaining unreachable bodies in STATUS for owner decision and independent adjudication.
+- M1-2. Retrieve every YouTube and Vimeo public description, preserve evidence outside the client bundle, and write distinct grounded summaries. Test that title-only cards have evidenced empty or boilerplate descriptions and that separate programmes have distinct summaries unless content is shared.
+- M1-3. Label all supplementary Commons photographs and drawings visibly, name Commons in each source link, move the Technisub image to general fin coverage and correct the Coast Guard caption and placement reason to match the visible scene.
+- M1-4. Correct all 12 roster caption endings and identify refused GoPro photographs accurately in the inventory.
+- M1-5. Group video sets of at least 24 by event, competition or season with collapsed accessible disclosures and counts. Filtering by title opens matching groups. Browser tests exercise grouping and filtering at both widths, including a compact 390 px layout.
+- Record independent reports beginning at 60, use local commits for each reviewed finding, capture archive and UI progress at both widths and send counts and paths. Revalidate the committed candidate on a fresh RAM-disk export before rating.

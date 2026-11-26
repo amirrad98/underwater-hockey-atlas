@@ -1,0 +1,113 @@
+{
+  "source": "https://underwaterhockeyaustralia.org.au/assets/documents/rules/CMAS-UWH-Rules_of_Play_v13-Feb2025.pdf",
+  "edition": "Thirteenth edition, February 2025",
+  "sha256": "a41031a0468d7471e8dece7aad0d7cae88e1eeaeb3b2ada5fb9b84e2cdfe474e",
+  "checkedOn": "2026-11-26",
+  "programmes": {
+    "IkxwFAPZZbg": {
+      "title": "Illegally Stopping the Puck",
+      "clause": "13.1.16",
+      "pdfPage": 21,
+      "basis": "The PDF names this signal for an illegal stop. Its hand movement identifies the call explained on the card.",
+      "uploaderAddsDetail": false
+    },
+    "juI7DgWQaPc": {
+      "title": "Delay of Game (The Corner Rule)",
+      "clause": "16.3.3",
+      "pdfPage": 41,
+      "basis": "Delay of game is the offence. The corner case is explained in the local entry, and signal 13.1.26 describes how a referee indicates it.",
+      "uploaderAddsDetail": false
+    },
+    "mj4l-zj1FJU": {
+      "title": "Equal Puck",
+      "clause": "13.1.4",
+      "pdfPage": 20,
+      "basis": "The signal is explicitly for an equal puck and identifies this restart.",
+      "uploaderAddsDetail": false
+    },
+    "Ek16ZqHqDv8": {
+      "title": "Holding the Barrier",
+      "clause": "16.3.18",
+      "pdfPage": 42,
+      "basis": "The offence covers gaining an advantage by holding the barrier or goal.",
+      "uploaderAddsDetail": false
+    },
+    "ndw4lyVxDlk": {
+      "title": "Illegal Advancement",
+      "clause": "16.3.5",
+      "pdfPage": 42,
+      "basis": "The offence is playing or trying to play the puck with anything except the playing area of the stick. Gloving, named by the uploader, is an example. Signal 13.1.15 includes the glove, free hand and body.",
+      "uploaderAddsDetail": true
+    },
+    "4nZUjTNwvdU": {
+      "title": "Illegal Substitution",
+      "clause": "16.3.4",
+      "pdfPage": 41,
+      "basis": "The substitution offence covers too many players or replacing a penalized or dismissed player, with the rule’s stated exception following a goal.",
+      "uploaderAddsDetail": false
+    },
+    "PrEQ_oZ6JdU": {
+      "title": "Illegal use of Free Arm",
+      "clause": "16.3.19",
+      "pdfPage": 42,
+      "basis": "The numbered offence is a free-arm violation. The local entry explains pushing off an opponent.",
+      "uploaderAddsDetail": false
+    },
+    "kuns2RVBvp8": {
+      "title": "Obstruction and Barging",
+      "clause": "13.1.14",
+      "pdfPage": 20,
+      "basis": "The signal expressly includes both obstruction and barging, the two subjects in the title.",
+      "uploaderAddsDetail": false
+    },
+    "pW3Jg3Q_6Rg": {
+      "title": "Penalty Goal",
+      "clause": "13.1.11",
+      "pdfPage": 20,
+      "basis": "The penalty-goal signal sequence distinguishes an awarded goal from a penalty shot.",
+      "uploaderAddsDetail": false
+    },
+    "Re7Q20rzx-4": {
+      "title": "Penalty Shot",
+      "clause": "13.1.10",
+      "pdfPage": 20,
+      "basis": "The signal identifies a penalty shot, the exact topic in the uploader’s description.",
+      "uploaderAddsDetail": false
+    },
+    "d-YHqMC97EQ": {
+      "title": "Puck out of Bounds",
+      "clause": "13.1.25",
+      "pdfPage": 21,
+      "basis": "The signal covers any sideline-out or puck out of bounds and leads into a restart signal. A flick out of bounds is only one specific foul.",
+      "uploaderAddsDetail": false
+    },
+    "v_Dy-izUZ_w": {
+      "title": "Stick Infringement",
+      "clause": "16.3.23",
+      "pdfPage": 42,
+      "basis": "This offence covers illegal use of the stick generally.",
+      "uploaderAddsDetail": false
+    },
+    "fhYjlDVpuKE": {
+      "title": "Unsportsmanlike Conduct",
+      "clause": "16.3.9",
+      "pdfPage": 42,
+      "basis": "This is the offence for conduct the officials consider unsporting.",
+      "uploaderAddsDetail": false
+    },
+    "Hr8XxlIDVAc": {
+      "title": "Advantage Puck",
+      "clause": "13.1.5",
+      "pdfPage": 20,
+      "basis": "The advantage-puck signal backs the offending team away and marks its line for the restart.",
+      "uploaderAddsDetail": false
+    },
+    "EKDFSvj7LK0": {
+      "title": "Breaking (False Start)",
+      "clause": "16.3.1",
+      "pdfPage": 41,
+      "basis": "Breaking early is an incorrect start. This clause covers an incorrect start under the rules.",
+      "uploaderAddsDetail": false
+    }
+  }
+}

@@ -14,6 +14,7 @@ interface Video {
   playbackNote?: string;
   clause?: string;
   clauseText?: string;
+  showUploaderNote?: boolean;
 }
 interface Picture {
   type: 'image';
@@ -64,7 +65,7 @@ function VideoCard({ video }: { video: Video }) {
   }, []);
   return <article className="wk-video" data-watch-url={video.url}>
     <h3>{video.title}</h3>
-    <p>{video.titleOnly && <small>Title only · </small>}{video.subject}</p>
+    {(!video.clause || video.showUploaderNote) && <p>{video.titleOnly && <small>Title only · </small>}{video.subject}</p>}
     {video.playbackNote && <p>Provider status · {video.playbackNote}</p>}
     {video.embedUrl && (active && online
       ? <iframe src={video.embedUrl} title={video.title} allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />

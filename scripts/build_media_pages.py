@@ -14,6 +14,7 @@ def project():
     assignments = json.loads((ROOT / "scripts/referee_clauses.json").read_text())
     clauses = dict(line.split(" — ", 1) for section in rulebook["sections"]
                    for line in section.get("bullets", []) if " — " in line)
+    referee_reviews = json.loads((ROOT / "docs/evidence/referee-clause-review.json").read_text())["programmes"]
     descriptions = json.loads((ROOT / "docs/evidence/video-descriptions.json").read_text())
     pages = {}
     records = {}
@@ -54,6 +55,7 @@ def project():
             if clause[:1].isdigit():
                 card["clause"] = clause
                 card["clauseText"] = clauses[clause]
+                card["showUploaderNote"] = referee_reviews[programme]["uploaderAddsDetail"]
             if item["type"] == "video":
                 identity = urlsplit(item.get("embedUrl", "")).path.split("/")[-1]
                 title = descriptions.get(identity, {}).get("providerTitle", item["title"])

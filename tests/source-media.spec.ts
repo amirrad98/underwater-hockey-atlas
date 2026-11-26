@@ -145,6 +145,16 @@ test('referee cards link to the exact rulebook clause printed on the card', asyn
   ]) {
     await expect(page.locator('.wk-video').filter({has:page.locator('a[href$="&clause='+clause+'"]')})).toContainText(example);
   }
+  for (const link of await links.all()) {
+    const card = link.locator('xpath=ancestor::article');
+    if ((await link.getAttribute('href'))?.endsWith('clause=16.3.5')) {
+      await expect(card).toContainText('gloving');
+      await expect(card.locator('p')).toHaveCount(2);
+    } else {
+      await expect(card.locator('p')).toHaveCount(1);
+    }
+  }
+  await expect(page.locator('article').filter({has:page.getByRole('heading',{name:'Puck out of Bounds',exact:true})}).getByRole('link',{name:'Rule 13.1.25'})).toBeVisible();
   const references = await links.evaluateAll(nodes => nodes.map(a => ({
     url:(a as HTMLAnchorElement).href,
     text:a.parentElement!.innerText.split(' · ')[1],

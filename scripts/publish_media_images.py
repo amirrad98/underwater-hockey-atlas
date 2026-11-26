@@ -47,6 +47,10 @@ def publish(rows):
     club = {m["src"]: m for group in ["photos", "portraits"] for m in manifest[group]}
     for e in rows:
         for m in e["media"]:
+            if m["decision"] == "existing permitted club file":
+                m["subject"] = m["subject"].replace(".. Undated", ". Undated")
+            if e["id"] == "act-club" and "/GOPR" in m["url"]:
+                m["subject"] = m["title"] = m["title"].replace("Illustration", "GoPro photograph", 1).replace("Publisher image", "GoPro photograph", 1)
             if m["decision"] in {
                 "added",
                 "approved for addition",

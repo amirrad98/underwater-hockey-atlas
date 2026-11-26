@@ -368,3 +368,5 @@ Report 59 verified the committed product candidate fcee2e2 from a fresh RAM-disk
 ### Source media round two
 
 The round-one rater scored 85/100. Open findings are M1-1 (30 original bodies need archive and publisher-equivalent investigation), M1-2 (217 distinct programmes have title-only summaries without public-description review), M1-3 (supplementary Commons attribution, Technisub placement and Coast Guard caption), M1-4 (12 roster punctuation errors and refused GoPro image labels), and M1-5 (289 and 232 cards shown without grouping). Final approval remains open pending independent review and clean validation.
+
+Report 61 passed M1-4 at gates 3–6. It checked all 12 roster captions and 13 refused ACT photographs.

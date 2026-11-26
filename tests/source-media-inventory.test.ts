@@ -78,3 +78,12 @@ test('every player target shipped to the browser matches the licensed presentati
   const actual = new Set(Object.values(projection.records).filter(v => v.embedUrl).map(v => v.url+' '+v.embedUrl));
   assert.deepEqual([...actual].sort(), [...allowed].sort());
 });
+
+test('roster captions and ACT camera photograph labels reflect their sources', () => {
+  const portraits = reviews.flatMap(r => r.media.filter(m => m.title.startsWith('portrait-')));
+  assert.equal(portraits.length, 12);
+  for (const p of portraits) assert.doesNotMatch(p.subject, /\.\./);
+  const photos = row('act-club').media.filter(m => /\/GOPR/i.test(m.url));
+  assert.ok(photos.length);
+  for (const p of photos) assert.match(p.title, /photograph/i);
+});

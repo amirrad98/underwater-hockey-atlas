@@ -94,3 +94,12 @@ test('supplementary fins appear with general equipment and identify the brand', 
   const dive = row('atlantis-strike').media.find(m => m.decision === 'added')!;
   assert.doesNotMatch(JSON.stringify(dive), /approach to the first puck/i);
 });
+
+test('YouTube is spelled consistently in the ledger and shipped records', () => {
+  const projection = JSON.parse(readFileSync('src/wiki/media-pages.json','utf8'));
+  for (const records of [reviews.flatMap(r => r.media), Object.values(projection.records)]) {
+    const youtube = (records as {provider:string}[]).filter(m => m.provider.toLowerCase() === 'youtube');
+    assert.ok(youtube.length);
+    assert.ok(youtube.every(m => m.provider === 'YouTube'));
+  }
+});

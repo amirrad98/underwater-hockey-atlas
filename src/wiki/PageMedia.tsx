@@ -63,7 +63,7 @@ function VideoCard({ video }: { video: Video }) {
     {video.embedUrl && (active && online
       ? <iframe src={video.embedUrl} title={video.title} allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
       : <button disabled={!online} onClick={() => setActive(true)}><Play size={16} /> {online ? 'Load video' : 'Video requires a connection'}</button>)}
-    <a href={video.url} target="_blank" rel="noreferrer">Watch on {video.provider.toLowerCase() === 'youtube' ? 'YouTube' : video.provider} <ExternalLink size={14} /></a>
+    <a href={video.url} target="_blank" rel="noreferrer">Watch on {video.provider} <ExternalLink size={14} /></a>
   </article>;
 }
 

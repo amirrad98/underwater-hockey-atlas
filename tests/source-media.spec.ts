@@ -115,3 +115,13 @@ test('rendered site images resolve locally on every source and main navigation r
   }
   expect([...external]).toEqual([]);
 });
+
+test('YouTube watch links expose the provider name to readers and assistive technology', async ({page}) => {
+  await page.goto('/underwater-hockey-atlas/#/atlas/wiki/source/chicago');
+  const links = page.locator('.wk-page-media a[href*="youtube.com/watch"]');
+  await expect(links).toHaveCount(21);
+  for (const link of await links.all()) {
+    await expect(link).toHaveAccessibleName('Watch on YouTube');
+    await expect(link).toHaveText('Watch on YouTube');
+  }
+});

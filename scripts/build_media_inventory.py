@@ -226,7 +226,7 @@ def publisher_context(id, url, context):
 def video(provider, url, title, summary, decision="watch card", **extra):
     return dict(
         type="video",
-        provider=provider,
+        provider="YouTube" if provider.lower() == "youtube" else provider,
         url=url,
         title=title,
         subject=summary,

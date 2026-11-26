@@ -322,3 +322,14 @@ Round-two milestone review is complete. Reports 60–71 cover M1-1 through M1-5 
 Reconcile the archived French procedures volume with the reading, source index, access and extent registers, README and provenance. Distinguish the September 2025 original (46 pages) from the October 2026 successor (47 pages), cite the original’s figures and verify both editions against the archive evidence.
 
 Report 75 passed the final round-two rating gates on 8c949ff after report 74 closed the French edition discrepancy. All nine round-two criteria are verified. Universal inspection of the two remaining originals awaits the owner decisions in STATUS.
+
+### Source media round three, 2026-11-26
+
+Retain the existing rubric and budgets. Under the owner's dated decision recorded verbatim in STATUS, R-MEDIA-1 requires inspection of 239 bodies and permanent access notes and attempts for exactly boa-intro and excluded-5. Keep the club's five distinct reels and eight club-website videos as watch links with summaries (G3). Neither decision changes the rights rules or any other source's coverage.
+
+- M2-5 and M2-7. Correct the historical verdict and attribution with explicit dated errata. Obtain independent verification of the newly authorized scope.
+- M2-1. For all 52 affected broadcasts review the full chapter guide. Identify the event, day or court when known, count the matches and name several pairings. Preserve evidence of the whole guide and test against first-chapter-only summaries.
+- M2-2/H1 and H2. Check all 15 title/clause pairs against the numbered rulebook PDF and record each decision. Use the out-of-bounds signal and a direct illegal-advancement rule with gloving explained. Show a single useful explanation where the uploader adds no distinct detail. Verify anchors and mappings.
+- M2-3 and M2-4. Use accurate neutral summaries for every shared Chicago/Atlantis recording. Reconcile title-only claims with flags, including the Nova promo, and retain only supported placements.
+- M2-6/H3. Label undated French event groups explicitly. Shorten the 390 px Rules & refereeing category while preserving access to all videos and the existing search and accessibility tests. Check both screen widths.
+- Obtain independent gates 1–2 and 3–6 for these parts and final gates 7–8. Capture at most four production screenshots from both widths, send the single requested receipt, and revalidate the committed candidate with all six default commands from a fresh RAM-disk export.

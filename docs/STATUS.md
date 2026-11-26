@@ -404,3 +404,14 @@ Report 72 returned FAIL for A72-1 after verifying all six commands on 020a068. R
 Report 74 passed the edition correction and closed A72-1. The source entry and extent register distinguish the September 2025 original (46 pages) from the October 2026 successor (47 pages). All six checks passed, with 72 unit tests, 151 UI passes and one existing skip, 10 offline passes and 281,621 initial gzip bytes.
 
 Report 75 passed gates 7–8 for the round-two rating handoff on 8c949ff. A clean committed export passed typecheck and lint, 72 unit tests, the production build (241 entry chunks, 281,621 initial gzip bytes), 151 browser tests with one existing desktop skip, and all 10 offline tests. The French-edition finding A72-1 is closed. Universal R-MEDIA-1 coverage remains BLOCKED only for boa-intro and excluded-5. The guardian authorized an evidence checkpoint and the rating handoff under the owner's exception. The independent rater has yet to score this candidate.
+
+### Source media round three, 2026-11-26
+
+Round two received 93/100 before the guardian cap and 89/100 afterward. The round-three work covers M2-1 (52 incomplete chapter guides), M2-2/H1 (15 rule references), H2 (redundant rule notes), M2-3 (shared-video attribution), M2-4 (Nova evidence, label and placement), M2-5 (historical verdict and attribution), M2-6/H3 (season labels and the Rules & refereeing category) and M2-7 (scope authorization).
+
+The owner decided on 2026-11-26:
+
+- For boa-intro and excluded-5, **"Accept as limits (Recommended)"**. The option read: "Keep both as documented gaps with the access notes they already have. The requirement is changed with your approval and the round can pass."
+- For the club’s five Instagram reels (30 source cards) and eight club-website videos, **"Keep as links (Recommended)"**. The option read: "Leave them as 'Watch on Instagram / club site' cards with written summaries. No change needed."
+
+The first decision amends R-MEDIA-1 for those two named entries alone. The second settles G3. Report 75’s original verdict was BLOCKED. Its rating handoff was permitted by the rater’s round-two brief. The owner authorized these decisions today, after the round-two rating.

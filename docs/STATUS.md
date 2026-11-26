@@ -423,3 +423,5 @@ Report 78 passed the full-guide summaries. It verified all 52 description hashes
 Report 79 passed all 15 rulebook references. Out-of-bounds now links to signal 13.1.25 and illegal advancement to foul 16.3.5. Fourteen cards show the clause without an extra topic restatement. The fifteenth keeps the uploader’s gloving example.
 
 Report 80 passed neutral wording for all eight affected Chicago drills, including the shared flick recording. The guardian checked 66 presentations across 14 routes.
+
+Report 81 passed the Nova evidence, title-only flag and placement correction. Its source player remains available. The three unsupported newcomer placements were removed. Across the site 138 distinct programmes now have the title-only label.

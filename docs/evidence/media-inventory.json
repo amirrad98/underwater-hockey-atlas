@@ -19479,21 +19479,9 @@
         "licence": "External playback on publisher’s service",
         "decision": "embed",
         "embedUrl": "https://www.youtube-nocookie.com/embed/JoiUTu4emcE",
-        "placements": [
-          {
-            "route": "#/atlas/wiki/start-here",
-            "reason": "This introduction gives a new reader a view of the sport and its equipment."
-          },
-          {
-            "route": "#/atlas/wiki/first-session",
-            "reason": "This introduction gives a new reader a view of the sport and its equipment."
-          },
-          {
-            "route": "#/atlas/wiki/category/learn/game-introductions",
-            "reason": "This introduction gives a new reader a view of the sport and its equipment."
-          }
-        ],
-        "titleOnly": false
+        "placements": [],
+        "titleOnly": true,
+        "placementNote": "Retained on its source page; the reviewed teaching routes do not cover this specific subject."
       },
       {
         "type": "image",

@@ -578,7 +578,7 @@
     "descriptionKind": "boilerplate",
     "descriptionExcerpt": "More news on UWH News:\nhttps://uwhnews.more-sport.com/\n\nFollow more-sport.com : \n\nWeb : https://www.more-sport.com/\nFacebook : https://www.facebook.com/moresportofficial/\nInstagram : https://www.instagram.com/more.sport.official/\nYouTube : https://www.youtube.com/channel/UCe8w5we8CIarc-OGjkK-Zag/?su […] rketing relay to build around these energies the media ecosystem supporting their development. This includes events, media dissemination, partnerships, and other appropriate forms.",
     "summary": "The listing supplies a title and promotional links only.",
-    "titleOnly": false,
+    "titleOnly": true,
     "reason": "The description contains promotional or scheduling links, the series name, or channel credits without programme-specific detail.",
     "descriptionSha256": "1e5b574d0115f16c6ee71ec178f7b9ceb776b13a294100d0df59af7735ff667e"
   },

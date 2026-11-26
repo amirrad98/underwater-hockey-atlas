@@ -144,7 +144,6 @@ def apply_placements(rows):
             )
         if origins & {
             "atlantis",
-            "nova-club",
             "quebec-instructors",
             "boa-clubs",
             "uwhportal",

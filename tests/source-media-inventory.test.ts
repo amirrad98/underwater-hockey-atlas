@@ -136,6 +136,8 @@ test('programme descriptions support every summary and each title-only label', (
       assert.ok(evidence, id);
       assert.equal(video.subject,evidence.summary,id);
       assert.equal(video.titleOnly,evidence.titleOnly,id);
+      const claimsLimitedEvidence = /(?:\bonly\b.{0,35}\b(?:title|promotional links?)\b|\btitle\b.{0,45}\bonly\b|title[- ]only|(?:no|empty) (?:public )?description|(?:only|just|solely) (?:links|boilerplate)|(?:promotional links?|boilerplate) only)/i;
+      if (claimsLimitedEvidence.test(video.subject)) assert.equal(video.titleOnly, true, id);
       if (video.titleOnly) {
         assert.ok(['empty','boilerplate'].includes(evidence.descriptionKind),id);
         assert.ok(evidence.reason,id);
@@ -236,4 +238,16 @@ test('Chicago drills retain neutral descriptions on every occurrence of a shared
       assert.equal(m.subject, drill.subject);
     }
   }
+});
+
+test('the Nova promotional listing stays on its source page with a title-only label', () => {
+  const projection = JSON.parse(readFileSync('src/wiki/media-pages.json','utf8'));
+  const routes = (Object.entries(projection.pages) as [string,string[]][]).filter(([,ids]) =>
+    ids.some(id => projection.records[id].embedUrl?.endsWith('/JoiUTu4emcE')));
+  assert.deepEqual(routes.map(([route]) => route), ['#/atlas/wiki/source/nova-club']);
+  const promo = row('nova-club').media.find(m => m.embedUrl?.endsWith('/JoiUTu4emcE'));
+  assert.ok(promo && promo.decision === 'embed');
+  const review = JSON.parse(readFileSync('docs/evidence/video-descriptions.json','utf8')).JoiUTu4emcE;
+  assert.equal(review.titleOnly, true);
+  assert.equal(review.descriptionKind, 'boilerplate');
 });

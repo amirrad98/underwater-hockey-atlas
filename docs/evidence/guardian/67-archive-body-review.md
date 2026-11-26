@@ -36,7 +36,7 @@ FAIL
 
 ## Non-blocking findings
 
-The BOA course redirects to member sign-in. Both archive endpoints returned no capture, and the separate public coaching scheme does not reproduce the course. The defunct sausgear.com domain also returned no capture on either index, and the www variant could not be retrieved. These two original bodies require an owner decision under the round-two brief. Their absence does not prevent further work on the round or a rating handoff under the owner’s exception. Neither original is verified as inspected.
+The BOA course redirects to member sign-in. Both archive endpoints returned no capture, and the separate public coaching scheme does not reproduce the course. The defunct sausgear.com domain also returned no capture on either index, and the www variant could not be retrieved. These two original bodies require an owner decision under the round-two brief. Their absence does not prevent further work on the round or a rating handoff under the rater’s handoff provision. Neither original is verified as inspected.
 
 ## Acceptance-criteria results
 
@@ -63,3 +63,5 @@ None within the scope of M1-1.
 ## Final decision
 
 REJECTED: The audited scope must not be marked complete or committed as complete.
+
+**Correction, 2026-11-26 (M2-5).** The rater’s round-two brief permitted submission with two open source decisions. Earlier wording attributed that permission to the owner. The owner accepted both access limits after the scorecard. This correction preserves the original audit verdict.

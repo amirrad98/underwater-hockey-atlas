@@ -20,7 +20,7 @@ FAIL
 - Missing: 0.
 - Verified complete: All nine specific round-two corrections passed their scoped behavior checks.
 - Failed: One current reader/documentation reconciliation finding.
-- Blocked: Original-body coverage for two sources, with the separate owner-authorized rating exception.
+- Blocked: Original-body coverage for two sources, with the separate rater-authorized round-two handoff.
 
 ## Blocking findings
 
@@ -72,3 +72,5 @@ None. Rater scoring belongs to the separate rating handoff.
 REJECTED: The audited scope must not be marked complete or committed as complete.
 
 Keep R-MEDIA-1 BLOCKED for the two unavailable originals. The earlier scoped passes still stand for M1-1–M1-5 and G1–G4. R-MEDIA-2, R-MEDIA-3, R-MEDIA-4 and R-MEDIA-5 pass for discovered media; retain the qualification wherever source universality is mentioned. Keep R-MEDIA-6 open and record A72-1 in STATUS and PLANS. A local evidence or correction checkpoint is appropriate. A final completion commit and the rating handoff are ineligible until the contradiction is corrected, the six commands pass and the final recheck leaves only the two original-source decisions.
+
+**Correction, 2026-11-26 (M2-5).** The rater’s round-two brief permitted submission with two open source decisions. Earlier wording attributed that permission to the owner. The owner accepted both access limits after the scorecard. This correction preserves the original audit verdict.

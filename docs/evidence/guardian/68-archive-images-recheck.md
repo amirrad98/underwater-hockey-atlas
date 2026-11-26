@@ -28,7 +28,7 @@ None. M1-67-1 is closed.
 
 ## Non-blocking findings
 
-The BOA introductory course requires sign-in, and neither archive index returned a capture. Neither index returned a capture for the former SA Underwater Sports Gear site. The ledger retains both access gaps. STATUS asks the owner whether to supply original material or keep the current notices. Full original-body inspection remains open for those two entries under the owner's rating exception.
+The BOA introductory course requires sign-in, and neither archive index returned a capture. Neither index returned a capture for the former SA Underwater Sports Gear site. The ledger retains both access gaps. STATUS asks the owner whether to supply original material or keep the current notices. Full original-body inspection remains open for those two entries under the rater’s round-two handoff exception.
 
 ## Acceptance-criteria results
 
@@ -55,3 +55,5 @@ None within M1-1.
 ## Final decision
 
 APPROVED: The audited scope satisfies all mapped requirements and acceptance criteria.
+
+**Correction, 2026-11-26 (M2-5).** The rater’s round-two brief permitted submission with two open source decisions. Earlier wording attributed that permission to the owner. The owner accepted both access limits after the scorecard. This correction preserves the original audit verdict.

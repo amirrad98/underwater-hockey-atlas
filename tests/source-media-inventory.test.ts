@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 
-interface Asset { type: string; decision: string; title: string; url: string; subject: string }
+interface Asset { provider: string; embedUrl?: string; type: string; decision: string; title: string; url: string; subject: string }
 interface Review { id: string; inspection: string; media: Asset[]; attempts: { url: string; result: string; sha256?: string }[] }
 const reviews = JSON.parse(readFileSync('docs/evidence/media-inventory.json','utf8')) as Review[];
 const row = (id: string) => reviews.find(r => r.id === id)!;
@@ -190,5 +190,21 @@ test('the French procedures reading and registers distinguish both inspected edi
   assert.ok(!gaps.gaps.some((g: {entry: string}) => g.entry === entry.id));
   for (const file of ['README.md', 'docs/PROVENANCE.md']) {
     assert.match(readFileSync(file, 'utf8'), /September 2025 original \(46 pages\).*October 2026 successor \(47 pages\)/);
+  }
+});
+
+test('only the two accepted access limits remain and club videos retain summarized watch links', () => {
+  const gaps = reviews.filter(r => r.inspection === 'access gap');
+  assert.deepEqual(gaps.map(r => r.id).sort(), ['boa-intro', 'excluded-5']);
+  for (const r of gaps) {
+    assert.ok(r.attempts.some(a => a.url.includes('archive.org/wayback/available')));
+    assert.ok(r.attempts.some(a => a.url.includes('/cdx/search/cdx')));
+  }
+  const videos = reviews.flatMap(r => r.media).filter(m => m.type === 'video');
+  for (const [provider, placements, distinct] of [['Instagram', 30, 5], ['UNBC TimberWhales', 8, 8]] as const) {
+    const cards = videos.filter(m => m.provider === provider);
+    assert.equal(cards.length, placements);
+    assert.equal(new Set(cards.map(c => c.url)).size, distinct);
+    assert.ok(cards.every(c => c.decision === 'watch card' && !c.embedUrl && c.subject.trim()));
   }
 });

@@ -18,7 +18,7 @@ BLOCKED
 - Fully traced: 38 specification identifiers and all nine additional criteria
 - Partially traced: 0
 - Missing: 0
-- Verified complete: All nine round-two corrections. The final recheck closes A72-1. The committed candidate passes the owner's rating-handoff criteria.
+- Verified complete: All nine round-two corrections. The final recheck closes A72-1. The committed candidate passes the rater's round-two handoff criteria.
 - Failed: 0 current implementation findings
 - Blocked: R-MEDIA-1 universal source-body coverage, confined to two owner decisions
 
@@ -26,7 +26,7 @@ BLOCKED
 
 ### A75-1: Two source bodies require copies from the owner or publisher
 
-- Severity: External access limitation for full-project completion. The owner's explicit handoff exception applies.
+- Severity: External access limitation for full-project completion. the rater’s round-two handoff exception applies.
 - Requirement: R-MEDIA-1 calls for inspection of all 241 bodies.
 - Expected: Open the two remaining source bodies and inspect their images and videos.
 - Observed: The BOA introductory course redirects to sign-in. The public coaching scheme is a different publication. The former SA Underwater Sports Gear domain and its www address yielded no catalogue. The availability and CDX indices returned no usable capture for either entry.
@@ -73,4 +73,6 @@ None.
 
 BLOCKED: Verification could not be completed because of the listed external blockers.
 
-Round-two implementation and rating eligibility pass. The final local evidence commit is authorized, including status, plan and traceability updates that record this verdict. R-MEDIA-2, R-MEDIA-3 and R-MEDIA-4 may be marked VERIFIED for discovered media and inspected sources. R-MEDIA-5 remains VERIFIED. R-MEDIA-6 may be marked VERIFIED for reporting and clean validation under the authorized handoff exception. Retain R-MEDIA-1 as BLOCKED. The project may be submitted to the independent rater under the owner's two-source exception. A declaration or commit of universal completion remains ineligible.
+Round-two implementation and rating eligibility pass. The final local evidence commit is authorized, including status, plan and traceability updates that record this verdict. R-MEDIA-2, R-MEDIA-3 and R-MEDIA-4 may be marked VERIFIED for discovered media and inspected sources. R-MEDIA-5 remains VERIFIED. R-MEDIA-6 may be marked VERIFIED for reporting and clean validation under the authorized handoff exception. Retain R-MEDIA-1 as BLOCKED. The project may be submitted to the independent rater under the rater’s round-two handoff exception. A declaration or commit of universal completion remains ineligible.
+
+**Correction, 2026-11-26 (M2-5).** The rater’s round-two brief permitted submission with two open source decisions. Earlier wording attributed that permission to the owner. The owner accepted both access limits after the scorecard. This correction preserves the original audit verdict.

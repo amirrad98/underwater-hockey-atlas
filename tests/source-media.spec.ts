@@ -34,7 +34,7 @@ test('each source and related page presents its inventoried players and watch li
     })));
     const expected = [...byIdentity.values()].map(m => ({url:m.url,title:m.title,load:!!m.embedUrl}));
     // Collection order follows event and description coverage. Compare every programme identity.
-    if (byIdentity.size >= 24) {
+    if (byIdentity.size >= 24 || route.split('?')[0] === '#/atlas/wiki/category/rules-refereeing') {
       actual.sort((a,b) => a.url!.localeCompare(b.url!));
       expected.sort((a,b) => a.url.localeCompare(b.url));
     }
@@ -171,6 +171,7 @@ test('referee cards link to the exact rulebook clause printed on the card', asyn
 
 for (const [source, keyword] of [
   ['category/competition/match-broadcasts','cahors'], ['source/uwhnews','cahors'],
+  ['category/rules-refereeing','puck'], ['category/rules-refereeing?collection=rules-wiki_sections','puck'],
   ['source/stirling-diy','scrimmage'], ['source/singapore','scrimmage'],
 ]) {
   test('large video collection opens event groups for a title search on '+source, async ({page}) => {
@@ -188,7 +189,14 @@ for (const [source, keyword] of [
       await expect(group.locator('summary')).toContainText('('+labels.length+')');
     }
     if (source.includes('match-broadcasts') || source.endsWith('uwhnews')) {
-      await expect(section.locator('summary').filter({hasText:'French Open League'}).first()).toBeVisible();
+      for (const name of ['French Open League', 'French championships']) {
+        await expect(section.locator('summary').filter({hasText:name+' · season not stated'})).toBeVisible();
+        await expect(section.locator('summary').filter({hasText:new RegExp('^'+name+'\\s*\\(')})).toHaveCount(0);
+      }
+    }
+    if (source.includes('rules-refereeing')) {
+      await expect(groups.locator('summary').filter({hasText:'Infringements'})).toBeVisible();
+      expect(await section.evaluate(el => el.getBoundingClientRect().height)).toBeLessThan(650);
     }
     await expect(section.locator('details[open]')).toHaveCount(0);
     expect(await section.evaluate(el=>el.getBoundingClientRect().height)).toBeLessThan(2100);

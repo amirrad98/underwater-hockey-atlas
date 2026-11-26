@@ -425,3 +425,5 @@ Report 79 passed all 15 rulebook references. Out-of-bounds now links to signal 1
 Report 80 passed neutral wording for all eight affected Chicago drills, including the shared flick recording. The guardian checked 66 presentations across 14 routes.
 
 Report 81 passed the Nova evidence, title-only flag and placement correction. Its source player remains available. The three unsupported newcomer placements were removed. Across the site 138 distinct programmes now have the title-only label.
+
+Report 82 passed the revised season labels and rules topic groups. At 390 px the 21-programme video section is 307 px high with the four topics collapsed. The owner received the two production screenshots in progress/102-round-three-media and the current counts (receipt 91257fc2-bb5e-4e0e-b1a6-4899c65b3fad).

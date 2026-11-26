@@ -88,7 +88,8 @@ function MediaList({ route }: { route: string }) {
   const videos = cards.filter((card): card is Video => card.type === 'video');
   const pictures = cards.filter((card): card is Picture => card.type === 'image');
   const filtered = videos.filter(v => v.title.toLowerCase().includes(query.toLowerCase().trim()));
-  const grouped = videos.length >= 24;
+  const rulesCategory = route.split('?')[0] === '#/atlas/wiki/category/rules-refereeing';
+  const grouped = videos.length >= 24 || (rulesCategory && videos.length > 1);
   const groups = new Map<string, Video[]>();
   if (grouped) {
     for (const video of filtered) {

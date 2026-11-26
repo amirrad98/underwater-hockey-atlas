@@ -71,3 +71,5 @@ The Brazilian federation’s CBPDS introduction belongs in Game introductions be
 Keep the individual programmes on Match broadcasts. A reader can search for a court, city or team across several publishers and open the recording directly. An index of source pages would require knowing which publisher carried the event. The complete source lists continue to serve readers who arrive from a federation, club or broadcaster entry.
 
 For collections with 24 or more programmes, show counted event or season disclosures. Begin with the lists closed. A title search reveals the matching programmes in context. Within a group, place recordings with an editorial description before title-only listings, retaining the source order within each set.
+
+The Rules & refereeing category and its selected rules collection also use collapsed topic groups. A reader can open the group for starts, scoring, infringements or officials, or search across the whole list. French broadcasts use their stated year, season or edition when available. The remaining French group names explicitly say that the season is unspecified.

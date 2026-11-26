@@ -7,6 +7,14 @@ def group_title(title, source):
     season = re.search(r"\bsaison\s+(\d+)", t)
     years = re.search(r"\b(20\d\d)\s*[-/ ]\s*(20\d\d)\b", t)
     suffix = " · " + "–".join(years.groups()) if years else ""
+    if source in {"chicago", "wuha-l1-course"}:
+        if t in {"equal puck", "advantage puck", "starting play", "puck out of bounds", "breaking (false start)"}:
+            return "Starts and restarts"
+        if t in {"penalty goal", "penalty shot", "the sin bin", "the scoring process"}:
+            return "Scoring and penalties"
+        if t in {"the rule book", "the kit", "the referee's"}:
+            return "Equipment and officiating"
+        return "Infringements"
     if "un point c'est tout" in t:
         return "Un point c’est tout"
     if "jsns" in t:
@@ -24,13 +32,16 @@ def group_title(title, source):
     if "flickback" in t:
         return "FLICKBACK finals"
     if "ligue des opens" in t or "french open league" in t:
-        return "French Open League" + (" · Season " + season[1] if season else "")
+        if "first edition" in t:
+            return "French Open League · First edition"
+        return "French Open League · " + ("Season " + season[1] if season else "season not stated")
     if "unss" in t:
         return "French school championships"
     if "régional" in t or "regional" in t:
         return "Regional championships" + suffix
     if "championnat" in t or source=="ffessm-video" or re.match(r"d1[mf] - manche",t):
-        return "French championships" + suffix
+        year = re.search(r"20\d{2}", t)
+        return "French championships" + (suffix or " · " + (year[0] if year else "season not stated"))
     if "british open" in t:
         return "British Open League"
     if "uwh league" in t:

@@ -342,3 +342,5 @@ The supervising audit confirmed it independently and found nothing blocking. `ma
 ### Source media round
 
 Guardian report 52 PASS approved plan gate 1 and Media A preflight gate 2. Source inventory is in progress.
+
+Guardian report 53 FAIL at Media A gates 3–5 and full B preflight. Gate 6 passed for the inventory-only diff. A53-1 identified the missing club highlight and portal film, unrelated sport-diving broadcasts and a misidentified CMAS competition. A53-2 identified vector figures absent from the PDF inventory. A53-3 identified decorative images and opaque filenames counted as substantive images. A53-4 identified missing archive identity and a historical French edition conflated with its successor. A53-5 documents external access gaps including authentication, removed pages and defunct domains. Inventory completion and final approval remain open.

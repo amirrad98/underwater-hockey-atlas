@@ -108,7 +108,7 @@ Seeded by the planner 2026-11-25 from docs/SPEC.md revision 1. Only a plan_guard
 
 | Requirement ID | Source | Mandatory | Milestone | Acceptance criterion | Implementation evidence | Test evidence | Verification command | Status |
 |---|---|---:|---|---|---|---|---|---|
-| R-MEDIA-1 | SPEC §Source media amendment | Yes | A | 241 browser-reviewed source records with observed assets and decisions | Planned: docs/evidence/media-inventory.json | Pending | Compare entry IDs, inspect Chromium evidence and media | NOT STARTED |
+| R-MEDIA-1 | SPEC §Source media amendment | Yes | A | 241 browser-reviewed source records with observed assets and decisions | Planned: docs/evidence/media-inventory.json | Pending | Compare entry IDs, inspect Chromium evidence and media | FAILED |
 | R-MEDIA-2 | SPEC §Source media amendment | Yes | B | Every source video has its correct player or labelled fallback and evidenced summary | Planned: Source entry and ledger | Pending | Inspect browser player tests and compare sources | NOT STARTED |
 | R-MEDIA-3 | SPEC §Source media amendment | Yes | C | Every clearly related placement has a route, reason and matching browser assertion | Planned: Media route ledger | Pending | Run npm run test:ui and inspect subject mapping | NOT STARTED |
 | R-MEDIA-4 | SPEC §Source media amendment | Yes | D | Every reused image carries documented rights, credit and accurate visual description | Planned: public/media/RIGHTS.md and ledger | Pending | Check original licences and inspect each image | NOT STARTED |

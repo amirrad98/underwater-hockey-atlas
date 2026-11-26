@@ -87,3 +87,10 @@ test('roster captions and ACT camera photograph labels reflect their sources', (
   assert.ok(photos.length);
   for (const p of photos) assert.match(p.title, /photograph/i);
 });
+
+test('supplementary fins appear with general equipment and identify the brand', () => {
+  assert.ok(!row('breier').media.some(m => /Technisub/.test(m.title)));
+  assert.ok(row('tuha-equipment').media.some(m => /Technisub/.test(m.title) && /Technisub/.test(m.subject)));
+  const dive = row('atlantis-strike').media.find(m => m.decision === 'added')!;
+  assert.doesNotMatch(JSON.stringify(dive), /approach to the first puck/i);
+});

@@ -971,7 +971,7 @@
         "provider": "Wikimedia Commons",
         "url": "https://commons.wikimedia.org/wiki/File:110319-G-EM820-484_(5579720037).jpg",
         "title": "110319-G-EM820-484 (5579720037).jpg",
-        "subject": "A Coast Guard Academy player swims toward the centre of the pool during a game in March 2011.",
+        "subject": "A Coast Guard Academy player dives with a stick extended between the pool markings in March 2011.",
         "origin": "Supplemental Commons file",
         "licence": "Public domain",
         "licenceUrl": "https://commons.wikimedia.org/wiki/File:110319-G-EM820-484_(5579720037).jpg#Licensing",
@@ -985,14 +985,14 @@
         "placements": [
           {
             "route": "#/atlas/wiki/read-the-strike",
-            "reason": "The player’s dive illustrates the approach to the first puck."
+            "reason": "The dive shows the player’s body position and extended stick during the descent."
           },
           {
             "route": "#/atlas/drills/drill-start-first-outlet",
-            "reason": "The player’s dive illustrates the approach to the first puck."
+            "reason": "The dive shows the player’s body position and extended stick during the descent."
           }
         ],
-        "caption": "A Coast Guard Academy player swims toward the centre of the pool during a game in March 2011.",
+        "caption": "A Coast Guard Academy player dives with a stick extended between the pool markings in March 2011.",
         "licenceVersion": null
       }
     ]
@@ -2966,39 +2966,6 @@
         "subject": "Slide background",
         "licence": "No asset-specific reuse permission identified",
         "decision": "not reusable: all rights reserved / no licence found"
-      },
-      {
-        "type": "image",
-        "provider": "Wikimedia Commons",
-        "url": "https://commons.wikimedia.org/wiki/File:Technisub_Ala_Swimming_Fins_with_Coloured_Fin_Grips.jpg",
-        "title": "Technisub Ala Swimming Fins with Coloured Fin Grips.jpg",
-        "subject": "Technisub Ala fins with separate grips laid out for comparison.",
-        "origin": "Supplemental Commons file",
-        "licence": "CC BY-SA 4.0",
-        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "credit": "Helmardine",
-        "changes": "Resized within 1152 × 1000 pixels and encoded as WebP without cropping.",
-        "alt": "Two black fins lie side by side with yellow and red fin grips displayed on the blades.",
-        "width": 875,
-        "height": 1000,
-        "file": "media/breier/fins-and-grips.webp",
-        "decision": "added",
-        "placements": [
-          {
-            "route": "#/atlas/wiki/equipment",
-            "reason": "The fins and retaining grips illustrate the equipment mentioned in this guide."
-          },
-          {
-            "route": "#/atlas/wiki/equipment-care",
-            "reason": "The fins and retaining grips illustrate the equipment mentioned in this guide."
-          },
-          {
-            "route": "#/atlas/resources/reference/chicago-equipment",
-            "reason": "The fins and retaining grips illustrate the equipment mentioned in this guide."
-          }
-        ],
-        "caption": "Technisub Ala fins with separate grips laid out for comparison.",
-        "licenceVersion": "4.0"
       }
     ]
   },
@@ -21659,6 +21626,39 @@
         ],
         "caption": "The short stick, glove and weighted puck together on the pool floor.",
         "licenceVersion": "3.0"
+      },
+      {
+        "type": "image",
+        "provider": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Technisub_Ala_Swimming_Fins_with_Coloured_Fin_Grips.jpg",
+        "title": "Technisub Ala Swimming Fins with Coloured Fin Grips.jpg",
+        "subject": "Technisub Ala fins with separate grips laid out for comparison.",
+        "origin": "Supplemental Commons file",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "Helmardine",
+        "changes": "Resized within 1152 × 1000 pixels and encoded as WebP without cropping.",
+        "alt": "Two black fins lie side by side with yellow and red fin grips displayed on the blades.",
+        "width": 875,
+        "height": 1000,
+        "file": "media/tuha-equipment/fins-and-grips.webp",
+        "decision": "added",
+        "placements": [
+          {
+            "route": "#/atlas/wiki/equipment",
+            "reason": "The fins and retaining grips illustrate the equipment mentioned in this guide."
+          },
+          {
+            "route": "#/atlas/wiki/equipment-care",
+            "reason": "The fins and retaining grips illustrate the equipment mentioned in this guide."
+          },
+          {
+            "route": "#/atlas/resources/reference/chicago-equipment",
+            "reason": "The fins and retaining grips illustrate the equipment mentioned in this guide."
+          }
+        ],
+        "caption": "Technisub Ala fins with separate grips laid out for comparison.",
+        "licenceVersion": "4.0"
       }
     ]
   },

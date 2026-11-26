@@ -19,6 +19,7 @@ interface Picture {
   file: string;
   width: number;
   height: number;
+  provider: string;
   credit: string;
   licence: string;
   licenceUrl: string;
@@ -27,12 +28,14 @@ interface Picture {
 
 function CreditedPicture({picture}: {picture: Picture}) {
   const base = import.meta.env.BASE_URL;
+  const supplementary = picture.provider === 'Wikimedia Commons';
   const rights = picture.licenceUrl.startsWith('https://') ? picture.licenceUrl : base + picture.licenceUrl;
   return <figure className="wk-media-picture" data-picture={picture.file}>
     <img src={base + picture.file} alt={picture.alt} width={picture.width} height={picture.height} loading="lazy" decoding="async" />
     <figcaption>
       <p>{picture.subject}</p>
-      <small>{picture.credit} · <a href={rights}>{picture.licence}</a> · <a href={picture.url}>Image source</a><br />{picture.changes}</small>
+      {supplementary && <p>Supplementary illustration from Wikimedia Commons, provided separately from the publisher’s material.</p>}
+      <small>{picture.credit} · <a href={rights}>{picture.licence}</a> · <a href={picture.url}>{supplementary ? 'Wikimedia Commons file and attribution' : 'Image source'}</a><br />{picture.changes}</small>
     </figcaption>
   </figure>;
 }

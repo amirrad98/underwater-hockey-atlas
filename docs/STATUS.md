@@ -376,3 +376,5 @@ The rater added G1 (referee rule and signal links), G2 (provider capitalization)
 ### Owner decisions
 
 Can the club supply its five distinct reels shown in 30 Instagram watch-card placements and eight club-site videos as files, or upload them to YouTube or Vimeo for in-page playback? They currently use watch links to their publishers.
+
+Report 63 passed the Commons attribution, fin placement and Coast Guard corrections (M1-3), including desktop and phone image routes.

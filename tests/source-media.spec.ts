@@ -74,6 +74,10 @@ test('each published picture loads locally with dimensions, description and visi
       await expect(img).toHaveAttribute('height',String(image.height));
       await expect(img).toHaveAttribute('alt',image.alt);
       await expect(figure.locator('figcaption')).toContainText(image.credit);
+      if (image.decision === 'added') {
+        await expect(figure.getByText(/Supplementary illustration from Wikimedia Commons/)).toBeVisible();
+        await expect(figure.getByRole('link', {name: /Wikimedia Commons/})).toBeVisible();
+      }
       await expect(figure.getByRole('link',{name:image.licence,exact:true})).toBeVisible();
     }
   }

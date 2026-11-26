@@ -32,7 +32,7 @@ PLACEMENTS = {
     "kit": ("first-session", "equipment", "wiki/category/equipment"),
 }
 REASONS = {
-    "approach": "The player’s dive illustrates the approach to the first puck.",
+    "approach": "The dive shows the player’s body position and extended stick during the descent.",
     "player-equipment": "The numbered illustration shows how the pieces fit on a player.",
     "glove-stick-puck": "The photo shows the short stick in the protected hand beside the puck.",
     "contested-puck": "The photograph shows two players contesting possession along the bottom.",

@@ -646,7 +646,7 @@ COMMONS = {
         "atlantis-strike",
         "approach",
         "A player dives headfirst between two dark pool lines, stick out in front.",
-        "A Coast Guard Academy player swims toward the centre of the pool during a game in March 2011.",
+        "A Coast Guard Academy player dives with a stick extended between the pool markings in March 2011.",
     ),
     "AnnotatedOctopushPlayer.png": (
         "italian-manual",
@@ -667,7 +667,7 @@ COMMONS = {
         "Players contest possession at the 2009 university nationals in Bangor.",
     ),
     "Technisub Ala Swimming Fins with Coloured Fin Grips.jpg": (
-        "breier",
+        "tuha-equipment",
         "fins-and-grips",
         "Two black fins lie side by side with yellow and red fin grips displayed on the blades.",
         "Technisub Ala fins with separate grips laid out for comparison.",

@@ -125,3 +125,29 @@ test('YouTube watch links expose the provider name to readers and assistive tech
     await expect(link).toHaveText('Watch on YouTube');
   }
 });
+
+test('referee cards link to the exact rulebook clause printed on the card', async ({page}) => {
+  await page.goto('/underwater-hockey-atlas/#/atlas/wiki/fouls-signals-and-interpretations');
+  const links = page.locator('.wk-video a[href*="&clause="]');
+  await expect(links).toHaveCount(15);
+  for (const [clause, example] of [
+    ['16.3.3', 'next teammate in possession'],
+    ['16.3.19', 'pushing off an opponent'],
+    ['13.1.14', 'Blocking another player’s route'],
+    ['13.1.16', 'Using the body or glove to stop the shot'],
+  ]) {
+    await expect(page.locator('.wk-video').filter({has:page.locator('a[href$="&clause='+clause+'"]')})).toContainText(example);
+  }
+  const references = await links.evaluateAll(nodes => nodes.map(a => ({
+    url:(a as HTMLAnchorElement).href,
+    text:a.parentElement!.innerText.split(' · ')[1],
+  })));
+  for (const {url,text} of references) {
+    await page.goto(url);
+    const clause = url.split('&clause=')[1];
+    const target = page.locator('[id="rule-'+clause+'"]');
+    await expect(target).toHaveText(clause+' — '+text);
+    await expect(target).toBeFocused();
+    await expect(target).toBeInViewport();
+  }
+});

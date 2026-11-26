@@ -23,7 +23,7 @@
       "bullets": [
         "16.3.1 — Starting or restarting play contrary to the prescribed procedure.",
         "16.3.2 — Interfering with play by standing on or pushing away from the pool floor.",
-        "16.3.3 — Delaying the game.",
+        "16.3.3 — Delaying the game. In the corner, if the first teammate leaves the puck without trying to move it clear, the next teammate in possession must visibly try to get it out before leaving it.",
         "16.3.4 — Playing with more than six in the water or sending a substitute in for a penalised or dismissed player, subject to the free-substitution provision after a goal in rule 15.2.",
         "16.3.5 — Moving or attempting to play the puck with anything except the stick’s playing surface.",
         "16.3.6 — Using either hand to handle the puck, including guiding or trapping it with a finger or thumb. Incidental contact with the back of the playing hand is permitted unless used to propel it.",
@@ -39,7 +39,7 @@
         "16.3.16 — Refusing an official’s decision.",
         "16.3.17 — Attacking or intentionally hurting an opponent, or striking or attempting a strike with the body or equipment, including retaliation.",
         "16.3.18 — Using a grip on a barrier or goal to gain an advantage.",
-        "16.3.19 — Using the free arm illegally.",
+        "16.3.19 — Using the free arm illegally, for example by pushing off an opponent to gain an advantage.",
         "16.3.20 — Taking the puck back out of the goal.",
         "16.3.21 — Playing in a dangerous manner.",
         "16.3.22 — Returning from the penalty box in breach of the entry procedure in rule 17.3.1.2.2.",
@@ -64,7 +64,16 @@
       "heading": "Deciding a goal and signalling the decision",
       "paragraphs": [
         "Rule 15.4.1 requires the whole puck to enter the scoring space after travelling off a stick. Inside that space it must touch the back or bottom of the frame. Passing above the trough without making that contact does not score. Figures 15D and 15E illustrate the boundary cases. Under rule 13.1.8 the officials first confirm their agreement with a finger pointed up near the head, then raise both arms with open hands.",
-        "Two other signals help spectators follow a stoppage. Crossed fists overhead mean an equal puck (13.1.4). For a time penalty the referee indicates the player and then the penalty box with one arm, showing the duration overhead with the other hand (13.1.6)."
+        "Officials also signal the restart or sanction after a stoppage."
+      ],
+      "bullets": [
+        "13.1.4 — Crossed fists overhead mean an equal puck.",
+        "13.1.5 — For an advantage puck the referee backs the offending team away with an open palm, marks its line with the other arm and raises the backing arm when the team is in position.",
+        "13.1.6 — For a time penalty the referee points first to the player and then the penalty box, showing the duration overhead with the other hand.",
+        "13.1.10 — After stopping play, the referee signals a penalty shot by pumping a clenched fist vertically from the shoulder.",
+        "13.1.11 — To award a penalty goal the officials signal a stoppage, then a penalty shot, then a goal.",
+        "13.1.14 — Blocking another player’s route with the body while out of possession is one example. For obstruction or barging the referee clasps both wrists above the water and moves the joined arms towards and away from the chest.",
+        "13.1.16 — A defender may use the stick’s playing surface to stop a goal. Using the body or glove to stop the shot is an infringement. To signal an illegal stop of the puck the referee makes vertical chopping movements with an open hand."
       ]
     },
     {

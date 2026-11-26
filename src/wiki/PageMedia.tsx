@@ -9,6 +9,8 @@ interface Video {
   url: string;
   provider: string;
   embedUrl?: string;
+  clause?: string;
+  clauseText?: string;
 }
 interface Picture {
   type: 'image';
@@ -64,6 +66,7 @@ function VideoCard({ video }: { video: Video }) {
       ? <iframe src={video.embedUrl} title={video.title} allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
       : <button disabled={!online} onClick={() => setActive(true)}><Play size={16} /> {online ? 'Load video' : 'Video requires a connection'}</button>)}
     <a href={video.url} target="_blank" rel="noreferrer">Watch on {video.provider} <ExternalLink size={14} /></a>
+    {video.clause && <p><a href={'#/atlas/wiki/source/cmas-rules-v13?view=reading&clause=' + video.clause}>Rule {video.clause}</a> · {video.clauseText}</p>}
   </article>;
 }
 

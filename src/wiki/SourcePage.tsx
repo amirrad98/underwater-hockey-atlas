@@ -34,7 +34,7 @@ function SectionText({ section }: { section: Entry['sections'][number] }) {
       {section.bullets && (
         <ul>
           {section.bullets.map((p) => (
-            <li key={p}>{p}</li>
+            <li key={p} id={/^\d+\.\d+\.\d+ — /.test(p) ? 'rule-' + p.split(' ')[0] : undefined} tabIndex={-1}>{p}</li>
           ))}
         </ul>
       )}
@@ -89,6 +89,14 @@ export default function SourcePage({
       /* An explicit URL works without storage. */
     }
   }, [choice, view]);
+  const clause = new URLSearchParams(search).get('clause');
+  useEffect(() => {
+    if (id === 'cmas-rules-v13' && entry?.id === id && view === 'reading' && clause) {
+      const target = document.getElementById('rule-' + clause);
+      target?.focus({preventScroll:true});
+      target?.scrollIntoView({block:'center'});
+    }
+  }, [clause, entry, id, view]);
   if (!card)
     return (
       <div className="wk-page">

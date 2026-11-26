@@ -8,6 +8,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def project():
     rows = json.loads((ROOT / "docs/evidence/media-inventory.json").read_text())
+    rulebook = json.loads((ROOT / "content/entries/cmas-rules-v13.json").read_text())
+    assignments = json.loads((ROOT / "scripts/referee_clauses.json").read_text())
+    clauses = dict(line.split(" — ", 1) for section in rulebook["sections"]
+                   for line in section.get("bullets", []) if " — " in line)
     pages = {}
     records = {}
     for row in rows:
@@ -40,6 +44,11 @@ def project():
                 )
                 if k in item
             }
+            programme = item.get("embedUrl", "").split("/")[-1]
+            clause = assignments.get(programme, "")
+            if clause[:1].isdigit():
+                card["clause"] = clause
+                card["clauseText"] = clauses[clause]
             key = str(len(records))
             records[key] = card
             for route in [

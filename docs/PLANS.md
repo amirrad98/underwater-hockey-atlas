@@ -310,3 +310,5 @@ Round one scored 85/100. The original rubric, pass threshold, hard caps, six def
 - G2. Standardize YouTube in the inventory, projection, visible text and accessible watch links. Test stored and rendered labels.
 - G3. Record the club-hosting decision for the five distinct club reels shown in 30 Instagram watch-card placements and eight club-site videos alongside remaining access decisions, preserving current publisher watch links pending the owner's decision.
 - G4. Put described programmes first within each group, record the match-broadcast category decision in DECISIONS and test the category and all source players.
+
+G1 remediation must also explain the prohibited action on the corner, free-arm, obstruction and illegal-stop cards using the local rulebook and federation teaching material, and retain the clause-specific destination.

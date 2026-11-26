@@ -380,3 +380,7 @@ Can the club supply its five distinct reels shown in 30 Instagram watch-card pla
 Report 63 passed the Commons attribution, fin placement and Coast Guard corrections (M1-3), including desktop and phone image routes.
 
 Report 64 passed G2 at gates 3–6 and verified YouTube names on desktop and mobile.
+
+Report 65 identified four referee cards whose rule lines needed a concrete explanation of the offence. The local rulebook now explains the second teammate’s responsibility in the corner, pushing off with the free arm, body obstruction and using the body or glove to stop a goal.
+
+Report 66 passed the revised plan and G1 gates 3–6. Fifteen of 21 referee programmes have clause links. The six broader programmes each have an editorial reason in scripts/referee_clauses.json.

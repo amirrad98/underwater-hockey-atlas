@@ -11,7 +11,7 @@
     "competition procedures",
     "version history"
   ],
-  "summary": "FFESSM’s procedures volume governs the organisation of French competitions. The available October 2026 successor explains which documents clubs submit, identifies who may officiate and sets eligibility conditions. Its own amendment tables distinguish the September 2025 edition from the new rules.",
+  "summary": "The September 2025 French procedures set out how clubs enter competitions, how officials resolve tied standings and how teams challenge a result. The October 2026 successor changes insurance and eligibility provisions. The competition grids and amendment tables help identify which edition applies to a particular season.",
   "sections": [
     {
       "heading": "Entering a French competition",
@@ -26,9 +26,10 @@
       ]
     },
     {
-      "heading": "What we could not verify",
+      "heading": "Competition grids and tied standings (September 2025, pp. 31–37)",
       "paragraphs": [
-        "On 25 November 2026, the September 2025 edition was unavailable. The later edition identifies earlier changes on pages 2 and 46–47, but the complete wording of the September text could not be compared."
+        "Version 13 places the six competition grids immediately after its rules for tied standings. Figures 3A–3F show how teams progress through rounds. Figure 3B on page 33 gives four possible outcomes for the first-division qualifying games. The caption exempts the women’s first division from that qualifying stage. Below it, separate diagrams show a round of eight teams and the knockout games that determine first through eighth place.",
+        "For a tie at the end of a pool, section 3.11.1 starts with the last game between the tied sides, then checks goals conceded and goals scored within that pool. If a step separates only some teams, the remaining teams start again with their head-to-head result. Drawing lots comes last. A tie at the end of a knockout game goes to sudden death."
       ]
     },
     {
@@ -48,7 +49,7 @@
     {
       "heading": "Objecting during a game or after it (§4 and amendment tables)",
       "paragraphs": [
-        "During a game a captain or team official approaches the chief referee about its conduct. The chief can stop play and consult the water referees. A post-match claim follows a separate procedure. For a particular dispute the commissioner appoints three referees officiating at the event, preferably from different regional committees when possible. A fresh committee is constituted for the next dispute. The pages after these procedures cover discipline and forfeits before the historical change tables. All these details are from the October 2026 successor. The inaccessible edition named by the original federation link remains identified in the limits section."
+        "During a game a captain or team official approaches the chief referee about its conduct. The chief can stop play and consult the water referees. A post-match claim follows a separate procedure. For a particular dispute the commissioner appoints three referees officiating at the event, preferably from different regional committees when possible. A fresh committee is constituted for the next dispute. The pages after these procedures cover discipline and forfeits before the historical change tables. All these details are from the October 2026 successor."
       ]
     },
     {
@@ -68,12 +69,12 @@
   ],
   "keyFacts": [
     {
-      "locator": "Version 14, p. 2",
+      "locator": "Version 13, pp. 2 and 46",
       "fact": "The September 2025 update concerned sporting age, medical certificates and registration."
     },
     {
-      "locator": "Federation index, Procédures et obligations",
-      "fact": "The index distinguishes competition organization from play."
+      "locator": "Version 13, §4.2, p. 38",
+      "fact": "The captain or coach has 15 minutes after the game to announce a claim and 30 minutes to submit it in writing in French."
     },
     {
       "locator": "Replacement cover",
@@ -81,10 +82,10 @@
     }
   ],
   "access": {
-    "status": "partial",
-    "checkedOn": "2026-11-25",
-    "method": "Historical URL returned 404 in Chromium. Read the French successor, particularly §§2.3–2.8 and amendment tables on pp. 46–47. Re-read pp. 8–11 of the October 2026 successor for the host budget, entry file and appointment of officials.",
-    "note": "Successor PDF, 47 pages: https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf"
+    "status": "read",
+    "checkedOn": "2026-11-26",
+    "method": "On 25 November 2026 the historical URL returned 404 and the 47-page October 2026 successor was read. On 26 November the archived September 2025 original was opened and checked, including its competition grids, section 3.11 and amendment history.",
+    "note": "The 46-page original is linked below. October 2026 successor, version 14 (47 pages): https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf"
   },
   "attribution": {
     "publisher": "FFESSM, Commission Nationale de Hockey Subaquatique",
@@ -97,9 +98,7 @@
     "ffessm-vol2"
   ],
   "scale": "major",
-  "pageCount": 47,
-  "fullTextUnavailable": true,
-  "fullTextUnavailableReason": "The September 2025 original could not be read in full and its length is unknown. The 47 measured pages belong to the October 2026 successor.",
-  "extentEdition": "October 2026 successor, version 14",
-  "extentUrl": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf"
+  "pageCount": 46,
+  "extentEdition": "September 2025 original, version 13",
+  "extentUrl": "https://web.archive.org/web/20251216181828id_/https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf"
 }

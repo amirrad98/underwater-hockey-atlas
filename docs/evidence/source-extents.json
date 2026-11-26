@@ -147,11 +147,16 @@
     "basis": "Read the article body in the publisher’s HTML. Reviewed linked Règle du jeu, pp. 5–6 in https://hockeysub.ffessm.fr/uploads/media/docs/0001/10/5edbdf846b9693b7381e88a9ac8d101c9b7af387.pdf. Re-read the federation index and the linked October 2026 v13 French rulebook, §§1–4 and 13–17, including domestic corner provisions."
   },
   "ffessm-vol0": {
-    "pageCount": 47,
-    "source": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf",
-    "basis": "The September 2025 original could not be read in full and its length is unknown. The 47 measured pages belong to the October 2026 successor.",
+    "pageCount": 46,
+    "source": "https://web.archive.org/web/20251216181828id_/https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+    "basis": "Archived original opened on 26 November 2026. Cover, page footers and figures 3A–3F on pages 32–37 identify the 46-page September 2025 edition. The 25 November reading used the separate October 2026 successor.",
     "originalSource": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
-    "edition": "October 2026 successor, version 14"
+    "edition": "September 2025 original, version 13",
+    "successor": {
+      "edition": "October 2026 successor, version 14",
+      "pageCount": 47,
+      "source": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/15/e6e5cef00434052561409895bc393f9eee40d871.pdf"
+    }
   },
   "ffessm-vol1": {
     "pageCount": 27,

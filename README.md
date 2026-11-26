@@ -4,7 +4,7 @@
 
 The wiki source library opens at `#/atlas/resources`. Choose **UWH Wiki** in the header, browse one of nine categories or search article and source text. Reading shows the local write-up. Evidence shows how the source was accessed and preserves each contributing catalogue record.
 
-The seven research catalogues contain 301 records representing 241 distinct sources. The 25 November 2026 review found **212 read, 22 partial, 1 restricted and 6 unavailable**. Every source has a local page, including a dated explanation when material could only be checked in part. The [gap register](research/embedded-gaps.json) lists every affected page.
+The seven research catalogues contain 301 records representing 241 distinct sources. Through 26 November 2026, editorial review recorded **213 read, 21 partial, 1 restricted and 6 unavailable**. Every source has a local page, including a dated explanation when material could only be checked in part. The [gap register](research/embedded-gaps.json) lists every affected page.
 
 The production service worker caches the local pages after the initial online visit. Official video players load on request and require a network connection. Five additional references inherited from the early Atlas have separate local notes outside the 241-source inventory.
 
@@ -75,7 +75,7 @@ Pages eligibility was confirmed in GitHub Settings and GitHub Actions was enable
 
 See the [desktop/mobile screenshots](docs/SCREENSHOTS.md) and [verification record](docs/VERIFICATION.md). Evidence from the foundation is historical until replaced or supplemented by feature-branch checks. The site bundles its reading material and source metadata; report bundle sizes from the final build rather than carrying forward an earlier measurement.
 
-Five major sources have incomplete access. Four are paid coaching or refereeing books with public retail descriptions. The historical French procedures volume is unavailable in full. Its 47-page October 2026 successor is identified separately in Evidence. Document and collection extents are listed in [the extent register](docs/evidence/source-extents.json).
+Four major sources have incomplete access. All four are paid coaching or refereeing books with public retail descriptions. The French procedures entry links the archived September 2025 original (46 pages) and identifies its October 2026 successor (47 pages). Document and collection extents are listed in [the extent register](docs/evidence/source-extents.json).
 
 <!-- source-media-rights -->
 ## Source photographs and films

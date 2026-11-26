@@ -400,3 +400,5 @@ Report 71 passed M1-5 and G4. With groups closed at 390 px, the Match broadcasts
 During final review the guardian found that the French procedures article and extent register still described the September 2025 edition as unavailable and the current README and provenance repeated that claim. The November 26 archive inspection verified its 46 pages independently of the 47-page successor. The edition and current access statements require reconciliation.
 
 Report 72 returned FAIL for A72-1 after verifying all six commands on 020a068. Report 73 passed the amended reconciliation plan and implementation preflight.
+
+Report 74 passed the edition correction and closed A72-1. The source entry and extent register distinguish the September 2025 original (46 pages) from the October 2026 successor (47 pages). All six checks passed, with 72 unit tests, 151 UI passes and one existing skip, 10 offline passes and 281,621 initial gzip bytes.

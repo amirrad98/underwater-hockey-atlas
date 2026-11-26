@@ -2,7 +2,7 @@
 
 ## Source-by-source reading review
 
-The seven-catalogue inventory has 301 records and 241 canonical keys. Access counts for the 25 November 2026 source review are **212 read, 22 partial, 1 restricted and 6 unavailable**. The [access register](../research/embedded-gaps.json) lists every non-read entry with its date and reason. [Transport observations](evidence/wiki-retrieval.json) record requests, redirects and errors. [Video observations](evidence/wiki-media.json) identify the publisher links and programme metadata used for the 94 local player presentations.
+The seven-catalogue inventory has 301 records and 241 canonical keys. Editorial access counts through 26 November 2026 are **213 read, 21 partial, 1 restricted and 6 unavailable**. The [access register](../research/embedded-gaps.json) lists every non-read entry with its date and reason. [Transport observations](evidence/wiki-retrieval.json) record requests, redirects and errors. [Video observations](evidence/wiki-media.json) identify the publisher links and programme metadata used for the 94 local player presentations.
 
 Original writing is stored in [content/entries](../content/entries). Where an independently consulted alternate differs from the inventoried document, the access record identifies the distinction. The 25 supplementary collections are rendered from the seven original research catalogues. The earlier Atlas also cites five starter URLs outside that inventory. Their [local notes](../src/wiki/earlier-references.ts) preserve that boundary.
 
@@ -77,7 +77,7 @@ Anton, Archivo and Archivo Black (supplied with the UNBC TimberWhales brand kit)
 5. Add coordinates only with a source and explicit precision; unknowns stay null. Confirm actual pool use separately from a map coordinate.
 6. Regenerate content, run build/type/lint/content tests, and review navigation and mobile/keyboard behavior. Restricted sources may be cataloged; their bodies are not automatically licensed for republication.
 
-Five major sources have incomplete access. Four are paid coaching or refereeing books with public retail descriptions. The historical French procedures volume is unavailable in full. Its 47-page October 2026 successor is identified separately in Evidence. Document and collection extents are listed in [the extent register](evidence/source-extents.json).
+Four major sources have incomplete access. All four are paid coaching or refereeing books with public retail descriptions. The French procedures entry links the archived September 2025 original (46 pages) and identifies its October 2026 successor (47 pages). Document and collection extents are listed in [the extent register](evidence/source-extents.json).
 
 <!-- source-media-rights -->
 ## Source photographs and films

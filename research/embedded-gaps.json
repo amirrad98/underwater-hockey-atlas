@@ -1,8 +1,8 @@
 {
   "canonicalSources": 241,
   "accessCounts": {
-    "read": 212,
-    "partial": 22,
+    "read": 213,
+    "partial": 21,
     "restricted": 1,
     "unavailable": 6
   },
@@ -112,16 +112,6 @@
       "status": "partial",
       "checkedOn": "2026-11-25",
       "reason": "On 25 November 2026, the public text of the autumn schedule was available, but the accompanying photographs, video and older posts could not be checked."
-    },
-    {
-      "entry": "ffessm-vol0",
-      "title": "Règles françaises: Procédures et obligations",
-      "url": "https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
-      "status": "partial",
-      "checkedOn": "2026-11-25",
-      "reason": "On 25 November 2026, the September 2025 edition was unavailable. The later edition identifies earlier changes on pages 2 and 46–47, but the complete wording of the September text could not be compared.",
-      "fullTextUnavailable": true,
-      "extentReason": "The September 2025 original could not be read in full and its length is unknown. The 47 measured pages belong to the October 2026 successor."
     },
     {
       "entry": "flick-research",

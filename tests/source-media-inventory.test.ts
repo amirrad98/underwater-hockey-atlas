@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 
 interface Asset { type: string; decision: string; title: string; url: string; subject: string }
-interface Review { id: string; inspection: string; media: Asset[]; attempts: { result: string; sha256?: string }[] }
+interface Review { id: string; inspection: string; media: Asset[]; attempts: { url: string; result: string; sha256?: string }[] }
 const reviews = JSON.parse(readFileSync('docs/evidence/media-inventory.json','utf8')) as Review[];
 const row = (id: string) => reviews.find(r => r.id === id)!;
 
@@ -162,5 +162,33 @@ test('chapter summaries distinguish timing, parallel games and panel discussion'
   ]) {
     assert.ok(descriptions[id].descriptionExcerpt.split('\n').some(l => l.trimStart().startsWith(time)),id);
     assert.ok(descriptions[id].summary.includes(time) && descriptions[id].summary.includes(subject),id);
+  }
+});
+
+test('the French procedures reading and registers distinguish both inspected editions', () => {
+  const load = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
+  const entry = load('content/entries/ffessm-vol0.json');
+  const extent = load('docs/evidence/source-extents.json')[entry.id];
+  const review = row(entry.id);
+  const original = review.attempts.find(a => a.result === 'equivalent body');
+  const successor = review.attempts.find(a => a.result === 'PDF');
+  assert.ok(original && successor);
+  assert.equal(entry.access.status, 'read');
+  assert.equal(entry.pageCount, 46);
+  assert.equal(extent.pageCount, entry.pageCount);
+  assert.equal(entry.extentUrl, extent.source);
+  assert.equal(extent.source, original.url);
+  assert.equal(extent.edition, 'September 2025 original, version 13');
+  assert.equal(extent.successor.pageCount, 47);
+  assert.equal(extent.successor.source, successor.url);
+  assert.match(extent.successor.edition, /October 2026.*14/);
+  assert.match(JSON.stringify(entry.sections), /Figures 3A–3F/);
+  assert.equal(entry.fullTextUnavailable, undefined);
+  const index = load('src/wiki/source-index.json');
+  assert.equal(index.find((e: {id: string}) => e.id === entry.id).status, 'read');
+  const gaps = load('research/embedded-gaps.json');
+  assert.ok(!gaps.gaps.some((g: {entry: string}) => g.entry === entry.id));
+  for (const file of ['README.md', 'docs/PROVENANCE.md']) {
+    assert.match(readFileSync(file, 'utf8'), /September 2025 original \(46 pages\).*October 2026 successor \(47 pages\)/);
   }
 });

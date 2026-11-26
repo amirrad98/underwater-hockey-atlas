@@ -530,7 +530,7 @@ def build(r):
             kind, o, folder = next(
                 (v for v in reversed(list(docs.values())) if v[0] == "PDF")
             )
-            document_url = e.get("extentUrl", source) if id == "ffessm-vol0" else source
+            document_url = clean_url(o.get("finalUrl", o["url"])) if id == "ffessm-vol0" else source
             pages = (r / folder / (id + ".txt")).read_text().split("\f")
             figure_pages = set()
             for n, pg in enumerate(pages, 1):

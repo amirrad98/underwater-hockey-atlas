@@ -1392,6 +1392,12 @@
           "httpStatus": 404,
           "title": "FFESSM",
           "method": "Playwright Chromium, rendered page"
+        },
+        {
+          "url": "https://web.archive.org/web/20251216181828id_/https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+          "effectiveUrl": "https://web.archive.org/web/20251216181828id_/https://hockeysub.ffessm.fr/uploads/media/docs/0001/13/1c0f8ab0b7c6c3f25bc2a04cd7e2956f71d047b8.pdf",
+          "checkedAt": "2026-11-26T07:42:01.099451+00:00",
+          "httpStatus": 200
         }
       ]
     },

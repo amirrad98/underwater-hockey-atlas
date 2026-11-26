@@ -402,3 +402,5 @@ During final review the guardian found that the French procedures article and ex
 Report 72 returned FAIL for A72-1 after verifying all six commands on 020a068. Report 73 passed the amended reconciliation plan and implementation preflight.
 
 Report 74 passed the edition correction and closed A72-1. The source entry and extent register distinguish the September 2025 original (46 pages) from the October 2026 successor (47 pages). All six checks passed, with 72 unit tests, 151 UI passes and one existing skip, 10 offline passes and 281,621 initial gzip bytes.
+
+Report 75 passed gates 7–8 for the round-two rating handoff on 8c949ff. A clean committed export passed typecheck and lint, 72 unit tests, the production build (241 entry chunks, 281,621 initial gzip bytes), 151 browser tests with one existing desktop skip, and all 10 offline tests. The French-edition finding A72-1 is closed. Universal R-MEDIA-1 coverage remains BLOCKED only for boa-intro and excluded-5. The guardian authorized an evidence checkpoint and the rating handoff under the owner's exception. The independent rater has yet to score this candidate.

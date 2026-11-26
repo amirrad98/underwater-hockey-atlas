@@ -320,3 +320,5 @@ M1-2 chapter summaries must preserve the original timestamp boundary, distinguis
 Round-two milestone review is complete. Reports 60–71 cover M1-1 through M1-5 and G1 through G4. Independent final review and validation of the committed candidate follow. Two source bodies remain owner decisions under the round-two exception.
 
 Reconcile the archived French procedures volume with the reading, source index, access and extent registers, README and provenance. Distinguish the September 2025 original (46 pages) from the October 2026 successor (47 pages), cite the original’s figures and verify both editions against the archive evidence.
+
+Report 75 passed the final round-two rating gates on 8c949ff after report 74 closed the French edition discrepancy. All nine round-two criteria are verified. Universal inspection of the two remaining originals awaits the owner decisions in STATUS.

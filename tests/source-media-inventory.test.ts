@@ -1,0 +1,36 @@
+import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import test from 'node:test';
+
+interface Asset { type: string; decision: string; title: string; url: string; subject: string }
+interface Review { id: string; inspection: string; media: Asset[]; attempts: { result: string; sha256?: string }[] }
+const reviews = JSON.parse(readFileSync('docs/evidence/media-inventory.json','utf8')) as Review[];
+const row = (id: string) => reviews.find(r => r.id === id)!;
+
+test('inventory identifies every canonical source and distinguishes unavailable editions', () => {
+  assert.deepEqual(reviews.map(r => r.id).sort(), readdirSync('content/entries').map(f => f.replace(/\.json$/, '')).sort());
+  for (const r of reviews) {
+    assert.ok(r.attempts.length, r.id);
+    for (const a of r.attempts.filter(a => a.result === 'PDF')) assert.match(a.sha256 ?? '', /^[0-9a-f]{64}$/);
+  }
+  assert.match(row('ffessm-vol0').inspection, /original unavailable/);
+  assert.equal(row('excluded-1').inspection, 'access gap');
+});
+
+test('source review includes hosted films and vector figures and excludes promotional chrome', () => {
+  for (const id of ['club-home', 'uwhportal', 'ckpg-2023', 'ckpg-2026']) {
+    assert.ok(row(id).media.some(a => a.type === 'video' && a.decision === 'watch card'),id);
+  }
+  assert.ok(row('club-home').media.some(a => a.title === 'Nationals highlight'));
+  for (const code of ['1A','1B','1C','1D','1E','3A']) {
+    assert.ok(row('cmas-rules-v13').media.some(a => a.title.startsWith('FIGURE ' + code + ' ')),code);
+  }
+  assert.ok(!row('uwhnews').media.some(a => /de PSP 2023/.test(a.title)));
+  assert.ok(!reviews.flatMap(r => r.media).some(a => /btn_go_gray|nophoto\.gif|QR-store-link-kindle|white instagram icon|spinner\._CB/i.test(a.title+' '+a.url)));
+});
+
+test('publisher review strips parked-domain trackers and excludes cross-sport promotions', () => {
+  assert.doesNotMatch(JSON.stringify(reviews), /[?&]impId=/i);
+  assert.ok(!row('fvas-course').media.some(m => /cabecerafvas|bannerpescadores|calendario2026/.test(m.url)));
+  assert.ok(row('fvas-course').media.some(m => /curso-intro-hockeysub/.test(m.url)));
+});

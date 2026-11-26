@@ -27,6 +27,8 @@ def save(path, data):
 def clean_url(url):
     if url.startswith('file:'):
         return 'archived publisher document'
+    if re.search(r'google.*(?:ad|doubleclick)|bentfish|postland\.site|park.*domain|sedoparking',url,re.I):
+        return url.split('?')[0]
     return url.split('#')[0]
 
 
@@ -54,12 +56,52 @@ def decorative(i, entry):
         # Map tiles, neighbouring landmarks, institutional chrome and related-publication teasers.
         return True
     if entry.startswith('treatise-fouls-'):
-        return not re.search(r'51|61|71|81|91', name.split('/')[-1]) or 'sprite' in name
+        return not re.search(r'treatise|gu[ií]a de faltas|guide (?:des|sur les) fautes', alt, re.I)
+    if entry=='excluded-4' and not re.search('hockey|pulpo|octopush|disco|guante',alt+' '+name):
+        return True
+    if re.search(r'btn_|nophoto|no[-_ ]image|spinner|qr[- ]code|instagram icon|go to |scroll to top|arrow[-_]|\.svg$|app.store|google.play|video poster|flagcdn|f00[0-9]\.jpg|captcha|userway|powered by|flag of|promo image',name+' '+alt,re.I):
+        return True
+    if name.endswith('.svg') and not re.search('drill|diagram|signal|formation',name):
+        return True
     if i['width'] and i['width'] <= 12:
         return True
     return bool(re.search(r'logo|sprite|favicon|avatar|icon[_./-]|loader|/vt$|/vt/|/maps/|/tiles/|spotlight-poi|marker|locat.*-map|/emoji|payment|paypal|facebook|instagram\.svg|twitter|youtube\.svg|pinterest|bluesky|syndication|/pixel|clear1x1|transparent\.|googletag|ytimg\.com|yt3\.|profile picture|sponsor|powered by|preload|euro options|howarth timber|sheffield international venues|nottingham building society|seal_volusion|springernature|loading|waiting\.\.\.', name+' '+alt, re.I)
                 or re.search(r'i\.ytimg\.com|maps\.google|gstatic\.com|gravatar\.com|servedbyadbutler|doubleclick\.net',i['url'])
                 or alt in {'facebook','instagram','twitter','home','menu image','bentfish','shopping cart','preload image'})
+
+
+def publisher_context(id, url, context):
+    """Use adjacent publisher labels and reviewed filename/section evidence."""
+    path=unquote(urlsplit(url).path).lower()
+    basename=path.split('/')[-1]
+    alt=context.get('alt','')
+    label=context.get('label','').split('\n')[0]
+    heading=context.get('heading','')
+    # These common page elements were also present on non-hockey landing pages.
+    if re.search(r'brand-|default-background|background-|cabecerafvas|bannerpescadores|calendario2026|postland|map-pin|button\d|shopping.cart|google-safe|site-blindado|fabricado-no-brasil|footer-toast|business-pug|ink_[0-9]|gift-wrapped|wavy-water|sale-sign|scuola_dipesc|comunicato_congepi|roadclosurewebbadge|preloader|fin[s]?wimming|asturiano|murena|anuncia-|admin-login|hqdefault|cover_issue_|unsplash-image|badge-google|badge-app|yt3\.|siteheader', path, re.I):
+        return None
+    if id in {'fvas-course','sportalsub'} and not re.search(r'hockey|uw[hf]|subacuaticos-colectivos|entrenador-colectivos',basename,re.I):
+        return None
+    if id in {'uwhnews','nz-policies','nz-ref-resources','usoa-home','ubc-facility','brazil-cbpds','excluded-6','uwhref-l3-assessment'}:
+        return None
+    if id in {'cmas-tv','cmas-footage-2026'} and ('eyJ' in url or basename.endswith('.svg')):
+        return None  # Programme artwork is represented by the replay itself.
+    if id in {'uwhnz-clubs','uwhnz-schools'} and re.search(r'98ee640d|c5988498|6b7fb2d1|e19528de|31612243|131bf926|369c302c',basename):
+        return None
+    if id=='uha-videos' and label=='Visit website' or basename in {'rtf.png','mpg.png','sport-nz.jpg','nzuw-assoc.jpg','uwh-portal.webp','auf.gif','australia.jpg','uwhbanner.png'}:
+        return None
+    if re.search(r'footer|sponsor|nav[-_ ]?icon|brand[-_ ]?logo|social[-_ ]?(link|button|icon)',context.get('class',''),re.I):
+        return None
+    for text in [label,heading]:
+        if text and text.lower() not in {'more info','visit website','picture','home','search','buscar','powered by'} and not text.startswith('http'):
+            return 'Illustration accompanying “'+text[:150]+'”'
+    groups={'dorsal-sticks':'Product image in Dorsal’s stick range','tuha-training':'Illustration accompanying the Tasmanian training notes',
+        'ffessm-ie':'Illustration in the initiator-coach course materials','act-club':'Photograph in ACT’s underwater hockey introduction',
+        'club-gear':'Illustration in the TimberWhales equipment section','chicago':'Image in the Chicago club introduction',
+        'asap-about':'Image in the equipment maker’s account of its hockey products','tuha-equipment':'Equipment shown by the Tasmanian association',
+        'club-home':'Image in the TimberWhales home or gallery page','uwhportal':'Event listing artwork',
+        'uha-states':'Illustration on the Australian association’s club listing','stirling-diy':'Illustration in the club FAQ'}
+    return groups.get(id,'Publisher supplies no individual caption or subject identification')
 
 
 def video(provider, url, title, summary, decision='watch card', **extra):
@@ -73,7 +115,7 @@ def channel_videos(r):
         p=read(r/'player'/(v['url'].split('v=')[-1]+'.json'))
         title=p['title'] or v['label']
         desc=p['description']
-        if re.search(r'apnée|nage avec palmes|finswimming|rugby subaquatique|tir sur cible', title, re.I):
+        if re.search(r'apnée|nage avec palmes|finswimming|rugby subaquatique|tir sur cible|de PSP', title, re.I):
             continue
         chapters=[s.strip() for s in desc.splitlines() if re.match(r'^\d{1,2}:\d{2}',s.strip())]
         if chapters:
@@ -96,6 +138,7 @@ def build(r):
         ('Back at practice','The club announces the return of practices and invites new members to try a session.'),
         ('Canadian nationals 2026','The team describes its second nationals appearance and reports scoring in every game.')]))
     pdf_labels=read(ROOT/'scripts/media_pdf_labels.json')
+    contexts=read(r/'context.json')
     rows=[]
     for f in sorted((ROOT/'content/entries').glob('*.json')):
         e=read(f);id=e['id'];source=e['attribution']['url'];publisher=e['attribution']['publisher']
@@ -110,18 +153,37 @@ def build(r):
                 observed=clean_url(o.get('finalUrl',o['url']))
                 attempts.append(dict(url=observed,checkedAt=o['checkedAt'],http=o.get('status'),result=kind,
                                      evidence=(o.get('title') or (o.get('error','').splitlines() or [''])[0] or kind)[:170]))
+                if kind=='PDF':
+                    pdf_path=p.with_suffix('.pdf')
+                    attempts[-1]['sha256']=hashlib.sha256(pdf_path.read_bytes()).hexdigest()
+                if id=='ffessm-vol0' and kind!='unavailable':
+                    attempts[-1]['edition']='October 2026 successor' if kind=='PDF' else 'Other federation page'
+                    if kind!='PDF': continue
                 if kind!='unavailable':
                     docs[observed]=(kind,o,folder)
         for v in e.get('embeds',[]):
             add(video(v['provider'].title(),v['watchUrl'],v['title'],v['summary'],'embed',embedUrl=v['embedUrl']))
         if id=='uwhnews':
             for v in channel_videos(r):add(v)
+        if id in {'chicago','stirling-diy'}:
+            existing={v['url']:v for v in assets.values() if v['type']=='video'}
+            for item in read(r/(id+'-playlist.json')):
+                title=item['title']
+                if 'Nina Dobrev' in title or item['url'] in existing:continue
+                vid=item['url'].split('v=')[1]
+                prior=next((v for entry in rows for v in entry['media'] if v['type']=='video' and v['url']==item['url']),None)
+                summary=prior['subject'] if prior else 'Listed by the club in its '+('referee training' if id=='chicago' else 'underwater hockey')+' playlist. Only the programme title is confirmed.'
+                add(video('YouTube',item['url'],title,summary,'embed',embedUrl='https://www.youtube-nocookie.com/embed/'+vid))
         for kind,o,folder in docs.values():
             if kind=='PDF':
                 continue
             for i in o['images']:
                 url=i['url']
                 if decorative(i,id) or not url.startswith('https://') and not url.startswith('http://'):
+                    excluded+=1;continue
+                context=next((c for c in contexts.get(id,[]) if c['url'].split('?')[0]==url.split('?')[0]),{})
+                context_title=publisher_context(id,url,context)
+                if context_title is None:
                     excluded+=1;continue
                 a=approved.get(url.split('/v1/')[0])
                 if a:
@@ -131,12 +193,15 @@ def build(r):
                              licence='TimberWhales project permission • public/club/RIGHTS.txt',credit=a['credit'],file=a['src'],decision='existing permitted club file'));continue
                 title=i.get('caption') or i['alt']
                 if not title or title.lower() in {'picture','image'}:
-                    title=unquote(urlsplit(url).path.split('/')[-1])[:95]
-                    if not title or len(title)>75 or re.fullmatch(r'[\w~.%_-]{27,}',title):
-                        title='Uncaptioned image on '+e['title']
+                    title=context_title
+                elif re.search(r'\.(?:gif|jpe?g|webp|png|svg)(?:$|\?)',title,re.I):
+                    title='Publisher image ('+title+')'
+                if not re.search(r'cdninstagram|fbcdn|[?&](?:id|image|file|src)=',url,re.I):
+                    url=url.split('?')[0]
                 if 'cdninstagram' in url or 'fbcdn.net' in url:
                     url=url.split('?')[0]
-                add(picture(url,title,publisher))
+                identity=re.sub(r'_(?:[0-9]+x[0-9]*|x[0-9]+)(?=\.)|-[0-9]+x[0-9]+(?=\.)','',url.split('?')[0])
+                assets.setdefault(('image',identity),picture(url,title,publisher))
             for l in o['links']:
                 u=l['url']
                 match=re.search(r'instagram\.com/(?:[^/]+/)?reel/([\w-]+)',u)
@@ -144,19 +209,39 @@ def build(r):
                     title,summary=reel_text[match[1]]
                     add(video('Instagram','https://www.instagram.com/reel/'+match[1]+'/',title,summary))
                 if 'tv.cmas.org/sportitem/' in u and l['label']:
-                    add(video('CMAS TV',u,l['label'],'CMAS lists this court replay in its age-group championship schedule. Playback may require an account.'))
+                    add(video('CMAS TV',u,l['label'],'CMAS lists this court replay in its 2026 Asian Championship schedule. Playback may require an account.'))
                 if id=='tasmania' and '.mp4' in u:
                     buzzer='buzzer' in u
                     add(video('Underwater Hockey Tasmania',u,'Timing system buzzer sounds' if buzzer else 'Underwater Hockey Tasmania promo',
                               'The association introduces the buzzer sounds for each grade.' if buzzer else 'The association presents its promotional film and credits Angus Ashton.'))
         if any(kind=='PDF' for kind,_,_ in docs.values()):
+            kind,o,folder=next((v for v in reversed(list(docs.values())) if v[0]=='PDF'))
+            document_url=e.get('extentUrl',source) if id=='ffessm-vol0' else source
+            pages=(r/folder/(id+'.txt')).read_text().split('\f')
+            figure_pages=set()
+            for n,pg in enumerate(pages,1):
+                if (id in {'unbc-history','ffessm-vol1','ffessm-vol0'} and
+                    (id=='unbc-history' or n>(20 if id=='ffessm-vol1' else 37))):
+                    continue
+                for line in pg.splitlines():
+                    caption=' '.join(line.split())
+                    if '...' in caption or not re.match(r'^(?:figure|figura|fig\.)[ -]*\d',caption,re.I): continue
+                    key=caption.split(':')[0]
+                    assets['figure',n,key]=picture(document_url+'#page='+str(n),caption,publisher)
+                    figure_pages.add(n)
             for obj,v in pdf[id].items():
+                if v['page'] in figure_pages:continue
                 subject=pdf_labels[v['digest']]
                 if subject:
-                    u=source+'#page='+str(v['page'])
+                    u=document_url+'#page='+str(v['page'])
                     m=picture(u,subject,publisher);m['object']=int(obj)
                     assets['pdf',obj]=m
                 else:excluded+=1
+        if id=='uwhportal':
+            link=next(l['url'] for l in read(r/'obs'/f.name)[-1]['links'] if 'uwh-hero-promo.mp4' in l['url'])
+            add(video('UWH Portal',link,'UWH Portal promotional film','The portal introduces underwater hockey with pool footage, including two gloved players holding up black and white sticks.'))
+        if id=='club-home':
+            add(video('UNBC TimberWhales',source,'Nationals highlight','The club labels its featured homepage clip as the team playing at nationals.'))
         if id.startswith('ckpg-'):
             add(video('CKPG Today',source,e['title'],e['summary']))
         if id=='club-gear':
@@ -171,7 +256,7 @@ def build(r):
                 u=next(u for u in urls if key in u)
                 add(video('UNBC TimberWhales',u,'2023–2024 gallery, clip '+str(item['n']),
                           {2:'Swimmers move above a marked pool lane while a player reaches along the bottom.',8:'A submerged camera looks along the lane markings toward swimmers in the distance.',10:'The camera looks across the surface toward teammates lined up at the edge of the pool.',16:'The club also identifies this underwater clip as a goal by a teammate at the May 2024 nationals.',22:'The team lines up shoulder to shoulder at the edge of the pool wearing masks and snorkels.',29:'A group runs from the beach into open water with mountains across the bay.'}[item['n']]))
-        rows.append(dict(id=id,source=source,inspection='source or publisher document inspected' if docs else 'access gap',
+        rows.append(dict(id=id,source=source,inspection=('original unavailable; successor inspected' if id=='ffessm-vol0' else 'source or publisher document inspected' if docs else 'access gap'),
                          attempts=attempts,excludedDecorativeOrUnrelated=excluded,media=list(assets.values())))
     supplemental_images(rows,r)
     return rows

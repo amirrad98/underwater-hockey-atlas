@@ -64,7 +64,7 @@ Acceptance criteria:
   reflected in the URL, and Evidence lists every raw catalog record of a deduplicated entry.
 - AC-M2-5 Browser test: site switch moves between club and wiki, exposes the current mode to
   assistive technology, and works with keyboard only.
-- AC-M2-6 Browser test: an embed issues no request to youtube/vimeo hosts before activation, then
+- AC-M2-6 (historical, superseded by R-EMBED-1 and R-EMBED-2 under D-4). Original browser test: an embed issues no request to youtube/vimeo hosts before activation, then
   shows an iframe with a title after activation; fallback link present.
 - AC-M2-7 Every R-COV-7 collection is rendered on at least one wiki route, asserted by a test that
   checks one item of each collection by its text.
@@ -379,3 +379,8 @@ Caps:
 
 Pass: ≥ 90 from the independent rater.
 
+### Milestone E verification details
+
+At 1440 and 390 px, count request events to youtube-nocookie.com, youtube.com (including subdomains) and player.vimeo.com before scrolling or opening a disclosure. Match broadcasts and the UWH NEWS source must each issue zero requests with their groups closed. The ungrouped fouls article may issue at most six for its 21 programmes. Confirm that opening a group and scrolling a player into view triggers a request. Record all six counts. Walk every inventoried route and compare each visible official frame with its ledger entry, including frames revealed in groups. Check social watch cards, the site switch and axe on media routes.
+
+Capture the WUHA L1 source, fouls article and an opened Match broadcasts group from the production build at both widths. Save all six in progress/103-direct-embeds and send a single receipt to the designated thread with paths, counts and guardian state. Run all six default validation commands on the committed candidate from a fresh RAM-disk export.

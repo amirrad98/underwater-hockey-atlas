@@ -435,3 +435,7 @@ Report 83 returned FAIL only for A83-1. Fifteen more match guides need the full-
 Report 85 passed A83-1. Screening all 170 substantive provider descriptions found 67 multi-match guides in total. Each now covers the full recording, including the 15 additional feeds. Two court-switching guides distinguish the minimum confirmed match count from repeated or contradictory chapter labels. All six remediation checks passed.
 
 Report 86 returned PASS at final gates 7–8 on c702222 and authorized the local completion commit. The six default checks passed on a clean export: typecheck, lint, 76 unit tests, a 241-entry production build with 281,617 initial gzip bytes, 155 UI passes with one existing desktop skip, and 10 offline passes. All 67 multi-match guides cover the full programme. Zero first-chapter-only broadcast summaries remain. The site has 138 distinct title-only programmes across 296 presentations and 15 clause-linked programmes across 144 presentations. All mandatory requirements are VERIFIED under the 2026-11-26 scope. The independent rating is pending.
+
+## Direct video embeds, 2026-11-27
+
+Report 87 returned FAIL at gates 1–2. E87-1 identified six missing traceability rows, two obsolete approvals and the superseded activation criterion. E87-2 identified missing numerical limits, the ungrouped check, a provider hostname, positive request verification and screenshot receipt criteria. The revised matrix and plan address both findings for preflight review.

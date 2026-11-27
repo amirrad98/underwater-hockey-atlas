@@ -1,5 +1,5 @@
 import { useEffect, useId, useState } from 'react';
-import { ExternalLink, Play } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import projection from './media-pages.json';
 
 interface Video {
@@ -48,31 +48,34 @@ function CreditedPicture({picture}: {picture: Picture}) {
 interface MediaProjection { pages: Record<string,string[]>; records: Record<string, Video | Picture> }
 const data = projection as MediaProjection;
 
-function VideoCard({ video }: { video: Video }) {
-  const [active, setActive] = useState(false);
-  const [online, setOnline] = useState(navigator.onLine);
-  useEffect(() => {
-    const update = () => {
-      setOnline(navigator.onLine);
-      if (!navigator.onLine) setActive(false);
-    };
-    addEventListener('online', update);
-    addEventListener('offline', update);
-    return () => {
-      removeEventListener('online', update);
-      removeEventListener('offline', update);
-    };
-  }, []);
+function VideoCard({ video, online, expanded = true }: { video: Video; online: boolean; expanded?: boolean }) {
   return <article className="wk-video" data-watch-url={video.url}>
     <h3>{video.title}</h3>
     {(!video.clause || video.showUploaderNote) && <p>{video.titleOnly && <small>Title only · </small>}{video.subject}</p>}
     {video.playbackNote && <p>Provider status · {video.playbackNote}</p>}
-    {video.embedUrl && (active && online
-      ? <iframe src={video.embedUrl} title={video.title} allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
-      : <button disabled={!online} onClick={() => setActive(true)}><Play size={16} /> {online ? 'Load video' : 'Video requires a connection'}</button>)}
+    {expanded && video.embedUrl && (online
+      ? <iframe
+          src={video.embedUrl}
+          title={video.title}
+          loading="lazy"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+          referrerPolicy="strict-origin-when-cross-origin"
+        />
+      : <p>Video requires a connection</p>)}
     <a href={video.url} target="_blank" rel="noreferrer">Watch on {video.provider} <ExternalLink size={14} /></a>
     {video.clause && <p><a href={'#/atlas/wiki/source/cmas-rules-v13?view=reading&clause=' + video.clause}>Rule {video.clause}</a> · {video.clauseText}</p>}
   </article>;
+}
+
+function VideoGroup({ name, videos, searching, online }: {
+  name: string; videos: Video[]; searching: boolean; online: boolean;
+}) {
+  const [expanded, setExpanded] = useState(searching);
+  return <details className="wk-video-group" open={expanded} onToggle={event => setExpanded(event.currentTarget.open)}>
+    <summary>{name} <span>({videos.length})</span></summary>
+    {videos.map(video => <VideoCard key={video.url} video={video} online={online} expanded={expanded} />)}
+  </details>;
 }
 
 export default function PageMedia({route}: {route:string}) {
@@ -80,6 +83,16 @@ export default function PageMedia({route}: {route:string}) {
 }
 
 function MediaList({ route }: { route: string }) {
+  const [online, setOnline] = useState(navigator.onLine);
+  useEffect(() => {
+    const update = () => setOnline(navigator.onLine);
+    addEventListener('online', update);
+    addEventListener('offline', update);
+    return () => {
+      removeEventListener('online', update);
+      removeEventListener('offline', update);
+    };
+  }, []);
   const [query,setQuery] = useState('');
   const label = useId();
   const ids = data.pages[route];
@@ -109,12 +122,9 @@ function MediaList({ route }: { route: string }) {
         <input type="search" value={query} onChange={e => setQuery(e.target.value)} />
       </label>}
       {grouped ? [...groups].sort(([a],[b]) => Number(a.startsWith('Other ')) - Number(b.startsWith('Other ')) || a.localeCompare(b)).map(([name,items]) =>
-        <details className="wk-video-group" key={name + query} open={Boolean(query.trim())}>
-          <summary>{name} <span>({items.length})</span></summary>
-          {items.sort((a,b) => Number(Boolean(a.titleOnly)) - Number(Boolean(b.titleOnly)))
-            .map(item => <VideoCard key={item.url} video={item} />)}
-        </details>
-      ) : filtered.map(item => <VideoCard key={item.url} video={item} />)}
+        <VideoGroup key={name + query} name={name} searching={Boolean(query.trim())} online={online}
+          videos={items.sort((a,b) => Number(Boolean(a.titleOnly)) - Number(Boolean(b.titleOnly)))} />
+      ) : filtered.map(item => <VideoCard key={item.url} video={item} online={online} />)}
       {!filtered.length && <p>No matching videos.</p>}
     </section>}
   </div>;

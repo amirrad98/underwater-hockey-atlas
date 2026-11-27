@@ -321,8 +321,7 @@ header .site-switch a[aria-current] {
   border-radius: 6px;
   background: var(--tw-foam);
 }
-.wk-view button,
-.wk-video button {
+.wk-view button {
   display: inline-flex;
   gap: 6px;
   align-items: center;
@@ -334,8 +333,7 @@ header .site-switch a[aria-current] {
   background: transparent;
   border-radius: 4px;
 }
-.wk-view button[aria-pressed='true'],
-.wk-video button {
+.wk-view button[aria-pressed='true'] {
   color: #fff;
   background: var(--tw-navy);
 }
@@ -421,6 +419,7 @@ header .site-switch a[aria-current] {
   font-size: 0.87rem;
 }
 .wk-video {
+  max-width: 72ch;
   border-top: 1px solid #c9dce8;
   padding: 16px 0;
 }
@@ -429,7 +428,6 @@ header .site-switch a[aria-current] {
 }
 .wk-video a {
   display: inline-block;
-  margin-left: 12px;
 }
 .wk-video iframe {
   width: 100%;

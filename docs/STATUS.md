@@ -439,3 +439,5 @@ Report 86 returned PASS at final gates 7–8 on c702222 and authorized the local
 ## Direct video embeds, 2026-11-27
 
 Report 87 returned FAIL at gates 1–2. E87-1 identified six missing traceability rows, two obsolete approvals and the superseded activation criterion. E87-2 identified missing numerical limits, the ungrouped check, a provider hostname, positive request verification and screenshot receipt criteria. The revised matrix and plan address both findings for preflight review.
+
+Report 88 passed gates 1–2 on 3564009 and closed E87-1 and E87-2.

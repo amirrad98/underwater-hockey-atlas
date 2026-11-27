@@ -432,6 +432,9 @@ header .site-switch a[aria-current] {
 .wk-video iframe {
   width: 100%;
   aspect-ratio: 16/9;
+  margin-block: .75rem;
+  border-radius: 5px;
+  background: #101820;
   border: 0;
   display: block;
 }

@@ -337,3 +337,45 @@ Retain the existing rubric and budgets. Under the owner's dated decision recorde
 M2-1 final semantic check. Inventory the full descriptions of substantive programmes for additional multi-match guides, including scored fixtures and commentary that switches courts. For every such feed, use the complete guide and describe the event, count and representative matches. Where a feed revisits matches or has contradictory labels, distinguish confirmed fixtures and the evidence limit. Preserve the earlier exact timestamp assertions. Separately identify panel discussion and cover its full topic range. Test the additional guide IDs and reject one-opening-score summaries independently of the former first-chapter wording.
 
 Round-three verification is complete. Reports 76–82 passed the plan and initial corrections. Report 83 found additional opening-score summaries. Reports 84–85 approved and verified their correction, and report 86 passed final gates 7–8 for the amended project. The original rubric remains in force for independent rating.
+
+## Direct video embeds amendment, 2026-11-27
+
+Source: the owner's request of 2026-11-27, recorded verbatim in DECISIONS D-4 and SPEC §Direct video embeds amendment (R-EMBED-1 to R-EMBED-6).
+
+### Milestone E (a single milestone)
+
+1. Change VideoCard in src/wiki/PageMedia.tsx to render the iframe directly:
+   - `loading="lazy"`;
+   - an allow list such as `accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share`, with autoplay off;
+   - `allowFullScreen`, the existing referrerPolicy and the title;
+   - the "Watch on…" link;
+   - the offline fallback text "Video requires a connection".
+2. Update the .wk-video CSS in src/wiki/wiki.css for a 16:9 frame in the card. There must be no overflow at 390 px, and the frame stays inside the readable column at 1440 px.
+3. Replace tests/embedded-wiki.spec.ts "official players wait for activation…" with a direct-frame test: frame present without a click, first iframe title, lazy loading. Keep its site-switch keyboard assertions.
+4. Add a request-count browser test for Match broadcasts and the UWH NEWS source at 1440 and 390 px, run before scrolling and before opening groups. Record the observed counts in the evidence. Add an offline assertion that the fallback text replaces the frame.
+5. Update the README, PROVENANCE and public/media/RIGHTS.md wording ("click-to-load"), and any other reader text or test that promises nothing loads before a click.
+6. Update TRACEABILITY with R-EMBED-1 to 6 and the amended R-COV-6 and R-MEDIA-2.
+
+Binary acceptance:
+- no "Load video" button anywhere;
+- every official video card on the walked routes has an iframe with a valid embed host and `loading="lazy"`;
+- the request counts are bounded and tested;
+- the offline fallback is tested;
+- all six default commands pass from a clean RAM-disk export.
+
+### Rubric for this amendment (may only be made stricter)
+
+100 points:
+- Function, 35: frames render directly on every route with videos; offline fallback.
+- Performance, 20: request counts proven; budgets held.
+- Regressions, 20: all six commands pass from a clean export; club and atlas routes unchanged.
+- Docs/traceability, 15: owner decision recorded; SPEC and TRACEABILITY amended; guardian PASS.
+- Design, 10.
+
+Caps:
+- a failing command: ≤ 69;
+- all players loading eagerly on a large page: ≤ 79;
+- guardian FAIL or BLOCKED: ≤ 89.
+
+Pass: ≥ 90 from the independent rater.
+

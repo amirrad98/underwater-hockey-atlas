@@ -73,3 +73,12 @@ Keep the individual programmes on Match broadcasts. A reader can search for a co
 For collections with 24 or more programmes, show counted event or season disclosures. Begin with the lists closed. A title search reveals the matching programmes in context. Within a group, place recordings with an editorial description before title-only listings, retaining the source order within each set.
 
 The Rules & refereeing category and its selected rules collection also use collapsed topic groups. A reader can open the group for starts, scoring, infringements or officials, or search across the whole list. French broadcasts use their stated year, season or edition when available. The remaining French group names explicitly say that the season is unspecified.
+
+## D-4 Direct video embeds, decided 2026-11-27 by the owner
+
+Owner request (verbatim, 2026-11-27): "Can you embed the videos, frame-like YouTube frame, into the web instead of having a load video button?"
+
+This owner decision reverses the click-to-load design of R-COV-6 and R-MEDIA-2. YouTube and Vimeo programmes now show their official player frame directly, using youtube-nocookie.com/embed or player.vimeo.com/video. Each frame is lazily loaded so that pages with hundreds of programmes do not load every player at once. Large sets also stay inside closed group disclosures. The planner accepts the consequence: once a frame scrolls into view, the reader's browser contacts the video provider without a click. The privacy-enhanced YouTube host is retained.
+
+Instagram, Facebook and TikTok videos remain labelled "Watch on…" cards. These platforms offer no official player that works without loading their third-party scripts. The owner's 2026-11-26 decision also keeps the club's own reels and club-site videos as links.
+

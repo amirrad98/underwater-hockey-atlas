@@ -72,8 +72,9 @@ architecture note under `research/`.
 - **R-COV-6** Official players: every video item in coaching `mediaLinks` and every YouTube/Vimeo
   video that an entry's source page itself publishes and that the builder identified is embedded on
   that entry with an official embed URL (`youtube-nocookie.com/embed/…` or `player.vimeo.com/video/…`),
-  click-to-load (no third-party request before the reader activates it), a title, and a plain
-  outbound fallback link. Each embed has a written summary of what the video shows.
+  shown directly as a lazily loaded player frame (amended 2026-11-27 by the owner's direct-embed
+  decision, DECISIONS D-4; previously click-to-load), a title, and a plain outbound fallback link.
+  Each embed has a written summary of what the video shows.
 - **R-COV-7** Supplementary research content is rendered locally inside the wiki taxonomy: coaching
   chapters, practice cards, diagram specs (as original SVG diagrams or accessible text equivalents),
   equipment checklist, quality flags; rules wiki sections, quality findings and gaps; world national
@@ -173,8 +174,22 @@ architecture note under `research/`.
 > "now go through all the sources and add the images and also embed the videos in the related page"
 
 - R-MEDIA-1. Account for all 241 entries. Visit the actual source of each entry in Playwright Chromium, including PDFs, except for the two permanent documented gaps approved by the owner on 2026-11-26: boa-intro and excluded-5. Preserve their access notes and retrieval, archive and publisher-equivalent attempts in the ledger. Inventory every underwater hockey image and video, with entry ID, type, provider/URL, title, observed subject, licence and decision. Aggregate decorative exclusions. Record retrieval failures and retries separately from sources inspected.
-- R-MEDIA-2. Place every publisher-provided YouTube or Vimeo programme on its source entry with a validated privacy-enhanced click-to-load player, evidenced description (identify title-only evidence) and provider fallback. Give other video platforms a labelled watch card and summary without loading their scripts.
+- R-MEDIA-2. Place every publisher-provided YouTube or Vimeo programme on its source entry with a validated privacy-enhanced player frame shown directly and lazily loaded (owner decision of 2026-11-27, DECISIONS D-4; previously click-to-load), evidenced description (identify title-only evidence) and provider fallback. Give other video platforms a labelled watch card and summary without loading their scripts.
 - R-MEDIA-3. Place videos on every clearly related lesson, article, drill, sequence, glossary and suitable category/collection page. Record each exact route and editorial reason.
 - R-MEDIA-4. Include every relevant clearly reusable image, using exact, verified public domain, CC, existing scoped permission or original authorship evidence. Respect all applicable terms including NC, SA and ND. Record source, credit, licence/version/URL, modifications, dimensions, file, visually verified alt and caption. Display credit and licence on the entry and genuinely related pages. Keep refused images at their source and document each refusal. Add no new club images outside the existing permission.
 - R-MEDIA-5. Store each newly added image once under public/media/<entry-id>/ as WebP or JPEG, ≤250 KB per file and ≤20 MB collectively. Render local images lazily with intrinsic dimensions. Test file/ledger parity, third-party image requests, safe embed/ledger identity, every related placement in a browser and axe serious/critical violations. Preserve all six default validation commands, existing offline and JS budgets, safety notices and routes.
 - R-MEDIA-6. Update README, PROVENANCE and public/media/RIGHTS.md with counts and licences. Complete the four local milestones, independent guardian gates, progress screenshots and handoffs, then validate the committed candidate on a clean RAM-disk export before rating.
+
+## Direct video embeds amendment, 2026-11-27
+
+> "Can you embed the videos, frame-like YouTube frame, into the web instead of having a load video button?"
+
+Owner request of 2026-11-27, recorded in DECISIONS D-4. It amends R-COV-6 and R-MEDIA-2 above.
+
+- R-EMBED-1. Every YouTube or Vimeo card on every route renders its official player frame (`iframe`) directly, with no "Load video" button. Each frame keeps the `youtube-nocookie.com/embed/…` or `player.vimeo.com/video/…` URL, `title`, `allowFullScreen`, the existing `referrerPolicy` and the "Watch on…" link. It also sets `loading="lazy"` and an `allow` list suited to the official players, with autoplay off.
+- R-EMBED-2. Pages with large video sets must not load all players at once. Lazy frames and closed group disclosures limit the initial player requests. A browser test counts player requests (youtube-nocookie.com and player.vimeo.com) before scrolling and before any group opens, on the Match broadcasts category and the UWH NEWS source at 1440 and 390 px. Each count must be a small bounded number. The build, precache and club-home initial JS budgets (≤ 379,203 gzip bytes) still hold.
+- R-EMBED-3. When `navigator.onLine` is false, the card shows "Video requires a connection" in place of the frame. `npm run test:offline` passes.
+- R-EMBED-4. Instagram, Facebook and TikTok videos stay as labelled "Watch on…" cards, because those platforms have no official player that works without third-party scripts.
+- R-EMBED-5. Remove or update every reader-facing statement and test that promises nothing loads until a click. That includes the "click-to-load" wording in README, PROVENANCE and public/media/RIGHTS.md. Tests are replaced, not weakened. The new player test asserts the frame without a click, the first player's iframe title, and lazy loading.
+- R-EMBED-6. The frame looks like a normal 16:9 YouTube embed inside the card, with no horizontal overflow at 390 px. At 1440 px it stays within the readable column. Axe reports no serious or critical violations on video routes.
+

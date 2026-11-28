@@ -449,3 +449,7 @@ The six production captures are in docs/screenshots/progress/103-direct-embeds. 
 ### Known follow-ups for the owner
 
 The live cross-origin axe scan found three issues in YouTube’s player. The title control (.ytmVideoInfoVideoTitle) failed aria-allowed-attr (critical), the player container (#movie_player) failed aria-prohibited-attr (serious), and the channel avatar (.ytmVideoInfoChannelAvatar) failed button-name (critical). YouTube controls that markup. Each card retains its labelled “Watch on…” alternative. The site audit covers atlas markup, including the player iframe elements. The live scan and screenshots establish frame loading and rendering. Playback availability for an individual programme depends on its publisher.
+
+### Guardian review
+
+Report 89 passed the planning and changed-requirement gates for the planner’s R-EMBED-6 clarification at 9921c9c. The milestone runtime review follows separately.

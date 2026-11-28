@@ -18,3 +18,16 @@ No other agent has been started.
 ## Parts
 
 Implementation began after report 97 (PASS at 4ce1c7e).
+
+### Part 1: court, formation and legend
+
+- Commit: 3432a2df3ef99c026f93c1c2d6dae55ac76dd34e
+- `git branch --show-current` at commit: feat/coach-whiteboard
+- `git rev-parse HEAD` at commit: 3432a2df3ef99c026f93c1c2d6dae55ac76dd34e
+- Screenshots: docs/screenshots/progress/104-coach-whiteboard/part1-court-formation-1180x820.png, docs/screenshots/progress/104-coach-whiteboard/part1-court-formation-820x1180.png, docs/screenshots/progress/104-coach-whiteboard/part1-court-formation-390x844.png
+- Progress message (t3_thread_send to d30450c9-5255-403c-92a8-5b6bed7c84a5, mode queue), receipt messageId `message:mcp:3477f94c-d959-4f8c-8018-7407fa2c0596:thread-send:d670f2d2-cf9f-470a-821b-b82e391d8c00`, runId `run:thread:d30450c9-5255-403c-92a8-5b6bed7c84a5:ordinal:120`. Text:
+
+  > Coach whiteboard progress, part 1 of 6 (court, 1-3-2 Strike formation and legend), commit 3432a2d on feat/coach-whiteboard. Guardian gates 1–2 passed in report 97 after reports 92–96 failed and were fixed. The route #/atlas/whiteboard shows an original SVG court with the default formation, puck, three arrows and legend. 12 unit tests and 12 browser tests pass in four projects (1440, 390, 1180×820 touch, 820×1180 touch). Screenshots:
+  > - docs/screenshots/progress/104-coach-whiteboard/part1-court-formation-1180x820.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part1-court-formation-820x1180.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part1-court-formation-390x844.png

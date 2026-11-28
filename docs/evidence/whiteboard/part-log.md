@@ -15,6 +15,7 @@ Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended imme
 | 7 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1 and 6, plan revision 7 at e681724 | 98-whiteboard-plan-revision-7.md (FAIL) |
 | 8 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1 and 6, plan revision 8 | 99-whiteboard-plan-revision-8.md (FAIL) |
 | 9 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1 and 6, plan revision 9 | 100-whiteboard-plan-revision-9.md (PASS at 70ce682) |
+| 10 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 10 | 101-whiteboard-plan-revision-10.md (pending) |
 
 No other agent has been started.
 

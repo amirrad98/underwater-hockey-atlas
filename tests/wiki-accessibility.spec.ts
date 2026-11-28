@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
+import { auditAtlas } from './official-players';
 import index from '../src/wiki/source-index.json' with { type: 'json' };
 import { articles, resources } from '../src/data';
 import { sourceForUrl, entryHref, subSlug } from '../src/wiki/navigation';
@@ -25,7 +25,7 @@ test('axe finds no serious or critical violations on club and wiki reading route
   ]) {
     await page.goto(base + '#/' + route);
     await page.locator(selector).first().waitFor();
-    const result = await new AxeBuilder({ page }).analyze();
+    const result = await auditAtlas(page);
     for (const v of result.violations.filter(
       (v) => v.impact === 'serious' || v.impact === 'critical',
     ))

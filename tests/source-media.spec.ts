@@ -1,4 +1,4 @@
-import AxeBuilder from "@axe-core/playwright";
+import { auditAtlas } from './official-players';
 
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
@@ -72,7 +72,7 @@ test('each source and related page presents its inventoried players and watch li
   test.setTimeout(240000);
   const remote: string[] = [];
   page.on('request', request => {
-    if (request.frame() === page.mainFrame() && request.resourceType() === 'image' && /^https?:/.test(request.url()) && new URL(request.url()).hostname !== '127.0.0.1') {
+    if (request.resourceType() === 'image' && request.frame() === page.mainFrame() && /^https?:/.test(request.url()) && new URL(request.url()).hostname !== '127.0.0.1') {
       remote.push(request.url());
     }
   });
@@ -97,6 +97,11 @@ test('each source and related page presents its inventoried players and watch li
       expected.sort((a,b) => a.url.localeCompare(b.url));
     }
     expect(actual,route).toEqual(expected);
+    const unavailable = await cards.locator('iframe').evaluateAll(frames => frames.filter(frame =>
+      frame.tabIndex < 0 || frame.closest('[hidden], [inert], [aria-hidden="true"]') ||
+      !frame.checkVisibility() || frame.getBoundingClientRect().width === 0
+    ).map(frame => frame.title));
+    expect(unavailable, route).toEqual([]);
     const valid = cards.locator('iframe[allowfullscreen][referrerpolicy="strict-origin-when-cross-origin"][allow~="picture-in-picture;"]:not([allow*="autoplay"])');
     await expect(valid).toHaveCount(official.length);
   }
@@ -157,7 +162,7 @@ for (let i=0;i<mediaRoutes.length;i+=8) {
     for (const route of mediaRoutes.slice(i,i+8)) {
       await page.goto('/underwater-hockey-atlas/'+route);
       await page.locator('.wk-page-media').waitFor();
-      const result=await new AxeBuilder({page}).analyze();
+      const result=await auditAtlas(page);
       expect(result.violations.filter(v=>v.impact==='critical'||v.impact==='serious').map(v=>[v.id,v.nodes.map(n=>n.target)]),route).toEqual([]);
     }
   });

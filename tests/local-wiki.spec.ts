@@ -1,11 +1,19 @@
 import { test, expect } from '@playwright/test';
+import { officialEmbedUrl } from './official-players';
 import { wikiCatalog, resolveArticleId } from '../src/wiki/catalog';
 import { clubProfile } from '../src/club-profile';
 import { clubSectionPage } from '../src/club-pages';
 
 test('expanded lessons render their full teaching body and optional evidence locally', async ({ page }) => {
   const external: string[] = [];
-  page.on('request', request => { if (!new URL(request.url()).hostname.match(/^(127\.0\.0\.1|localhost)$/)) external.push(request.url()); });
+  // Only official frame navigations are permitted to leave the local lesson.
+  // Stop their responses so provider-owned subresources do not enter this walk.
+  await page.route(officialEmbedUrl, route => route.abort());
+  page.on('request', request => {
+    if (new URL(request.url()).origin === 'http://127.0.0.1:4173') return;
+    if (request.isNavigationRequest() && officialEmbedUrl.test(request.url()) && request.frame().parentFrame() === page.mainFrame()) return;
+    external.push(request.url());
+  });
   for (const chapter of wikiCatalog.chapters) {
     await page.goto(`/underwater-hockey-atlas/#/atlas/wiki/${resolveArticleId(chapter.id)}`);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(chapter.title);

@@ -16,7 +16,7 @@ Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended imme
 | 8 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1 and 6, plan revision 8 | 99-whiteboard-plan-revision-8.md (FAIL) |
 | 9 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1 and 6, plan revision 9 | 100-whiteboard-plan-revision-9.md (PASS at 70ce682) |
 | 10 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 10 | 101-whiteboard-plan-revision-10.md (FAIL) |
-| 11 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 11 at bc6c150 | 102-whiteboard-plan-revision-11.md (pending); isolation before: HEAD and feat/coach-whiteboard = the commit that adds this row, main a6fc7ab, feat/embedded-wiki 2fba9f3, git status clean |
+| 11 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 11 at bc6c150 | 102-whiteboard-plan-revision-11.md (FAIL); isolation after: HEAD 3946fa4, feat/coach-whiteboard 3946fa4, main a6fc7ab, feat/embedded-wiki 2fba9f3, `git status --porcelain` shows only `?? docs/evidence/guardian/102-whiteboard-plan-revision-11.md`; isolation before: HEAD and feat/coach-whiteboard = the commit that adds this row, main a6fc7ab, feat/embedded-wiki 2fba9f3, git status clean |
 
 No other agent has been started.
 

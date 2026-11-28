@@ -21,7 +21,7 @@ Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended imme
 | 13 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 13 | 104-whiteboard-plan-revision-13.md (FAIL); isolation after, one command before any change: `HEAD d4f6fb8 feat/coach-whiteboard d4f6fb8 main a6fc7ab feat/embedded-wiki 2fba9f3`, `git status --porcelain` → `?? docs/evidence/guardian/104-whiteboard-plan-revision-13.md`; isolation before (correction, W104-3: printed after the commit, as HEAD d4f6fb8, main a6fc7ab, feat/embedded-wiki 2fba9f3, status clean; `feat/coach-whiteboard` not printed): HEAD = the commit that adds this row (child of e432ca5), main a6fc7ab, feat/embedded-wiki 2fba9f3, git status clean |
 | 14 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 14 | 105-whiteboard-plan-revision-14.md (FAIL); isolation records appended below the table (correction, W105-1: the row first said the before-record was committed with it; it was not, it was kept outside the tree and quoted in the task) |
 | 15 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 15 | 106-whiteboard-plan-revision-15.md (FAIL); isolation records in the section below |
-| 16 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 16 | 107-whiteboard-plan-revision-16.md (pending); isolation records in the section below, by the AC-W-18 procedure |
+| 16 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 16 | 107-whiteboard-plan-revision-16.md (PASS at e56f8f4); isolation records in the section below |
 
 No other agent has been started.
 
@@ -77,3 +77,8 @@ Implementation began after report 97 (PASS at 4ce1c7e).
 
 - Before (one command, full SHAs, after commit d11ed31, before delegation; kept in /Volumes/CoachRAM/iso-before-15.txt and quoted in the task): `HEAD d11ed3144a9eb94f94866bf7130584cb2488ea8a feat/coach-whiteboard d11ed3144a9eb94f94866bf7130584cb2488ea8a main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
 - After (one command, full SHAs, before any change): `HEAD d11ed3144a9eb94f94866bf7130584cb2488ea8a feat/coach-whiteboard d11ed3144a9eb94f94866bf7130584cb2488ea8a main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: [?? docs/evidence/guardian/106-whiteboard-plan-revision-15.md]`
+
+### Isolation records for review 16 (report 107)
+
+- Before (one command, full SHAs, after commit e56f8f4, before delegation; kept in /Volumes/CoachRAM/iso-before-16.txt and quoted in the task): `HEAD e56f8f4a369be010f7bea074bd01e59c6a135a83 feat/coach-whiteboard e56f8f4a369be010f7bea074bd01e59c6a135a83 main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
+- After (one command, full SHAs, before any change): `HEAD e56f8f4a369be010f7bea074bd01e59c6a135a83 feat/coach-whiteboard e56f8f4a369be010f7bea074bd01e59c6a135a83 main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: [?? docs/evidence/guardian/107-whiteboard-plan-revision-16.md]`

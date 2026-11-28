@@ -22,6 +22,7 @@ Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended imme
 | 14 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 14 | 105-whiteboard-plan-revision-14.md (FAIL); isolation records appended below the table (correction, W105-1: the row first said the before-record was committed with it; it was not, it was kept outside the tree and quoted in the task) |
 | 15 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 15 | 106-whiteboard-plan-revision-15.md (FAIL); isolation records in the section below |
 | 16 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 16 | 107-whiteboard-plan-revision-16.md (PASS at e56f8f4); isolation records in the section below |
+| 17 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 17 | 108-whiteboard-plan-revision-17.md (pending); isolation records in the section below |
 
 No other agent has been started.
 

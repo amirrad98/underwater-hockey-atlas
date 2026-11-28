@@ -1,0 +1,465 @@
+{
+  "config": {
+    "argv": [
+      "/opt/homebrew/Cellar/node/24.4.0/bin/node",
+      "/Volumes/CoachRAM/baseline/node_modules/.bin/playwright",
+      "test",
+      "-c",
+      "playwright.offline.config.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/Volumes/CoachRAM/baseline/playwright.offline.config.ts",
+    "rootDir": "/Volumes/CoachRAM/baseline/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 6
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Volumes/CoachRAM/baseline/test-results/offline",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "offline-desktop",
+        "name": "offline-desktop",
+        "testDir": "/Volumes/CoachRAM/baseline/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "offline*.e2e.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Volumes/CoachRAM/baseline/test-results/offline",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "offline-mobile",
+        "name": "offline-mobile",
+        "testDir": "/Volumes/CoachRAM/baseline/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "offline*.e2e.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 6,
+    "webServer": {
+      "command": "npm run preview -- --host 127.0.0.1 --port 4197 --strictPort",
+      "url": "http://127.0.0.1:4197/underwater-hockey-atlas/",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "offline-budget.e2e.ts",
+      "file": "offline-budget.e2e.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "actual club homepage JavaScript fits the 379203-byte compressed budget",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-desktop",
+              "projectName": "offline-desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 856,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Club home requested 1 JavaScript file(s), 281617 gzip bytes.\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:47.507Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "725ac595beed59521c9f-af81a7f4e5b2617d3f73",
+          "file": "offline-budget.e2e.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "actual club homepage JavaScript fits the 379203-byte compressed budget",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-mobile",
+              "projectName": "offline-mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 822,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Club home requested 1 JavaScript file(s), 281617 gzip bytes.\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:47.496Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "725ac595beed59521c9f-22e796ddaa6e4f901f1f",
+          "file": "offline-budget.e2e.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "offline-update.e2e.ts",
+      "file": "offline-update.e2e.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "a worker update and refresh use the new shell and assets, including offline",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-desktop",
+              "projectName": "offline-desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2175,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:47.523Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "31587cbc0f6fc3b742ae-b42da041bf1f4c0e2985",
+          "file": "offline-update.e2e.ts",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "a worker update and refresh use the new shell and assets, including offline",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-mobile",
+              "projectName": "offline-mobile",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 4,
+                  "status": "passed",
+                  "duration": 2197,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:47.518Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "31587cbc0f6fc3b742ae-9d49bd0250e3be6dac7b",
+          "file": "offline-update.e2e.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "offline.e2e.ts",
+      "file": "offline.e2e.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "first load stores all core routes and local assets for offline reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-desktop",
+              "projectName": "offline-desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4972,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:47.511Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a230fad8bc30b7a11934-2d1e900255dffa2b6d94",
+          "file": "offline.e2e.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "worker updates delete only this project’s old caches",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-desktop",
+              "projectName": "offline-desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2292,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:52.648Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a230fad8bc30b7a11934-b0f3b2f20b35c937e056",
+          "file": "offline.e2e.ts",
+          "line": 78,
+          "column": 1
+        },
+        {
+          "title": "unvisited source, evidence, library and category are available offline",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-desktop",
+              "projectName": "offline-desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2506,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:54.949Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a230fad8bc30b7a11934-1a3d7edd5e26fb94231c",
+          "file": "offline.e2e.ts",
+          "line": 92,
+          "column": 1
+        },
+        {
+          "title": "first load stores all core routes and local assets for offline reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-mobile",
+              "projectName": "offline-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 5022,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:47.531Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a230fad8bc30b7a11934-835d62801d4414fb4170",
+          "file": "offline.e2e.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "worker updates delete only this project’s old caches",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-mobile",
+              "projectName": "offline-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 2283,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:52.668Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a230fad8bc30b7a11934-d6359121338b8dbb3480",
+          "file": "offline.e2e.ts",
+          "line": 78,
+          "column": 1
+        },
+        {
+          "title": "unvisited source, evidence, library and category are available offline",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "offline-mobile",
+              "projectName": "offline-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 2499,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T09:41:54.957Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a230fad8bc30b7a11934-1f629bb5e44d8a522a5b",
+          "file": "offline.e2e.ts",
+          "line": 92,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T09:41:46.753Z",
+    "duration": 10767.698,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

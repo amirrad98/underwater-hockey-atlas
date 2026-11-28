@@ -95,3 +95,17 @@ Implementation began after report 97 (PASS at 4ce1c7e).
   > - docs/screenshots/progress/104-coach-whiteboard/part4-arrows-pen-1180x820.png
   > - docs/screenshots/progress/104-coach-whiteboard/part4-arrows-pen-820x1180.png
   > - docs/screenshots/progress/104-coach-whiteboard/part4-arrows-pen-390x844.png
+
+### Part 5: saving, reload and export
+
+- Commit: e0edadcdad386fe0b9610c5eb298f9cfefd02931
+- `git branch --show-current` at commit: feat/coach-whiteboard
+- `git rev-parse HEAD` at commit: e0edadcdad386fe0b9610c5eb298f9cfefd02931
+- Screenshots: docs/screenshots/progress/104-coach-whiteboard/part5-save-export-1180x820.png, docs/screenshots/progress/104-coach-whiteboard/part5-save-export-820x1180.png, docs/screenshots/progress/104-coach-whiteboard/part5-save-export-390x844.png; export sample docs/screenshots/progress/104-coach-whiteboard/export-sample.png
+- Progress message (t3_thread_send to d30450c9-5255-403c-92a8-5b6bed7c84a5, mode queue), receipt messageId `message:mcp:c1338253-2d7a-4a39-b6a1-c9b8add4d26a:thread-send:46634200-b7bb-483a-a908-46f56b1a259d`, runId `run:thread:d30450c9-5255-403c-92a8-5b6bed7c84a5:ordinal:128`. Text:
+
+  > Coach whiteboard progress, part 5 of 6 (saving, reload and export), commit e0edadc on feat/coach-whiteboard. The board is kept on the device and comes back on reload; Boards saves named boards, loads and deletes them; damaged saved data is skipped with a notice; and the page keeps working when storage is blocked or full (it says "Could not save on this device."). Export image downloads a PNG of the board with the legend; the test decodes it and checks the court, a moved player, the arrows, every legend symbol and label, and the position key. 112 browser tests pass in four projects. Screenshots and an export sample:
+  > - docs/screenshots/progress/104-coach-whiteboard/part5-save-export-1180x820.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part5-save-export-820x1180.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part5-save-export-390x844.png
+  > - docs/screenshots/progress/104-coach-whiteboard/export-sample.png

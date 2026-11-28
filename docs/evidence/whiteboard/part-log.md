@@ -48,3 +48,16 @@ Implementation began after report 97 (PASS at 4ce1c7e).
   > - docs/screenshots/progress/104-coach-whiteboard/part2-drag-controls-1180x820.png
   > - docs/screenshots/progress/104-coach-whiteboard/part2-drag-controls-820x1180.png
   > - docs/screenshots/progress/104-coach-whiteboard/part2-drag-controls-390x844.png
+
+### Part 3: squad, bench, swaps and opposition
+
+- Commit: 5c72089d5a004b23b1d80a794f1a976b6920800d
+- `git branch --show-current` at commit: feat/coach-whiteboard
+- `git rev-parse HEAD` at commit: 5c72089d5a004b23b1d80a794f1a976b6920800d
+- Screenshots: docs/screenshots/progress/104-coach-whiteboard/part3-squad-bench-1180x820.png, docs/screenshots/progress/104-coach-whiteboard/part3-squad-bench-820x1180.png, docs/screenshots/progress/104-coach-whiteboard/part3-squad-bench-390x844.png (part-2 captures refreshed in the same commit)
+- Progress message (t3_thread_send to d30450c9-5255-403c-92a8-5b6bed7c84a5, mode queue), receipt messageId `message:mcp:c1338253-2d7a-4a39-b6a1-c9b8add4d26a:thread-send:68f9c25a-8fc2-46ff-9234-9472521e8070`, runId `run:thread:d30450c9-5255-403c-92a8-5b6bed7c84a5:ordinal:125`. Text:
+
+  > Coach whiteboard progress, part 3 of 6 (squad, bench, swaps and opposition), commit 5c72089 on feat/coach-whiteboard. The squad dialog edits names and cap numbers, adds and deletes players and shows who is in the water, on the bench or off the board. The coach picks players from the player list, swaps two players (water–water or water–bench, either order), drags a bench player onto a swimmer to substitute, sends to bench, removes and returns players, and adds up to six opposition. Reset keeps edited names; Blank court empties the pool. Your part-2 notes: at 390×844 the tools are compact icon rows and the selection controls a bottom sheet, so the whole court stays visible with a player selected; names now have a light backing. 64 browser tests pass in four projects. Per the owner's D-6, guardian audits now run on Opus 5.5 (report 101 failed on plan wording; being fixed). Screenshots:
+  > - docs/screenshots/progress/104-coach-whiteboard/part3-squad-bench-1180x820.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part3-squad-bench-820x1180.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part3-squad-bench-390x844.png

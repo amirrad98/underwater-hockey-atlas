@@ -1,6 +1,6 @@
-import { auditAtlas } from './official-players';
+import { auditAtlas, officialEmbedUrl } from './official-players';
 
-import { test, expect } from '@playwright/test';
+import { test, expect, type Request } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 
 interface RecordItem { type: string; decision: string; title: string; url: string; embedUrl?: string; placements?: { route: string }[] }
@@ -68,11 +68,22 @@ for (const [slug, ceiling] of [
   });
 }
 
+function isExternalAtlasImage(request: Request) {
+  if (request.resourceType() !== 'image' || !/^https?:/.test(request.url())) return false;
+  if (new URL(request.url()).hostname === '127.0.0.1') return false;
+  // Provider artwork belongs to the loaded player. Include requests from all
+  // other documents in the site's existing local-image guarantee.
+  for (let frame = request.frame(); frame.parentFrame(); frame = frame.parentFrame()!) {
+    if (officialEmbedUrl.test(frame.url())) return false;
+  }
+  return true;
+}
+
 test('each source and related page presents its inventoried players and watch links', async ({page}) => {
   test.setTimeout(240000);
   const remote: string[] = [];
   page.on('request', request => {
-    if (request.resourceType() === 'image' && request.frame() === page.mainFrame() && /^https?:/.test(request.url()) && new URL(request.url()).hostname !== '127.0.0.1') {
+    if (isExternalAtlasImage(request)) {
       remote.push(request.url());
     }
   });
@@ -97,10 +108,13 @@ test('each source and related page presents its inventoried players and watch li
       expected.sort((a,b) => a.url.localeCompare(b.url));
     }
     expect(actual,route).toEqual(expected);
-    const unavailable = await cards.locator('iframe').evaluateAll(frames => frames.filter(frame =>
-      frame.tabIndex < 0 || frame.closest('[hidden], [inert], [aria-hidden="true"]') ||
-      !frame.checkVisibility() || frame.getBoundingClientRect().width === 0
-    ).map(frame => frame.title));
+    const unavailable = await cards.locator('iframe').evaluateAll(frames => frames.filter(frame => {
+      const rect = frame.getBoundingClientRect();
+      const card = frame.closest('article')!.getBoundingClientRect();
+      return frame.tabIndex < 0 || frame.closest('[hidden], [inert], [aria-hidden="true"]') ||
+        !frame.checkVisibility() || rect.width === 0 || Math.abs(rect.height - rect.width * 9/16) > 1 ||
+        rect.left < card.left || rect.right > Math.min(card.right, innerWidth);
+    }).map(frame => frame.title));
     expect(unavailable, route).toEqual([]);
     const valid = cards.locator('iframe[allowfullscreen][referrerpolicy="strict-origin-when-cross-origin"][allow~="picture-in-picture;"]:not([allow*="autoplay"])');
     await expect(valid).toHaveCount(official.length);
@@ -131,7 +145,7 @@ for (const row of imageLedger) {
 test('each published picture loads locally with dimensions, description and visible attribution', async ({page}) => {
   test.setTimeout(180000);
   const remote:string[]=[];
-  page.on('request',r=>{if(r.resourceType()==='image' && r.frame()===page.mainFrame() && /^https?:/.test(r.url()) && new URL(r.url()).hostname!=='127.0.0.1') remote.push(r.url());});
+  page.on('request',r=>{if(isExternalAtlasImage(r)) remote.push(r.url());});
   for (const [route,images] of imagePages) {
     await page.goto('/underwater-hockey-atlas/'+route);
     await expect(page.locator('[data-picture]'),route).toHaveCount(images.size);
@@ -172,7 +186,7 @@ test('rendered site images resolve locally on every source and main navigation r
   test.setTimeout(240000);
   const external = new Set<string>();
   page.on('request',r=>{
-    if(r.resourceType()==='image' && r.frame()===page.mainFrame() && /^https?:/.test(r.url()) && new URL(r.url()).hostname!=='127.0.0.1') external.add(r.url());
+    if(isExternalAtlasImage(r)) external.add(r.url());
   });
   const routes = new Set(['#/','#/about','#/join','#/team','#/gallery','#/atlas','#/atlas/wiki','#/atlas/resources',
     '#/atlas/world','#/atlas/drills','#/atlas/suppliers','#/atlas/search','#/atlas/board','#/atlas/glossary',

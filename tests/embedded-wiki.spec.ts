@@ -312,6 +312,9 @@ test('official players appear directly and the site switch works from the keyboa
   await expect(player.getByRole('link', { name: /Watch on/ })).toBeVisible();
   await expect(player.getByRole('button')).toHaveCount(0);
   await expect(player.locator('iframe')).toHaveAttribute('loading', 'lazy');
+  await expect(player.locator('iframe')).toHaveAccessibleName(entry('wuha-l1-course').embeds![0].title);
+  await player.locator('iframe').focus();
+  await expect(player.locator('iframe')).toBeFocused();
   await player.locator('iframe').scrollIntoViewIfNeeded();
   await expect(player.locator('iframe')).toHaveAttribute(
     'title',

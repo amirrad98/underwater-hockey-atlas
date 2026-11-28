@@ -441,3 +441,11 @@ Report 86 returned PASS at final gates 7–8 on c702222 and authorized the local
 Report 87 returned FAIL at gates 1–2. E87-1 identified six missing traceability rows, two obsolete approvals and the superseded activation criterion. E87-2 identified missing numerical limits, the ungrouped check, a provider hostname, positive request verification and screenshot receipt criteria. The revised matrix and plan address both findings for preflight review.
 
 Report 88 passed gates 1–2 on 3564009 and closed E87-1 and E87-2.
+
+The initial provider-navigation test listens for Playwright request events and aborts provider responses. After the page settles at the top, it records attempts, then scrolls an actual player into view and checks its exact URL was requested. At both 1440 × 1000 and 390 × 844, Match broadcasts and UWH NEWS each made zero requests with all groups closed. Fouls made six requests for 21 programmes at both widths. Chromium prefetches nearby lazy frames before they enter the viewport. Fifteen players remained unloaded in this first view.
+
+The six production captures are in docs/screenshots/progress/103-direct-embeds. All three routes showed actual YouTube artwork and controls. The progress receipt was 6ee4e999-c1e3-4c69-a652-98c45c18d5b9. The refreshed 390 px fouls capture shows the settled “The Rule Book” poster. Its iframe measures 358 × 201.375 CSS px and the provider thumbnail fills the 358 × 201 px interior. The bands and title treatment belong to the YouTube presentation. Match broadcasts now aligns the disclosure dividers with the player column.
+
+### Known follow-ups for the owner
+
+The live cross-origin axe scan found three issues in YouTube’s player. The title control (.ytmVideoInfoVideoTitle) failed aria-allowed-attr (critical), the player container (#movie_player) failed aria-prohibited-attr (serious), and the channel avatar (.ytmVideoInfoChannelAvatar) failed button-name (critical). YouTube controls that markup. Each card retains its labelled “Watch on…” alternative. The site audit covers atlas markup, including the player iframe elements. The live scan and screenshots establish frame loading and rendering. Playback availability for an individual programme depends on its publisher.

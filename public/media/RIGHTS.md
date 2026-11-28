@@ -1,6 +1,6 @@
 # Source media rights
 
-The source-media inventory covers 241 entries. On their source pages, 389 click-to-load player placements and 62 publisher watch cards accompany the reading. The atlas adds 7 Commons images (587,104 bytes in total) under CC BY-SA 3.0, CC BY-SA 4.0, Public domain. It also displays 39 already-permitted club stills on their source entries. The ledger records 1,592 image occurrences retained solely at their publishers because reuse rights could not be established. Counts are by source occurrence unless explicitly described as files.
+The source-media inventory covers 241 entries. On their source pages, 389 lazily loaded YouTube and Vimeo player frames and 62 publisher watch cards accompany the reading. The atlas adds 7 Commons images (587,104 bytes in total) under CC BY-SA 3.0, CC BY-SA 4.0, Public domain. It also displays 39 already-permitted club stills on their source entries. The ledger records 1,592 image occurrences retained solely at their publishers because reuse rights could not be established. Counts are by source occurrence unless explicitly described as files.
 
 Chromium reviewed 180 entries at the catalogued URL and 59 through redirects, archived publications or publisher equivalents. Two original bodies remain unavailable: boa-intro, excluded-5. Round two recovered 27 archived originals and one NCBI equivalent.
 

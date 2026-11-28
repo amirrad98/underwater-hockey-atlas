@@ -6,7 +6,7 @@ The wiki source library opens at `#/atlas/resources`. Choose **UWH Wiki** in the
 
 The seven research catalogues contain 301 records representing 241 distinct sources. Through 26 November 2026, editorial review recorded **213 read, 21 partial, 1 restricted and 6 unavailable**. Every source has a local page, including a dated explanation when material could only be checked in part. The [gap register](research/embedded-gaps.json) lists every affected page.
 
-The production service worker caches the local pages after the initial online visit. Official video players load on request and require a network connection. Five additional references inherited from the early Atlas have separate local notes outside the 241-source inventory.
+The production service worker caches the local pages after the initial online visit. YouTube and Vimeo players appear directly on video cards. As a player approaches the viewport, the browser can contact the provider. Playing a video requires a connection. Five additional references inherited from the early Atlas have separate local notes outside the 241-source inventory.
 
 The UNBC TimberWhales club website, styled from the club's brand kit (v1.0, Deep End colourway: navy, aqua and foam; Anton headlines, Archivo text; logos, fonts and favicon under `public/brand/` and `public/fonts/`).
 
@@ -80,6 +80,6 @@ Four major sources have incomplete access. All four are paid coaching or referee
 <!-- source-media-rights -->
 ## Source photographs and films
 
-The source-media inventory covers 241 entries. On their source pages, 389 click-to-load player placements and 62 publisher watch cards accompany the reading. The atlas adds 7 Commons images (587,104 bytes in total) under CC BY-SA 3.0, CC BY-SA 4.0, Public domain. It also displays 39 already-permitted club stills on their source entries. The ledger records 1,592 image occurrences retained solely at their publishers because reuse rights could not be established. Counts are by source occurrence unless explicitly described as files.
+The source-media inventory covers 241 entries. On their source pages, 389 lazily loaded YouTube and Vimeo player frames and 62 publisher watch cards accompany the reading. The atlas adds 7 Commons images (587,104 bytes in total) under CC BY-SA 3.0, CC BY-SA 4.0, Public domain. It also displays 39 already-permitted club stills on their source entries. The ledger records 1,592 image occurrences retained solely at their publishers because reuse rights could not be established. Counts are by source occurrence unless explicitly described as files.
 
 Chromium reviewed 180 entries at the catalogued URL and 59 through redirects, archived publications or publisher equivalents. Two original bodies remain unavailable: boa-intro, excluded-5. Round two recovered 27 archived originals and one NCBI equivalent. [Image rights register](public/media/RIGHTS.md) · [Source-by-source ledger](docs/evidence/media-inventory.json)

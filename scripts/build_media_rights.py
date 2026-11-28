@@ -14,7 +14,7 @@ cards = sum(m["decision"] == "watch card" for m in media)
 size = sum((ROOT / "public" / m["file"]).stat().st_size for m in added)
 licences = ", ".join(sorted({m["licence"] for m in added}))
 summary = (
-    f"The source-media inventory covers {len(rows)} entries. On their source pages, {players} click-to-load player placements and {cards} publisher watch cards accompany the reading. "
+    f"The source-media inventory covers {len(rows)} entries. On their source pages, {players} lazily loaded YouTube and Vimeo player frames and {cards} publisher watch cards accompany the reading. "
     f"The atlas adds {len(added)} Commons images ({size:,} bytes in total) under {licences}. It also displays {len(club)} already-permitted club stills on their source entries. "
     f"The ledger records {refused:,} image occurrences retained solely at their publishers because reuse rights could not be established. Counts are by source occurrence unless explicitly described as files."
 )

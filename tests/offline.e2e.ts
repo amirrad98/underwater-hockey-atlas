@@ -101,9 +101,14 @@ test('unvisited source, evidence, library and category are available offline', a
     await page.reload();
     await expect(page.locator(selector).first()).toBeVisible();
     if(selector==='.wk-video'){
-      await expect(page.getByRole('button',{name:'Video requires a connection'}).first()).toBeDisabled();
+      await expect(page.getByText('Video requires a connection', {exact:true}).first()).toBeVisible();
       await expect(page.locator('.wk-video a').first()).toHaveAttribute('href',/^https:\/\/www.youtube.com\/watch/);
       await expect(page.locator('.wk-video iframe')).toHaveCount(0);
+      await context.setOffline(false);
+      await expect(page.locator('.wk-video iframe').first()).toBeVisible();
+      await context.setOffline(true);
+      await expect(page.locator('.wk-video iframe')).toHaveCount(0);
+      await expect(page.getByText('Video requires a connection', {exact:true}).first()).toBeVisible();
     }
   }
 });

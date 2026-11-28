@@ -293,7 +293,7 @@ test('all library and category filters update the URL, results, reload and histo
     }
   }
 });
-test('official players wait for activation and the site switch works from the keyboard', async ({
+test('official players appear directly and the site switch works from the keyboard', async ({
   page,
 }) => {
   const seen: string[] = [];
@@ -310,8 +310,9 @@ test('official players wait for activation and the site switch works from the ke
   await go(page, 'atlas/wiki/source/wuha-l1-course');
   const player = page.locator('.wk-video').first();
   await expect(player.getByRole('link', { name: /Watch on/ })).toBeVisible();
-  expect(seen).toEqual([]);
-  await player.getByRole('button', { name: 'Load video' }).click();
+  await expect(player.getByRole('button')).toHaveCount(0);
+  await expect(player.locator('iframe')).toHaveAttribute('loading', 'lazy');
+  await player.locator('iframe').scrollIntoViewIfNeeded();
   await expect(player.locator('iframe')).toHaveAttribute(
     'title',
     entry('wuha-l1-course').embeds![0].title,

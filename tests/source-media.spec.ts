@@ -17,11 +17,62 @@ for (const entry of ledger) {
   }
 }
 
+const providerHost = /^https:\/\/(?:(?:[\w-]+\.)*youtube(?:-nocookie)?\.com|player\.vimeo\.com)\//;
+
+for (const [slug, ceiling] of [
+  ['category/competition/match-broadcasts', 0],
+  ['source/uwhnews', 0],
+  ['fouls-signals-and-interpretations', 6],
+] as const) {
+  test('bounds initial player requests on '+slug, async ({page, isMobile}) => {
+    const width = isMobile ? 390 : 1440;
+    await page.setViewportSize({width, height: isMobile ? 844 : 1000});
+    const attempts: string[] = [];
+    page.on('request', request => {
+      if (providerHost.test(request.url())) attempts.push(request.url());
+    });
+    // Count navigation attempts even when the provider is unreachable.
+    await page.route(providerHost, route => route.abort());
+    const route = '#/atlas/wiki/'+slug;
+    await page.goto('/underwater-hockey-atlas/'+route);
+    const cards = page.locator('.wk-video');
+    await expect(cards).toHaveCount(pages.get(route)!.size);
+    const groups = page.locator('.wk-video-group');
+    if (ceiling === 0) {
+      expect(await groups.count()).toBeGreaterThan(0);
+      await expect(page.locator('.wk-video-group[open]')).toHaveCount(0);
+    } else {
+      await expect(cards).toHaveCount(21);
+      await expect(groups).toHaveCount(0);
+    }
+    await page.waitForLoadState('networkidle');
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
+    console.log(width+'px '+slug+' initial provider requests = '+attempts.length);
+    expect(attempts.length).toBeLessThanOrEqual(ceiling);
+
+    if (ceiling === 0) await groups.first().locator('summary').click();
+    const frame = cards.locator('iframe').first();
+    const url = await frame.getAttribute('src');
+    await frame.scrollIntoViewIfNeeded();
+    await expect.poll(() => attempts).toContain(url);
+    const layout = await frame.evaluate(el => {
+      const rect = el.getBoundingClientRect();
+      const card = el.closest('article')!.getBoundingClientRect();
+      return {ratio: rect.width / rect.height, inside: rect.left >= card.left && rect.right <= card.right,
+        width: rect.width, overflow: document.documentElement.scrollWidth > innerWidth};
+    });
+    expect(layout.ratio).toBeCloseTo(16 / 9, 2);
+    expect(layout.inside).toBe(true);
+    expect(layout.width).toBeLessThanOrEqual(720);
+    expect(layout.overflow).toBe(false);
+  });
+}
+
 test('each source and related page presents its inventoried players and watch links', async ({page}) => {
   test.setTimeout(240000);
   const remote: string[] = [];
   page.on('request', request => {
-    if (request.resourceType() === 'image' && /^https?:/.test(request.url()) && new URL(request.url()).hostname !== '127.0.0.1') {
+    if (request.frame() === page.mainFrame() && request.resourceType() === 'image' && /^https?:/.test(request.url()) && new URL(request.url()).hostname !== '127.0.0.1') {
       remote.push(request.url());
     }
   });
@@ -29,17 +80,25 @@ test('each source and related page presents its inventoried players and watch li
     await page.goto('/underwater-hockey-atlas/'+route);
     const cards = page.locator('.wk-page-media [data-watch-url]');
     await expect(cards,route).toHaveCount(byIdentity.size);
+    await page.locator('.wk-video-group').evaluateAll(groups => {
+      for (const group of groups) (group as HTMLDetailsElement).open = true;
+    });
+    const official = [...byIdentity.values()].filter(m => m.embedUrl);
+    await expect(cards.locator('iframe')).toHaveCount(official.length);
+    await expect(cards.locator('button')).toHaveCount(0);
     const actual = await cards.evaluateAll(nodes => nodes.map(n => ({
-      url:n.querySelector('a')?.href, title:n.querySelector('h3')?.textContent, load:!!n.querySelector('button'),
+      url:n.querySelector('a')?.href, title:n.querySelector('h3')?.textContent, embed:n.querySelector('iframe')?.src,
+      lazy:n.querySelector('iframe')?.loading, titleAttr:n.querySelector('iframe')?.title,
     })));
-    const expected = [...byIdentity.values()].map(m => ({url:m.url,title:m.title,load:!!m.embedUrl}));
+    const expected = [...byIdentity.values()].map(m => ({url:m.url,title:m.title,embed:m.embedUrl, lazy:m.embedUrl ? 'lazy' : undefined, titleAttr:m.embedUrl ? m.title : undefined}));
     // Collection order follows event and description coverage. Compare every programme identity.
     if (byIdentity.size >= 24 || route.split('?')[0] === '#/atlas/wiki/category/rules-refereeing') {
       actual.sort((a,b) => a.url!.localeCompare(b.url!));
       expected.sort((a,b) => a.url.localeCompare(b.url));
     }
     expect(actual,route).toEqual(expected);
-    await expect(page.locator('.wk-page-media iframe')).toHaveCount(0);
+    const valid = cards.locator('iframe[allowfullscreen][referrerpolicy="strict-origin-when-cross-origin"][allow~="picture-in-picture;"]:not([allow*="autoplay"])');
+    await expect(valid).toHaveCount(official.length);
   }
   expect(remote).toEqual([]);
 });
@@ -67,7 +126,7 @@ for (const row of imageLedger) {
 test('each published picture loads locally with dimensions, description and visible attribution', async ({page}) => {
   test.setTimeout(180000);
   const remote:string[]=[];
-  page.on('request',r=>{if(r.resourceType()==='image' && /^https?:/.test(r.url()) && new URL(r.url()).hostname!=='127.0.0.1') remote.push(r.url());});
+  page.on('request',r=>{if(r.resourceType()==='image' && r.frame()===page.mainFrame() && /^https?:/.test(r.url()) && new URL(r.url()).hostname!=='127.0.0.1') remote.push(r.url());});
   for (const [route,images] of imagePages) {
     await page.goto('/underwater-hockey-atlas/'+route);
     await expect(page.locator('[data-picture]'),route).toHaveCount(images.size);
@@ -108,7 +167,7 @@ test('rendered site images resolve locally on every source and main navigation r
   test.setTimeout(240000);
   const external = new Set<string>();
   page.on('request',r=>{
-    if(r.resourceType()==='image' && /^https?:/.test(r.url()) && new URL(r.url()).hostname!=='127.0.0.1') external.add(r.url());
+    if(r.resourceType()==='image' && r.frame()===page.mainFrame() && /^https?:/.test(r.url()) && new URL(r.url()).hostname!=='127.0.0.1') external.add(r.url());
   });
   const routes = new Set(['#/','#/about','#/join','#/team','#/gallery','#/atlas','#/atlas/wiki','#/atlas/resources',
     '#/atlas/world','#/atlas/drills','#/atlas/suppliers','#/atlas/search','#/atlas/board','#/atlas/glossary',

@@ -47,8 +47,10 @@ const shortName = (name: string) => name.length > 14 ? name.slice(0, 13) + '…'
 function BenchName({ name, width, size }: { name: string; width: number; size: number }) {
   const shown = shortName(name);
   const squeeze = shown.length * size * 0.56 > width;
-  return <text data-part="name" y="38" textAnchor="middle" fontFamily={FONT} fontSize={round1(size)} fontWeight={500} fill="#111719"
-    textLength={squeeze ? round1(width) : undefined} lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}>{shown}</text>;
+  const boxWidth = Math.min(width, shown.length * size * 0.56 + 6);
+  return <><rect data-part="caption-backing" x={round1(-boxWidth / 2)} y={round1(38 - size * 0.96)} width={round1(boxWidth)} height={round1(size * 1.2)} rx="4" fill="#FFFFFF" fillOpacity="0.85" />
+  <text data-part="name" y="38" textAnchor="middle" fontFamily={FONT} fontSize={round1(size)} fontWeight={500} fill="#111719"
+    textLength={squeeze ? round1(width) : undefined} lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}>{shown}</text></>;
 }
 
 export type Selection =
@@ -159,8 +161,12 @@ export function Court(props: CourtProps) {
       // A label shifts toward its swimmer within the caption box.
       const half = textWidth(line) / 2, left = place.cx - place.width / 2 + half, right = place.cx + place.width / 2 - half;
       const x = line.bold ? Math.min(right, Math.max(left, item.x)) : place.cx;
-      return <text key={line.text + line.size} data-part={line.bold ? 'label' : 'name'} x={round1(x - item.x)} y={round1(y - line.size * 0.24)}
-        textAnchor="middle" fontFamily={FONT} fontSize={round1(line.size)} fontWeight={line.bold ? 700 : 500} fill={line.bold ? color : '#33495C'}>{line.text}</text>;
+      const width = textWidth(line), top = y - line.size * 1.2;
+      return <g key={line.text + line.size}>
+        <rect data-part="caption-backing" x={round1(x - item.x - width / 2)} y={round1(top)} width={round1(width)} height={round1(line.size * 1.2)} rx="4" fill="#FFFFFF" fillOpacity="0.85" />
+        <text data-part={line.bold ? 'label' : 'name'} x={round1(x - item.x)} y={round1(y - line.size * 0.24)}
+          textAnchor="middle" fontFamily={FONT} fontSize={round1(line.size)} fontWeight={line.bold ? 700 : 500} fill={line.bold ? color : '#33495C'}>{line.text}</text>
+      </g>;
     })}</g>;
   };
   const legend = LEGEND[layout];

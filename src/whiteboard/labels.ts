@@ -30,7 +30,7 @@ export function swimmerObstacles(x: number, y: number, facing: number): Obstacle
   ];
 }
 
-export const textWidth = (line: CaptionLine) => line.text.length * line.size * (line.bold ? 0.7 : 0.6) + 6;
+export const textWidth = (line: CaptionLine) => line.text.length * line.size * (line.bold ? 0.76 : 0.6) + 8;
 export const lineHeight = (line: CaptionLine) => line.size * 1.2;
 
 const boxOf = (box: CaptionBox) => ({ x1: box.cx - box.width / 2, y1: box.top, x2: box.cx + box.width / 2, y2: box.top + box.height });

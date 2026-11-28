@@ -214,7 +214,13 @@ const line = (from: Pt, to: Pt, steps = 12) => Array.from({ length: steps + 1 },
 async function reveal(page: Page, points: Pt[]) {
   const ys = await Promise.all(points.map(point => client(page, point).then(c => c.y)));
   const [low, high] = [Math.min(...ys), Math.max(...ys)];
-  await page.evaluate(([low, high]) => { if (low < 40 || high > innerHeight - 40) scrollBy(0, (low + high) / 2 - innerHeight / 2); }, [low, high]);
+  await page.evaluate(([low, high]) => {
+    // On phones the selection sheet covers the bottom of the viewport; keep targets above it.
+    const sheet = document.querySelector('.wb-bar');
+    const sheetTop = sheet && getComputedStyle(sheet).position === 'fixed' && getComputedStyle(sheet).display !== 'none' ? sheet.getBoundingClientRect().top : innerHeight;
+    const bottom = Math.min(innerHeight, sheetTop);
+    if (low < 40 || high > bottom - 30) scrollBy(0, (low + high) / 2 - bottom / 2);
+  }, [low, high]);
 }
 /** Drags between two court points with touch when the project has touch, otherwise with the mouse. */
 async function drag(page: Page, info: TestInfo, from: Pt, to: Pt) {
@@ -442,5 +448,226 @@ test.describe('coach whiteboard: part 2, dragging and selection controls', () =>
     await drag(page, info, { x: 500, y: 300 }, { x: 620, y: 180 });
     const [x, y] = await numbers(page, '[data-kind="puck"]', ['data-x', 'data-y']);
     expect(Math.abs(x - 620) + Math.abs(y - 180)).toBeLessThanOrEqual(4);
+  });
+});
+
+const benchNames = (page: Page) => page.locator('.wb-court [data-kind="bench"]').evaluateAll(nodes => nodes.map(node => node.getAttribute('data-member')));
+const memberAt = (page: Page, position: string) => team(page, position).getAttribute('data-member');
+const benchCentre = async (page: Page, name: string) => {
+  const [x, y] = await page.locator(`.wb-court [data-kind="bench"][data-member="${name}"]`).evaluate(group => {
+    const match = /translate\(([-\d.]+) ([-\d.]+)\)/.exec(group.getAttribute('transform') ?? '')!;
+    return [Number(match[1]), Number(match[2])];
+  });
+  return { x, y };
+};
+async function select(page: Page, info: TestInfo, position: string) {
+  await tap(page, info, await anchor(page, position));
+  await expect(team(page, position)).toHaveAttribute('data-selected', 'true');
+}
+async function openSquad(page: Page) {
+  await page.getByRole('button', { name: 'Squad' }).click();
+  const dialog = page.getByRole('dialog', { name: /^Squad/ });
+  await expect(dialog).toBeVisible();
+  return dialog;
+}
+const rowStatus = (dialog: ReturnType<Page['getByRole']>, name: string) =>
+  dialog.locator('li').filter({ has: dialog.page().getByRole('textbox', { name: `Name of ${name}`, exact: true }) }).locator('.wb-status');
+
+test.describe('coach whiteboard: part 3, squad, bench, swaps and opposition', () => {
+  test('squad list: ten default members, add, rename, cap number and delete, kept after reload', async ({ page }) => {
+    await open(page);
+    let dialog = await openSquad(page);
+    await expect(dialog.getByRole('textbox', { name: /^Name of / })).toHaveCount(10);
+    for (let i = 1; i <= 10; i++) await expect(dialog.getByRole('textbox', { name: `Name of Player ${i}`, exact: true })).toHaveValue(`Player ${i}`);
+    await expect(dialog.locator('.wb-status[data-status="water"]')).toHaveCount(6);
+    await expect(dialog.locator('.wb-status[data-status="bench"]')).toHaveCount(4);
+    await dialog.getByRole('button', { name: 'Add player' }).click();
+    await expect(dialog.getByRole('textbox', { name: 'Name of Player 11', exact: true })).toHaveValue('Player 11');
+    await expect(rowStatus(dialog, 'Player 11')).toHaveText('On the bench');
+    const name = dialog.getByRole('textbox', { name: 'Name of Player 2', exact: true });
+    await name.fill('Robin Lee');
+    await name.press('Enter');
+    await expect(dialog.getByRole('textbox', { name: 'Name of Robin Lee', exact: true })).toHaveValue('Robin Lee');
+    const cap = dialog.getByRole('textbox', { name: 'Cap number for Player 3', exact: true });
+    await cap.fill('12');
+    await cap.press('Enter');
+    await expect(dialog.getByRole('textbox', { name: 'Cap number for Player 3', exact: true })).toHaveValue('12');
+    await dialog.getByRole('button', { name: 'Delete Player 10', exact: true }).click();
+    await expect(dialog.getByRole('textbox', { name: /^Name of / })).toHaveCount(10);
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    await expect(team(page, 'MM')).toHaveAttribute('data-member', 'Robin Lee');
+    await expect(team(page, 'ML')).toHaveAttribute('aria-label', 'ML, Player 3, at the bottom, facing right');
+    expect(await benchNames(page)).toEqual(['Player 7', 'Player 8', 'Player 9', 'Player 11']);
+    // Clearing a cap number works too.
+    dialog = await openSquad(page);
+    await dialog.getByRole('textbox', { name: 'Cap number for Player 3', exact: true }).fill('');
+    await dialog.getByRole('textbox', { name: 'Cap number for Player 3', exact: true }).press('Enter');
+    await dialog.getByRole('textbox', { name: 'Cap number for Player 4', exact: true }).fill('9');
+    await dialog.getByRole('textbox', { name: 'Cap number for Player 4', exact: true }).press('Enter');
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    await page.reload();
+    await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(6);
+    dialog = await openSquad(page);
+    await expect(dialog.getByRole('textbox', { name: 'Name of Robin Lee', exact: true })).toBeVisible();
+    await expect(dialog.getByRole('textbox', { name: 'Cap number for Player 3', exact: true })).toHaveValue('');
+    await expect(dialog.getByRole('textbox', { name: 'Cap number for Player 4', exact: true })).toHaveValue('9');
+    await expect(dialog.getByRole('textbox', { name: 'Name of Player 10', exact: true })).toHaveCount(0);
+  });
+
+  test('picking players: the player list assigns from the bench, from the water and to nobody', async ({ page }, info) => {
+    await open(page);
+    await select(page, info, 'F');
+    const player = bar(page).getByRole('combobox', { name: 'Player' });
+    await player.selectOption({ label: 'Player 7 (bench)' });
+    await expect(team(page, 'F')).toHaveAttribute('data-member', 'Player 7');
+    expect(await benchNames(page)).toEqual(['Player 8', 'Player 9', 'Player 10', 'Player 1']);
+    await player.selectOption({ label: 'Player 2 (MM)' });
+    expect([await memberAt(page, 'F'), await memberAt(page, 'MM')]).toEqual(['Player 2', 'Player 7']);
+    await player.selectOption({ label: 'Unassigned' });
+    await expect(team(page, 'F')).toHaveAttribute('data-member', '');
+    await expect(team(page, 'F')).toHaveAttribute('aria-label', 'F, unassigned, at the bottom, facing right');
+    expect(await benchNames(page)).toEqual(['Player 8', 'Player 9', 'Player 10', 'Player 1', 'Player 2']);
+    expect(await anchor(page, 'F')).toEqual({ x: 457, y: 295 });
+  });
+
+  test('switching players: Swap between two water players and between water and bench, both ways', async ({ page }, info) => {
+    await open(page);
+    const before = { F: await anchor(page, 'F'), MR: await anchor(page, 'MR') };
+    await select(page, info, 'F');
+    await bar(page).getByRole('button', { name: 'Swap', exact: true }).click();
+    await expect(bar(page)).toContainText('Tap the player to swap with');
+    await tap(page, info, await anchor(page, 'MR'));
+    expect([await memberAt(page, 'F'), await memberAt(page, 'MR')]).toEqual(['Player 4', 'Player 1']);
+    expect({ F: await anchor(page, 'F'), MR: await anchor(page, 'MR') }).toEqual(before);
+    await expect(team(page, 'F')).toHaveAttribute('data-depth', 'bottom');
+    // (e) water then bench
+    await select(page, info, 'F');
+    await bar(page).getByRole('button', { name: 'Swap', exact: true }).click();
+    await tap(page, info, await benchCentre(page, 'Player 8'));
+    await expect(team(page, 'F')).toHaveAttribute('data-member', 'Player 8');
+    expect(await benchNames(page)).toEqual(['Player 7', 'Player 4', 'Player 9', 'Player 10']);
+    // (f) bench then water
+    await tap(page, info, await benchCentre(page, 'Player 9'));
+    await expect(bar(page)).toContainText('Player 9 · on the bench');
+    await bar(page).getByRole('button', { name: 'Swap', exact: true }).click();
+    await tap(page, info, await anchor(page, 'MM'));
+    await expect(team(page, 'MM')).toHaveAttribute('data-member', 'Player 9');
+    expect(await benchNames(page)).toEqual(['Player 7', 'Player 4', 'Player 2', 'Player 10']);
+  });
+
+  test('substitute by dragging a bench player onto a player in the water', async ({ page }, info) => {
+    await open(page);
+    await drag(page, info, await benchCentre(page, 'Player 9'), await anchor(page, 'MM'));
+    await expect(team(page, 'MM')).toHaveAttribute('data-member', 'Player 9');
+    expect(await benchNames(page)).toEqual(['Player 7', 'Player 8', 'Player 2', 'Player 10']);
+    expect(await anchor(page, 'MM')).toEqual({ x: 332, y: 305 });
+  });
+
+  test('send to bench, remove from the board, return to bench, bench into the pool, remove from bench, delete a playing member', async ({ page }, info) => {
+    await open(page);
+    await select(page, info, 'F');
+    await bar(page).getByRole('button', { name: 'Send to bench' }).click();
+    await expect(team(page, 'F')).toHaveCount(0);
+    expect(await benchNames(page)).toEqual(['Player 7', 'Player 8', 'Player 9', 'Player 10', 'Player 1']);
+    await select(page, info, 'MR');
+    await bar(page).getByRole('button', { name: 'Remove', exact: true }).click();
+    await expect(team(page, 'MR')).toHaveCount(0);
+    expect(await benchNames(page)).not.toContain('Player 4');
+    let dialog = await openSquad(page);
+    await expect(rowStatus(dialog, 'Player 4')).toHaveText('Off the board');
+    await expect(rowStatus(dialog, 'Player 1')).toHaveText('On the bench');
+    await dialog.locator('li', { has: page.getByRole('textbox', { name: 'Name of Player 4', exact: true }) }).getByRole('button', { name: 'Return to bench' }).click();
+    await expect(rowStatus(dialog, 'Player 4')).toHaveText('On the bench');
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    // (j) bench member into the pool with tap-to-place
+    await tap(page, info, await benchCentre(page, 'Player 10'));
+    await bar(page).getByRole('button', { name: 'Put in pool' }).click();
+    await expect(bar(page)).toContainText('Tap the pool where');
+    await tap(page, info, { x: 650, y: 200 });
+    const entered = page.locator('.wb-court [data-kind="team"][data-member="Player 10"]');
+    await expect(entered).toHaveAttribute('data-x', '650');
+    await expect(entered).toHaveAttribute('data-y', '200');
+    await expect(entered).toHaveAttribute('data-position', '');
+    await expect(entered).toHaveAttribute('data-depth', 'bottom');
+    // (k) remove a bench member from the board
+    await tap(page, info, await benchCentre(page, 'Player 7'));
+    await bar(page).getByRole('button', { name: 'Remove from board' }).click();
+    expect(await benchNames(page)).not.toContain('Player 7');
+    // (l) deleting a member who is in the water leaves the piece unassigned
+    dialog = await openSquad(page);
+    await expect(rowStatus(dialog, 'Player 7')).toHaveText('Off the board');
+    await dialog.getByRole('button', { name: 'Delete Player 2', exact: true }).click();
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    await expect(team(page, 'MM')).toHaveAttribute('data-member', '');
+    // Select on court from the squad list
+    dialog = await openSquad(page);
+    await dialog.locator('li', { has: page.getByRole('textbox', { name: 'Name of Player 3', exact: true }) }).getByRole('button', { name: 'Select on court' }).click();
+    await expect(team(page, 'ML')).toHaveAttribute('data-selected', 'true');
+  });
+
+  test('Reset restores 1-3-2 Strike with the edited roster; Blank court empties the pool', async ({ page }, info) => {
+    await open(page);
+    await drag(page, info, await anchor(page, 'F'), { x: 700, y: 120 });
+    await drag(page, info, { x: 500, y: 300 }, { x: 800, y: 450 });
+    await select(page, info, 'BL');
+    await bar(page).getByRole('radio', { name: 'Surface (S)' }).click();
+    await bar(page).getByRole('button', { name: 'Rotate right' }).click();
+    await page.getByRole('button', { name: /^Add opposition/ }).click();
+    let dialog = await openSquad(page);
+    const name = dialog.getByRole('textbox', { name: 'Name of Player 1', exact: true });
+    await name.fill('Sam K'); await name.press('Enter');
+    await dialog.getByRole('button', { name: 'Delete Player 10', exact: true }).click();
+    await dialog.getByRole('button', { name: 'Add player' }).click();
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    await page.getByRole('button', { name: 'Boards' }).click();
+    await page.getByRole('dialog', { name: 'Boards' }).getByRole('button', { name: 'Reset to 1-3-2 Strike' }).click();
+    for (const [code, [x, y, depth]] of Object.entries(ORACLE)) {
+      expect(await anchor(page, code)).toEqual({ x, y });
+      await expect(team(page, code)).toHaveAttribute('data-depth', depth);
+      await expect(team(page, code)).toHaveAttribute('data-facing', '0');
+    }
+    expect(await Promise.all(['F', 'MM', 'ML', 'MR', 'BL', 'BR'].map(code => memberAt(page, code)))).toEqual(['Sam K', 'Player 2', 'Player 3', 'Player 4', 'Player 5', 'Player 6']);
+    expect(await benchNames(page)).toEqual(['Player 7', 'Player 8', 'Player 9', 'Player 10']);
+    await expect(page.locator('.wb-court [data-kind="opponent"]')).toHaveCount(0);
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(3);
+    expect(await numbers(page, '[data-kind="puck"]', ['data-x', 'data-y'])).toEqual([500, 300]);
+    dialog = await openSquad(page);
+    await expect(dialog.locator('.wb-status[data-status="off"]')).toHaveCount(0);
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    // Blank court from a populated board.
+    await page.getByRole('button', { name: /^Add opposition/ }).click();
+    await page.getByRole('button', { name: /^Add opposition/ }).click();
+    await drag(page, info, { x: 500, y: 300 }, { x: 640, y: 420 });
+    await select(page, info, 'MR');
+    await bar(page).getByRole('button', { name: 'Remove', exact: true }).click();
+    await page.getByRole('button', { name: 'Boards' }).click();
+    await page.getByRole('dialog', { name: 'Boards' }).getByRole('button', { name: 'Blank court' }).click();
+    await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(0);
+    await expect(page.locator('.wb-court [data-kind="opponent"]')).toHaveCount(0);
+    await expect(page.locator('.wb-court [data-kind="arrow"], .wb-court [data-kind="stroke"]')).toHaveCount(0);
+    expect(await numbers(page, '[data-kind="puck"]', ['data-x', 'data-y'])).toEqual([500, 300]);
+    expect(await benchNames(page)).toEqual(['Sam K', 'Player 2', 'Player 3', 'Player 4', 'Player 5', 'Player 6', 'Player 7', 'Player 8', 'Player 9', 'Player 10']);
+  });
+
+  test('opposition: up to six green players, draggable and removable', async ({ page }, info) => {
+    await open(page);
+    const add = page.getByRole('button', { name: /^Add opposition/ });
+    for (let i = 1; i <= 6; i++) {
+      await add.click();
+      await expect(page.locator('.wb-court [data-kind="opponent"]')).toHaveCount(i);
+    }
+    await expect(add).toBeDisabled();
+    await expect(add).toHaveAccessibleName('Add opposition 6/6');
+    const numbersShown = await page.locator('.wb-court [data-kind="opponent"]').evaluateAll(nodes => nodes.map(node => node.getAttribute('data-number')));
+    expect(numbersShown).toEqual(['1', '2', '3', '4', '5', '6']);
+    for (const head of await page.locator('.wb-court [data-kind="opponent"] [data-part="head"]').all()) await expect(head).toHaveAttribute('fill', COLORS.opposition);
+    const o1 = page.locator('.wb-court [data-kind="opponent"][data-number="1"]');
+    const [x, y] = await numbers(page, '.wb-court [data-kind="opponent"][data-number="1"]', ['data-x', 'data-y']);
+    await drag(page, info, { x, y }, { x: 880, y: 540 });
+    await expect(o1).toHaveAttribute('data-x', '880');
+    await expect(o1).toHaveAttribute('data-y', '540');
+    await bar(page).getByRole('button', { name: 'Remove', exact: true }).click();
+    await expect(page.locator('.wb-court [data-kind="opponent"]')).toHaveCount(5);
+    await expect(add).toBeEnabled();
   });
 });

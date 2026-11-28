@@ -169,26 +169,26 @@
 
 /* Route chrome: no footer, wiki navigation collapsed into the drawer. */
 @media (min-width: 700px) {
-  .wb-route footer,
-  .wb-route .atlas-bar { display: none; }
-  .wb-route header { height: 50px; min-height: 0; padding-block: 6px; }
-  .wb-route header .brand img { width: auto; height: 36px; }
-  .wb-route .site-switch a { min-height: 30px; padding-block: 4px; }
-  .wb-route .wk-shell { position: relative; }
-  .wb-route main > .wk-crumbs {
-    position: absolute;
-    top: 0;
-    left: 170px;
-    right: 0;
-    height: 44px;
-    padding: 0 16px;
-    border-bottom: 0;
-    flex-wrap: nowrap;
-    overflow: hidden;
-    white-space: nowrap;
-  }
+  .wb-route footer { display: none; }
+  .wb-bar { min-height: var(--wb-bar-min, 52px); }
 }
-.wb-route .wk-shell { display: block; }
+.wb-route .atlas-bar { display: none; }
+.wb-route header { height: 50px; min-height: 0; padding-block: 6px; }
+.wb-route header .brand img { width: auto; height: 36px; }
+.wb-route .site-switch a { min-height: 30px; padding-block: 4px; }
+.wb-route .wk-shell { display: block; position: relative; }
+.wb-route main > .wk-crumbs {
+  position: absolute;
+  top: 0;
+  left: 160px;
+  right: 0;
+  height: 44px;
+  padding: 0 12px;
+  border-bottom: 0;
+  flex-wrap: nowrap;
+  overflow: hidden;
+  white-space: nowrap;
+}
 .wb-route .wk-sidebar { position: relative; border-right: 0; border-bottom: 1px solid #c9dce8; }
 .wb-route .wk-sidebar nav { display: none; position: absolute; }
 .wb-route .wk-sidebar nav.open {
@@ -222,10 +222,30 @@
 .wb-presenting footer { display: none; }
 
 @media (max-width: 699px) {
-  .wb { padding-inline: 10px; }
-  .wb-stage { aspect-ratio: var(--wb-aspect, 1030 / 1100); }
-  .wb-head h1 { font-size: 1.4rem; width: 100%; }
-  .wb-btn span { font-size: 0.82rem; }
+  .wb { padding-inline: 8px; gap: 6px; }
+  .wb-stage { aspect-ratio: var(--wb-aspect, 1030 / 1000); }
+  .wb-head h1 { font-size: 1.25rem; width: 100%; }
+  .wb-actions, .wb-rail { flex-wrap: nowrap; gap: 2px; }
+  .wb-actions .wb-btn, .wb-rail .wb-btn { width: 44px; padding: 0; }
+  .wb-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .wb-route main > .wk-crumbs { left: 150px; padding: 0 8px; font-size: 0.78rem; }
+  /* Selection controls become a bottom sheet so the court stays visible. */
+  .wb-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    max-height: 45vh;
+    overflow-y: auto;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    border: 0;
+    border-top: 1px solid #c9dce8;
+    border-radius: 14px 14px 0 0;
+    box-shadow: 0 -10px 28px rgba(12, 42, 82, 0.18);
+  }
+  .wb-bar[data-empty="true"] { display: none; }
+  .wb[data-sheet="true"] { padding-bottom: 46vh; }
   .wb-squad-head { display: none; }
   .wb-squad li { grid-template-columns: 64px minmax(0, 1fr); padding-bottom: 8px; border-bottom: 1px solid #e3edf3; }
   .wb-row-actions { justify-content: flex-start; }

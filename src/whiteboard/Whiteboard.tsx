@@ -429,7 +429,9 @@ export default function Whiteboard() {
   const dragging = transient?.id ?? (preview.ghost && gesture.current?.type === 'drag' ? dragKey(gesture.current.target) : null);
   const selectedName = selection ? describe(board, selection) : '';
 
-  return <div ref={root} className="wb" data-presenting={presenting} data-arrange={arrange}>
+  const sheetEmpty = !notice && !pending && tool === 'select' && !selection && hintSeen && kept;
+  return <div ref={root} className="wb" data-presenting={presenting} data-arrange={arrange} data-sheet={!sheetEmpty}
+    style={{ '--wb-bar-min': barHeight + 'px' } as CSSProperties}>
     <div className="wb-head">
       <h1>Coach whiteboard</h1>
       <div className="wb-actions" role="toolbar" aria-label="Board actions">
@@ -452,7 +454,7 @@ export default function Whiteboard() {
       <ToolButton icon={<Trash2 />} label="Clear drawings" disabled={!board.arrows.length && !board.strokes.length} onClick={() => { apply(clearDrawings); setSelection(s => s?.kind === 'arrow' ? null : s); }} />
       <ToolButton icon={<UserPlus />} label={`Add opposition ${board.opposition.length}/${MAX_OPPOSITION}`} disabled={board.opposition.length >= MAX_OPPOSITION} onClick={addOpposition} />
     </div>
-    <div className="wb-bar" aria-label="Selection controls" role="toolbar" style={{ minHeight: barHeight }}>
+    <div className="wb-bar" aria-label="Selection controls" role="toolbar" data-empty={sheetEmpty}>
       {notice && <p className="wb-notice" role="status">{notice}<button className="wb-icon" aria-label="Dismiss message" onClick={() => setNotice(null)}><X /></button></p>}
       {pending?.type === 'swap' ? <>
         <span className="wb-hint" role="status">Tap the player to swap with {selectedName || 'the selected player'}, or focus one and press Enter.</span>
@@ -520,7 +522,7 @@ function describe(board: Board, selection: Selection) {
 }
 
 function ToolButton({ icon, label, pressed, disabled, onClick }: { icon: ReactNode; label: string; pressed?: boolean; disabled?: boolean; onClick: (event: MouseEvent<HTMLButtonElement>) => void }) {
-  return <button type="button" className="wb-btn" aria-pressed={pressed} disabled={disabled} onClick={onClick}>{icon}<span>{label}</span></button>;
+  return <button type="button" className="wb-btn" aria-label={label} title={label} aria-pressed={pressed} disabled={disabled} onClick={onClick}>{icon}<span className="wb-label">{label}</span></button>;
 }
 
 function ToolHint({ tool, arrowStyle, setArrowStyle, tapStart }: { tool: Tool; arrowStyle: ArrowStyle; setArrowStyle: (style: ArrowStyle) => void; tapStart: boolean }) {

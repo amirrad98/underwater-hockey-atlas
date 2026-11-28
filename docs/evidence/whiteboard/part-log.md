@@ -11,10 +11,10 @@ Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended imme
 | 3 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1–2 third check at 7c94b07 | 94-whiteboard-plan-third-check.md (FAIL) |
 | 4 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1–2 fourth check at 3eb4da6 | 95-whiteboard-plan-fourth-check.md (FAIL) |
 | 5 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1–2 fifth check at revision 5 | 96-whiteboard-plan-fifth-check.md (FAIL) |
-| 6 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1–2 sixth check at revision 6 | 97-whiteboard-plan-sixth-check.md (pending) |
+| 6 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1–2 sixth check at revision 6 | 97-whiteboard-plan-sixth-check.md (PASS at 4ce1c7e) |
 
 No other agent has been started.
 
 ## Parts
 
-(None yet. Implementation waits for a gates 1–2 PASS.)
+Implementation began after report 97 (PASS at 4ce1c7e).

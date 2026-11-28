@@ -22,7 +22,7 @@ Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended imme
 | 14 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 14 | 105-whiteboard-plan-revision-14.md (FAIL); isolation records appended below the table (correction, W105-1: the row first said the before-record was committed with it; it was not, it was kept outside the tree and quoted in the task) |
 | 15 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 15 | 106-whiteboard-plan-revision-15.md (FAIL); isolation records in the section below |
 | 16 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 16 | 107-whiteboard-plan-revision-16.md (PASS at e56f8f4); isolation records in the section below |
-| 17 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 17 | 108-whiteboard-plan-revision-17.md (pending); isolation records in the section below |
+| 17 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 17 | 108-whiteboard-plan-revision-17.md (FAIL); isolation records in the section below; isolation broken (W108-5) |
 
 No other agent has been started.
 
@@ -110,3 +110,9 @@ Implementation began after report 97 (PASS at 4ce1c7e).
   > - docs/screenshots/progress/104-coach-whiteboard/part5-save-export-820x1180.png
   > - docs/screenshots/progress/104-coach-whiteboard/part5-save-export-390x844.png
   > - docs/screenshots/progress/104-coach-whiteboard/export-sample.png
+
+### Isolation records for review 17 (report 108)
+
+- Before (one command, full SHAs, after commit 32adc01, before delegation; kept in /Volumes/CoachRAM/iso-before-17.txt and quoted in the task): `HEAD 32adc01ccde8625da309917d712664f8603fb57a feat/coach-whiteboard 32adc01ccde8625da309917d712664f8603fb57a main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
+- After (one command, full SHAs, before any further change): `HEAD 32adc01ccde8625da309917d712664f8603fb57a feat/coach-whiteboard 32adc01ccde8625da309917d712664f8603fb57a main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: [?? docs/evidence/guardian/108-whiteboard-plan-revision-17.md]`
+- Breach (W108-5): during this review the builder's RAM-disk working copy, whose `node_modules` was a symlink to the repository's, ran Vite and Playwright and rewrote the repository's ignored `node_modules/.vite/deps` (mtime 15:34:25, after the before-record at 15:33:11). A Vite dev server rooted in the repository (port 4321) was also still running. Git status could not show either. Afterwards the dev server was stopped, the working copy was given its own copy of `node_modules`, and from review 18 the plan requires processes and caches outside the repository during reviews and a guardian `find -newer` check.

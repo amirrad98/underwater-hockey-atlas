@@ -1,6 +1,6 @@
 # Coach whiteboard part log
 
-Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended immediately after its commit, from the same command that made the commit. Other tool calls of the run: one `orchestrator_capabilities` call before the first `delegate_task`; no `task_status`, sleep or watcher calls on running reviews. Disclosure: while review 92 ran, one shell command used `sleep 4` to let a local Vite dev server (port 4321) start before measuring the site header heights; it did not wait on or poll the review.
+Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended immediately after its commit, from the same command that made the commit. Other tool calls of the run: one `orchestrator_capabilities` call before the first `delegate_task`; scratch scripts for screenshots and measurements live on the RAM disk (/Volumes/CoachRAM/scripts), never in the repository; no `task_status`, sleep or watcher calls on running reviews. Disclosure: while review 92 ran, one shell command used `sleep 4` to let a local Vite dev server (port 4321) start before measuring the site header heights; it did not wait on or poll the review.
 
 ## Agents started by the implementation run
 
@@ -14,7 +14,7 @@ Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended imme
 | 6 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1–2 sixth check at revision 6 | 97-whiteboard-plan-sixth-check.md (PASS at 4ce1c7e) |
 | 7 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1 and 6, plan revision 7 at e681724 | 98-whiteboard-plan-revision-7.md (FAIL) |
 | 8 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1 and 6, plan revision 8 | 99-whiteboard-plan-revision-8.md (FAIL) |
-| 9 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1 and 6, plan revision 9 | 100-whiteboard-plan-revision-9.md (pending) |
+| 9 | delegate_task | codex / gpt-6.2-astra | reasoningEffort high, serviceTier default | review / async | Gates 1 and 6, plan revision 9 | 100-whiteboard-plan-revision-9.md (PASS at 70ce682) |
 
 No other agent has been started.
 
@@ -34,3 +34,16 @@ Implementation began after report 97 (PASS at 4ce1c7e).
   > - docs/screenshots/progress/104-coach-whiteboard/part1-court-formation-1180x820.png
   > - docs/screenshots/progress/104-coach-whiteboard/part1-court-formation-820x1180.png
   > - docs/screenshots/progress/104-coach-whiteboard/part1-court-formation-390x844.png
+
+### Part 2: dragging and selection controls
+
+- Commit: 411dad3f9015d17921178593c998ac11e0d08828
+- `git branch --show-current` at commit: feat/coach-whiteboard
+- `git rev-parse HEAD` at commit: 411dad3f9015d17921178593c998ac11e0d08828
+- Screenshots: docs/screenshots/progress/104-coach-whiteboard/part2-drag-controls-1180x820.png, docs/screenshots/progress/104-coach-whiteboard/part2-drag-controls-820x1180.png, docs/screenshots/progress/104-coach-whiteboard/part2-drag-controls-390x844.png
+- Progress message (t3_thread_send to d30450c9-5255-403c-92a8-5b6bed7c84a5, mode queue), receipt messageId `message:mcp:3477f94c-d959-4f8c-8018-7407fa2c0596:thread-send:bc8e3b6e-ba5f-45fb-908f-a329f1d1865c`, runId `run:thread:d30450c9-5255-403c-92a8-5b6bed7c84a5:ordinal:121`. Text:
+
+  > Coach whiteboard progress, part 2 of 6 (dragging and selection controls), commit 411dad3 on feat/coach-whiteboard. Players, opposition and the puck drag with finger, pen or mouse (Pointer Events with capture, selection on touch-down, no page scroll or zoom); a selected player gets depth (B/M/S), facing, position, player, Swap, Move to…, Send to bench and Remove. Your part-1 feedback is in: compact chrome on this route (search bar hidden here, breadcrumb on the Browse-wiki row), a Legend toggle, names at least 12.5 px (14.5 px in Present), labels placed clear of other swimmers, 44 px hit areas, and a fixed-height selection bar so the court never jumps. Court width at 1180×820 is now 661 px with the legend and 761 px without; at 820×1180 it is 771 px. The plan changes for your feedback are with the guardian (reports 98–99 failed and were fixed; report 100 pending). Screenshots:
+  > - docs/screenshots/progress/104-coach-whiteboard/part2-drag-controls-1180x820.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part2-drag-controls-820x1180.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part2-drag-controls-390x844.png

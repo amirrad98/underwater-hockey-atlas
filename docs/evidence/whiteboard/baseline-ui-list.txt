@@ -1,0 +1,164 @@
+Listing tests:
+  [desktop] › embedded-wiki.spec.ts:38:1 › every canonical source has visible local reading, attribution, gap, safety and related pages
+  [desktop] › embedded-wiki.spec.ts:105:1 › evidence payload matches every raw record on a duplicate and view choice survives navigation
+  [desktop] › embedded-wiki.spec.ts:145:1 › local search finds body text and every supported content type
+  [desktop] › embedded-wiki.spec.ts:172:1 › category contents reconcile with the catalogues, guides and local directory
+  [desktop] › embedded-wiki.spec.ts:259:1 › all library and category filters update the URL, results, reload and history
+  [desktop] › embedded-wiki.spec.ts:296:1 › official players appear directly and the site switch works from the keyboard
+  [desktop] › embedded-wiki.spec.ts:341:1 › library filters and text query survive reload and retain local reading links
+  [desktop] › embedded-wiki.spec.ts:354:1 › all wiki route families have category navigation and a breadcrumb, and article contents moves focus
+  [desktop] › embedded-wiki.spec.ts:379:1 › the home page orients readers and navigation uses one name per destination
+  [desktop] › embedded-wiki.spec.ts:411:1 › reading pages including expanded citations have reader-facing copy
+  [desktop] › embedded-wiki.spec.ts:449:1 › coaching diagrams and practice cards expose their teaching content
+  [desktop] › embedded-wiki.spec.ts:486:1 › every collection has a subject landing link and practice cards label their instructions
+  [desktop] › embedded-wiki.spec.ts:507:1 › in-page links use the destination name on every reading surface
+  [desktop] › embedded-wiki.spec.ts:548:1 › source commentary stays off the affected Reading pages and library cards
+  [desktop] › embedded-wiki.spec.ts:565:1 › source search and filtered collections find out-of-order accented terms
+  [desktop] › embedded-wiki.spec.ts:577:1 › safety notices follow the subject of the page
+  [desktop] › embedded-wiki.spec.ts:590:1 › expanded directory notes identify the Vancouver pools and equipment ordering options
+  [desktop] › embedded-wiki.spec.ts:606:1 › the corrected rule, retail and event pages give decisions, products and scores
+  [desktop] › embedded-wiki.spec.ts:624:1 › directory cards and expanded articles give the actual venues, services and results
+  [desktop] › embedded-wiki.spec.ts:651:1 › category lists give each destination its title without a repeated subject suffix
+  [desktop] › embedded-wiki.spec.ts:662:1 › reading surfaces use the wiki name across categories, search and the footer
+  [desktop] › embedded-wiki.spec.ts:674:1 › the Articles list and World directory use the club name TimberWhales
+  [desktop] › embedded-wiki.spec.ts:682:1 › every coaching diagram signals overflow and its far edge is reachable
+  [desktop] › embedded-wiki.spec.ts:705:1 › Tasmanian pennant scores cite the results archive and retain the association homepage
+  [desktop] › embedded-wiki.spec.ts:712:1 › Colombian world championship placings cite the FEDECAS event report
+  [desktop] › local-wiki.spec.ts:7:1 › expanded lessons render their full teaching body and optional evidence locally
+  [desktop] › local-wiki.spec.ts:37:1 › reading paths, keyboard contents and concept links stay on local routes
+  [desktop] › local-wiki.spec.ts:54:1 › club pages show full local facts with dated source context
+  [desktop] › local-wiki.spec.ts:69:1 › club photo gallery renders every local photograph with natural proportions and source rights
+  [desktop] › local-wiki.spec.ts:101:1 › club hero and published roster show local portraits, explicit logo placeholders and undated labels
+  [desktop] › local-wiki.spec.ts:151:1 › skip link is hidden until focused and moves focus without changing the route
+  [desktop] › playbook.spec.ts:4:1 › every tactical snapshot renders real positions, availability, carrier and complete action paths
+  [desktop] › playbook.spec.ts:44:1 › board controls work by keyboard, reset on scenario change and link to local practice
+  [desktop] › playbook.spec.ts:63:1 › formation choices render all six reference roles and complete teaching notes
+  [desktop] › playbook.spec.ts:76:1 › every drill has full procedure, rotation, coaching guidance, adaptations and safety
+  [desktop] › playbook.spec.ts:87:1 › drill filtering and shared search open local lessons, drills and boards
+  [desktop] › playbook.spec.ts:100:1 › mobile navigation has distinct touch targets and does not cover the page
+  [desktop] › source-media.spec.ts:27:3 › bounds initial player requests on category/competition/match-broadcasts
+  [desktop] › source-media.spec.ts:27:3 › bounds initial player requests on source/uwhnews
+  [desktop] › source-media.spec.ts:27:3 › bounds initial player requests on fouls-signals-and-interpretations
+  [desktop] › source-media.spec.ts:82:1 › each source and related page presents its inventoried players and watch links
+  [desktop] › source-media.spec.ts:125:1 › collection media follows the selected collection with other query filters present
+  [desktop] › source-media.spec.ts:145:1 › each published picture loads locally with dimensions, description and visible attribution
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 1–8
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 9–16
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 17–24
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 25–32
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 33–40
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 41–48
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 49–56
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 57–64
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 65–72
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 73–80
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 81–88
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 89–96
+  [desktop] › source-media.spec.ts:174:3 › media page accessibility, routes 97–103
+  [desktop] › source-media.spec.ts:185:1 › rendered site images resolve locally on every source and main navigation route
+  [desktop] › source-media.spec.ts:204:1 › YouTube watch links expose the provider name to readers and assistive technology
+  [desktop] › source-media.spec.ts:214:1 › referee cards link to the exact rulebook clause printed on the card
+  [desktop] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on category/competition/match-broadcasts
+  [desktop] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on source/uwhnews
+  [desktop] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on category/rules-refereeing
+  [desktop] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on category/rules-refereeing?collection=rules-wiki_sections
+  [desktop] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on source/stirling-diy
+  [desktop] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on source/singapore
+  [desktop] › ui.spec.ts:5:1 › shared search opens references and browser history remains usable
+  [desktop] › ui.spec.ts:25:1 › resources expose functional filters and source links
+  [desktop] › ui.spec.ts:44:1 › all sections support repeat navigation without overflow
+  [desktop] › ui.spec.ts:62:1 › world map and list controls switch presentation
+  [desktop] › ui.spec.ts:73:1 › wiki category controls and article links resolve
+  [desktop] › ui.spec.ts:91:1 › keyboard can reach navigation and open a page
+  [desktop] › ui.spec.ts:103:1 › supplier directory filters and resets verified records
+  [desktop] › ui.spec.ts:127:1 › club is the home page and earlier atlas links still resolve
+  [desktop] › wiki-accessibility.spec.ts:13:1 › axe finds no serious or critical violations on club and wiki reading routes
+  [desktop] › wiki-accessibility.spec.ts:40:1 › every article, lesson and inventoried TimberWhales citation opens its corresponding local page
+  [desktop] › wiki-accessibility.spec.ts:78:1 › all wiki routes fit phone and desktop widths, with branded readable text and keyboard navigation
+  [desktop] › world-map.spec.ts:7:1 › world overview renders real land and keeps every pin on the same projection
+  [desktop] › world-map.spec.ts:63:1 › map and list preserve filters, unknown locations, precision and keyboard selection
+  [desktop] › world-map.spec.ts:105:1 › map, edge pins and long selected names remain inside narrow screens
+  [desktop] › world-map.spec.ts:127:1 › local basemap loads with external requests blocked and remains usable offline
+  [desktop] › world-map.spec.ts:157:1 › world directory explains venue locations in plain language
+  [mobile] › embedded-wiki.spec.ts:38:1 › every canonical source has visible local reading, attribution, gap, safety and related pages
+  [mobile] › embedded-wiki.spec.ts:105:1 › evidence payload matches every raw record on a duplicate and view choice survives navigation
+  [mobile] › embedded-wiki.spec.ts:145:1 › local search finds body text and every supported content type
+  [mobile] › embedded-wiki.spec.ts:172:1 › category contents reconcile with the catalogues, guides and local directory
+  [mobile] › embedded-wiki.spec.ts:259:1 › all library and category filters update the URL, results, reload and history
+  [mobile] › embedded-wiki.spec.ts:296:1 › official players appear directly and the site switch works from the keyboard
+  [mobile] › embedded-wiki.spec.ts:341:1 › library filters and text query survive reload and retain local reading links
+  [mobile] › embedded-wiki.spec.ts:354:1 › all wiki route families have category navigation and a breadcrumb, and article contents moves focus
+  [mobile] › embedded-wiki.spec.ts:379:1 › the home page orients readers and navigation uses one name per destination
+  [mobile] › embedded-wiki.spec.ts:411:1 › reading pages including expanded citations have reader-facing copy
+  [mobile] › embedded-wiki.spec.ts:449:1 › coaching diagrams and practice cards expose their teaching content
+  [mobile] › embedded-wiki.spec.ts:486:1 › every collection has a subject landing link and practice cards label their instructions
+  [mobile] › embedded-wiki.spec.ts:507:1 › in-page links use the destination name on every reading surface
+  [mobile] › embedded-wiki.spec.ts:548:1 › source commentary stays off the affected Reading pages and library cards
+  [mobile] › embedded-wiki.spec.ts:565:1 › source search and filtered collections find out-of-order accented terms
+  [mobile] › embedded-wiki.spec.ts:577:1 › safety notices follow the subject of the page
+  [mobile] › embedded-wiki.spec.ts:590:1 › expanded directory notes identify the Vancouver pools and equipment ordering options
+  [mobile] › embedded-wiki.spec.ts:606:1 › the corrected rule, retail and event pages give decisions, products and scores
+  [mobile] › embedded-wiki.spec.ts:624:1 › directory cards and expanded articles give the actual venues, services and results
+  [mobile] › embedded-wiki.spec.ts:651:1 › category lists give each destination its title without a repeated subject suffix
+  [mobile] › embedded-wiki.spec.ts:662:1 › reading surfaces use the wiki name across categories, search and the footer
+  [mobile] › embedded-wiki.spec.ts:674:1 › the Articles list and World directory use the club name TimberWhales
+  [mobile] › embedded-wiki.spec.ts:682:1 › every coaching diagram signals overflow and its far edge is reachable
+  [mobile] › embedded-wiki.spec.ts:705:1 › Tasmanian pennant scores cite the results archive and retain the association homepage
+  [mobile] › embedded-wiki.spec.ts:712:1 › Colombian world championship placings cite the FEDECAS event report
+  [mobile] › local-wiki.spec.ts:7:1 › expanded lessons render their full teaching body and optional evidence locally
+  [mobile] › local-wiki.spec.ts:37:1 › reading paths, keyboard contents and concept links stay on local routes
+  [mobile] › local-wiki.spec.ts:54:1 › club pages show full local facts with dated source context
+  [mobile] › local-wiki.spec.ts:69:1 › club photo gallery renders every local photograph with natural proportions and source rights
+  [mobile] › local-wiki.spec.ts:101:1 › club hero and published roster show local portraits, explicit logo placeholders and undated labels
+  [mobile] › local-wiki.spec.ts:151:1 › skip link is hidden until focused and moves focus without changing the route
+  [mobile] › playbook.spec.ts:4:1 › every tactical snapshot renders real positions, availability, carrier and complete action paths
+  [mobile] › playbook.spec.ts:44:1 › board controls work by keyboard, reset on scenario change and link to local practice
+  [mobile] › playbook.spec.ts:63:1 › formation choices render all six reference roles and complete teaching notes
+  [mobile] › playbook.spec.ts:76:1 › every drill has full procedure, rotation, coaching guidance, adaptations and safety
+  [mobile] › playbook.spec.ts:87:1 › drill filtering and shared search open local lessons, drills and boards
+  [mobile] › playbook.spec.ts:100:1 › mobile navigation has distinct touch targets and does not cover the page
+  [mobile] › source-media.spec.ts:27:3 › bounds initial player requests on category/competition/match-broadcasts
+  [mobile] › source-media.spec.ts:27:3 › bounds initial player requests on source/uwhnews
+  [mobile] › source-media.spec.ts:27:3 › bounds initial player requests on fouls-signals-and-interpretations
+  [mobile] › source-media.spec.ts:82:1 › each source and related page presents its inventoried players and watch links
+  [mobile] › source-media.spec.ts:125:1 › collection media follows the selected collection with other query filters present
+  [mobile] › source-media.spec.ts:145:1 › each published picture loads locally with dimensions, description and visible attribution
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 1–8
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 9–16
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 17–24
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 25–32
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 33–40
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 41–48
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 49–56
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 57–64
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 65–72
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 73–80
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 81–88
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 89–96
+  [mobile] › source-media.spec.ts:174:3 › media page accessibility, routes 97–103
+  [mobile] › source-media.spec.ts:185:1 › rendered site images resolve locally on every source and main navigation route
+  [mobile] › source-media.spec.ts:204:1 › YouTube watch links expose the provider name to readers and assistive technology
+  [mobile] › source-media.spec.ts:214:1 › referee cards link to the exact rulebook clause printed on the card
+  [mobile] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on category/competition/match-broadcasts
+  [mobile] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on source/uwhnews
+  [mobile] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on category/rules-refereeing
+  [mobile] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on category/rules-refereeing?collection=rules-wiki_sections
+  [mobile] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on source/stirling-diy
+  [mobile] › source-media.spec.ts:255:3 › large video collection opens event groups for a title search on source/singapore
+  [mobile] › ui.spec.ts:5:1 › shared search opens references and browser history remains usable
+  [mobile] › ui.spec.ts:25:1 › resources expose functional filters and source links
+  [mobile] › ui.spec.ts:44:1 › all sections support repeat navigation without overflow
+  [mobile] › ui.spec.ts:62:1 › world map and list controls switch presentation
+  [mobile] › ui.spec.ts:73:1 › wiki category controls and article links resolve
+  [mobile] › ui.spec.ts:91:1 › keyboard can reach navigation and open a page
+  [mobile] › ui.spec.ts:103:1 › supplier directory filters and resets verified records
+  [mobile] › ui.spec.ts:127:1 › club is the home page and earlier atlas links still resolve
+  [mobile] › wiki-accessibility.spec.ts:13:1 › axe finds no serious or critical violations on club and wiki reading routes
+  [mobile] › wiki-accessibility.spec.ts:40:1 › every article, lesson and inventoried TimberWhales citation opens its corresponding local page
+  [mobile] › wiki-accessibility.spec.ts:78:1 › all wiki routes fit phone and desktop widths, with branded readable text and keyboard navigation
+  [mobile] › world-map.spec.ts:7:1 › world overview renders real land and keeps every pin on the same projection
+  [mobile] › world-map.spec.ts:63:1 › map and list preserve filters, unknown locations, precision and keyboard selection
+  [mobile] › world-map.spec.ts:105:1 › map, edge pins and long selected names remain inside narrow screens
+  [mobile] › world-map.spec.ts:127:1 › local basemap loads with external requests blocked and remains usable offline
+  [mobile] › world-map.spec.ts:157:1 › world directory explains venue locations in plain language
+Total: 162 tests in 7 files

@@ -1,0 +1,12 @@
+Listing tests:
+  [offline-desktop] › offline-budget.e2e.ts:4:1 › actual club homepage JavaScript fits the 379203-byte compressed budget
+  [offline-desktop] › offline-update.e2e.ts:9:1 › a worker update and refresh use the new shell and assets, including offline
+  [offline-desktop] › offline.e2e.ts:5:1 › first load stores all core routes and local assets for offline reload
+  [offline-desktop] › offline.e2e.ts:78:1 › worker updates delete only this project’s old caches
+  [offline-desktop] › offline.e2e.ts:92:1 › unvisited source, evidence, library and category are available offline
+  [offline-mobile] › offline-budget.e2e.ts:4:1 › actual club homepage JavaScript fits the 379203-byte compressed budget
+  [offline-mobile] › offline-update.e2e.ts:9:1 › a worker update and refresh use the new shell and assets, including offline
+  [offline-mobile] › offline.e2e.ts:5:1 › first load stores all core routes and local assets for offline reload
+  [offline-mobile] › offline.e2e.ts:78:1 › worker updates delete only this project’s old caches
+  [offline-mobile] › offline.e2e.ts:92:1 › unvisited source, evidence, library and category are available offline
+Total: 10 tests in 3 files

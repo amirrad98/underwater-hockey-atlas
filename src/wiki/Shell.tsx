@@ -8,7 +8,7 @@ import { resolveArticleId, wikiCatalog } from './catalog';
 import { drills, scenarios } from '../playbook/data';
 
 export const wikiTools = [
-  ['board', 'Tactical board'], ['drills', 'Practice drills'],
+  ['board', 'Tactical board'], ['whiteboard', 'Coach whiteboard'], ['drills', 'Practice drills'],
   ['world', 'World map'], ['suppliers', 'Supplier directory'],
 ] as const;
 
@@ -58,6 +58,7 @@ export function WikiBreadcrumbs({
     world: 'World map',
     suppliers: 'Supplier directory',
     board: 'Tactical board',
+    whiteboard: 'Coach whiteboard',
     drills: 'Practice drills',
     search: 'Search',
   };

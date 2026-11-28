@@ -34,6 +34,7 @@ import { earlierHref, earlierReferences } from "./wiki/earlier-references";
 const EarlierReference = React.lazy(()=>import("./wiki/EarlierReference"));
 const PageMedia = React.lazy(()=>import('./wiki/PageMedia'));
 const SourcePage = React.lazy(()=>import("./wiki/SourcePage"));
+const Whiteboard = React.lazy(()=>import("./whiteboard/Whiteboard"));
 const link = (id: string) => `#/atlas/wiki/${id}`;
 const clubNav = [
 
@@ -165,6 +166,8 @@ function App() {
           sub?.startsWith("source/") ? <React.Suspense fallback={<p>Loading source…</p>}><SourcePage key={path} id={sub.slice(7)} search={hash.split("?")[1] ?? ""}/></React.Suspense> : sub?.startsWith("category/") ? <React.Suspense fallback={<p>Loading category…</p>}><Browse category={sub.split("/")[1] as CategoryId} sub={sub.split("/")[2]} search={hash.split("?")[1] ?? ""}/></React.Suspense> : sub ? <ArticlePage key={path} id={sub} /> : <Wiki />
         ) : section === "board" ? (
           <BoardPage id={sub} />
+        ) : section === "whiteboard" && !sub ? (
+          <React.Suspense fallback={<p className="page">Loading the whiteboard…</p>}><Whiteboard /></React.Suspense>
         ) : section === "drills" ? (
           <DrillsPage key={path} id={sub} />
         ) : section === "glossary" ? (
@@ -288,7 +291,7 @@ function Wiki() {
         body="Choose a subject or reading level to find lessons on playing, coaching and officiating."
       />
       <React.Suspense fallback={null}><CategoryTiles/></React.Suspense>
-      <div className="wiki-practice-banner"><a href="#/atlas/board">Tactical board <ArrowUpRight size={17} /></a><a href="#/atlas/drills">Practice drills <ArrowUpRight size={17} /></a></div>
+      <div className="wiki-practice-banner"><a href="#/atlas/board">Tactical board <ArrowUpRight size={17} /></a><a href="#/atlas/whiteboard">Coach whiteboard <ArrowUpRight size={17} /></a><a href="#/atlas/drills">Practice drills <ArrowUpRight size={17} /></a></div>
       <div className="chips" aria-label="Article categories">
         {["All", ...new Set(articles.map((a) => taxonomy[articleCategory(a.category)]))].map((c) => (
           <button key={c} aria-pressed={cat === c} onClick={() => setCat(c)}>

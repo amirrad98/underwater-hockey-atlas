@@ -644,6 +644,6 @@ main > .wk-page-media { padding: 0 clamp(1rem, 4vw, 3rem); box-sizing: border-bo
 .wk-media-picture figcaption p { margin: 0 0 .3rem; }
 .wk-media-picture a { text-decoration: underline; }
 
-.wk-video-group { margin-block: .125rem; border-bottom: 1px solid currentColor; }
+.wk-video-group { max-width: 72ch; margin-block: .125rem; border-bottom: 1px solid currentColor; }
 .wk-video-group summary { min-height: 44px; box-sizing: border-box; padding: .55rem .25rem; cursor: pointer; font-weight: 600; }
 .wk-video-group summary span { white-space: nowrap; font-variant-numeric: tabular-nums; }

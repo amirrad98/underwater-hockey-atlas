@@ -24,6 +24,7 @@
   color: var(--tw-navy);
 }
 .wb-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.wb .wb-more, .wb .wb-phone-only { display: none; }
 .wb-rail { grid-area: rail; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .wb[data-arrange="side"] .wb-rail {
   display: flex;
@@ -225,8 +226,15 @@
   .wb { padding-inline: 8px; gap: 6px; }
   .wb-stage { aspect-ratio: var(--wb-aspect, 1030 / 1000); }
   .wb-head h1 { font-size: 1.25rem; width: 100%; }
-  .wb-actions, .wb-rail { flex-wrap: nowrap; gap: 2px; }
+  .wb { grid-template-areas: "head" "rail" "more" "bar" "stage"; }
+  .wb-head { display: contents; }
+  .wb-head h1 { grid-area: head; }
+  .wb-rail { flex-wrap: nowrap; gap: 2px; }
+  .wb-actions { grid-area: more; display: none; flex-wrap: wrap; gap: 2px; padding: 2px; border: 1px solid #c9dce8; border-radius: 10px; background: var(--tw-foam); }
+  .wb[data-more="true"] .wb-actions { display: flex; }
   .wb-actions .wb-btn, .wb-rail .wb-btn { width: 44px; padding: 0; }
+  .wb .wb-more, .wb .wb-phone-only { display: inline-flex; }
+  .wb .wb-wide-only { display: none; }
   .wb-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .wb-route main > .wk-crumbs { left: 150px; padding: 0 8px; font-size: 0.78rem; }
   /* Selection controls become a bottom sheet so the court stays visible. */
@@ -244,8 +252,7 @@
     border-radius: 14px 14px 0 0;
     box-shadow: 0 -10px 28px rgba(12, 42, 82, 0.18);
   }
-  .wb-bar[data-empty="true"] { display: none; }
-  .wb[data-sheet="true"] { padding-bottom: 46vh; }
+  .wb { padding-bottom: 46vh; }
   .wb-squad-head { display: none; }
   .wb-squad li { grid-template-columns: 64px minmax(0, 1fr); padding-bottom: 8px; border-bottom: 1px solid #e3edf3; }
   .wb-row-actions { justify-content: flex-start; }

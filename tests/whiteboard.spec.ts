@@ -35,6 +35,14 @@ async function client(page: Page, point: { x: number; y: number }) {
 }
 const hasTouch = (info: TestInfo) => !!info.project.use.hasTouch;
 
+/** Board actions sit behind "More" on phones; open it when the action is not visible. */
+async function action(page: Page, name: string) {
+  const target = page.getByRole('button', { name, exact: true });
+  if (!(await target.isVisible())) await page.getByRole('button', { name: 'More', exact: true }).click();
+  await expect(target).toBeVisible();
+  return target;
+}
+
 test.describe('coach whiteboard: part 1, court, formation and legend', () => {
   test('route, title, links and copy', async ({ page }) => {
     await open(page);
@@ -465,7 +473,7 @@ async function select(page: Page, info: TestInfo, position: string) {
   await expect(team(page, position)).toHaveAttribute('data-selected', 'true');
 }
 async function openSquad(page: Page) {
-  await page.getByRole('button', { name: 'Squad' }).click();
+  await (await action(page, 'Squad')).click();
   const dialog = page.getByRole('dialog', { name: /^Squad/ });
   await expect(dialog).toBeVisible();
   return dialog;
@@ -619,7 +627,7 @@ test.describe('coach whiteboard: part 3, squad, bench, swaps and opposition', ()
     await dialog.getByRole('button', { name: 'Delete Player 10', exact: true }).click();
     await dialog.getByRole('button', { name: 'Add player' }).click();
     await dialog.getByRole('button', { name: 'Close' }).click();
-    await page.getByRole('button', { name: 'Boards' }).click();
+    await (await action(page, 'Boards')).click();
     await page.getByRole('dialog', { name: 'Boards' }).getByRole('button', { name: 'Reset to 1-3-2 Strike' }).click();
     for (const [code, [x, y, depth]] of Object.entries(ORACLE)) {
       expect(await anchor(page, code)).toEqual({ x, y });
@@ -640,7 +648,7 @@ test.describe('coach whiteboard: part 3, squad, bench, swaps and opposition', ()
     await drag(page, info, { x: 500, y: 300 }, { x: 640, y: 420 });
     await select(page, info, 'MR');
     await bar(page).getByRole('button', { name: 'Remove', exact: true }).click();
-    await page.getByRole('button', { name: 'Boards' }).click();
+    await (await action(page, 'Boards')).click();
     await page.getByRole('dialog', { name: 'Boards' }).getByRole('button', { name: 'Blank court' }).click();
     await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(0);
     await expect(page.locator('.wb-court [data-kind="opponent"]')).toHaveCount(0);
@@ -669,5 +677,111 @@ test.describe('coach whiteboard: part 3, squad, bench, swaps and opposition', ()
     await bar(page).getByRole('button', { name: 'Remove', exact: true }).click();
     await expect(page.locator('.wb-court [data-kind="opponent"]')).toHaveCount(5);
     await expect(add).toBeEnabled();
+  });
+});
+
+/** The rendered board model: every piece, bench member, drawing and the puck. */
+const model = (page: Page) => page.locator('.wb-court').evaluate(svg => {
+  const all = (selector: string, attributes: string[]) => [...svg.querySelectorAll(selector)].map(node => attributes.map(name => node.getAttribute(name)).join('|'));
+  return {
+    team: all('[data-kind="team"]', ['data-id', 'data-position', 'data-member', 'data-depth', 'data-facing', 'data-x', 'data-y']),
+    opposition: all('[data-kind="opponent"]', ['data-id', 'data-number', 'data-depth', 'data-facing', 'data-x', 'data-y']),
+    bench: all('[data-kind="bench"]', ['data-member']),
+    arrows: all('[data-kind="arrow"]', ['data-style', 'data-x1', 'data-y1', 'data-x2', 'data-y2']),
+    strokes: all('[data-kind="stroke"]', ['points']),
+    puck: all('[data-kind="puck"]', ['data-x', 'data-y']),
+  };
+});
+const arrowStroke = (page: Page, selector: string) => page.locator(selector).evaluate(line => [Number(line.getAttribute('stroke-width')), line.getAttribute('stroke-dasharray'), !!line.getAttribute('marker-end')]);
+
+test.describe('coach whiteboard: part 4, arrows, pen, eraser and history', () => {
+  test('draw arrows in each style by dragging and by two taps; select and delete one', async ({ page }, info) => {
+    await open(page);
+    await page.getByRole('button', { name: 'Arrow', exact: true }).click();
+    const styles: [string, string][] = [['Playing direction', 'play'], ['Swim and flick', 'swim-flick'], ['Flick', 'flick']];
+    for (const [index, [label, style]] of styles.entries()) {
+      await bar(page).getByRole('button', { name: label, exact: true }).click();
+      await drag(page, info, { x: 620, y: 100 + index * 120 }, { x: 820, y: 140 + index * 120 });
+      const drawn = page.locator(`.wb-court [data-kind="arrow"][data-style="${style}"]`).last();
+      await expect(drawn).toHaveAttribute('data-x1', '620');
+      expect(Number(await drawn.getAttribute('data-x2'))).toBeCloseTo(820, -1);
+      expect(await arrowStroke(page, `.wb-court [data-kind="arrow"][data-style="${style}"] >> nth=-1 >> [data-part="arrow"]`))
+        .toEqual(await arrowStroke(page, `.wb-court [data-legend-tag="${style}"] [data-part="legend-arrow"]`));
+    }
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(6);
+    // Two taps: start, then end.
+    await bar(page).getByRole('button', { name: 'Flick', exact: true }).click();
+    await tap(page, info, { x: 150, y: 520 });
+    await expect(bar(page)).toContainText('Tap where the arrow ends.');
+    await tap(page, info, { x: 330, y: 470 });
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(7);
+    const tapped = page.locator('.wb-court [data-kind="arrow"]').last();
+    expect([await tapped.getAttribute('data-x1'), await tapped.getAttribute('data-y1'), await tapped.getAttribute('data-x2'), await tapped.getAttribute('data-y2')]).toEqual(['150', '520', '330', '470']);
+    // Select an arrow in the Move tool and delete it.
+    await page.getByRole('button', { name: 'Move', exact: true }).click();
+    await tap(page, info, { x: 720, y: 120 });
+    await expect(page.locator('.wb-court [data-kind="arrow"][data-selected="true"]')).toHaveAttribute('data-style', 'play');
+    await bar(page).getByRole('button', { name: 'Delete arrow' }).click();
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(6);
+    await expect(page.locator('.wb-court [data-kind="arrow"][data-x1="620"][data-style="play"]')).toHaveCount(0);
+  });
+
+  test('pen, eraser by tap and by drag, and Clear drawings with undo', async ({ page }, info) => {
+    await open(page);
+    await page.getByRole('button', { name: 'Pen', exact: true }).click();
+    await drag(page, info, { x: 600, y: 100 }, { x: 900, y: 140 });
+    await drag(page, info, { x: 600, y: 480 }, { x: 900, y: 520 });
+    await expect(page.locator('.wb-court [data-kind="stroke"]')).toHaveCount(2);
+    await page.getByRole('button', { name: 'Arrow', exact: true }).click();
+    await drag(page, info, { x: 640, y: 300 }, { x: 860, y: 300 });
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(4);
+    await page.getByRole('button', { name: 'Eraser', exact: true }).click();
+    await tap(page, info, { x: 750, y: 120 });
+    await expect(page.locator('.wb-court [data-kind="stroke"]')).toHaveCount(1);
+    await tap(page, info, { x: 750, y: 300 });
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(3);
+    await drag(page, info, { x: 760, y: 440 }, { x: 760, y: 580 });
+    await expect(page.locator('.wb-court [data-kind="stroke"]')).toHaveCount(0);
+    await (await action(page, 'Clear drawings')).click();
+    await expect(page.locator('.wb-court [data-kind="arrow"], .wb-court [data-kind="stroke"]')).toHaveCount(0);
+    await expect((await action(page, 'Clear drawings'))).toBeDisabled();
+    await page.getByRole('button', { name: 'Undo' }).click();
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(3);
+  });
+
+  test('undo and redo reverse and repeat every kind of board action', async ({ page }, info) => {
+    await open(page);
+    const undoButton = page.getByRole('button', { name: 'Undo' }), redoButton = page.getByRole('button', { name: 'Redo' });
+    await expect(undoButton).toBeDisabled();
+    const check = async (action: () => Promise<void>) => {
+      const before = await model(page);
+      await action();
+      const after = await model(page);
+      expect(after).not.toEqual(before);
+      await undoButton.click();
+      expect(await model(page)).toEqual(before);
+      await redoButton.click();
+      expect(await model(page)).toEqual(after);
+    };
+    await check(async () => drag(page, info, await anchor(page, 'F'), { x: 640, y: 200 }));
+    await check(async () => { await select(page, info, 'ML'); await bar(page).getByRole('radio', { name: 'Surface (S)' }).click(); });
+    await check(async () => { await select(page, info, 'MM'); await bar(page).getByRole('button', { name: 'Swap', exact: true }).click(); await tap(page, info, await anchor(page, 'BR')); });
+    await check(async () => { await select(page, info, 'MR'); await bar(page).getByRole('button', { name: 'Send to bench' }).click(); });
+    await check(() => page.getByRole('button', { name: /^Add opposition/ }).click());
+    await check(async () => { await page.getByRole('button', { name: 'Arrow', exact: true }).click(); await drag(page, info, { x: 650, y: 480 }, { x: 850, y: 520 }); await page.getByRole('button', { name: 'Move', exact: true }).click(); });
+    await check(async () => { await page.getByRole('button', { name: 'Pen', exact: true }).click(); await drag(page, info, { x: 650, y: 80 }, { x: 900, y: 120 }); await page.getByRole('button', { name: 'Move', exact: true }).click(); });
+    await check(async () => (await action(page, 'Clear drawings')).click());
+    await check(async () => {
+      const dialog = await openSquad(page);
+      const name = dialog.getByRole('textbox', { name: 'Name of Player 7', exact: true });
+      await name.fill('Kai'); await name.press('Enter');
+      await dialog.getByRole('button', { name: 'Close' }).click();
+    });
+    await check(async () => { await (await action(page, 'Boards')).click(); await page.getByRole('dialog', { name: 'Boards' }).getByRole('button', { name: 'Reset to 1-3-2 Strike' }).click(); });
+    // A new action after undo clears redo.
+    await undoButton.click();
+    await expect(redoButton).toBeEnabled();
+    await page.getByRole('button', { name: /^Add opposition/ }).click();
+    await expect(redoButton).toBeDisabled();
   });
 });

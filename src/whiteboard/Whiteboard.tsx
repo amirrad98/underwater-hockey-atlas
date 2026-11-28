@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type CSSProperties, type MouseEvent, type PointerEvent, type ReactNode } from 'react';
 import {
-  ArrowLeftRight, Armchair, Check, List, Crosshair, Eraser, FolderOpen, ImageDown, LogOut, Maximize, Minimize, MousePointer2,
+  ArrowLeftRight, Armchair, Check, Ellipsis, List, Crosshair, Eraser, FolderOpen, ImageDown, LogOut, Maximize, Minimize, MousePointer2,
   MoveUpRight, Pencil, Plus, Redo2, RotateCcw, RotateCw, Save, Trash2, Undo2, UserMinus, UserPlus, Users, X,
 } from 'lucide-react';
 import {
@@ -57,6 +57,16 @@ export default function Whiteboard() {
   const [arrange, setArrange] = useState<'side' | 'top'>('top');
   const [legend, setLegend] = useState(true);
   const [hintSeen, setHintSeen] = useState(false);
+  const [more, setMore] = useState(false);
+  const moreButton = useRef<HTMLButtonElement>(null);
+  const morePanel = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!more) return;
+    morePanel.current?.querySelector<HTMLButtonElement>('button:not(:disabled)')?.focus();
+    const close = (event: globalThis.KeyboardEvent) => { if (event.key === 'Escape') { setMore(false); moreButton.current?.focus(); } };
+    addEventListener('keydown', close);
+    return () => removeEventListener('keydown', close);
+  }, [more]);
   useEffect(() => { if (selection || tool !== 'select') setHintSeen(true); }, [selection, tool]);
   const [scale, setScale] = useState(0.6);
   const [transient, setTransient] = useState<{ id: string; point: Point } | null>(null);
@@ -429,12 +439,14 @@ export default function Whiteboard() {
   const dragging = transient?.id ?? (preview.ghost && gesture.current?.type === 'drag' ? dragKey(gesture.current.target) : null);
   const selectedName = selection ? describe(board, selection) : '';
 
-  const sheetEmpty = !notice && !pending && tool === 'select' && !selection && hintSeen && kept;
-  return <div ref={root} className="wb" data-presenting={presenting} data-arrange={arrange} data-sheet={!sheetEmpty}
+  const clearAll = () => { apply(clearDrawings); setSelection(s => s?.kind === 'arrow' ? null : s); };
+  const noDrawings = !board.arrows.length && !board.strokes.length;
+  return <div ref={root} className="wb" data-presenting={presenting} data-arrange={arrange} data-more={more}
     style={{ '--wb-bar-min': barHeight + 'px' } as CSSProperties}>
     <div className="wb-head">
       <h1>Coach whiteboard</h1>
-      <div className="wb-actions" role="toolbar" aria-label="Board actions">
+      <div ref={morePanel} id="wb-more-panel" className="wb-actions" role="toolbar" aria-label="Board actions">
+        <ToolButton className="wb-phone-only" icon={<Trash2 />} label="Clear drawings" disabled={noDrawings} onClick={clearAll} />
         <ToolButton icon={<Users />} label="Squad" onClick={() => setDialog('squad')} />
         <ToolButton icon={<FolderOpen />} label="Boards" onClick={() => setDialog('boards')} />
         <ToolButton icon={<List />} label="Legend" pressed={legend} onClick={() => setLegend(value => !value)} />
@@ -451,10 +463,11 @@ export default function Whiteboard() {
       <ToolButton icon={<Eraser />} label="Eraser" pressed={tool === 'eraser'} onClick={() => chooseTool('eraser')} />
       <ToolButton icon={<Undo2 />} label="Undo" disabled={!history.past.length} onClick={() => setHistoryNow(undo)} />
       <ToolButton icon={<Redo2 />} label="Redo" disabled={!history.future.length} onClick={() => setHistoryNow(redo)} />
-      <ToolButton icon={<Trash2 />} label="Clear drawings" disabled={!board.arrows.length && !board.strokes.length} onClick={() => { apply(clearDrawings); setSelection(s => s?.kind === 'arrow' ? null : s); }} />
+      <ToolButton className="wb-wide-only" icon={<Trash2 />} label="Clear drawings" disabled={noDrawings} onClick={clearAll} />
       <ToolButton icon={<UserPlus />} label={`Add opposition ${board.opposition.length}/${MAX_OPPOSITION}`} disabled={board.opposition.length >= MAX_OPPOSITION} onClick={addOpposition} />
+      <button ref={moreButton} type="button" className="wb-btn wb-more" aria-label="More" title="More" aria-expanded={more} aria-controls="wb-more-panel" onClick={() => setMore(value => !value)}><Ellipsis /></button>
     </div>
-    <div className="wb-bar" aria-label="Selection controls" role="toolbar" data-empty={sheetEmpty}>
+    <div className="wb-bar" aria-label="Selection controls" role="toolbar">
       {notice && <p className="wb-notice" role="status">{notice}<button className="wb-icon" aria-label="Dismiss message" onClick={() => setNotice(null)}><X /></button></p>}
       {pending?.type === 'swap' ? <>
         <span className="wb-hint" role="status">Tap the player to swap with {selectedName || 'the selected player'}, or focus one and press Enter.</span>
@@ -521,8 +534,8 @@ function describe(board: Board, selection: Selection) {
   return arrow ? arrowName(board, arrow) : '';
 }
 
-function ToolButton({ icon, label, pressed, disabled, onClick }: { icon: ReactNode; label: string; pressed?: boolean; disabled?: boolean; onClick: (event: MouseEvent<HTMLButtonElement>) => void }) {
-  return <button type="button" className="wb-btn" aria-label={label} title={label} aria-pressed={pressed} disabled={disabled} onClick={onClick}>{icon}<span className="wb-label">{label}</span></button>;
+function ToolButton({ icon, label, pressed, disabled, onClick, className }: { icon: ReactNode; label: string; pressed?: boolean; disabled?: boolean; onClick: (event: MouseEvent<HTMLButtonElement>) => void; className?: string }) {
+  return <button type="button" className={className ? `wb-btn ${className}` : 'wb-btn'} aria-label={label} title={label} aria-pressed={pressed} disabled={disabled} onClick={onClick}>{icon}<span className="wb-label">{label}</span></button>;
 }
 
 function ToolHint({ tool, arrowStyle, setArrowStyle, tapStart }: { tool: Tool; arrowStyle: ArrowStyle; setArrowStyle: (style: ArrowStyle) => void; tapStart: boolean }) {

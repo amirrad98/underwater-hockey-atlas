@@ -82,3 +82,20 @@ This owner decision reverses the click-to-load design of R-COV-6 and R-MEDIA-2. 
 
 Instagram, Facebook and TikTok videos remain labelled "Watch on…" cards. These platforms offer no official player that works without loading their third-party scripts. The owner's 2026-11-26 decision also keeps the club's own reels and club-site videos as links.
 
+
+## D-5 Coach whiteboard, decided 2026-11-27 by the owner
+
+Owner request (verbatim, 2026-11-27): "Use Opus 5.5 High agents to build a coach coaching platform where a coach can show the formation and can switch players, pick players, and remove them. It should be interactive and they can use it for an iPad, something like a soccer coaching whiteboard. I want something like that but for this specific example that I'm going to attach."
+
+The attached example is an owner-supplied diagram titled "1-3-2: Strike". The site does not ship, trace or copy that image and does not attribute the formation to any publisher. The court, glyphs, legend and default formation are drawn as original SVG after the example's layout.
+
+Decisions taken by the builder to carry out the request (recorded 2026-11-28):
+
+1. **A new page, not a change to the Tactical board.** The read-only step-through board at `#/atlas/board` keeps its scenarios and tests. The editable whiteboard lives at `#/atlas/whiteboard`, titled "Coach whiteboard", and is lazily loaded as its own chunk.
+2. **Not to scale.** The court follows the proportions of the owner's example. No dimensions are stated, so no rule source is needed.
+3. **Positions and players are separate.** A piece in the water has a position label (F, MM, ML, MR, BL, BR or none), a depth, a facing direction and an optional squad member. "Swap" exchanges the squad members of two pieces, or a water piece and a bench player. "Send to bench" removes the piece and puts its member on the bench. "Remove" takes the piece and its member off the board; the member stays in the squad list and can be returned to the bench.
+4. **Reset keeps the squad.** Reset restores the 1-3-2 Strike layout and assigns the first six squad members, in list order, to F, MM, ML, MR, BL and BR; the rest go to the bench. Renamed squad members are not lost. Blank court empties the pool and drawings, places everyone on the bench and leaves the puck on the centre spot.
+5. **Depth has a non-colour cue.** Each player glyph carries a letter badge (B bottom, M midwater, S surface) besides the legend colour. Opposition players are green and carry an "O" number label.
+6. **Device storage only.** The current board and named boards stay in the viewer's browser (`localStorage`, guarded). Nothing is sent to a server. A board that cannot be read is ignored and the page starts from 1-3-2 Strike with a notice.
+7. **Freehand pen.** Drawing a freehand line is a path-based gesture whose path is the content (WCAG 2.5.7 essential exception). Every other drag has a non-drag alternative: "Move to…" then tap a spot, arrow keys on a focused piece, tap-start/tap-end arrows, tapping a stroke with the eraser, and select-then-delete for arrows.
+8. **Route-specific layout.** On the whiteboard route, at widths of 700 px and above, the footer is hidden and the page is sized to the viewport so that the board and its controls fit without page scrolling. The wiki navigation collapses into the existing "Browse wiki" drawer on this route. Presentation mode hides the site header, wiki bar, navigation and breadcrumbs, and asks the browser for full screen where it is allowed.

@@ -457,3 +457,7 @@ Report 89 passed the planning and changed-requirement gates for the planner’s 
 Report 90 passed milestone gates 3–6 on 3d12359. The guardian reconciled all 1,205 video presentations across 98 routes, including 1,090 official player placements, and independently checked all six grouped routes with their disclosures opened at both widths. All 12 opened-group axe checks passed under the clarified scope. The clean export of 9921c9c contained the identical application and tests. Typecheck, lint, all 76 unit tests, the 241-entry production build, 161 UI tests (one existing desktop skip), and all 10 offline tests passed. Initial JavaScript was 281,617 gzip bytes against the 379,203 limit. All eight amended or new requirements are VERIFIED.
 
 Report 91 passed final gates 7–8 on 02b217d after reconciling 44 current specification identifiers, all 121 mandatory VERIFIED traceability rows, the guardian history, production captures, progress receipt and default test results. The independent rating follows exact-commit revalidation.
+
+## Coach whiteboard, 2026-11-28
+
+Branch `feat/coach-whiteboard` created from `feat/embedded-wiki` at 2fba9f3. The owner's request of 2026-11-27 is recorded verbatim in DECISIONS D-5; SPEC adds R-BOARD-1 to R-BOARD-18 (mandatory) and R-BOARD-S1/S2 (should); PLANS adds Milestone W with AC-W-1 to AC-W-18; TRACEABILITY has twenty new rows, all NOT STARTED. Temporary files, npm cache and Playwright output use a RAM disk. Next: guardian gates 1–2 for the plan before any implementation.

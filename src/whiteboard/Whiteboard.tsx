@@ -1,6 +1,6 @@
-import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent, type ReactNode } from 'react';
+import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type CSSProperties, type MouseEvent, type PointerEvent, type ReactNode } from 'react';
 import {
-  ArrowLeftRight, Armchair, Check, Crosshair, Eraser, FolderOpen, ImageDown, LogOut, Maximize, Minimize, MousePointer2,
+  ArrowLeftRight, Armchair, Check, List, Crosshair, Eraser, FolderOpen, ImageDown, LogOut, Maximize, Minimize, MousePointer2,
   MoveUpRight, Pencil, Plus, Redo2, RotateCcw, RotateCw, Save, Trash2, Undo2, UserMinus, UserPlus, Users, X,
 } from 'lucide-react';
 import {
@@ -12,7 +12,7 @@ import {
   type ArrowStyle, type Board, type History, type PieceRef, type Point, type PositionCode, type SavedBoard, type Slot,
 } from './state';
 import { readCurrent, readSaved, writeCurrent, writeSaved } from './storage';
-import { BADGE, COLORS, Court, DEPTH_LABEL, VIEWBOX, arrowName, benchPositions, facingName, type Layout, type Selection } from './Court';
+import { BADGE, COLORS, Court, DEPTH_LABEL, viewBoxFor, arrowName, benchPositions, facingName, type Layout, type Selection } from './Court';
 import { downloadPng } from './export';
 import './whiteboard.css';
 
@@ -55,6 +55,9 @@ export default function Whiteboard() {
   const [presenting, setPresenting] = useState(false);
   const [layout, setLayout] = useState<Layout>('landscape');
   const [arrange, setArrange] = useState<'side' | 'top'>('top');
+  const [legend, setLegend] = useState(true);
+  const [hintSeen, setHintSeen] = useState(false);
+  useEffect(() => { if (selection || tool !== 'select') setHintSeen(true); }, [selection, tool]);
   const [scale, setScale] = useState(0.6);
   const [transient, setTransient] = useState<{ id: string; point: Point } | null>(null);
   const [preview, setPreview] = useState<{ arrow?: { style: ArrowStyle; from: Point; to: Point }; stroke?: Point[]; ghost?: Point }>({});
@@ -63,9 +66,23 @@ export default function Whiteboard() {
   const fullscreen = useRef(false);
   const root = useRef<HTMLDivElement>(null);
   const stage = useRef<HTMLDivElement>(null);
+  const measureBar = useRef<HTMLDivElement>(null);
+  const [barHeight, setBarHeight] = useState(52);
+  const sample = useMemo(() => strikeBoard(), []);
+  // Reserve the height the team controls need, so selecting never resizes the court.
+  useLayoutEffect(() => {
+    const element = measureBar.current;
+    if (!element) return;
+    const observer = new ResizeObserver(() => setBarHeight(Math.ceil(element.getBoundingClientRect().height)));
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
   const svg = useRef<SVGSVGElement>(null);
   const markerId = 'wb' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const hitRadius = Math.max(30, 22 / scale + 1);
+  // Text keeps a readable on-screen size: names at least 12.5 px, labels larger.
+  const nameUnits = Math.max(18, (presenting ? 14.5 : 12.5) / scale);
+  const text = { name: nameUnits, label: Math.max(nameUnits * 1.45, 10.5 / scale, 26), showNames: nameUnits <= 30 };
 
   // History changes run synchronously against the latest state so that a
   // handler can read the id a change created.
@@ -129,16 +146,19 @@ export default function Whiteboard() {
     const measure = () => {
       const { width, height } = element.getBoundingClientRect();
       if (!width) return;
-      const fitScale = (name: Layout) => Math.min(width / VIEWBOX[name].width, height ? height / VIEWBOX[name].height : Infinity);
+      const fitScale = (name: Layout) => {
+        const box = viewBoxFor(name, legend);
+        return Math.min(width / box.width, innerWidth < 700 ? Infinity : height / box.height);
+      };
       const next: Layout = innerWidth < 700 ? 'portrait' : fitScale('landscape') >= fitScale('portrait') ? 'landscape' : 'portrait';
       setLayout(next);
-      setScale(innerWidth < 700 ? width / VIEWBOX.portrait.width : fitScale(next));
+      setScale(fitScale(next));
     };
     measure();
     const observer = new ResizeObserver(measure);
     observer.observe(element);
     return () => observer.disconnect();
-  }, []);
+  }, [legend]);
 
   const exitPresentation = useCallback(() => {
     setPresenting(false);
@@ -317,6 +337,9 @@ export default function Whiteboard() {
     const point = toCourt(event);
     if (current.type === 'drag' && current.moved) {
       const target = current.target;
+      // The release point is authoritative; intermediate moves may be coalesced.
+      const raw = { x: point.x - current.offset.x, y: point.y - current.offset.y };
+      current.point = target.kind === 'bench' ? raw : clampToPool(raw);
       if (target.kind === 'team' && benchBoxAt(point) >= 0) {
         const memberId = board.team.find(p => p.id === target.id)?.memberId;
         apply(b => sendToBench(b, target.id));
@@ -412,6 +435,7 @@ export default function Whiteboard() {
       <div className="wb-actions" role="toolbar" aria-label="Board actions">
         <ToolButton icon={<Users />} label="Squad" onClick={() => setDialog('squad')} />
         <ToolButton icon={<FolderOpen />} label="Boards" onClick={() => setDialog('boards')} />
+        <ToolButton icon={<List />} label="Legend" pressed={legend} onClick={() => setLegend(value => !value)} />
         <ToolButton icon={<ImageDown />} label="Export image" onClick={onExport} />
         {presenting
           ? <ToolButton icon={<Minimize />} label="Exit presentation" onClick={exitPresentation} />
@@ -428,7 +452,7 @@ export default function Whiteboard() {
       <ToolButton icon={<Trash2 />} label="Clear drawings" disabled={!board.arrows.length && !board.strokes.length} onClick={() => { apply(clearDrawings); setSelection(s => s?.kind === 'arrow' ? null : s); }} />
       <ToolButton icon={<UserPlus />} label={`Add opposition ${board.opposition.length}/${MAX_OPPOSITION}`} disabled={board.opposition.length >= MAX_OPPOSITION} onClick={addOpposition} />
     </div>
-    <div className="wb-bar" aria-label="Selection controls" role="region">
+    <div className="wb-bar" aria-label="Selection controls" role="toolbar" style={{ minHeight: barHeight }}>
       {notice && <p className="wb-notice" role="status">{notice}<button className="wb-icon" aria-label="Dismiss message" onClick={() => setNotice(null)}><X /></button></p>}
       {pending?.type === 'swap' ? <>
         <span className="wb-hint" role="status">Tap the player to swap with {selectedName || 'the selected player'}, or focus one and press Enter.</span>
@@ -443,10 +467,14 @@ export default function Whiteboard() {
       </> : tool !== 'select' ? <ToolHint tool={tool} arrowStyle={arrowStyle} setArrowStyle={setArrowStyle} tapStart={!!tapStart} />
         : selection ? <SelectionControls board={board} selection={selection} apply={apply} applyWith={applyWith}
           onSelect={setSelection} onPending={setPending} focusPiece={focusPiece} onDone={() => setSelection(null)} />
-          : <span className="wb-hint">Tap a player to edit, or drag it. Not to scale; the default board is drawn after the owner-supplied example.{kept ? '' : ' This board is not being kept on this device.'}</span>}
+          : <span className="wb-hint" data-hint={hintSeen ? undefined : 'first-use'}>{hintSeen ? 'Nothing selected.' : 'Tap a player to edit it, or drag it to move.'}{kept ? '' : ' This board is not being kept on this device.'}</span>}
     </div>
-    <div ref={stage} className="wb-stage">
-      <Court board={displayBoard} layout={layout} hitRadius={hitRadius} selection={selection} markerId={markerId} svgRef={svg}
+    <div ref={measureBar} className="wb-bar wb-bar-measure" aria-hidden="true" inert>
+      <SelectionControls board={sample} selection={{ kind: 'team', id: sample.team[0].id }} apply={() => undefined} applyWith={() => undefined as never}
+        onSelect={() => undefined} onPending={() => undefined} focusPiece={() => undefined} onDone={() => undefined} />
+    </div>
+    <div ref={stage} className="wb-stage" style={{ '--wb-aspect': `${viewBoxFor(layout, legend).width} / ${viewBoxFor(layout, legend).height}` } as CSSProperties}>
+      <Court board={displayBoard} layout={layout} legend={legend} text={text} hitRadius={hitRadius} selection={selection} markerId={markerId} svgRef={svg}
         preview={{ ...preview, tapStart: tapStart ?? undefined }} hidden={hidden} dragging={dragging}
         onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={endGesture} onPieceKey={onPieceKey} />
     </div>
@@ -511,7 +539,7 @@ function SelectionControls({ board, selection, apply, applyWith, onSelect, onPen
   board: Board; selection: Selection; apply: (change: (board: Board) => Board) => void; applyWith: <T>(change: (board: Board) => [Board, T]) => T;
   onSelect: (selection: Selection | null) => void; onPending: (pending: Pending) => void; focusPiece: (selection: Selection) => void; onDone: () => void;
 }) {
-  const done = <button type="button" className="wb-btn" onClick={onDone}><Check /> Done</button>;
+  const done = <button type="button" className="wb-btn" aria-label="Done" title="Done" onClick={onDone}><Check /></button>;
   if (selection.kind === 'puck') return <>
     <strong className="wb-title">Puck</strong>
     <button type="button" className="wb-btn" onClick={() => onPending({ type: 'place', target: selection })}><Crosshair /> Move to…</button>
@@ -549,24 +577,23 @@ function SelectionControls({ board, selection, apply, applyWith, onSelect, onPen
   const color = isTeam ? COLORS[piece.depth] : COLORS.opposition;
   const team = isTeam ? board.team.find(p => p.id === selection.id)! : null;
   return <>
-    <strong className="wb-title">{team ? describe(board, selection) || 'Player' : `O${(piece as { number: number }).number}`}</strong>
+    {!team && <strong className="wb-title">{`O${(piece as { number: number }).number}`}</strong>}
     <div className="wb-group" role="radiogroup" aria-label="Depth">
       {DEPTHS.map(depth => <button key={depth} type="button" role="radio" aria-checked={piece.depth === depth} className="wb-btn wb-depth"
-        onClick={() => apply(b => setDepth(b, ref, depth))}>
-        <span className="wb-swatch" style={{ background: isTeam ? COLORS[depth] : color }} aria-hidden="true">{BADGE[depth]}</span>
-        {DEPTH_LABEL[depth]} ({BADGE[depth]})
+        aria-label={`${DEPTH_LABEL[depth]} (${BADGE[depth]})`} title={`${DEPTH_LABEL[depth]} (${BADGE[depth]})`} onClick={() => apply(b => setDepth(b, ref, depth))}>
+        <span className="wb-swatch" style={{ background: isTeam ? COLORS[depth] : color }}>{BADGE[depth]}</span>
       </button>)}
     </div>
     <div className="wb-group" role="group" aria-label="Facing">
       <button type="button" className="wb-btn" aria-label="Rotate left" onClick={() => apply(b => rotate(b, ref, -45))}><RotateCcw /></button>
-      <span className="wb-facing" aria-live="polite">Facing {facingName(piece.facing)}</span>
+      <span className="wb-facing" aria-live="polite"><span className="wb-sr">Facing </span>{facingName(piece.facing)}</span>
       <button type="button" className="wb-btn" aria-label="Rotate right" onClick={() => apply(b => rotate(b, ref, 45))}><RotateCw /></button>
     </div>
     {team && <>
       <label className="wb-field">Position
         <select value={team.position ?? ''} onChange={event => apply(b => setPosition(b, team.id, (event.target.value || null) as PositionCode | null))}>
-          {POSITION_CODES.map(code => <option key={code} value={code}>{code} · {POSITION_NAMES[code]}</option>)}
-          <option value="">No position</option>
+          {POSITION_CODES.map(code => <option key={code} value={code} title={POSITION_NAMES[code]}>{code}</option>)}
+          <option value="">None</option>
         </select>
       </label>
       <label className="wb-field">Player

@@ -20,12 +20,14 @@ export function exportMarkup(svg: SVGSVGElement): { markup: string; width: numbe
   canvas?.setAttribute('y', String(box.y));
   canvas?.setAttribute('width', String(box.width));
   canvas?.setAttribute('height', String(box.height));
+  clone.querySelector('[data-part="legend"]')?.removeAttribute('display');
   clone.querySelector('[data-part="legend-symbols"]')?.setAttribute('transform', LANDSCAPE_LEGEND.symbols);
   const key = clone.querySelector('[data-part="legend-key"]');
   key?.setAttribute('transform', LANDSCAPE_LEGEND.key);
   // The portrait legend spaces rows more widely; restore the landscape spacing.
   clone.querySelectorAll('[data-legend-row]').forEach((row, index) => row.setAttribute('transform', `translate(0 ${30 + index * 60})`));
-  key?.querySelectorAll('text').forEach((line, index) => line.setAttribute('y', String(30 + index * 34)));
+  key?.querySelectorAll('text').forEach((line, index) => { line.setAttribute('y', String(30 + index * 34)); line.setAttribute('font-size', '22'); });
+  clone.querySelectorAll('[data-part="legend-label"]').forEach(label => label.setAttribute('font-size', '22'));
   clone.querySelectorAll('[tabindex]').forEach(node => node.removeAttribute('tabindex'));
   return { markup: new XMLSerializer().serializeToString(clone), width, height };
 }

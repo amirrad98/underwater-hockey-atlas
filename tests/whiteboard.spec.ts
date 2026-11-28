@@ -40,8 +40,8 @@ test.describe('coach whiteboard: part 1, court, formation and legend', () => {
     await open(page);
     await expect(page.locator('main h1')).toHaveText('Coach whiteboard');
     await expect(page.getByRole('navigation', { name: 'Breadcrumb' })).toContainText('Coach whiteboard');
-    const text = await page.locator('.wb').innerText();
-    expect(text).toContain('Not to scale');
+    const text = (await page.locator('.wb').innerText()) + ' ' + await page.locator('.wb-court').evaluate(svg => svg.textContent ?? '');
+    expect(text).toMatch(/not to scale/i);
     expect(text).toContain('the owner-supplied example');
     for (const banned of [/coming soon/i, /placeholder/i, /\bTODO\b/, /lorem/i, /©/, /courtesy of/i, /source:/i])
       expect(text).not.toMatch(banned);
@@ -136,9 +136,11 @@ test.describe('coach whiteboard: part 1, court, formation and legend', () => {
       expect(Math.abs(at[code].y - y)).toBeLessThanOrEqual(3);
       await expect(piece).toHaveAttribute('data-depth', depth);
       await expect(piece).toHaveAttribute('data-facing', '0');
-      const label = await piece.locator('[data-part="label"]').evaluate(text => ({ text: text.textContent, y: Number(text.getAttribute('y')) }));
+      const label = await piece.locator('[data-part="label"]').evaluate(text => { const b = (text as SVGGraphicsElement).getBBox(); return { text: text.textContent, x1: b.x, y1: b.y, x2: b.x + b.width, y2: b.y + b.height }; });
       expect(label.text).toBe(code);
-      expect(Math.abs(label.y)).toBeLessThanOrEqual(45);
+      // AC-W-4: nearest point of the label's rendered text box to the piece's anchor (0, 0 in piece coordinates).
+      const nearest = Math.hypot(Math.max(label.x1, 0, -label.x2), Math.max(label.y1, 0, -label.y2));
+      expect(nearest).toBeLessThanOrEqual(45);
     }
     const [px, py] = await numbers(page, '.wb-court [data-kind="puck"]', ['data-x', 'data-y']);
     expect(Math.abs(px - 500)).toBeLessThanOrEqual(1); expect(Math.abs(py - 300)).toBeLessThanOrEqual(1);
@@ -183,4 +185,262 @@ test.describe('coach whiteboard: part 1, court, formation and legend', () => {
   });
 });
 
-export { open, team, anchor, client, hasTouch, numbers };
+type Pt = { x: number; y: number };
+/** Chromium touch input through the DevTools protocol (real touch events and gestures). */
+async function touchPath(page: Page, points: Pt[], whileHeld?: () => Promise<void>) {
+  const session = await page.context().newCDPSession(page);
+  await session.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: points[0].x, y: points[0].y, id: 1 }] });
+  for (const point of points.slice(1)) await session.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: point.x, y: point.y, id: 1 }] });
+  if (whileHeld) await whileHeld();
+  await session.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  await session.detach();
+}
+async function penPath(page: Page, points: Pt[]) {
+  const session = await page.context().newCDPSession(page);
+  const send = (type: string, p: Pt, buttons: number) => session.send('Input.dispatchMouseEvent', { type, x: p.x, y: p.y, button: 'left', buttons, clickCount: 1, pointerType: 'pen' });
+  await send('mousePressed', points[0], 1);
+  for (const point of points.slice(1)) await send('mouseMoved', point, 1);
+  await send('mouseReleased', points[points.length - 1], 0);
+  await session.detach();
+}
+async function mousePath(page: Page, points: Pt[]) {
+  await page.mouse.move(points[0].x, points[0].y);
+  await page.mouse.down();
+  for (const point of points.slice(1)) await page.mouse.move(point.x, point.y);
+  await page.mouse.up();
+}
+const line = (from: Pt, to: Pt, steps = 12) => Array.from({ length: steps + 1 }, (_, i) => ({ x: from.x + (to.x - from.x) * i / steps, y: from.y + (to.y - from.y) * i / steps }));
+/** On narrow screens the page scrolls; bring court points into the viewport before touching them. */
+async function reveal(page: Page, points: Pt[]) {
+  const ys = await Promise.all(points.map(point => client(page, point).then(c => c.y)));
+  const [low, high] = [Math.min(...ys), Math.max(...ys)];
+  await page.evaluate(([low, high]) => { if (low < 40 || high > innerHeight - 40) scrollBy(0, (low + high) / 2 - innerHeight / 2); }, [low, high]);
+}
+/** Drags between two court points with touch when the project has touch, otherwise with the mouse. */
+async function drag(page: Page, info: TestInfo, from: Pt, to: Pt) {
+  await reveal(page, [from, to]);
+  const path = line(await client(page, from), await client(page, to));
+  if (hasTouch(info)) await touchPath(page, path); else await mousePath(page, path);
+}
+async function tap(page: Page, info: TestInfo, at: Pt) {
+  await reveal(page, [at]);
+  const point = await client(page, at);
+  if (hasTouch(info)) await touchPath(page, [point]); else await page.mouse.click(point.x, point.y);
+}
+async function recordPointer(page: Page) {
+  await page.locator('.wb-court').evaluate(svg => {
+    const log: { type: string; pointerType: string; id: number }[] = [];
+    (window as unknown as { pointerLog: typeof log }).pointerLog = log;
+    for (const type of ['pointerdown', 'gotpointercapture', 'lostpointercapture', 'pointerup'])
+      svg.addEventListener(type, event => { const e = event as PointerEvent; log.push({ type, pointerType: e.pointerType, id: e.pointerId }); }, true);
+  });
+}
+const pointerLog = (page: Page) => page.evaluate(() => (window as unknown as { pointerLog: { type: string; pointerType: string; id: number }[] }).pointerLog);
+const bar = (page: Page) => page.getByRole('toolbar', { name: 'Selection controls' });
+
+test.describe('coach whiteboard: part 2, dragging and selection controls', () => {
+  test('drag a player by touch, pen or mouse with pointer capture, without scrolling or zooming', async ({ page }, info) => {
+    await open(page);
+    if ((page.viewportSize()?.width ?? 0) < 700) await page.evaluate(() => {
+      const stage = document.querySelector('.wb-stage')!.getBoundingClientRect();
+      scrollTo(0, scrollY + stage.top + stage.height / 2 - innerHeight / 2);
+    });
+    const style = await page.locator('.wb-court').evaluate(svg => {
+      const css = getComputedStyle(svg);
+      // Chromium's CSSOM drops this WebKit-only property, so read the stylesheet text the page loaded.
+      const callout = [...document.querySelectorAll('style')].some(style => /\.wb-court\s*\{[^}]*-webkit-touch-callout:\s*none/.test(style.textContent ?? ''));
+      return { touchAction: css.touchAction, userSelect: css.userSelect, callout };
+    });
+    expect(style).toEqual({ touchAction: 'none', userSelect: 'none', callout: true });
+    await recordPointer(page);
+    const before = await page.evaluate(() => ({ y: scrollY, scale: visualViewport!.scale, top: visualViewport!.offsetTop }));
+    await page.evaluate(() => {
+      const w = window as unknown as { viewportLog: number[][] };
+      w.viewportLog = [];
+      const note = () => w.viewportLog.push([scrollY, visualViewport!.scale, visualViewport!.offsetTop]);
+      addEventListener('scroll', note); visualViewport!.addEventListener('resize', note); visualViewport!.addEventListener('scroll', note);
+    });
+    const start = await anchor(page, 'F');
+    const target = { x: 900, y: 560 };
+    const path = line(await client(page, start), await client(page, target), 16);
+    const startClient = path[0], endClient = path[path.length - 1];
+    expect(Math.hypot(endClient.x - startClient.x, endClient.y - startClient.y)).toBeGreaterThanOrEqual(150);
+    const kind = hasTouch(info) ? 'touch' : 'mouse';
+    if (kind === 'touch') await touchPath(page, path); else await mousePath(page, path);
+    const log = await pointerLog(page);
+    const down = log.find(entry => entry.type === 'pointerdown')!;
+    expect(down.pointerType).toBe(kind);
+    expect(log.some(entry => entry.type === 'gotpointercapture' && entry.id === down.id)).toBe(true);
+    expect(log.some(entry => entry.type === 'lostpointercapture' && entry.id === down.id)).toBe(true);
+    const end = await anchor(page, 'F');
+    expect(Math.abs(end.x - target.x)).toBeLessThanOrEqual(3);
+    expect(Math.abs(end.y - target.y)).toBeLessThanOrEqual(3);
+    const after = await page.evaluate(() => ({ y: scrollY, scale: visualViewport!.scale, top: visualViewport!.offsetTop }));
+    expect(after).toEqual(before);
+    expect(await page.evaluate(() => (window as unknown as { viewportLog: number[][] }).viewportLog)).toEqual([]);
+    // A pen drags too.
+    await recordPointer(page);
+    const penTarget = { x: 640, y: 120 };
+    await penPath(page, line(await client(page, await anchor(page, 'ML')), await client(page, penTarget)));
+    const penLog = await pointerLog(page);
+    expect(penLog.find(entry => entry.type === 'pointerdown')?.pointerType).toBe('pen');
+    expect(penLog.some(entry => entry.type === 'gotpointercapture')).toBe(true);
+    const ml = await anchor(page, 'ML');
+    expect(Math.abs(ml.x - penTarget.x) + Math.abs(ml.y - penTarget.y)).toBeLessThanOrEqual(4);
+  });
+
+  test('selection happens on pointerdown and does not depend on click; drags clamp and drop on the bench', async ({ page }, info) => {
+    await open(page);
+    if (hasTouch(info)) {
+      await reveal(page, [{ x: 500, y: 300 }]);
+      const mm = await client(page, await anchor(page, 'MM'));
+      await touchPath(page, [mm], async () => {
+        await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+        await expect(team(page, 'MM')).toHaveAttribute('data-selected', 'true', { timeout: 100 });
+        await expect(bar(page).getByRole('button', { name: 'Rotate left' })).toBeVisible({ timeout: 100 });
+      });
+      await page.evaluate(() => document.addEventListener('click', event => { event.preventDefault(); event.stopImmediatePropagation(); }, true));
+      await tap(page, info, await anchor(page, 'ML'));
+      await expect(team(page, 'ML')).toHaveAttribute('data-selected', 'true');
+    } else {
+      const mm = await client(page, await anchor(page, 'MM'));
+      await page.mouse.move(mm.x, mm.y);
+      await page.mouse.down();
+      await expect(team(page, 'MM')).toHaveAttribute('data-selected', 'true', { timeout: 100 });
+      await page.mouse.up();
+    }
+    // Clamp: the puck dragged past the right wall stays in the pool.
+    await drag(page, info, { x: 500, y: 300 }, { x: 1022, y: 320 });
+    const [px, py] = await numbers(page, '.wb-court [data-kind="puck"]', ['data-x', 'data-y']);
+    expect(px).toBe(1000); expect(py).toBeGreaterThanOrEqual(0); expect(py).toBeLessThanOrEqual(600);
+    // A team player dropped on a bench box goes to the bench.
+    await drag(page, info, await anchor(page, 'MR'), { x: 300, y: 650 });
+    await expect(team(page, 'MR')).toHaveCount(0);
+    await expect(page.locator('.wb-court [data-kind="bench"][data-member="Player 4"]')).toHaveCount(1);
+  });
+
+  test('control bar: depth with letter cue, facing, position code and opposition controls', async ({ page }, info) => {
+    await open(page);
+    await tap(page, info, await anchor(page, 'F'));
+    const controls = bar(page);
+    for (const name of ['Bottom (B)', 'Midwater (M)', 'Surface (S)']) await expect(controls.getByRole('radio', { name })).toBeVisible();
+    for (const name of ['Rotate left', 'Rotate right', 'Swap', 'Move to…', 'Send to bench', 'Remove']) await expect(controls.getByRole('button', { name, exact: true })).toBeVisible();
+    await expect(controls.getByRole('combobox', { name: 'Position' })).toBeVisible();
+    await expect(controls.getByRole('combobox', { name: 'Player' })).toBeVisible();
+    for (const [name, depth, letter, phrase] of [['Surface (S)', 'surface', 'S', 'on the surface'], ['Midwater (M)', 'midwater', 'M', 'midwater'], ['Bottom (B)', 'bottom', 'B', 'at the bottom']] as const) {
+      await controls.getByRole('radio', { name }).click();
+      await expect(team(page, 'F')).toHaveAttribute('data-depth', depth);
+      await expect(team(page, 'F').locator('[data-part="head"]')).toHaveAttribute('fill', COLORS[depth]);
+      await expect(team(page, 'F').locator('[data-part="badge"] text')).toHaveText(letter);
+      await expect(team(page, 'F')).toHaveAttribute('aria-label', `F, Player 1, ${phrase}, facing right`);
+    }
+    await controls.getByRole('button', { name: 'Rotate right' }).click();
+    await expect(team(page, 'F')).toHaveAttribute('data-facing', '45');
+    await expect(team(page, 'F').locator('[data-part="glyph"]')).toHaveAttribute('transform', /rotate\(45\)/);
+    await expect(controls).toContainText('Facing down-right');
+    await controls.getByRole('button', { name: 'Rotate left' }).click();
+    await controls.getByRole('button', { name: 'Rotate left' }).click();
+    await expect(controls).toContainText('Facing up-right');
+    await expect(team(page, 'F')).toHaveAttribute('data-facing', '315');
+    const fId = await team(page, 'F').getAttribute('data-id');
+    await controls.getByRole('combobox', { name: 'Position' }).selectOption('MM');
+    await expect(page.locator(`[data-kind="team"][data-id="${fId}"]`)).toHaveAttribute('data-position', 'MM');
+    await expect(team(page, 'F')).toHaveCount(1);
+    await expect(team(page, 'F')).toHaveAttribute('data-member', 'Player 2');
+    await controls.getByRole('combobox', { name: 'Position' }).selectOption('');
+    await expect(page.locator(`[data-kind="team"][data-id="${fId}"]`)).toHaveAttribute('aria-label', /^No position, Player 1, /);
+    await expect(page.locator(`[data-kind="team"][data-id="${fId}"] [data-part="label"]`)).toHaveCount(0);
+    // Opposition controls.
+    await page.getByRole('button', { name: /^Add opposition/ }).click();
+    const o1 = page.locator('.wb-court [data-kind="opponent"]').first();
+    await expect(o1).toHaveAttribute('data-selected', 'true');
+    for (const name of ['Rotate left', 'Rotate right', 'Move to…', 'Remove']) await expect(controls.getByRole('button', { name, exact: true })).toBeVisible();
+    for (const name of ['Swap', 'Send to bench']) await expect(controls.getByRole('button', { name, exact: true })).toHaveCount(0);
+    await expect(controls.getByRole('combobox')).toHaveCount(0);
+    for (const [name, letter, phrase] of [['Midwater (M)', 'M', 'midwater'], ['Surface (S)', 'S', 'on the surface'], ['Bottom (B)', 'B', 'at the bottom']] as const) {
+      await controls.getByRole('radio', { name }).click();
+      await expect(o1.locator('[data-part="badge"] text')).toHaveText(letter);
+      await expect(o1).toHaveAttribute('aria-label', new RegExp(`^Opposition player 1, ${phrase}, facing `));
+      await expect(o1.locator('[data-part="head"]')).toHaveAttribute('fill', COLORS.opposition);
+      await expect(o1.locator('[data-part="label"]')).toHaveText('O1');
+    }
+    await expect(o1).toHaveAttribute('aria-label', 'Opposition player 1, at the bottom, facing left');
+    await controls.getByRole('button', { name: 'Rotate right' }).click();
+    await expect(o1).toHaveAttribute('data-facing', '225');
+    await expect(o1).toHaveAttribute('aria-label', 'Opposition player 1, at the bottom, facing up-left');
+  });
+
+  test('keyboard only: reach, move, select and edit pieces without a pointer', async ({ page }) => {
+    await open(page);
+    await page.getByRole('button', { name: /^Add opposition/ }).focus();
+    const focused = () => page.evaluate(() => { const e = document.activeElement!; return { kind: e.getAttribute('data-kind'), position: e.getAttribute('data-position'), member: e.getAttribute('data-member'), name: e.getAttribute('aria-label') ?? e.textContent }; });
+    async function tabTo(predicate: (f: Awaited<ReturnType<typeof focused>>) => boolean, key = 'Tab') {
+      for (let i = 0; i < 40; i++) { await page.keyboard.press(key); if (predicate(await focused())) return; }
+      throw new Error('focus target not reached');
+    }
+    await tabTo(f => f.position === 'F');
+    expect(await team(page, 'F').locator('.wb-focus').evaluate(ring => getComputedStyle(ring).visibility)).toBe('visible');
+    expect(await team(page, 'F').locator('.wb-focus').getAttribute('stroke')).toBe('#C59617');
+    await page.keyboard.press('ArrowRight');
+    await page.keyboard.press('Shift+ArrowDown');
+    expect(await anchor(page, 'F')).toEqual({ x: 467, y: 345 });
+    await page.keyboard.press('Enter');
+    await expect(team(page, 'F')).toHaveAttribute('data-selected', 'true');
+    await tabTo(f => f.name === 'Rotate right', 'Shift+Tab');
+    await page.keyboard.press('Enter');
+    await expect(team(page, 'F')).toHaveAttribute('data-facing', '45');
+    await tabTo(f => f.name?.trim() === 'Swap');
+    await page.keyboard.press('Enter');
+    await tabTo(f => f.position === 'MR');
+    await page.keyboard.press('Enter');
+    await expect(team(page, 'F')).toHaveAttribute('data-member', 'Player 4');
+    await expect(team(page, 'MR')).toHaveAttribute('data-member', 'Player 1');
+    await tabTo(f => f.kind === 'puck');
+    expect(await page.locator('[data-kind="puck"] .wb-focus').evaluate(ring => getComputedStyle(ring).visibility)).toBe('visible');
+    await page.keyboard.press('ArrowLeft');
+    expect(await numbers(page, '[data-kind="puck"]', ['data-x', 'data-y'])).toEqual([490, 300]);
+    await page.getByRole('button', { name: /^Add opposition/ }).focus();
+    await page.keyboard.press('Enter');
+    await tabTo(f => f.kind === 'opponent');
+    const [ox] = await numbers(page, '[data-kind="opponent"]', ['data-x']);
+    await page.keyboard.press('Shift+ArrowLeft');
+    expect((await numbers(page, '[data-kind="opponent"]', ['data-x']))[0]).toBe(ox - 50);
+    await tabTo(f => f.kind === 'bench' && f.member === 'Player 7');
+    expect(await page.locator('[data-kind="bench"][data-member="Player 7"] .wb-focus').evaluate(ring => getComputedStyle(ring).visibility)).toBe('visible');
+    await page.keyboard.press('Enter');
+    await tabTo(f => f.name?.trim() === 'Put in pool', 'Shift+Tab');
+    await page.keyboard.press('Enter');
+    await expect.poll(async () => (await focused()).kind).toBe('team');
+    expect((await focused()).member).toBe('Player 7');
+    await expect(page.locator('[data-kind="bench"][data-member="Player 7"]')).toHaveCount(0);
+    await tabTo(f => f.kind === 'arrow', 'Shift+Tab');
+    expect(await page.evaluate(() => getComputedStyle(document.activeElement!.querySelector('.wb-focus')!).visibility)).toBe('visible');
+    await page.keyboard.press('Delete');
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(2);
+  });
+
+  test('tap without dragging: Move to… places a team player, an opposition player and the puck', async ({ page }, info) => {
+    await open(page);
+    const placeWith = async (select: Pt, to: Pt) => {
+      await tap(page, info, select);
+      await bar(page).getByRole('button', { name: 'Move to…' }).click();
+      await expect(bar(page)).toContainText('Tap the pool where');
+      await tap(page, info, to);
+    };
+    await placeWith(await anchor(page, 'BR'), { x: 150, y: 520 });
+    expect(await anchor(page, 'BR')).toEqual({ x: 150, y: 520 });
+    await page.getByRole('button', { name: /^Add opposition/ }).click();
+    const [ox, oy] = await numbers(page, '[data-kind="opponent"]', ['data-x', 'data-y']);
+    await placeWith({ x: ox, y: oy }, { x: 760, y: 90 });
+    expect(await numbers(page, '[data-kind="opponent"]', ['data-x', 'data-y'])).toEqual([760, 90]);
+    await placeWith({ x: 500, y: 300 }, { x: 560, y: 470 });
+    expect(await numbers(page, '[data-kind="puck"]', ['data-x', 'data-y'])).toEqual([560, 470]);
+  });
+
+  test('the puck drags', async ({ page }, info) => {
+    await open(page);
+    await drag(page, info, { x: 500, y: 300 }, { x: 620, y: 180 });
+    const [x, y] = await numbers(page, '[data-kind="puck"]', ['data-x', 'data-y']);
+    expect(Math.abs(x - 620) + Math.abs(y - 180)).toBeLessThanOrEqual(4);
+  });
+});

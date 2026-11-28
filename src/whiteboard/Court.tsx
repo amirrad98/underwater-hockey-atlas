@@ -2,6 +2,7 @@
 // Every shape is a simple primitive with presentation attributes inline, so the
 // same markup can be serialised for the PNG export.
 import type { KeyboardEvent, PointerEvent, Ref } from 'react';
+import { badgeOffset, placeCaptions, textWidth, type CaptionItem, type CaptionLine } from './labels';
 import {
   BENCH_BOXES, POOL, POSITION_NAMES, ARROW_NAMES, memberById,
   type Arrow, type ArrowStyle, type Board, type Depth, type Point, type TeamPiece, type Opponent, type Member,
@@ -19,14 +20,36 @@ const DIRECTIONS = ['right', 'down-right', 'down', 'down-left', 'left', 'up-left
 export const facingName = (degrees: number) => DIRECTIONS[Math.round(degrees / 45) % 8];
 
 export type Layout = 'landscape' | 'portrait';
-export const VIEWBOX: Record<Layout, { x: number; y: number; width: number; height: number }> = {
-  landscape: { x: -30, y: -90, width: 1450, height: 800 },
-  portrait: { x: -30, y: -90, width: 1060, height: 1130 },
+type Box = { x: number; y: number; width: number; height: number };
+export const VIEWBOX: Record<Layout, Box> = {
+  landscape: { x: -30, y: -80, width: 1450, height: 782 },
+  portrait: { x: -15, y: -80, width: 1030, height: 1000 },
 };
-const LEGEND: Record<Layout, { symbols: Point; key: Point; row: number; keyRow: number }> = {
-  landscape: { symbols: { x: 1050, y: 10 }, key: { x: 1050, y: 450 }, row: 60, keyRow: 34 },
-  portrait: { symbols: { x: 0, y: 745 }, key: { x: 600, y: 745 }, row: 40, keyRow: 40 },
+/** The drawing without the legend (court, bench, title and attack arrow). */
+export const COURT_VIEWBOX: Record<Layout, Box> = {
+  landscape: { x: -30, y: -80, width: 1060, height: 782 },
+  portrait: { x: -15, y: -80, width: 1030, height: 782 },
 };
+export const viewBoxFor = (layout: Layout, legend: boolean) => (legend ? VIEWBOX : COURT_VIEWBOX)[layout];
+/** Legend rows: one column beside the court in landscape, three columns under it in portrait. */
+function legendRow(layout: Layout, index: number): Point {
+  if (layout === 'landscape') return { x: 0, y: 30 + index * 60 };
+  return index < 4 ? { x: 0, y: 30 + index * 44 } : { x: 370, y: 30 + (index - 4) * 44 };
+}
+const LEGEND: Record<Layout, { symbols: Point; key: Point; keyRow: number; size: number }> = {
+  landscape: { symbols: { x: 1050, y: 10 }, key: { x: 1050, y: 450 }, keyRow: 34, size: 22 },
+  portrait: { symbols: { x: 0, y: 716 }, key: { x: 705, y: 716 }, keyRow: 30, size: 20 },
+};
+
+const round1 = (value: number) => Math.round(value * 10) / 10;
+const shortName = (name: string) => name.length > 14 ? name.slice(0, 13) + '…' : name;
+/** A bench name: long names are shortened to 14 characters and squeezed to the slot width. */
+function BenchName({ name, width, size }: { name: string; width: number; size: number }) {
+  const shown = shortName(name);
+  const squeeze = shown.length * size * 0.56 > width;
+  return <text data-part="name" y="38" textAnchor="middle" fontFamily={FONT} fontSize={round1(size)} fontWeight={500} fill="#111719"
+    textLength={squeeze ? round1(width) : undefined} lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}>{shown}</text>;
+}
 
 export type Selection =
   | { kind: 'team' | 'opponent' | 'bench' | 'arrow'; id: string }
@@ -53,11 +76,7 @@ function Swimmer({ color, facing = 0, scale = 1 }: { color: string; facing?: num
   </g>;
 }
 
-/** Badge position behind the fins, kept upright whatever the facing. */
-const badgeAt = (facing: number) => {
-  const angle = facing * Math.PI / 180;
-  return { x: Math.round(-52 * Math.cos(angle)), y: Math.round(-52 * Math.sin(angle)) };
-};
+const badgeAt = badgeOffset;
 
 function Badge({ depth, color, x = -52, y = 0 }: { depth: Depth; color: string; x?: number; y?: number }) {
   return <g data-part="badge" transform={`translate(${x} ${y})`}>
@@ -91,9 +110,12 @@ function benchSlots(board: Board) {
 }
 export const benchPositions = (board: Board) => new Map(benchSlots(board).map(slot => [slot.member.id, { x: slot.x, y: slot.y }]));
 
+export interface TextSizes { name: number; label: number; showNames: boolean }
 export interface CourtProps {
   board: Board;
   layout: Layout;
+  legend: boolean;
+  text: TextSizes;
   hitRadius: number;
   selection: Selection | null;
   markerId: string;
@@ -112,8 +134,35 @@ const isSelected = (selection: Selection | null, kind: Selection['kind'], id?: s
   !!selection && selection.kind === kind && (kind === 'puck' || ('id' in selection && selection.id === id));
 
 export function Court(props: CourtProps) {
-  const { board, layout, hitRadius, selection, markerId, preview, hidden } = props;
-  const box = VIEWBOX[layout];
+  const { board, layout, hitRadius, selection, markerId, preview, hidden, text } = props;
+  const box = viewBoxFor(layout, props.legend);
+  const captionLines = (piece: TeamPiece): CaptionLine[] => {
+    const member = memberById(board, piece.memberId);
+    return [
+      ...(piece.position ? [{ text: piece.position, size: text.label, bold: true }] : []),
+      ...(text.showNames && member ? [{ text: shortName(member.name), size: text.name }] : []),
+    ];
+  };
+  const captionItems: CaptionItem[] = [
+    ...board.team.map(piece => ({ id: piece.id, x: piece.x, y: piece.y, facing: piece.facing, lines: captionLines(piece) })),
+    ...board.opposition.map(piece => ({ id: piece.id, x: piece.x, y: piece.y, facing: piece.facing, lines: [{ text: `O${piece.number}`, size: text.label * 0.9, bold: true }] })),
+  ];
+  const captions = placeCaptions(captionItems, [{ kind: 'circle', c: board.puck, r: 12 }]);
+  const caption = (item: { id: string; x: number; y: number }, lines: CaptionLine[], color: string) => {
+    const place = captions.get(item.id);
+    if (!place || !lines.length) return null;
+    let y = place.top - item.y;
+    // The position label takes the line nearest the swimmer.
+    const ordered = place.top + place.height / 2 < item.y ? [...lines].reverse() : lines;
+    return <g data-part="caption" data-caption-for={item.id}>{ordered.map(line => {
+      y += line.size * 1.2;
+      // A label shifts toward its swimmer within the caption box.
+      const half = textWidth(line) / 2, left = place.cx - place.width / 2 + half, right = place.cx + place.width / 2 - half;
+      const x = line.bold ? Math.min(right, Math.max(left, item.x)) : place.cx;
+      return <text key={line.text + line.size} data-part={line.bold ? 'label' : 'name'} x={round1(x - item.x)} y={round1(y - line.size * 0.24)}
+        textAnchor="middle" fontFamily={FONT} fontSize={round1(line.size)} fontWeight={line.bold ? 700 : 500} fill={line.bold ? color : '#33495C'}>{line.text}</text>;
+    })}</g>;
+  };
   const legend = LEGEND[layout];
   const key = (sel: Selection) => (event: KeyboardEvent<SVGGElement>) => props.onPieceKey?.(sel, event);
   const ring = (on: boolean) => on ? <circle className="wb-ui wb-selected" r={hitRadius * 0.82} fill="none" stroke="#1AA7E6" strokeWidth="3" strokeDasharray="6 5" /> : null;
@@ -133,6 +182,7 @@ export function Court(props: CourtProps) {
     </defs>
     <rect data-part="canvas" x={box.x} y={box.y} width={box.width} height={box.height} fill="#FFFFFF" />
     <text data-part="title" x="500" y="-48" textAnchor="middle" fontFamily={FONT} fontSize="34" fontWeight="600" fill="#0C2A52">{board.title}</text>
+    <text data-part="scale-note" x="1000" y="-14" textAnchor="end" fontFamily={FONT} fontSize="15" fill="#43596C">Not to scale · default board drawn after the owner-supplied example</text>
     <g data-part="attack-arrow">
       <text x="12" y="-68" fontFamily={FONT} fontSize="15" fontWeight="700" letterSpacing="1.5" fill="#43596C">ATTACK</text>
       <line x1="12" y1="-46" x2="200" y2="-46" stroke="#111719" strokeWidth="7" />
@@ -184,8 +234,7 @@ export function Court(props: CourtProps) {
         {ring(selected)}{focusRing}
         <Swimmer color={color} facing={piece.facing} />
         <Badge depth={piece.depth} color={color} {...badgeAt(piece.facing)} />
-        {piece.position && <text data-part="label" y="-20" textAnchor="middle" fontFamily={FONT} fontSize="24" fontWeight="700" fill="#111719">{piece.position}</text>}
-        {member && <text data-part="name" y="31" textAnchor="middle" fontFamily={FONT} fontSize="13" fill="#43596C">{member.name.length > 14 ? member.name.slice(0, 13) + '…' : member.name}</text>}
+        {caption(piece, captionLines(piece), '#111719')}
       </g>;
     })}
     {board.opposition.map(piece => {
@@ -199,13 +248,13 @@ export function Court(props: CourtProps) {
         {ring(selected)}{focusRing}
         <Swimmer color={COLORS.opposition} facing={piece.facing} />
         <Badge depth={piece.depth} color={COLORS.opposition} {...badgeAt(piece.facing)} />
-        <text data-part="label" y="-20" textAnchor="middle" fontFamily={FONT} fontSize="22" fontWeight="700" fill="#1F6B2E">O{piece.number}</text>
+        {caption(piece, [{ text: `O${piece.number}`, size: text.label * 0.9, bold: true }], '#1F6B2E')}
       </g>;
     })}
     <g className="wb-piece" data-kind="puck" data-x={board.puck.x} data-y={board.puck.y} data-selected={isSelected(selection, 'puck')}
       data-dragging={props.dragging === 'puck'} transform={`translate(${board.puck.x} ${board.puck.y})`} role="button" tabIndex={0}
       aria-pressed={isSelected(selection, 'puck')} aria-label="Puck" onKeyDown={key({ kind: 'puck' })}>
-      <circle data-part="hit" r={hitRadius * 0.75} fill="transparent" />
+      <circle data-part="hit" r={hitRadius} fill="transparent" />
       {ring(isSelected(selection, 'puck'))}
       <circle className="wb-focus" r={hitRadius * 0.7} fill="none" stroke="#C59617" strokeWidth="4" />
       <circle data-part="puck" r="8" fill={PUCK} />
@@ -220,14 +269,14 @@ export function Court(props: CourtProps) {
         {selected && <rect className="wb-ui wb-selected" x={-width / 2 + 4} y={-24} width={width - 8} height={height - 8} fill="none" stroke="#1AA7E6" strokeWidth="3" strokeDasharray="6 5" />}
         <rect className="wb-focus" x={-width / 2 + 2} y={-26} width={width - 4} height={height - 4} fill="none" stroke="#C59617" strokeWidth="4" />
         <Swimmer color={COLORS.bottom} scale={0.6} />
-        <text y="34" textAnchor="middle" fontFamily={FONT} fontSize="14" fill="#111719">{member.name.length > 11 ? member.name.slice(0, 10) + '…' : member.name}</text>
+        {text.showNames && <BenchName name={member.name} width={width - 8} size={text.name} />}
       </g>;
     })}
     {preview?.stroke && preview.stroke.length > 1 && <polyline className="wb-ui" points={preview.stroke.map(p => `${p.x},${p.y}`).join(' ')} fill="none" stroke={PEN} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />}
     {preview?.arrow && <g className="wb-ui" opacity=".75"><ArrowShape arrow={preview.arrow} markerId={markerId} part="arrow-preview" /></g>}
     {preview?.ghost && <g className="wb-ui" data-part="ghost" opacity=".55" transform={`translate(${preview.ghost.x} ${preview.ghost.y})`}><Swimmer color={COLORS.bottom} /></g>}
     {preview?.tapStart && <circle className="wb-ui" data-part="arrow-start" cx={preview.tapStart.x} cy={preview.tapStart.y} r="8" fill="#1AA7E6" />}
-    <g data-part="legend" fontFamily={FONT}>
+    <g data-part="legend" fontFamily={FONT} display={props.legend ? undefined : 'none'}>
       <g data-part="legend-symbols" transform={`translate(${legend.symbols.x} ${legend.symbols.y})`}>
         {([
           ['Opposition player', <g key="o" transform="translate(58 0)"><Swimmer color={COLORS.opposition} scale={0.85} /></g>, COLORS.opposition],
@@ -235,14 +284,14 @@ export function Court(props: CourtProps) {
           ['Player midwater', <g key="m" transform="translate(58 0)"><Swimmer color={COLORS.midwater} scale={0.85} /><Badge depth="midwater" color={COLORS.midwater} x={-48} y={0} /></g>, COLORS.midwater],
           ['Player at the bottom', <g key="b" transform="translate(58 0)"><Swimmer color={COLORS.bottom} scale={0.85} /><Badge depth="bottom" color={COLORS.bottom} x={-48} y={0} /></g>, COLORS.bottom],
           ...(['play', 'swim-flick', 'flick'] as ArrowStyle[]).map(style => [ARROW_NAMES[style], <ArrowShape key={style} arrow={{ style, from: { x: 10, y: 0 }, to: { x: 92, y: 0 } }} markerId={markerId} part="legend-arrow" />, style] as const),
-        ] as const).map(([label, symbol, tag], index) => <g key={label} data-legend-row={label} data-legend-tag={tag} transform={`translate(0 ${30 + index * legend.row})`}>
+        ] as const).map(([label, symbol, tag], index) => <g key={label} data-legend-row={label} data-legend-tag={tag} transform={`translate(${legendRow(layout, index).x} ${legendRow(layout, index).y})`}>
           {symbol}
-          <text data-part="legend-label" x="116" y="8" fontSize="22" fill="#111719">{label}</text>
+          <text data-part="legend-label" x="116" y="8" fontSize={legend.size} fill="#111719">{label}</text>
         </g>)}
       </g>
       <g data-part="legend-key" transform={`translate(${legend.key.x} ${legend.key.y})`}>
         {(['F', 'MM', 'BR', 'BL', 'ML', 'MR'] as const).map((code, index) =>
-          <text key={code} data-key-line={code} x="0" y={30 + index * legend.keyRow} fontSize="22" fill="#111719">{code} = {POSITION_NAMES[code]}</text>)}
+          <text key={code} data-key-line={code} x="0" y={30 + index * legend.keyRow} fontSize={legend.size} fill="#111719">{code} = {POSITION_NAMES[code]}</text>)}
       </g>
     </g>
   </svg>;

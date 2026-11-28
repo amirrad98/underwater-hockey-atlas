@@ -1,11 +1,12 @@
 /* Coach whiteboard. Colours come from the TimberWhales tokens in src/style.css. */
 .wb {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto auto auto minmax(0, 1fr);
   grid-template-areas: "head" "rail" "bar" "stage";
   gap: 8px;
-  padding: 8px clamp(8px, 1.6vw, 22px) 10px;
+  padding: 4px clamp(8px, 1.6vw, 22px) 8px;
   min-height: 0;
   color: var(--tw-ink);
 }
@@ -40,6 +41,7 @@
 .wb[data-arrange="side"] .wb-rail .wb-btn { justify-content: flex-start; border-color: transparent; background: transparent; }
 .wb[data-arrange="side"] .wb-rail .wb-btn[aria-pressed="true"] { background: var(--tw-navy); color: var(--tw-white); }
 .wb-bar { grid-area: bar; }
+.wb-bar-measure { position: absolute; visibility: hidden; pointer-events: none; left: 0; right: 0; grid-area: bar; }
 .wb-stage { grid-area: stage; }
 .wb-group {
   display: inline-flex;
@@ -59,7 +61,7 @@
   gap: 6px;
   min-height: 44px;
   min-width: 44px;
-  padding: 0 11px;
+  padding: 0 9px;
   border: 1px solid #b9c9d4;
   border-radius: 8px;
   background: var(--tw-white);
@@ -80,13 +82,14 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 10px;
-  min-height: 54px;
-  padding: 4px 8px;
+  gap: 6px;
+  min-height: 52px;
+  padding: 3px 8px;
   border: 1px solid #d0e1ec;
   border-radius: 10px;
   background: var(--tw-foam);
 }
+.wb-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .wb-title { font-size: 0.95rem; color: var(--tw-navy); margin-right: 4px; }
 .wb-hint { font-size: 0.9rem; color: #33495c; }
 .wb-notice {
@@ -101,6 +104,8 @@
 }
 .wb-icon { display: inline-flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--tw-navy); }
 .wb-field { display: inline-flex; align-items: center; gap: 6px; font: 600 0.82rem var(--tw-font-body); color: #33495c; }
+.wb-field select { max-width: 124px; }
+.wb .wb-depth { padding: 0; }
 .wb-field select, .wb-field input {
   padding: 0 8px;
   border: 1px solid #b9c9d4;
@@ -109,12 +114,12 @@
   color: var(--tw-ink);
   font: 500 0.9rem var(--tw-font-body);
 }
-.wb-facing { padding: 0 6px; font: 600 0.82rem var(--tw-font-body); color: var(--tw-navy); white-space: nowrap; }
+.wb-facing { display: inline-block; width: 76px; text-align: center; font: 600 0.78rem var(--tw-font-body); color: var(--tw-navy); white-space: nowrap; }
 .wb-swatch {
   display: inline-grid;
   place-items: center;
-  width: 20px;
-  height: 20px;
+  width: 26px;
+  height: 26px;
   border-radius: 50%;
   border: 2px solid var(--tw-white);
   color: var(--tw-white);
@@ -164,7 +169,24 @@
 
 /* Route chrome: no footer, wiki navigation collapsed into the drawer. */
 @media (min-width: 700px) {
-  .wb-route footer { display: none; }
+  .wb-route footer,
+  .wb-route .atlas-bar { display: none; }
+  .wb-route header { height: 50px; min-height: 0; padding-block: 6px; }
+  .wb-route header .brand img { width: auto; height: 36px; }
+  .wb-route .site-switch a { min-height: 30px; padding-block: 4px; }
+  .wb-route .wk-shell { position: relative; }
+  .wb-route main > .wk-crumbs {
+    position: absolute;
+    top: 0;
+    left: 170px;
+    right: 0;
+    height: 44px;
+    padding: 0 16px;
+    border-bottom: 0;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    white-space: nowrap;
+  }
 }
 .wb-route .wk-shell { display: block; }
 .wb-route .wk-sidebar { position: relative; border-right: 0; border-bottom: 1px solid #c9dce8; }
@@ -201,7 +223,7 @@
 
 @media (max-width: 699px) {
   .wb { padding-inline: 10px; }
-  .wb-stage { aspect-ratio: 1060 / 1130; }
+  .wb-stage { aspect-ratio: var(--wb-aspect, 1030 / 1100); }
   .wb-head h1 { font-size: 1.4rem; width: 100%; }
   .wb-btn span { font-size: 0.82rem; }
   .wb-squad-head { display: none; }

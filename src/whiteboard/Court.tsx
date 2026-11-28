@@ -190,9 +190,9 @@ export function Court(props: CourtProps) {
     <text data-part="title" x="500" y="-48" textAnchor="middle" fontFamily={FONT} fontSize="34" fontWeight="600" fill="#0C2A52">{board.title}</text>
     <text data-part="scale-note" x="1000" y="-14" textAnchor="end" fontFamily={FONT} fontSize="15" fill="#43596C">Not to scale · default board drawn after the owner-supplied example</text>
     <g data-part="attack-arrow">
-      <text x="12" y="-68" fontFamily={FONT} fontSize="15" fontWeight="700" letterSpacing="1.5" fill="#43596C">ATTACK</text>
-      <line x1="12" y1="-46" x2="200" y2="-46" stroke="#111719" strokeWidth="7" />
-      <polygon data-part="attack-head" points="198,-58 224,-46 198,-34" fill="#111719" />
+      <text x="12" y="-58" fontFamily={FONT} fontSize="15" fontWeight="700" letterSpacing="1.5" fill="#43596C">ATTACK</text>
+      <line x1="12" y1="-40" x2="200" y2="-40" stroke="#111719" strokeWidth="7" />
+      <polygon data-part="attack-head" points="198,-52 224,-40 198,-28" fill="#111719" />
     </g>
     <g data-part="court">
       <rect data-part="pool" x="0" y="0" width={POOL.width} height={POOL.height} fill="#F4FAFD" stroke={LINE} strokeWidth="8" />

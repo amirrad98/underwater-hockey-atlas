@@ -82,3 +82,16 @@ Implementation began after report 97 (PASS at 4ce1c7e).
 
 - Before (one command, full SHAs, after commit e56f8f4, before delegation; kept in /Volumes/CoachRAM/iso-before-16.txt and quoted in the task): `HEAD e56f8f4a369be010f7bea074bd01e59c6a135a83 feat/coach-whiteboard e56f8f4a369be010f7bea074bd01e59c6a135a83 main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
 - After (one command, full SHAs, before any change): `HEAD e56f8f4a369be010f7bea074bd01e59c6a135a83 feat/coach-whiteboard e56f8f4a369be010f7bea074bd01e59c6a135a83 main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: [?? docs/evidence/guardian/107-whiteboard-plan-revision-16.md]`
+
+### Part 4: arrows, pen, eraser and history
+
+- Commit: 2eb819f79d8eb73b58b4e595b56ef314a4188958
+- `git branch --show-current` at commit: feat/coach-whiteboard
+- `git rev-parse HEAD` at commit: 2eb819f79d8eb73b58b4e595b56ef314a4188958
+- Screenshots: docs/screenshots/progress/104-coach-whiteboard/part4-arrows-pen-1180x820.png, docs/screenshots/progress/104-coach-whiteboard/part4-arrows-pen-820x1180.png, docs/screenshots/progress/104-coach-whiteboard/part4-arrows-pen-390x844.png
+- Progress message (t3_thread_send to d30450c9-5255-403c-92a8-5b6bed7c84a5, mode queue), receipt messageId `message:mcp:c1338253-2d7a-4a39-b6a1-c9b8add4d26a:thread-send:53f6ab41-85b1-48e0-943d-bd53d7ddbc25`, runId `run:thread:d30450c9-5255-403c-92a8-5b6bed7c84a5:ordinal:126`. Text:
+
+  > Coach whiteboard progress, part 4 of 6 (arrows, pen, eraser and undo/redo), commit 2eb819f on feat/coach-whiteboard. The Arrow tool draws in the three legend styles (Playing direction, Swim and flick, Flick) by dragging or by tapping start and end; tapping an arrow selects it for Delete arrow. There is a freehand pen, an eraser (tap or drag across), Clear drawings, and undo/redo for every board action. On phones the tools are now one icon row with a More button for Squad, Boards, Legend, Export image, Present and Clear drawings, and the selection sheet stays visible. The plan with your two rounds of feedback passed the Opus guardian (report 107, after reports 101–106 failed and were fixed). 76 browser tests pass in four projects. Screenshots:
+  > - docs/screenshots/progress/104-coach-whiteboard/part4-arrows-pen-1180x820.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part4-arrows-pen-820x1180.png
+  > - docs/screenshots/progress/104-coach-whiteboard/part4-arrows-pen-390x844.png

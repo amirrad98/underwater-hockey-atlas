@@ -36,7 +36,8 @@ function initialState() {
   const notices: string[] = [];
   if (current.corrupt) notices.push('The board kept on this device could not be read, so the whiteboard started from 1-3-2 Strike.');
   if (saved.dropped) notices.push(`${saved.dropped} saved board${saved.dropped === 1 ? '' : 's'} could not be read and ${saved.dropped === 1 ? 'was' : 'were'} skipped.`);
-  return { history: startHistory(current.board ?? strikeBoard()), saved: saved.boards, notice: notices.join(' ') || null };
+  // If the saved list could not be read, never write it: that would overwrite boards the page cannot see.
+  return { history: startHistory(current.board ?? strikeBoard()), saved: saved.boards, savedReadable: saved.available, notice: notices.join(' ') || null };
 }
 
 export default function Whiteboard() {
@@ -468,7 +469,6 @@ export default function Whiteboard() {
       <button ref={moreButton} type="button" className="wb-btn wb-more" aria-label="More" title="More" aria-expanded={more} aria-controls="wb-more-panel" onClick={() => setMore(value => !value)}><Ellipsis /></button>
     </div>
     <div className="wb-bar" aria-label="Selection controls" role="toolbar">
-      {notice && <p className="wb-notice" role="status">{notice}<button className="wb-icon" aria-label="Dismiss message" onClick={() => setNotice(null)}><X /></button></p>}
       {pending?.type === 'swap' ? <>
         <span className="wb-hint" role="status">Tap the player to swap with {selectedName || 'the selected player'}, or focus one and press Enter.</span>
         <button className="wb-btn" onClick={() => setPending(null)}><X /> Cancel</button>
@@ -489,6 +489,7 @@ export default function Whiteboard() {
         onSelect={() => undefined} onPending={() => undefined} focusPiece={() => undefined} onDone={() => undefined} />
     </div>
     <div ref={stage} className="wb-stage" style={{ '--wb-aspect': `${viewBoxFor(layout, legend).width} / ${viewBoxFor(layout, legend).height}` } as CSSProperties}>
+      {notice && <p className="wb-notice" role="status">{notice}<button className="wb-icon" aria-label="Dismiss message" onClick={() => setNotice(null)}><X /></button></p>}
       <Court board={displayBoard} layout={layout} legend={legend} text={text} hitRadius={hitRadius} selection={selection} markerId={markerId} svgRef={svg}
         preview={{ ...preview, tapStart: tapStart ?? undefined }} hidden={hidden} dragging={dragging}
         onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={endGesture} onPieceKey={onPieceKey} />
@@ -497,6 +498,7 @@ export default function Whiteboard() {
       onSelect={target => { setDialog(null); setTool('select'); setSelection(target); focusPiece(target); }} />}
     {dialog === 'boards' && <BoardsDialog board={board} saved={saved} onClose={() => setDialog(null)}
       onSave={name => {
+        if (!initial.savedReadable) return SAVE_FAILED;
         const titled = setTitle(board, name);
         const entry: SavedBoard = { id: 'b' + Date.now().toString(36), name: name.trim(), savedAt: new Date().toISOString(), board: titled };
         const next = [entry, ...saved.filter(item => item.name !== entry.name)];
@@ -507,6 +509,7 @@ export default function Whiteboard() {
       }}
       onLoad={entry => { apply(() => structuredClone(entry.board)); setSelection(null); setDialog(null); }}
       onDelete={entry => {
+        if (!initial.savedReadable) return SAVE_FAILED;
         const next = saved.filter(item => item.id !== entry.id);
         if (!writeSaved(next)) return SAVE_FAILED;
         setSaved(next);

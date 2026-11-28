@@ -38,6 +38,7 @@ const hasTouch = (info: TestInfo) => !!info.project.use.hasTouch;
 /** Board actions sit behind "More" on phones; open it when the action is not visible. */
 async function action(page: Page, name: string) {
   const target = page.getByRole('button', { name, exact: true });
+  await page.locator('.wb-rail').waitFor();
   if (!(await target.isVisible())) await page.getByRole('button', { name: 'More', exact: true }).click();
   await expect(target).toBeVisible();
   return target;
@@ -783,5 +784,208 @@ test.describe('coach whiteboard: part 4, arrows, pen, eraser and history', () =>
     await expect(redoButton).toBeEnabled();
     await page.getByRole('button', { name: /^Add opposition/ }).click();
     await expect(redoButton).toBeDisabled();
+  });
+});
+
+/** Rendered model plus every member's squad status. */
+async function fullModel(page: Page) {
+  const board = await model(page);
+  const dialog = await openSquad(page);
+  const squad = await dialog.locator('li').evaluateAll(rows => rows.map(row => [
+    (row.querySelector('input.wb-cap') as HTMLInputElement).value, (row.querySelector('input.wb-name') as HTMLInputElement).value,
+    row.querySelector('.wb-status')!.textContent,
+  ].join('|')));
+  await dialog.getByRole('button', { name: 'Close' }).click();
+  return { ...board, squad };
+}
+async function editEverything(page: Page, info: TestInfo) {
+  await drag(page, info, await anchor(page, 'F'), { x: 690, y: 140 });
+  await select(page, info, 'ML');
+  await bar(page).getByRole('radio', { name: 'Surface (S)' }).click();
+  await bar(page).getByRole('button', { name: 'Rotate right' }).click();
+  await select(page, info, 'MR');
+  await bar(page).getByRole('button', { name: 'Remove', exact: true }).click();
+  await drag(page, info, { x: 500, y: 300 }, { x: 560, y: 420 });
+  await page.getByRole('button', { name: /^Add opposition/ }).click();
+  await bar(page).getByRole('radio', { name: 'Midwater (M)' }).click();
+  await page.getByRole('button', { name: 'Arrow', exact: true }).click();
+  await bar(page).getByRole('button', { name: 'Swim and flick', exact: true }).click();
+  await drag(page, info, { x: 640, y: 500 }, { x: 860, y: 540 });
+  await page.getByRole('button', { name: 'Pen', exact: true }).click();
+  await drag(page, info, { x: 120, y: 80 }, { x: 320, y: 120 });
+  await page.getByRole('button', { name: 'Move', exact: true }).click();
+  const dialog = await openSquad(page);
+  const name = dialog.getByRole('textbox', { name: 'Name of Player 8', exact: true });
+  await name.fill('Jo Park'); await name.press('Enter');
+  const cap = dialog.getByRole('textbox', { name: 'Cap number for Player 2', exact: true });
+  await cap.fill('5'); await cap.press('Enter');
+  await dialog.getByRole('button', { name: 'Close' }).click();
+}
+const seed = (page: Page, key: string, value: string) =>
+  page.addInitScript(([k, v]) => { try { if (!sessionStorage.getItem('seeded')) { localStorage.setItem(k, v); sessionStorage.setItem('seeded', '1'); } } catch { /* ignore */ } }, [key, value]);
+
+test.describe('coach whiteboard: part 5, saving, reload and export', () => {
+  test('reload keeps the whole board: positions, depths, facing, roster, opposition, drawings and puck', async ({ page }, info) => {
+    await open(page);
+    await editEverything(page, info);
+    const before = await fullModel(page);
+    await page.reload();
+    await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(5);
+    expect(await fullModel(page)).toEqual(before);
+  });
+
+  test('named boards: save, change, load and delete', async ({ page }, info) => {
+    await open(page);
+    await editEverything(page, info);
+    const saved = await fullModel(page);
+    await (await action(page, 'Boards')).click();
+    const boards = page.getByRole('dialog', { name: 'Boards' });
+    await boards.getByRole('textbox', { name: 'Board name' }).fill('Kick-off press');
+    await boards.getByRole('button', { name: 'Save on this device' }).click();
+    await expect(boards).toContainText('Saved “Kick-off press” on this device.');
+    await expect(boards.locator('[data-saved-name="Kick-off press"]')).toHaveCount(1);
+    await boards.getByRole('button', { name: 'Blank court' }).click();
+    await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(0);
+    await (await action(page, 'Boards')).click();
+    await boards.locator('[data-saved-name="Kick-off press"]').getByRole('button', { name: 'Load' }).click();
+    await expect(page.locator('.wb-court [data-part="title"]')).toHaveText('Kick-off press');
+    expect({ ...(await fullModel(page)) }).toEqual(saved);
+    await page.reload();
+    await (await action(page, 'Boards')).click();
+    await expect(boards.locator('[data-saved-name="Kick-off press"]')).toHaveCount(1);
+    await boards.getByRole('button', { name: 'Delete Kick-off press' }).click();
+    await expect(boards.locator('[data-saved-name]')).toHaveCount(0);
+    await expect(boards).toContainText('No boards are saved on this device yet.');
+  });
+
+  test('corrupt saved data is rejected with a notice and the page still works', async ({ page }, info) => {
+    await seed(page, 'uwh-whiteboard:current', '{"version":1,"title":"x","squad":[{"id":"m1"}');
+    await open(page);
+    await expect(page.locator('.wb-notice')).toContainText('could not be read, so the whiteboard started from 1-3-2 Strike');
+    expect(await anchor(page, 'F')).toEqual({ x: 457, y: 295 });
+    await drag(page, info, await anchor(page, 'F'), { x: 600, y: 200 });
+    expect(await anchor(page, 'F')).toEqual({ x: 600, y: 200 });
+  });
+
+  test('a corrupt named board is skipped and the valid ones load', async ({ page }) => {
+    await open(page);
+    const good = await page.evaluate(() => localStorage.getItem('uwh-whiteboard:current'));
+    await page.evaluate(board => localStorage.setItem('uwh-whiteboard:saved', JSON.stringify([
+      { id: 'b1', name: 'Good one', savedAt: '2026-11-28T10:00:00.000Z', board: JSON.parse(board!) },
+      { id: 'b2', name: 'Broken', savedAt: '2026-11-28T10:00:00.000Z', board: { version: 1, title: 'Broken' } },
+    ])), good);
+    await page.reload();
+    await expect(page.locator('.wb-notice')).toContainText('1 saved board could not be read and was skipped.');
+    await (await action(page, 'Boards')).click();
+    const boards = page.getByRole('dialog', { name: 'Boards' });
+    await expect(boards.locator('[data-saved-name]')).toHaveCount(1);
+    await expect(boards.locator('[data-saved-name="Good one"]')).toHaveCount(1);
+  });
+
+  for (const [label, script] of [
+    ['the localStorage getter', () => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } }); }],
+    ['getItem', () => { Storage.prototype.getItem = () => { throw new Error('blocked'); }; }],
+    ['setItem', () => { Storage.prototype.setItem = () => { throw new DOMException('full', 'QuotaExceededError'); }; }],
+  ] as const) {
+    test(`storage failure (${label} throws): the page loads, editing works and saving says so`, async ({ page }, info) => {
+      const errors: string[] = [];
+      page.on('pageerror', error => errors.push(String(error)));
+      await page.addInitScript(script);
+      await open(page);
+      await drag(page, info, await anchor(page, 'F'), { x: 620, y: 220 });
+      expect(await anchor(page, 'F')).toEqual({ x: 620, y: 220 });
+      await (await action(page, 'Boards')).click();
+      const boards = page.getByRole('dialog', { name: 'Boards' });
+      await boards.getByRole('button', { name: 'Save on this device' }).click();
+      await expect(boards).toContainText('Could not save on this device.');
+      expect(errors).toEqual([]);
+    });
+  }
+
+  test('storage failure (removeItem throws): deleting the last saved board says it could not save, and nothing breaks', async ({ page }, info) => {
+    const errors: string[] = [];
+    page.on('pageerror', error => errors.push(String(error)));
+    await page.addInitScript(() => { Storage.prototype.removeItem = () => { throw new Error('blocked'); }; });
+    await open(page);
+    await (await action(page, 'Boards')).click();
+    const boards = page.getByRole('dialog', { name: 'Boards' });
+    await boards.getByRole('button', { name: 'Save on this device' }).click();
+    await expect(boards).toContainText('Saved “1-3-2: Strike” on this device.');
+    await boards.getByRole('button', { name: 'Delete 1-3-2: Strike' }).click();
+    await expect(boards).toContainText('Could not save on this device.');
+    await boards.getByRole('button', { name: 'Close' }).click();
+    await drag(page, info, await anchor(page, 'F'), { x: 620, y: 220 });
+    expect(await anchor(page, 'F')).toEqual({ x: 620, y: 220 });
+    expect(errors).toEqual([]);
+  });
+
+  test('Export image downloads a PNG of the board with the legend', async ({ page }, info) => {
+    await open(page);
+    await drag(page, info, await anchor(page, 'F'), { x: 700, y: 120 });
+    await page.evaluate(() => {
+      const descriptor = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src')!;
+      Object.defineProperty(HTMLImageElement.prototype, 'src', { ...descriptor, set(value: string) {
+        if (value.startsWith('data:image/svg+xml')) (window as unknown as { exportSvg: string }).exportSvg = value;
+        descriptor.set!.call(this, value);
+      } });
+    });
+    const download = page.waitForEvent('download');
+    await (await action(page, 'Export image')).click();
+    const file = await download;
+    expect(file.suggestedFilename()).toBe('1-3-2-strike.png');
+    const bytes = readFileSync((await file.path())!);
+    expect([...bytes.subarray(0, 8)]).toEqual([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+    // Decode in the page and probe pixels. Export: landscape view box x -30, y -80, two pixels per unit.
+    const probe = await page.evaluate(async base64 => {
+      const blob = await (await fetch('data:image/png;base64,' + base64)).blob();
+      const bitmap = await createImageBitmap(blob);
+      const canvas = new OffscreenCanvas(bitmap.width, bitmap.height);
+      const context = canvas.getContext('2d')!;
+      context.drawImage(bitmap, 0, 0);
+      const data = context.getImageData(0, 0, bitmap.width, bitmap.height).data;
+      const at = (u: number, v: number) => { const x = Math.round((u + 30) * 2), y = Math.round((v + 80) * 2), i = (y * bitmap.width + x) * 4; return [data[i], data[i + 1], data[i + 2]]; };
+      const any = (u1: number, v1: number, u2: number, v2: number, test: (p: number[]) => boolean) => {
+        for (let u = u1; u <= u2; u += 0.5) for (let v = v1; v <= v2; v += 0.5) if (test(at(u, v))) return true;
+        return false;
+      };
+      const near = (p: number[], hex: string, tol = 40) => [1, 3, 5].every((k, i) => Math.abs(p[i] - parseInt(hex.slice(k, k + 2), 16)) <= tol);
+      const dark = (p: number[]) => p.every(c => c < 80);
+      const nonWhite = (p: number[]) => p.some(c => c < 225);
+      let border = true;
+      for (let x = 0; x < bitmap.width; x++) for (const y of [0, 7, bitmap.height - 8, bitmap.height - 1]) { const i = (y * bitmap.width + x) * 4; if (data[i] < 250 || data[i + 1] < 250 || data[i + 2] < 250) border = false; }
+      for (let y = 0; y < bitmap.height; y++) for (const x of [0, 7, bitmap.width - 8, bitmap.width - 1]) { const i = (y * bitmap.width + x) * 4; if (data[i] < 250 || data[i + 1] < 250 || data[i + 2] < 250) border = false; }
+      const legendRow = (i: number) => 40 + i * 60;
+      return {
+        width: bitmap.width, border,
+        puck: near(at(500, 300), '#D7263D', 50),
+        outline: [at(500, 0), at(500, 600), at(0, 150), at(1000, 150)].every(p => near(p, '#7A858C')),
+        goals: [at(7, 300), at(993, 300)].every(p => near(p, '#7A858C')),
+        movedF: any(718, 116, 726, 124, dark), oldF: any(476, 292, 482, 298, dark),
+        arrows: [[530, 300, 560, 300], [520, 260, 560, 284], [520, 316, 548, 346]].map(([u1, v1, u2, v2]) => any(Math.min(u1, u2), Math.min(v1, v2), Math.max(u1, u2), Math.max(v1, v2), dark)),
+        legendGlyphs: ['#2E9E44', '#7B4FE0', '#8F85BD', '#111719'].map((hex, i) => any(1115, legendRow(i) - 6, 1140, legendRow(i) + 6, p => near(p, hex, 30))),
+        legendArrows: [4, 5, 6].map(i => any(1062, legendRow(i) - 3, 1140, legendRow(i) + 3, dark)),
+        labels: [0, 1, 2, 3, 4, 5, 6].map(i => any(1168, legendRow(i) - 12, 1320, legendRow(i) + 8, nonWhite)),
+        key: [0, 1, 2, 3, 4, 5].map(k => any(1052, 450 + 30 + k * 34 - 16, 1240, 450 + 30 + k * 34 + 2, nonWhite)),
+      };
+    }, bytes.toString('base64'));
+    expect(probe.width).toBeGreaterThanOrEqual(1200);
+    expect(probe).toMatchObject({ border: true, puck: true, outline: true, goals: true, movedF: true, oldF: false });
+    expect(probe.arrows).toEqual([true, true, true]);
+    expect(probe.legendGlyphs).toEqual([true, true, true, true]);
+    expect(probe.legendArrows).toEqual([true, true, true]);
+    expect(probe.labels).toEqual(Array(7).fill(true));
+    expect(probe.key).toEqual(Array(6).fill(true));
+    // The exported markup carries the page's caption backings unchanged (AC-W-25).
+    const backings = (root: Document | Element) => [...root.querySelectorAll('[data-part="caption-backing"]')].map(rect =>
+      ['x', 'y', 'width', 'height', 'fill', 'fill-opacity'].map(name => rect.getAttribute(name)).join('|'));
+    const exported = await page.evaluate(() => {
+      const svg = decodeURIComponent((window as unknown as { exportSvg: string }).exportSvg.split(',')[1]);
+      return [...new DOMParser().parseFromString(svg, 'image/svg+xml').querySelectorAll('[data-part="caption-backing"]')].map(rect =>
+        ['x', 'y', 'width', 'height', 'fill', 'fill-opacity'].map(name => rect.getAttribute(name)).join('|'));
+    });
+    const onScreen = await page.locator('.wb-court').evaluate((svg, fn) => new Function('root', `return (${fn})(root)`)(svg), backings.toString());
+    expect(exported.length).toBeGreaterThan(0);
+    expect(exported).toEqual(onScreen);
+    expect(exported.every(entry => entry.endsWith('|#FFFFFF|0.85'))).toBe(true);
   });
 });

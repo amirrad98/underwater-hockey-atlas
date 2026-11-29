@@ -24,7 +24,8 @@ Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended imme
 | 16 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 16 | 107-whiteboard-plan-revision-16.md (PASS at e56f8f4); isolation records in the section below |
 | 17 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 17 | 108-whiteboard-plan-revision-17.md (FAIL); isolation records in the section below; isolation broken (W108-5) |
 | 18 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 18 | no report: the review run failed with "Claude API unknown" before writing one; isolation records in the section below |
-| 19 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 18 (re-run of row 18) | 109-whiteboard-plan-revision-18.md (pending); isolation records in the section below |
+| 19 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 18 (re-run of row 18) | no report: the review run failed ("Claude sent nothing for 10 minutes"); isolation records in the section below |
+| 20 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 18 (second re-run) | 109-whiteboard-plan-revision-18.md (pending); isolation records in the section below |
 
 No other agent has been started.
 
@@ -124,3 +125,9 @@ Implementation began after report 97 (PASS at 4ce1c7e).
 - Before (one command, full SHAs, after commit 7056192): `HEAD 70561926bd9569a334a680c60d7c576d50b4a3fa feat/coach-whiteboard 70561926bd9569a334a680c60d7c576d50b4a3fa main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
 - After (one command, full SHAs, before any change): `HEAD 70561926bd9569a334a680c60d7c576d50b4a3fa feat/coach-whiteboard 70561926bd9569a334a680c60d7c576d50b4a3fa main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
 - `find . -path ./.git -prune -o -newer /Volumes/CoachRAM/iso-before-18.txt -print` listed docs/PLANS.md, STATUS.md, TRACEABILITY.md, SPEC.md and part-log.md, all with mtime 15:40:45, the same second as the before-record file: they were written by the builder's own commit command before the record was taken (sub-second ordering), and `git status` is clean. During this review the builder's processes ran only in /Volumes/CoachRAM/work, which has its own node_modules; no dev server was rooted in the repository.
+
+### Isolation records for review 19 (failed run, no report)
+
+- Before (one command, full SHAs, after commit 22c908f): `HEAD 22c908f3928945f2c997a582fc12df667a372312 feat/coach-whiteboard 22c908f3928945f2c997a582fc12df667a372312 main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
+- After (one command, full SHAs, before any change): `HEAD 22c908f3928945f2c997a582fc12df667a372312 feat/coach-whiteboard 22c908f3928945f2c997a582fc12df667a372312 main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
+- `find . -path ./.git -prune -o -newer /Volumes/CoachRAM/iso-before-19.txt -print` listed nothing. The builder's processes ran only in /Volumes/CoachRAM/work.

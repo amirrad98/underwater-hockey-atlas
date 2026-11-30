@@ -105,3 +105,9 @@ Decisions taken by the builder to carry out the request (recorded 2026-11-28):
 Owner instruction (verbatim, 2026-11-28, relayed by the supervising session): "just use opus 5.5 not gpt"
 
 From report 101 onward every plan_guardian audit runs as a separate, fresh Claude Opus 5.5 agent: `delegate_task` with provider `claudeAgent`, model `claude-opus-5-5`, options effort `high` and fastMode `false`, role review, mode async. Its task tells it to read ~/.codex/agents/plan_guardian.toml and /Users/amiretminanrad/AGENTS.md and act as the plan guardian under exactly those instructions, on the stated scope, writing its report to docs/evidence/guardian/NN-<scope>.md with a PASS, FAIL or BLOCKED verdict and a header naming the model that ran the audit. The agent receives no builder reasoning, so the audit stays independent; the builder still never approves its own work, and the AGENTS.md verdict handling is unchanged. Reports 92–100, run on Codex gpt-6.2-astra, stand as they are. No Codex or GPT agent is started after this decision.
+
+## D-7 Unfinished whiteboard published, decided 2026-11-30 by the owner
+
+Owner instruction (verbatim, 2026-11-30): "put it on live sirte", given after being told that Milestone W is unfinished (part 6 not built, report 108 FAIL, review 20 produced no report).
+
+The owner authorized publishing the coach whiteboard at `#/atlas/whiteboard` in its part-5 state. This is a publication decision only. Milestone W stays incomplete: no AC-W criterion or R-BOARD row changes status, no milestone-completion commit is made, and the remaining work (plan revision 18 review, part 6, gates 3–8) continues on `feat/coach-whiteboard`. Merging the branch into `main` publishes the plan and evidence documents as they stand.

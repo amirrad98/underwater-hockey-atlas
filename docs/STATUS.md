@@ -527,3 +527,5 @@ Plan revision 18: the SPEC sentence now says the export shows the same shortened
 Review 18 (plan revision 18) failed inside the reviewer with "Claude API unknown" before writing report 109; it left the repository unchanged (records in the part log). The same scope is re-run as review 19.
 
 Review 19 (the re-run of plan revision 18) also failed inside the reviewer ("Claude sent nothing for 10 minutes") without a report; the repository was unchanged, ignored paths included. The scope is re-run as review 20.
+
+Published 2026-11-30 on the owner's instruction (D-7): `main` fast-forwarded to `feat/coach-whiteboard`, so the part-5 whiteboard is on the live site. Milestone W is still incomplete and unverified; report 108's FAIL findings remain open, review 20 left a before-record but no report and is to be re-run, and part 6 is not built. The direct video embeds (Milestone E, reports 90–91 PASS) were published the same day by fast-forwarding `main` to 2fba9f3.

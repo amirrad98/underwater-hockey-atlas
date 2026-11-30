@@ -111,3 +111,10 @@ From report 101 onward every plan_guardian audit runs as a separate, fresh Claud
 Owner instruction (verbatim, 2026-11-30): "put it on live sirte", given after being told that Milestone W is unfinished (part 6 not built, report 108 FAIL, review 20 produced no report).
 
 The owner authorized publishing the coach whiteboard at `#/atlas/whiteboard` in its part-5 state. This is a publication decision only. Milestone W stays incomplete: no AC-W criterion or R-BOARD row changes status, no milestone-completion commit is made, and the remaining work (plan revision 18 review, part 6, gates 3–8) continues on `feat/coach-whiteboard`. Merging the branch into `main` publishes the plan and evidence documents as they stand.
+
+## D-8 Selection and caption text, decided 2026-11-30 by the owner
+
+Owner request (verbatim, 2026-11-30), with a screenshot of the selected ML piece showing the gold focus ring and blue dashed selection ring overlapping, and the white label boxes covering the rings: "make the player selection better, and no shadow behind the text"
+
+1. **One selection mark.** A selected piece shows a single solid blue capsule with a light fill that hugs the swimmer and its badge and turns with it. The dashed ring is gone, and the keyboard focus ring is hidden while the piece is selected, so the two never overlap. The puck and bench members use the same solid style.
+2. **Plain caption text.** Names, position labels, opposition numbers and bench names have no backing box, shadow or outline. This reverses the light backing added from the supervisor's part-2 feedback; text still keeps its clearance from glyphs, badges and the puck.

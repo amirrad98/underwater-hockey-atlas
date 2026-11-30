@@ -148,6 +148,7 @@
 .wb-piece[data-dragging="true"] { cursor: grabbing; opacity: 0.85; }
 .wb-focus { visibility: hidden; pointer-events: none; }
 .wb-piece:focus-visible .wb-focus { visibility: visible; }
+.wb-piece[data-selected="true"] .wb-focus { visibility: hidden; }
 .wb-dialog {
   width: min(680px, calc(100vw - 24px));
   max-height: min(86dvh, 760px);

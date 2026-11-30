@@ -41,16 +41,15 @@ const LEGEND: Record<Layout, { symbols: Point; key: Point; keyRow: number; size:
   portrait: { symbols: { x: 0, y: 716 }, key: { x: 705, y: 716 }, keyRow: 30, size: 20 },
 };
 
+const SELECT = '#1A8FD6';
 const round1 = (value: number) => Math.round(value * 10) / 10;
 const shortName = (name: string) => name.length > 14 ? name.slice(0, 13) + '…' : name;
 /** A bench name: long names are shortened to 14 characters and squeezed to the slot width. */
 function BenchName({ name, width, size }: { name: string; width: number; size: number }) {
   const shown = shortName(name);
   const squeeze = shown.length * size * 0.56 > width;
-  const boxWidth = Math.min(width, shown.length * size * 0.56 + 6);
-  return <><rect data-part="caption-backing" x={round1(-boxWidth / 2)} y={round1(38 - size * 0.96)} width={round1(boxWidth)} height={round1(size * 1.2)} rx="4" fill="#FFFFFF" fillOpacity="0.85" />
-  <text data-part="name" y="38" textAnchor="middle" fontFamily={FONT} fontSize={round1(size)} fontWeight={500} fill="#111719"
-    textLength={squeeze ? round1(width) : undefined} lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}>{shown}</text></>;
+  return <text data-part="name" y="38" textAnchor="middle" fontFamily={FONT} fontSize={round1(size)} fontWeight={500} fill="#111719"
+    textLength={squeeze ? round1(width) : undefined} lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}>{shown}</text>;
 }
 
 export type Selection =
@@ -161,9 +160,7 @@ export function Court(props: CourtProps) {
       // A label shifts toward its swimmer within the caption box.
       const half = textWidth(line) / 2, left = place.cx - place.width / 2 + half, right = place.cx + place.width / 2 - half;
       const x = line.bold ? Math.min(right, Math.max(left, item.x)) : place.cx;
-      const width = textWidth(line), top = y - line.size * 1.2;
       return <g key={line.text + line.size}>
-        <rect data-part="caption-backing" x={round1(x - item.x - width / 2)} y={round1(top)} width={round1(width)} height={round1(line.size * 1.2)} rx="4" fill="#FFFFFF" fillOpacity="0.85" />
         <text data-part={line.bold ? 'label' : 'name'} x={round1(x - item.x)} y={round1(y - line.size * 0.24)}
           textAnchor="middle" fontFamily={FONT} fontSize={round1(line.size)} fontWeight={line.bold ? 700 : 500} fill={line.bold ? color : '#33495C'}>{line.text}</text>
       </g>;
@@ -171,7 +168,11 @@ export function Court(props: CourtProps) {
   };
   const legend = LEGEND[layout];
   const key = (sel: Selection) => (event: KeyboardEvent<SVGGElement>) => props.onPieceKey?.(sel, event);
-  const ring = (on: boolean) => on ? <circle className="wb-ui wb-selected" r={hitRadius * 0.82} fill="none" stroke="#1AA7E6" strokeWidth="3" strokeDasharray="6 5" /> : null;
+  // Selection: a soft blue capsule hugging the swimmer and its badge, turned with it.
+  const ring = (on: boolean, facing = 0) => on
+    ? <rect className="wb-ui wb-selected" x={-66} y={-16} width={108} height={32} rx={16} transform={`rotate(${facing})`}
+        fill={SELECT} fillOpacity="0.18" stroke={SELECT} strokeWidth="3" />
+    : null;
   const focusRing = <circle className="wb-focus" r={hitRadius * 0.95} fill="none" stroke="#C59617" strokeWidth="4" />;
   return <svg ref={props.svgRef} className="wb-court" data-layout={layout}
     viewBox={`${box.x} ${box.y} ${box.width} ${box.height}`} preserveAspectRatio="xMidYMid meet"
@@ -237,7 +238,7 @@ export function Court(props: CourtProps) {
         transform={`translate(${piece.x} ${piece.y})`} role="button" tabIndex={0} aria-pressed={selected}
         aria-label={teamName(board, piece)} onKeyDown={key(sel)}>
         <circle data-part="hit" r={hitRadius} fill="transparent" />
-        {ring(selected)}{focusRing}
+        {ring(selected, piece.facing)}{focusRing}
         <Swimmer color={color} facing={piece.facing} />
         <Badge depth={piece.depth} color={color} {...badgeAt(piece.facing)} />
         {caption(piece, captionLines(piece), '#111719')}
@@ -251,7 +252,7 @@ export function Court(props: CourtProps) {
         transform={`translate(${piece.x} ${piece.y})`} role="button" tabIndex={0} aria-pressed={selected}
         aria-label={opponentName(piece)} onKeyDown={key(sel)}>
         <circle data-part="hit" r={hitRadius} fill="transparent" />
-        {ring(selected)}{focusRing}
+        {ring(selected, piece.facing)}{focusRing}
         <Swimmer color={COLORS.opposition} facing={piece.facing} />
         <Badge depth={piece.depth} color={COLORS.opposition} {...badgeAt(piece.facing)} />
         {caption(piece, [{ text: `O${piece.number}`, size: text.label * 0.9, bold: true }], '#1F6B2E')}
@@ -261,7 +262,7 @@ export function Court(props: CourtProps) {
       data-dragging={props.dragging === 'puck'} transform={`translate(${board.puck.x} ${board.puck.y})`} role="button" tabIndex={0}
       aria-pressed={isSelected(selection, 'puck')} aria-label="Puck" onKeyDown={key({ kind: 'puck' })}>
       <circle data-part="hit" r={hitRadius} fill="transparent" />
-      {ring(isSelected(selection, 'puck'))}
+      {isSelected(selection, 'puck') && <circle className="wb-ui wb-selected" r="18" fill={SELECT} fillOpacity="0.18" stroke={SELECT} strokeWidth="3" />}
       <circle className="wb-focus" r={hitRadius * 0.7} fill="none" stroke="#C59617" strokeWidth="4" />
       <circle data-part="puck" r="8" fill={PUCK} />
     </g>
@@ -272,7 +273,7 @@ export function Court(props: CourtProps) {
         data-selected={selected} data-dragging={props.dragging === member.id} transform={`translate(${x} ${y})`}
         role="button" tabIndex={0} aria-pressed={selected} aria-label={benchName(member)} onKeyDown={key(sel)}>
         <rect data-part="hit" x={-Math.max(width, hitRadius * 2) / 2} y={-Math.max(height, hitRadius * 2) / 2 + 10} width={Math.max(width, hitRadius * 2)} height={Math.max(height, hitRadius * 2)} fill="transparent" />
-        {selected && <rect className="wb-ui wb-selected" x={-width / 2 + 4} y={-24} width={width - 8} height={height - 8} fill="none" stroke="#1AA7E6" strokeWidth="3" strokeDasharray="6 5" />}
+        {selected && <rect className="wb-ui wb-selected" x={-width / 2 + 4} y={-24} width={width - 8} height={height - 8} rx="10" fill={SELECT} fillOpacity="0.18" stroke={SELECT} strokeWidth="3" />}
         <rect className="wb-focus" x={-width / 2 + 2} y={-26} width={width - 4} height={height - 4} fill="none" stroke="#C59617" strokeWidth="4" />
         <Swimmer color={COLORS.bottom} scale={0.6} />
         {text.showNames && <BenchName name={member.name} width={width - 8} size={text.name} />}

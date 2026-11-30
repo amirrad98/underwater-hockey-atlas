@@ -975,17 +975,48 @@ test.describe('coach whiteboard: part 5, saving, reload and export', () => {
     expect(probe.legendArrows).toEqual([true, true, true]);
     expect(probe.labels).toEqual(Array(7).fill(true));
     expect(probe.key).toEqual(Array(6).fill(true));
-    // The exported markup carries the page's caption backings unchanged (AC-W-25).
-    const backings = (root: Document | Element) => [...root.querySelectorAll('[data-part="caption-backing"]')].map(rect =>
-      ['x', 'y', 'width', 'height', 'fill', 'fill-opacity'].map(name => rect.getAttribute(name)).join('|'));
+    // The exported markup has the page's captions, with no backing boxes and no selection marks (D-8).
+    const captions = (root: Document | Element) => [...root.querySelectorAll('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')].map(text => text.textContent).join('|');
     const exported = await page.evaluate(() => {
       const svg = decodeURIComponent((window as unknown as { exportSvg: string }).exportSvg.split(',')[1]);
-      return [...new DOMParser().parseFromString(svg, 'image/svg+xml').querySelectorAll('[data-part="caption-backing"]')].map(rect =>
-        ['x', 'y', 'width', 'height', 'fill', 'fill-opacity'].map(name => rect.getAttribute(name)).join('|'));
+      const doc = new DOMParser().parseFromString(svg, 'image/svg+xml');
+      return { backings: doc.querySelectorAll('[data-part="caption-backing"]').length, selected: doc.querySelectorAll('.wb-selected').length,
+        captions: [...doc.querySelectorAll('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')].map(text => text.textContent).join('|') };
     });
-    const onScreen = await page.locator('.wb-court').evaluate((svg, fn) => new Function('root', `return (${fn})(root)`)(svg), backings.toString());
-    expect(exported.length).toBeGreaterThan(0);
-    expect(exported).toEqual(onScreen);
-    expect(exported.every(entry => entry.endsWith('|#FFFFFF|0.85'))).toBe(true);
+    const onScreen = await page.locator('.wb-court').evaluate((svg, fn) => new Function('root', `return (${fn})(root)`)(svg), captions.toString());
+    expect(exported.captions.length).toBeGreaterThan(0);
+    expect(exported).toEqual({ backings: 0, selected: 0, captions: onScreen });
+  });
+});
+
+test.describe('coach whiteboard: owner feedback 2026-11-30, selection and caption text', () => {
+  test('a selected piece shows one solid highlight around its swimmer, and caption text has nothing behind it', async ({ page }, info) => {
+    await open(page);
+    const court = page.locator('.wb-court');
+    // No backing boxes, strokes or filters behind any caption or bench name.
+    expect(await court.locator('[data-part="caption-backing"]').count()).toBe(0);
+    const decorated = await court.evaluate(svg => [...svg.querySelectorAll('[data-part="caption"] text, [data-part="caption"] rect, [data-kind="bench"] [data-part="name"]')]
+      .filter(node => node.tagName !== 'text' || getComputedStyle(node).stroke !== 'none' || getComputedStyle(node).filter !== 'none' || getComputedStyle(node).textShadow !== 'none').length);
+    expect(decorated).toBe(0);
+    // Select ML by touch or mouse: one solid, filled highlight that turns with the swimmer and does not reach the caption.
+    const ml = team(page, 'ML');
+    await tap(page, info, await anchor(page, 'ML'));
+    await expect(ml).toHaveAttribute('data-selected', 'true');
+    const marks = await ml.evaluate(group => {
+      const selected = [...group.querySelectorAll<SVGGraphicsElement>('.wb-selected')];
+      const visibleFocus = [...group.querySelectorAll('.wb-focus')].filter(ring => getComputedStyle(ring).visibility === 'visible').length;
+      const box = (element: Element) => element.getBoundingClientRect();
+      const halo = box(selected[0]), caption = box(group.querySelector('[data-part="caption"]')!);
+      const overlap = !(halo.right <= caption.left || caption.right <= halo.left || halo.bottom <= caption.top || caption.bottom <= halo.top);
+      const glyph = box(group.querySelector('[data-part="glyph"]')!), badge = box(group.querySelector('[data-part="badge"]')!);
+      const contains = (outer: DOMRect, inner: DOMRect) => outer.left <= inner.left && outer.top <= inner.top && outer.right >= inner.right && outer.bottom >= inner.bottom;
+      return { count: selected.length, dash: selected[0].getAttribute('stroke-dasharray'), fill: selected[0].getAttribute('fill-opacity'),
+        transform: selected[0].getAttribute('transform'), visibleFocus, overlap, hugs: contains(halo, glyph) && contains(halo, badge) };
+    });
+    expect(marks).toMatchObject({ count: 1, dash: null, fill: '0.18', transform: 'rotate(0)', visibleFocus: 0, hugs: true });
+    expect(marks.overlap, 'the highlight overlaps ML\'s caption box').toBe(false);
+    // Turning the piece turns the highlight with it.
+    await bar(page).getByRole('button', { name: 'Rotate right' }).click();
+    await expect(ml.locator('.wb-selected')).toHaveAttribute('transform', 'rotate(45)');
   });
 });

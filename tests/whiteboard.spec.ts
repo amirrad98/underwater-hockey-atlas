@@ -1009,13 +1009,13 @@ test.describe('coach whiteboard: part 5, saving, reload and export', () => {
     expect(probe.key).toEqual(Array(6).fill(true));
     // The exported markup has the page's captions, with no backing boxes and no selection marks (D-8).
     const captions = (root: Document | Element) => [...root.querySelectorAll('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')].map(text => text.textContent).join('|')
-      + '#' + [...root.querySelectorAll('[data-part="caption-mask"]')].map(rect => ['x', 'y', 'width', 'height', 'fill'].map(name => rect.getAttribute(name)).join(',')).join('|');
+      + '#' + [...root.querySelectorAll('[data-part="caption-mask"], [data-part="caption-mask-outer"]')].map(rect => [rect.getAttribute('data-part'), ...['x', 'y', 'width', 'height', 'fill'].map(name => rect.getAttribute(name))].join(',')).join('|');
     const exported = await page.evaluate(() => {
       const svg = decodeURIComponent((window as unknown as { exportSvg: string }).exportSvg.split(',')[1]);
       const doc = new DOMParser().parseFromString(svg, 'image/svg+xml');
       return { backings: doc.querySelectorAll('[data-part="caption-backing"]').length, selected: doc.querySelectorAll('.wb-selected').length,
         captions: [...doc.querySelectorAll('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')].map(text => text.textContent).join('|')
-          + '#' + [...doc.querySelectorAll('[data-part="caption-mask"]')].map(rect => ['x', 'y', 'width', 'height', 'fill'].map(name => rect.getAttribute(name)).join(',')).join('|') };
+          + '#' + [...doc.querySelectorAll('[data-part="caption-mask"], [data-part="caption-mask-outer"]')].map(rect => [rect.getAttribute('data-part'), ...['x', 'y', 'width', 'height', 'fill'].map(name => rect.getAttribute(name))].join(',')).join('|') };
     });
     const onScreen = await page.locator('.wb-court').evaluate((svg, fn) => new Function('root', `return (${fn})(root)`)(svg), captions.toString());
     expect(exported.captions.length).toBeGreaterThan(0);
@@ -1042,7 +1042,9 @@ test.describe('coach whiteboard: owner feedback 2026-11-30, selection and captio
           const mask = text.previousElementSibling;
           if (!mask || mask.getAttribute('data-part') !== 'caption-mask' || !plain(mask, '#FFFFFF') || text.parentElement!.querySelectorAll('[data-part^="caption-mask"]').length !== 1) problems.push(`${text.textContent} bench mask`);
           else { const t = text.getBBox(), m = (mask as SVGGraphicsElement).getBBox();
-            if (!(m.x <= t.x - 1 && m.y <= t.y - 1 && m.x + m.width >= t.x + t.width + 1 && m.y + m.height >= t.y + t.height + 1)) problems.push(`${text.textContent} mask does not contain its text with 1 unit to spare`); }
+            if (!(m.x <= t.x - 1 && m.y <= t.y - 1 && m.x + m.width >= t.x + t.width + 1 && m.y + m.height >= t.y + t.height + 1)) problems.push(`${text.textContent} mask does not contain its text with 1 unit to spare`);
+            const size = Number(text.getAttribute('font-size'));
+            if (m.width > text.getComputedTextLength() + 4 + 0.6 || m.height > size * 1.2 + 3 + 0.2) problems.push(`${text.textContent} bench mask larger than allowed`); }
           continue;
         }
         // The text is the last child of its line group; before it come exactly the masks the plan describes, and nothing else.
@@ -1050,13 +1052,35 @@ test.describe('coach whiteboard: owner feedback 2026-11-30, selection and captio
         if (line.lastElementChild !== text) problems.push(`${text.textContent} is not last in its line`);
         const before = [...line.children].filter(child => child !== text);
         const outer = before.filter(m => m.getAttribute('data-part') === 'caption-mask-outer'), inner = before.filter(m => m.getAttribute('data-part') === 'caption-mask');
-        if (before.length !== outer.length + inner.length || outer.length > 1 || inner.length > 1 || (bench && outer.length)) { problems.push(`${text.textContent} line holds other elements`); continue; }
-        if (bench ? !inner.length || !plain(inner[0], '#FFFFFF') : (inner.length && !plain(inner[0], '#F4FAFD')) || (outer.length && !plain(outer[0], '#FFFFFF')) || (!outer.length && !inner.length)) problems.push(`${text.textContent} mask style`);
+        if (before.length !== outer.length + inner.length || outer.length > 1 || inner.length > 1) { problems.push(`${text.textContent} line holds other elements`); continue; }
         if (outer.length && inner.length && before.indexOf(outer[0]) > before.indexOf(inner[0])) problems.push(`${text.textContent} outer mask after inner`);
-        const box = (outer[0] ?? inner[0]) as SVGGraphicsElement, t = text.getBBox(), m = box.getBBox();
-        if (!(m.x <= t.x - 1 && m.y <= t.y - 1 && m.x + m.width >= t.x + t.width + 1 && m.y + m.height >= t.y + t.height + 1)) problems.push(`${text.textContent} mask does not contain its text with 1 unit to spare`);
+        if ((inner.length && !plain(inner[0], '#F4FAFD')) || (outer.length && !plain(outer[0], '#FFFFFF'))) problems.push(`${text.textContent} mask style`);
+        // Court units for every box.
+        const toCourt = svg.getScreenCTM()!.inverse();
+        const court = (e: SVGGraphicsElement) => { const b = e.getBBox(), m = toCourt.multiply(e.getScreenCTM()!); const p = svg.createSVGPoint();
+          p.x = b.x; p.y = b.y; const a = p.matrixTransform(m); p.x = b.x + b.width; p.y = b.y + b.height; const c = p.matrixTransform(m);
+          return { x1: a.x, y1: a.y, x2: c.x, y2: c.y }; };
+        const t = court(text), I = { x1: 4, y1: 4, x2: 996, y2: 596 }, O = { x1: -4, y1: -4, x2: 1004, y2: 604 };
+        const want = { x1: t.x1 - 1, y1: t.y1 - 1, x2: t.x2 + 1, y2: t.y2 + 1 };
+        const within = (a: typeof t, b: typeof t, e = 0.15) => a.x1 >= b.x1 - e && a.y1 >= b.y1 - e && a.x2 <= b.x2 + e && a.y2 <= b.y2 + e;
+        const meet = (a: typeof t, b: typeof t) => ({ x1: Math.max(a.x1, b.x1), y1: Math.max(a.y1, b.y1), x2: Math.min(a.x2, b.x2), y2: Math.min(a.y2, b.y2) });
+        const empty = (a: typeof t) => a.x2 <= a.x1 || a.y2 <= a.y1;
+        const same = (a: typeof t, b: typeof t) => within(a, b) && within(b, a);
+        if (!outer.length && !inner.length) { if (!empty(meet(want, O))) problems.push(`${text.textContent} has no mask though it reaches the pool or outline`); continue; }
+        if (inner.length && !within(court(inner[0] as SVGGraphicsElement), I)) problems.push(`${text.textContent} blue mask leaves the pool interior`);
+        if (outer.length) {
+          const o = court(outer[0] as SVGGraphicsElement);
+          if (!within(o, O)) problems.push(`${text.textContent} white mask leaves the outline band`);
+          if (within(want, I)) problems.push(`${text.textContent} has a white mask though it lies inside the pool interior`);
+          // D-8: no white shows inside the pool — the blue part is exactly the white part's share of the interior.
+          const share = meet(o, I);
+          if (empty(share) ? inner.length > 0 : !inner.length || !same(court(inner[0] as SVGGraphicsElement), share)) problems.push(`${text.textContent} blue mask is not the white mask's share of the interior`);
+        }
+        const cover = court((outer[0] ?? inner[0]) as SVGGraphicsElement);
+        if (!within(meet(want, O), cover, 0.05)) problems.push(`${text.textContent} mask does not cover its text with 1 unit to spare`);
         const size = Number(text.getAttribute('font-size'));
-        if (m.width > text.getComputedTextLength() + 4 + 0.6 || m.height > size * 1.2 + 3 + 0.2) problems.push(`${text.textContent} mask larger than allowed`);
+        for (const m of [...outer, ...inner]) { const r = court(m as SVGGraphicsElement);
+          if (r.x2 - r.x1 > text.getComputedTextLength() + 4 + 0.6 || r.y2 - r.y1 > size * 1.2 + 3 + 0.2) problems.push(`${text.textContent} mask larger than allowed`); }
       }
       return problems;
     });
@@ -1128,6 +1152,45 @@ test.describe('coach whiteboard: owner feedback 2026-11-30, selection and captio
     await expect(bench).toHaveAttribute('data-selected', 'true');
     expect(await (await ringOf(page, bench)).evaluate(group => [...group.querySelectorAll('.wb-selected')].map(mark =>
       ({ tag: mark.tagName, dash: mark.getAttribute('stroke-dasharray'), fill: mark.getAttribute('fill-opacity'), rx: mark.getAttribute('rx') })))).toEqual([{ tag: 'rect', dash: null, fill: '0.18', rx: '10' }]);
+  });
+
+  for (const situation of ['default layout', 'O1 at (560, 240)'] as const) test(`caption masks and text in the ${situation}: structure, clearance, paint order and pointer events`, async ({ page }, info) => {
+    await page.setViewportSize({ width: 1180, height: 820 });
+    await open(page);
+    if (situation === 'O1 at (560, 240)') {
+      await (await action(page, 'Add opposition 0/6')).click();
+      const at = await numbers(page, '.wb-court [data-kind="opponent"]', ['data-x', 'data-y']);
+      await drag(page, info, { x: at[0], y: at[1] }, { x: 560, y: 240 });
+      expect(await numbers(page, '.wb-court [data-kind="opponent"]', ['data-x', 'data-y'])).toEqual([560, 240]);
+      await expect(page.locator('.wb-court [data-kind="opponent"] [data-part="caption"] text')).toHaveText(['O1']);
+    }
+    const problems = await page.locator('.wb-court').evaluate(svg => {
+      const out: string[] = [];
+      const scale = (svg as SVGSVGElement).getScreenCTM()!.a;
+      const rect = (e: Element) => e.getBoundingClientRect();
+      const gap = (a: DOMRect, b: DOMRect) => Math.max(b.left - a.right, a.left - b.right, b.top - a.bottom, a.top - b.bottom) / scale;
+      const solids = [...svg.querySelectorAll('[data-kind="team"] [data-part="glyph"] > *, [data-kind="team"] [data-part="badge"], [data-kind="opponent"] [data-part="glyph"] > *, [data-kind="opponent"] [data-part="badge"], [data-kind="bench"] [data-part="glyph"] > *, [data-part="puck"]')]
+        .map(e => ({ r: rect(e), owner: e.closest('[data-kind]')!.getAttribute('data-id') ?? e.closest('[data-kind]')!.getAttribute('data-member-id') ?? 'puck' }));
+      const masks = [...svg.querySelectorAll('[data-part="caption-mask"], [data-part="caption-mask-outer"]')];
+      const texts = [...svg.querySelectorAll('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')];
+      // Clearance: no mask overlaps any glyph part, badge or the puck; court caption text keeps more than 2 units.
+      for (const m of masks) for (const s of solids) if (gap(rect(m), s.r) < 0) out.push(`a mask of ${m.closest('[data-kind]')!.getAttribute('data-id') ?? m.closest('[data-kind]')!.getAttribute('data-member-id')} overlaps ${s.owner}`);
+      for (const t of svg.querySelectorAll('[data-part="caption"] text')) for (const s of solids) if (gap(rect(t), s.r) <= 2) out.push(`"${t.textContent}" within 2 units of ${s.owner}`);
+      // Court captions in the pool interior have exactly one blue mask right before their text.
+      for (const t of svg.querySelectorAll('[data-part="caption"] text')) {
+        const prev = t.previousElementSibling;
+        if (!prev || prev.getAttribute('data-part') !== 'caption-mask' || prev.getAttribute('fill') !== '#F4FAFD') out.push(`"${t.textContent}" has no blue mask right before it`);
+      }
+      // Paint order: every caption after the court markings, arrows and strokes.
+      const after = [svg.querySelector('[data-part="court"]')!, svg.querySelector('[data-part="arrows"]')!, svg.querySelector('[data-part="strokes"]')!];
+      for (const c of svg.querySelectorAll('[data-part="caption"]')) for (const a of after) if (!(a.compareDocumentPosition(c) & Node.DOCUMENT_POSITION_FOLLOWING)) out.push('a caption is painted before a court marking, arrow or stroke');
+      // Pointer events: none on every caption text and mask, and the centre of each caption text box never hits a caption element.
+      for (const e of [...texts, ...masks]) if (getComputedStyle(e).pointerEvents !== 'none') out.push(`"${e.textContent || e.getAttribute('data-part')}" takes pointer events`);
+      for (const t of svg.querySelectorAll('[data-part="caption"] text')) { const r = rect(t); const hit = document.elementFromPoint((r.left + r.right) / 2, (r.top + r.bottom) / 2);
+        if (hit?.closest('[data-part="caption"]')) out.push(`elementFromPoint at "${t.textContent}" hit a caption element`); }
+      return out;
+    });
+    expect(problems).toEqual([]);
   });
 
   test('rings are drawn above every label background', async ({ page }, info) => {
@@ -1237,10 +1300,12 @@ test.describe('coach whiteboard: owner feedback 2026-11-30, selection and captio
     await tap(page, info, { x: o1At[0], y: o1At[1] });
     await expect(o1).toHaveAttribute('data-selected', 'true');
     expect(await selectedState((await o1.getAttribute('data-id'))!)).toEqual([]);
+    expect(await structure()).toEqual([]);
     const puckAt = await numbers(page, '.wb-court [data-kind="puck"]', ['data-x', 'data-y']);
     await tap(page, info, { x: puckAt[0], y: puckAt[1] });
     await expect(page.locator('.wb-court [data-kind="puck"]')).toHaveAttribute('data-selected', 'true');
     expect(await selectedState('puck')).toEqual([]);
+    expect(await structure()).toEqual([]);
     const bench = page.locator('.wb-court [data-kind="bench"]').first();
     const benchAt = await bench.evaluate(group => { const m = /translate\(([-\d.]+) ([-\d.]+)\)/.exec(group.getAttribute('transform')!)!; return { x: Number(m[1]), y: Number(m[2]) }; });
     await tap(page, info, benchAt);
@@ -1308,12 +1373,13 @@ test.describe('coach whiteboard: owner feedback 2026-11-30, selection and captio
   test('caption masks hide the pool outline', async ({ page }, info) => {
     await page.setViewportSize({ width: 1180, height: 820 });
     await open(page);
-    await drag(page, info, await anchor(page, 'F'), { x: 500, y: 8 });
-    expect(await anchor(page, 'F')).toEqual({ x: 500, y: 8 });
+    await drag(page, info, await anchor(page, 'F'), { x: 500, y: 40 });
+    expect(await anchor(page, 'F')).toEqual({ x: 500, y: 40 });
     const f = team(page, 'F');
     // The test needs a caption line of F whose mask box crosses the pool interior's edge: it then has an outer (white) mask.
-    const line = f.locator('[data-part="caption"] > g', { has: page.locator('[data-part="caption-mask-outer"]') }).first();
+    const line = f.locator('[data-part="caption"] > g', { has: page.locator('[data-part="caption-mask-outer"]') }).filter({ has: page.locator('[data-part="caption-mask"]') }).first();
     await expect(line).toHaveCount(1);
+    // A real crossing: the line has both a white part (outline band) and a blue part (pool interior).
     const text = line.locator('text');
     const box = (await text.boundingBox())!;
     const clip = { x: box.x, y: box.y, width: box.width, height: box.height };
@@ -1424,6 +1490,11 @@ test.describe('coach whiteboard: formation library (Milestone L)', () => {
     await select(page, info, 'ML');
     await bar(page).getByRole('combobox', { name: 'Player' }).selectOption({ label: 'Player 7 (bench)' });
     await (await action(page, 'Add opposition 0/6')).click();
+    // A pen stroke on the board is cleared by Use (as arrows are).
+    await page.getByRole('button', { name: 'Pen', exact: true }).click();
+    await drag(page, info, { x: 650, y: 80 }, { x: 900, y: 120 });
+    await page.getByRole('button', { name: 'Move', exact: true }).click();
+    await expect(page.locator('.wb-court [data-kind="stroke"]')).toHaveCount(1);
     const before = await stored(page);
     const puck = await numbers(page, '.wb-court [data-kind="puck"]', ['data-x', 'data-y']);
     await use(page, '3-3', info);
@@ -1432,6 +1503,8 @@ test.describe('coach whiteboard: formation library (Milestone L)', () => {
     // Choosing Player 7 from the player list sent Player 3 to the end of the bench (AC-W-8 behaviour).
     expect(await benchNames(page)).toEqual(['Player 8', 'Player 9', 'Player 10', 'Player 3']);
     await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(0);
+    await expect(page.locator('.wb-court [data-kind="stroke"]')).toHaveCount(0);
+    expect(JSON.parse((await stored(page))!).strokes).toEqual([]);
     await expect(page.locator('.wb-court [data-kind="opponent"]')).toHaveCount(1);
     expect(await numbers(page, '.wb-court [data-kind="puck"]', ['data-x', 'data-y'])).toEqual(puck);
     expect(JSON.parse((await stored(page))!).title).toBe('3-3');
@@ -1634,6 +1707,8 @@ test.describe('coach whiteboard: formation library (Milestone L)', () => {
     let dialog = await openFormations(page);
     const field = dialog.getByLabel('Formation name');
     await expect(field).toHaveAttribute('maxlength', '60');
+    await field.fill('');
+    await expect(dialog.getByRole('button', { name: 'Save as formation' })).toBeDisabled();
     await field.fill('   ');
     await expect(dialog.getByRole('button', { name: 'Save as formation' })).toBeDisabled();
     await field.fill('Our press');

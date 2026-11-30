@@ -148,6 +148,8 @@
 .wb-piece[data-dragging="true"] { cursor: grabbing; opacity: 0.85; }
 .wb-focus { visibility: hidden; pointer-events: none; }
 .wb-court [data-part="piece-marks"] * { pointer-events: none; }
+/* Captions and their backgrounds never take pointer events; taps go to the court's hit testing (AC-W-25). */
+.wb-court [data-part="caption"], .wb-court [data-part="caption"] *, .wb-court [data-kind="bench"] [data-part="caption-mask"], .wb-court [data-kind="bench"] [data-part="name"] { pointer-events: none; }
 /* Only the item with keyboard focus shows its ring; a selected item shows its selection mark instead (D-12). */
 .wb-court [data-ring-for][data-focused="true"] .wb-focus { visibility: visible; }
 .wb-dialog {

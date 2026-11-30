@@ -61,13 +61,15 @@ function useFontsReady() {
 }
 const MASK_PAD = 2;
 const POOL_INTERIOR = { x1: 4, y1: 4, x2: 996, y2: 596 };
+/** The pool rectangle grown by half the outline's width: the outline band's outer edge. */
+const POOL_OUTER = { x1: -4, y1: -4, x2: 1004, y2: 604 };
 const shortName = (name: string) => name.length > 14 ? name.slice(0, 13) + '…' : name;
 /** A bench name: long names are shortened to 14 characters and squeezed to the slot width. */
 function BenchName({ name, width, size }: { name: string; width: number; size: number }) {
   const shown = shortName(name);
   const squeeze = shown.length * size * 0.56 > width;
   const shownWidth = squeeze ? width : measure(shown, size, 500, shown.length * size * 0.56 + 6);
-  return <><rect data-part="caption-mask" shapeRendering="crispEdges" x={round1(-shownWidth / 2 - MASK_PAD)} y={round1(38 - size * 0.96 - MASK_PAD)} width={round1(shownWidth + 2 * MASK_PAD)} height={round1(size * 1.2 + 2 * MASK_PAD)} fill={BENCH_FILL} />
+  return <><rect data-part="caption-mask" shapeRendering="crispEdges" x={round1(-shownWidth / 2 - MASK_PAD)} y={round1(38 - size * 0.96 - MASK_PAD / 2)} width={round1(shownWidth + 2 * MASK_PAD)} height={round1(size * 1.2 + 1.5 * MASK_PAD)} fill={BENCH_FILL} />
   <text data-part="name" y="38" textAnchor="middle" fontFamily={FONT} fontSize={round1(size)} fontWeight={500} fill="#111719"
     textLength={squeeze ? round1(width) : undefined} lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}>{shown}</text></>;
 }
@@ -181,8 +183,10 @@ export function Court(props: CourtProps) {
     const x1 = item.x + x, y1 = item.y + y, x2 = x1 + width, y2 = y1 + height;
     const inside = x1 >= POOL_INTERIOR.x1 && y1 >= POOL_INTERIOR.y1 && x2 <= POOL_INTERIOR.x2 && y2 <= POOL_INTERIOR.y2;
     const ix1 = Math.max(x1, POOL_INTERIOR.x1), iy1 = Math.max(y1, POOL_INTERIOR.y1), ix2 = Math.min(x2, POOL_INTERIOR.x2), iy2 = Math.min(y2, POOL_INTERIOR.y2);
+    // The white part covers only the outline band, never the canvas beyond it (the title stays whole).
+    const ox1 = Math.max(x1, POOL_OUTER.x1), oy1 = Math.max(y1, POOL_OUTER.y1), ox2 = Math.min(x2, POOL_OUTER.x2), oy2 = Math.min(y2, POOL_OUTER.y2);
     return <>
-      {!inside && <rect data-part="caption-mask-outer" x={round1(x)} y={round1(y)} width={round1(width)} height={round1(height)} fill={BENCH_FILL} shapeRendering="crispEdges" />}
+      {!inside && ox2 > ox1 && oy2 > oy1 && <rect data-part="caption-mask-outer" x={round1(ox1 - item.x)} y={round1(oy1 - item.y)} width={round1(ox2 - ox1)} height={round1(oy2 - oy1)} fill={BENCH_FILL} shapeRendering="crispEdges" />}
       {ix2 > ix1 && iy2 > iy1 && <rect data-part="caption-mask" x={round1(ix1 - item.x)} y={round1(iy1 - item.y)} width={round1(ix2 - ix1)} height={round1(iy2 - iy1)} fill={POOL_FILL} shapeRendering="crispEdges" />}
     </>;
   };

@@ -118,3 +118,14 @@ Owner request (verbatim, 2026-11-30), with a screenshot of the selected ML piece
 
 1. **One selection mark.** A selected piece shows a single solid blue capsule with a light fill that hugs the swimmer and its badge and turns with it. The dashed ring is gone, and the keyboard focus ring is hidden while the piece is selected, so the two never overlap. The puck and bench members use the same solid style.
 2. **Plain caption text.** Names, position labels, opposition numbers and bench names have no backing box, shadow or outline. This reverses the light backing added from the supervisor's part-2 feedback; text still keeps its clearance from glyphs, badges and the puck.
+
+## D-9 Formation library, decided 2026-11-30 by the owner
+
+Owner request (verbatim, 2026-11-30): "do some research that what formations other teams are using, and add it this system so the coach can make it and also can save it and make it from blank, and also choose from the library of formations"
+
+Builder decisions:
+
+1. **Which formations.** The six six-player shapes the research found in use: 1-3-2 (the existing Strike), 3-3, 2-3-1, 2-2-2, 3-2-1 and New Zealand's 2-1-2-1 "box". Short-handed fallbacks (1-3-1, 0-3-1) are left out because the library lays out six players. Coordinates are original teaching interpretations, attacking right.
+2. **Applying keeps the people.** A formation moves pieces, not players: whoever is in the water stays in, empty spots come from the bench. Drawings belong to the old layout and are cleared; opposition and puck stay.
+3. **Own formations are separate from saved boards.** A saved formation stores only the pool layout (positions, depths, facings, codes), so it can be applied to any squad. Saved boards keep working as before.
+4. **New codes.** FL, FR, BC and SW cover the new shapes; S is already the surface badge, so the sweeper is SW.

@@ -363,9 +363,7 @@ Binary acceptance:
 - the offline fallback is tested;
 - all six default commands pass from a clean RAM-disk export.
 
-### Plan revision 19 (2026-11-30) records the owner's feedback D-8 ("make the player selection better, and no shadow behind the text"): AC-W-25 now requires captions without any backing, shadow or outline (it previously required a light backing), and AC-W-27 defines the selection highlight. Removing the backing changes a supervisor-requested criterion on the owner's instruction; it goes to the guardian at gate 6 with plan revision 18.
-
-Rubric for this amendment (may only be made stricter)
+### Rubric for this amendment (may only be made stricter)
 
 100 points:
 - Function, 35: frames render directly on every route with videos; offline fallback.
@@ -462,4 +460,24 @@ Plan revision 17 adds the supervisor's feedback on the part-5 captures (verbatim
   - Export (board A at 1180×820): each bench name text element in the captured export markup equals the on-screen one (text, font size, x, y, no textLength), and no non-white pixel lies in the band from 3 to 9 units outside either bench box's rectangle on its left and right sides, over the height of the names.
   - The default board's bench ("Player 7" to "Player 10") meets the same inside-box and inside-slot rules at 1180×820, normal and presentation.
 
+Plan revision 19 (2026-11-30) records the owner's feedback D-8 ("make the player selection better, and no shadow behind the text"): AC-W-25 now requires captions without any backing, shadow or outline (it previously required a light backing), and AC-W-27 defines the selection highlight. Removing the backing changes a supervisor-requested criterion on the owner's instruction; it goes to the guardian at gate 6 with plan revision 18.
+
 Rubric for this amendment (may only be made stricter): Function 40, iPad fit and touch 20, Regressions 15, Accessibility 15, Docs/traceability 10. Caps: a failing command ≤ 69; any mandatory R-BOARD item missing or simulated ≤ 79; guardian FAIL or BLOCKED ≤ 89. A score never overrides a failed or blocked gate.
+
+## Formation library amendment, 2026-11-30
+
+Plan revision 20. Source: SPEC §Formation library amendment (R-FORM-1 to R-FORM-6), DECISIONS D-9. Branch `feat/coach-whiteboard`. Builds on the published whiteboard (D-7, D-8).
+
+### Milestone L (formation library)
+
+- AC-L-1 (R-FORM-1). A "Formations" dialog lists exactly six library entries in this order: "1-3-2: Strike", "3-3", "2-3-1", "2-2-2", "3-2-1", "2-1-2-1: Box". Each entry has an SVG diagram with six dots, the line "Read front to back", a use sentence and source names that match research/uwh_formations_2026-11-30.json (unit test compares the library module with the research file), and a "Use <name>" button.
+- AC-L-2 (R-FORM-1, R-FORM-2). Unit tests: each library formation has six pieces with distinct position codes inside the pool, line counts matching its name front to back (pieces grouped by x into lines, attackers at larger x), and 1-3-2: Strike equals the existing Strike oracle.
+- AC-L-3 (R-FORM-2). Browser test from the default board after a swap (Player 7 into the water for Player 3) and one opposition player: Use 3-3 gives six pieces with codes FL, F, FR, BL, BC, BR; the six water members are the same people in the same team order; zero arrows and strokes; opposition count 1; puck unchanged; title "3-3". Undo restores the previous board exactly (serialised comparison). Use 1-3-2: Strike gives the Strike oracle positions and its three arrows. From a board with four water pieces, Use 2-3-1 fills the other two spots from the bench in bench order; from a board with eight water pieces, the last two go to the bench.
+- AC-L-4 (R-FORM-3). The Position control offers ten codes; setting FL on a piece shows "FL" on the court; the legend key lists exactly the codes in use, in the order F, FL, FR, MM, ML, MR, BL, BC, BR, SW, and the default six on a blank court. The exported PNG still passes AC-W-13 on the default board.
+- AC-L-5 (R-FORM-4). Save the current layout as "Our press": it appears under My formations, survives reload, applies with the R-FORM-2 rules (positions, depths, facings and codes as saved), and Delete removes it after reload too. Save is disabled with no team pieces in the pool. A corrupt stored list keeps the valid entries and shows a notice; setItem throwing shows "Could not save on this device." and the page keeps working. Storage access stays inside try blocks (unit scan as AC-W-12).
+- AC-L-6 (R-FORM-5). Journey test: Formations → Blank court → drag three bench players into the pool → set codes F, ML, BL → Save as formation "Three" → Use 3-3 → Use "Three" restores those three positions and codes with the first three water players.
+- AC-L-7 (R-FORM-6). The Formations control is visible at 1180×820, 1024×768, 820×1180 and 1440×1000 and inside More at 390×844; the existing fit and single-row checks (AC-W-3, AC-W-24) still pass. The dialog's controls work by keyboard (Tab to "Use 3-3", Enter applies). For each library formation at 1180×820 every caption keeps more than 2 units from every glyph, badge and the puck and does not overlap another caption. Axe reports no violations with the dialog open at 1180×820 and 390×844.
+- AC-L-8 (all). Validation: npm run typecheck, npm run lint, npm test, npm run build and the whiteboard browser suite in four projects pass; the browser test-title list keeps every earlier whiteboard test (titles may only be added).
+
+Guardian gates: 1–2 for this plan before building; 3–6 after the milestone; 7–8 before completion. Rubric (may only be made stricter): Function 40, Research accuracy 15, iPad fit and touch 15, Regressions 15, Docs/traceability 15. A score never overrides a failed or blocked gate.
+

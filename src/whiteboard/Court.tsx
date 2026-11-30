@@ -1,10 +1,10 @@
 // Original SVG court, swimmer glyphs and legend for the coach whiteboard.
 // Every shape is a simple primitive with presentation attributes inline, so the
 // same markup can be serialised for the PNG export.
-import type { KeyboardEvent, PointerEvent, Ref } from 'react';
+import { useEffect, useState, type FocusEvent, type KeyboardEvent, type PointerEvent, type ReactNode, type Ref } from 'react';
 import { badgeOffset, placeCaptions, textWidth, type CaptionItem, type CaptionLine } from './labels';
 import {
-  BENCH_BOXES, POOL, POSITION_NAMES, ARROW_NAMES, memberById,
+  BENCH_BOXES, POOL, POSITION_NAMES, KEY_ORDER, DEFAULT_KEY, STRIKE_TITLE, ARROW_NAMES, memberById,
   type Arrow, type ArrowStyle, type Board, type Depth, type Point, type TeamPiece, type Opponent, type Member,
 } from './state';
 
@@ -42,14 +42,34 @@ const LEGEND: Record<Layout, { symbols: Point; key: Point; keyRow: number; size:
 };
 
 const SELECT = '#1A8FD6';
+/** Pool and bench fills: caption masks use the colour they sit on, so lines never show through text (D-10). */
+export const POOL_FILL = '#F4FAFD';
+const BENCH_FILL = '#FFFFFF';
 const round1 = (value: number) => Math.round(value * 10) / 10;
+/** Rendered text width in court units, measured with the court font; falls back to an estimate. */
+let measureContext: CanvasRenderingContext2D | null | undefined;
+function measure(text: string, size: number, weight: number, fallback: number) {
+  if (measureContext === undefined) measureContext = typeof document === 'undefined' ? null : document.createElement('canvas').getContext('2d');
+  if (!measureContext) return fallback;
+  measureContext.font = `${weight} ${size}px ${FONT}`;
+  return measureContext.measureText(text).width;
+}
+/** Re-renders once web fonts are ready so caption masks are measured with the real font. */
+function useFontsReady() {
+  const [, setReady] = useState(0);
+  useEffect(() => { let live = true; document.fonts?.ready.then(() => { if (live) setReady(n => n + 1); }); return () => { live = false; }; }, []);
+}
+const MASK_PAD = 2;
+const POOL_INTERIOR = { x1: 4, y1: 4, x2: 996, y2: 596 };
 const shortName = (name: string) => name.length > 14 ? name.slice(0, 13) + '…' : name;
 /** A bench name: long names are shortened to 14 characters and squeezed to the slot width. */
 function BenchName({ name, width, size }: { name: string; width: number; size: number }) {
   const shown = shortName(name);
   const squeeze = shown.length * size * 0.56 > width;
-  return <text data-part="name" y="38" textAnchor="middle" fontFamily={FONT} fontSize={round1(size)} fontWeight={500} fill="#111719"
-    textLength={squeeze ? round1(width) : undefined} lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}>{shown}</text>;
+  const shownWidth = squeeze ? width : measure(shown, size, 500, shown.length * size * 0.56 + 6);
+  return <><rect data-part="caption-mask" shapeRendering="crispEdges" x={round1(-shownWidth / 2 - MASK_PAD)} y={round1(38 - size * 0.96 - MASK_PAD)} width={round1(shownWidth + 2 * MASK_PAD)} height={round1(size * 1.2 + 2 * MASK_PAD)} fill={BENCH_FILL} />
+  <text data-part="name" y="38" textAnchor="middle" fontFamily={FONT} fontSize={round1(size)} fontWeight={500} fill="#111719"
+    textLength={squeeze ? round1(width) : undefined} lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}>{shown}</text></>;
 }
 
 export type Selection =
@@ -129,12 +149,16 @@ export interface CourtProps {
   onPointerUp?: (event: PointerEvent<SVGSVGElement>) => void;
   onPointerCancel?: (event: PointerEvent<SVGSVGElement>) => void;
   onPieceKey?: (selection: Selection, event: KeyboardEvent<SVGGElement>) => void;
+  /** The item that has keyboard focus (its id, or 'puck'); only its focus ring shows (D-12). */
+  focusKey?: string | null;
+  onPieceFocus?: (key: string | null) => void;
 }
 
 const isSelected = (selection: Selection | null, kind: Selection['kind'], id?: string) =>
   !!selection && selection.kind === kind && (kind === 'puck' || ('id' in selection && selection.id === id));
 
 export function Court(props: CourtProps) {
+  useFontsReady();
   const { board, layout, hitRadius, selection, markerId, preview, hidden, text } = props;
   const box = viewBoxFor(layout, props.legend);
   const captionLines = (piece: TeamPiece): CaptionLine[] => {
@@ -149,6 +173,19 @@ export function Court(props: CourtProps) {
     ...board.opposition.map(piece => ({ id: piece.id, x: piece.x, y: piece.y, facing: piece.facing, lines: [{ text: `O${piece.number}`, size: text.label * 0.9, bold: true }] })),
   ];
   const captions = placeCaptions(captionItems, [{ kind: 'circle', c: board.puck, r: 12 }]);
+  /**
+   * A caption line's background (D-10, D-12): pool blue inside the pool interior (4 units in from the pool
+   * rectangle), white (the canvas colour) for any part outside it, which leaves a white gap in the grey outline.
+   */
+  const maskRects = (item: { x: number; y: number }, x: number, y: number, width: number, height: number) => {
+    const x1 = item.x + x, y1 = item.y + y, x2 = x1 + width, y2 = y1 + height;
+    const inside = x1 >= POOL_INTERIOR.x1 && y1 >= POOL_INTERIOR.y1 && x2 <= POOL_INTERIOR.x2 && y2 <= POOL_INTERIOR.y2;
+    const ix1 = Math.max(x1, POOL_INTERIOR.x1), iy1 = Math.max(y1, POOL_INTERIOR.y1), ix2 = Math.min(x2, POOL_INTERIOR.x2), iy2 = Math.min(y2, POOL_INTERIOR.y2);
+    return <>
+      {!inside && <rect data-part="caption-mask-outer" x={round1(x)} y={round1(y)} width={round1(width)} height={round1(height)} fill={BENCH_FILL} shapeRendering="crispEdges" />}
+      {ix2 > ix1 && iy2 > iy1 && <rect data-part="caption-mask" x={round1(ix1 - item.x)} y={round1(iy1 - item.y)} width={round1(ix2 - ix1)} height={round1(iy2 - iy1)} fill={POOL_FILL} shapeRendering="crispEdges" />}
+    </>;
+  };
   const caption = (item: { id: string; x: number; y: number }, lines: CaptionLine[], color: string) => {
     const place = captions.get(item.id);
     if (!place || !lines.length) return null;
@@ -160,13 +197,19 @@ export function Court(props: CourtProps) {
       // A label shifts toward its swimmer within the caption box.
       const half = textWidth(line) / 2, left = place.cx - place.width / 2 + half, right = place.cx + place.width / 2 - half;
       const x = line.bold ? Math.min(right, Math.max(left, item.x)) : place.cx;
+      const width = measure(line.text, line.size, line.bold ? 700 : 500, textWidth(line)), top = y - line.size * 1.2;
       return <g key={line.text + line.size}>
+        {maskRects(item, x - item.x - width / 2 - MASK_PAD, top - MASK_PAD / 2, width + 2 * MASK_PAD, line.size * 1.2 + 1.5 * MASK_PAD)}
         <text data-part={line.bold ? 'label' : 'name'} x={round1(x - item.x)} y={round1(y - line.size * 0.24)}
           textAnchor="middle" fontFamily={FONT} fontSize={round1(line.size)} fontWeight={line.bold ? 700 : 500} fill={line.bold ? color : '#33495C'}>{line.text}</text>
       </g>;
     })}</g>;
   };
   const legend = LEGEND[layout];
+  // The key lists the codes in use (the owner example's six when none are), squeezed to fit up to ten lines.
+  const used = new Set(board.team.map(piece => piece.position));
+  const keyCodes = used.size && [...used].some(code => code) ? KEY_ORDER.filter(code => used.has(code)) : DEFAULT_KEY;
+  const keyRow = keyCodes.length > 6 ? legend.keyRow * 6 / keyCodes.length : legend.keyRow;
   const key = (sel: Selection) => (event: KeyboardEvent<SVGGElement>) => props.onPieceKey?.(sel, event);
   // Selection: a soft blue capsule hugging the swimmer and its badge, turned with it.
   const ring = (on: boolean, facing = 0) => on
@@ -174,6 +217,13 @@ export function Court(props: CourtProps) {
         fill={SELECT} fillOpacity="0.18" stroke={SELECT} strokeWidth="3" />
     : null;
   const focusRing = <circle className="wb-focus" r={hitRadius * 0.95} fill="none" stroke="#C59617" strokeWidth="4" />;
+  const focusProps = (id: string) => ({
+    onFocus: (event: FocusEvent<SVGGElement>) => props.onPieceFocus?.(event.currentTarget.matches(':focus-visible') ? id : null),
+    onBlur: () => props.onPieceFocus?.(null),
+  });
+  /** One ring group per item in the top layer: its focus ring, and its selection mark while selected (D-12). */
+  const ringGroup = (id: string, selected: boolean, children: ReactNode, transform?: string) =>
+    <g key={id} data-ring-for={id} data-focused={props.focusKey === id && !selected} transform={transform}>{children}</g>;
   return <svg ref={props.svgRef} className="wb-court" data-layout={layout}
     viewBox={`${box.x} ${box.y} ${box.width} ${box.height}`} preserveAspectRatio="xMidYMid meet"
     role="group" aria-label={`Court: ${board.title}. Drag pieces, or focus a piece with Tab and move it with the arrow keys.`}
@@ -189,14 +239,14 @@ export function Court(props: CourtProps) {
     </defs>
     <rect data-part="canvas" x={box.x} y={box.y} width={box.width} height={box.height} fill="#FFFFFF" />
     <text data-part="title" x="500" y="-48" textAnchor="middle" fontFamily={FONT} fontSize="34" fontWeight="600" fill="#0C2A52">{board.title}</text>
-    <text data-part="scale-note" x="1000" y="-14" textAnchor="end" fontFamily={FONT} fontSize="15" fill="#43596C">Not to scale · default board drawn after the owner-supplied example</text>
+    <text data-part="scale-note" x="1000" y="-14" textAnchor="end" fontFamily={FONT} fontSize="15" fill="#43596C">{board.title === STRIKE_TITLE ? 'Not to scale · default board drawn after the owner-supplied example' : 'Not to scale'}</text>
     <g data-part="attack-arrow">
       <text x="12" y="-58" fontFamily={FONT} fontSize="15" fontWeight="700" letterSpacing="1.5" fill="#43596C">ATTACK</text>
       <line x1="12" y1="-40" x2="200" y2="-40" stroke="#111719" strokeWidth="7" />
       <polygon data-part="attack-head" points="198,-52 224,-40 198,-28" fill="#111719" />
     </g>
     <g data-part="court">
-      <rect data-part="pool" x="0" y="0" width={POOL.width} height={POOL.height} fill="#F4FAFD" stroke={LINE} strokeWidth="8" />
+      <rect data-part="pool" x="0" y="0" width={POOL.width} height={POOL.height} fill={POOL_FILL} stroke={LINE} strokeWidth="8" />
       <rect data-part="inner" x="200" y="80" width="600" height="440" fill="none" stroke="#C9D2D8" strokeWidth="1.5" />
       <line data-part="centre-line" x1="500" y1="4" x2="500" y2="596" stroke={LINE} strokeWidth="2" strokeDasharray="2 4" />
       <line data-part="goal-line" x1="14" y1="300" x2="986" y2="300" stroke={LINE} strokeWidth="2" strokeDasharray="2 4" />
@@ -206,7 +256,7 @@ export function Court(props: CourtProps) {
       <path data-part="dashed-arc" data-side="right" d="M1000 62 A238 238 0 0 0 1000 538" fill="none" stroke={LINE} strokeWidth="5" strokeDasharray="14 9" />
       <rect data-part="goal" data-side="left" x="0" y="240" width="14" height="120" fill={LINE} />
       <rect data-part="goal" data-side="right" x="986" y="240" width="14" height="120" fill={LINE} />
-      {BENCH_BOXES.map((bench, index) => <rect key={index} data-part="bench-box" x={bench.x} y={bench.y} width={bench.width} height={bench.height} fill="#FFFFFF" stroke={LINE} strokeWidth="6" />)}
+      {BENCH_BOXES.map((bench, index) => <rect key={index} data-part="bench-box" x={bench.x} y={bench.y} width={bench.width} height={bench.height} fill={BENCH_FILL} stroke={LINE} strokeWidth="6" />)}
       <text x="500" y="660" textAnchor="middle" fontFamily={FONT} fontSize="15" fontWeight="700" letterSpacing="1.5" fill="#43596C">BENCH</text>
     </g>
     <g data-part="strokes">
@@ -219,10 +269,8 @@ export function Court(props: CourtProps) {
         const selected = isSelected(selection, 'arrow', arrow.id);
         return <g key={arrow.id} className="wb-piece wb-arrow" data-kind="arrow" data-id={arrow.id} data-style={arrow.style} data-selected={selected}
           data-x1={arrow.from.x} data-y1={arrow.from.y} data-x2={arrow.to.x} data-y2={arrow.to.y}
-          role="button" tabIndex={0} aria-pressed={selected} aria-label={arrowName(board, arrow)} onKeyDown={key(sel)}>
+          role="button" tabIndex={0} aria-pressed={selected} aria-label={arrowName(board, arrow)} onKeyDown={key(sel)} {...focusProps(arrow.id)}>
           <line data-part="hit" x1={arrow.from.x} y1={arrow.from.y} x2={arrow.to.x} y2={arrow.to.y} stroke="transparent" strokeWidth={hitRadius * 2} strokeLinecap="round" />
-          {selected && <line className="wb-ui" x1={arrow.from.x} y1={arrow.from.y} x2={arrow.to.x} y2={arrow.to.y} stroke="#1AA7E6" strokeOpacity=".35" strokeWidth="18" strokeLinecap="round" />}
-          <line className="wb-focus" x1={arrow.from.x} y1={arrow.from.y} x2={arrow.to.x} y2={arrow.to.y} stroke="#C59617" strokeOpacity=".55" strokeWidth="22" strokeLinecap="round" />
           <ArrowShape arrow={arrow} markerId={markerId} />
         </g>;
       })}
@@ -236,9 +284,8 @@ export function Court(props: CourtProps) {
         data-member={member?.name ?? ''} data-member-id={piece.memberId ?? ''} data-depth={piece.depth} data-facing={piece.facing}
         data-x={piece.x} data-y={piece.y} data-selected={selected} data-dragging={props.dragging === piece.id}
         transform={`translate(${piece.x} ${piece.y})`} role="button" tabIndex={0} aria-pressed={selected}
-        aria-label={teamName(board, piece)} onKeyDown={key(sel)}>
+        aria-label={teamName(board, piece)} onKeyDown={key(sel)} {...focusProps(piece.id)}>
         <circle data-part="hit" r={hitRadius} fill="transparent" />
-        {ring(selected, piece.facing)}{focusRing}
         <Swimmer color={color} facing={piece.facing} />
         <Badge depth={piece.depth} color={color} {...badgeAt(piece.facing)} />
         {caption(piece, captionLines(piece), '#111719')}
@@ -250,9 +297,8 @@ export function Court(props: CourtProps) {
       return <g key={piece.id} className="wb-piece" data-kind="opponent" data-id={piece.id} data-number={piece.number} data-depth={piece.depth}
         data-facing={piece.facing} data-x={piece.x} data-y={piece.y} data-selected={selected} data-dragging={props.dragging === piece.id}
         transform={`translate(${piece.x} ${piece.y})`} role="button" tabIndex={0} aria-pressed={selected}
-        aria-label={opponentName(piece)} onKeyDown={key(sel)}>
+        aria-label={opponentName(piece)} onKeyDown={key(sel)} {...focusProps(piece.id)}>
         <circle data-part="hit" r={hitRadius} fill="transparent" />
-        {ring(selected, piece.facing)}{focusRing}
         <Swimmer color={COLORS.opposition} facing={piece.facing} />
         <Badge depth={piece.depth} color={COLORS.opposition} {...badgeAt(piece.facing)} />
         {caption(piece, [{ text: `O${piece.number}`, size: text.label * 0.9, bold: true }], '#1F6B2E')}
@@ -260,10 +306,8 @@ export function Court(props: CourtProps) {
     })}
     <g className="wb-piece" data-kind="puck" data-x={board.puck.x} data-y={board.puck.y} data-selected={isSelected(selection, 'puck')}
       data-dragging={props.dragging === 'puck'} transform={`translate(${board.puck.x} ${board.puck.y})`} role="button" tabIndex={0}
-      aria-pressed={isSelected(selection, 'puck')} aria-label="Puck" onKeyDown={key({ kind: 'puck' })}>
+      aria-pressed={isSelected(selection, 'puck')} aria-label="Puck" onKeyDown={key({ kind: 'puck' })} {...focusProps('puck')}>
       <circle data-part="hit" r={hitRadius} fill="transparent" />
-      {isSelected(selection, 'puck') && <circle className="wb-ui wb-selected" r="18" fill={SELECT} fillOpacity="0.18" stroke={SELECT} strokeWidth="3" />}
-      <circle className="wb-focus" r={hitRadius * 0.7} fill="none" stroke="#C59617" strokeWidth="4" />
       <circle data-part="puck" r="8" fill={PUCK} />
     </g>
     {benchSlots(board).map(({ member, x, y, width, height }) => {
@@ -271,10 +315,8 @@ export function Court(props: CourtProps) {
       const selected = isSelected(selection, 'bench', member.id);
       return <g key={member.id} className="wb-piece" data-kind="bench" data-member-id={member.id} data-member={member.name}
         data-selected={selected} data-dragging={props.dragging === member.id} transform={`translate(${x} ${y})`}
-        role="button" tabIndex={0} aria-pressed={selected} aria-label={benchName(member)} onKeyDown={key(sel)}>
+        role="button" tabIndex={0} aria-pressed={selected} aria-label={benchName(member)} onKeyDown={key(sel)} {...focusProps(member.id)}>
         <rect data-part="hit" x={-Math.max(width, hitRadius * 2) / 2} y={-Math.max(height, hitRadius * 2) / 2 + 10} width={Math.max(width, hitRadius * 2)} height={Math.max(height, hitRadius * 2)} fill="transparent" />
-        {selected && <rect className="wb-ui wb-selected" x={-width / 2 + 4} y={-24} width={width - 8} height={height - 8} rx="10" fill={SELECT} fillOpacity="0.18" stroke={SELECT} strokeWidth="3" />}
-        <rect className="wb-focus" x={-width / 2 + 2} y={-26} width={width - 4} height={height - 4} fill="none" stroke="#C59617" strokeWidth="4" />
         <Swimmer color={COLORS.bottom} scale={0.6} />
         {text.showNames && <BenchName name={member.name} width={width - 8} size={text.name} />}
       </g>;
@@ -283,6 +325,26 @@ export function Court(props: CourtProps) {
     {preview?.arrow && <g className="wb-ui" opacity=".75"><ArrowShape arrow={preview.arrow} markerId={markerId} part="arrow-preview" /></g>}
     {preview?.ghost && <g className="wb-ui" data-part="ghost" opacity=".55" transform={`translate(${preview.ghost.x} ${preview.ghost.y})`}><Swimmer color={COLORS.bottom} /></g>}
     {preview?.tapStart && <circle className="wb-ui" data-part="arrow-start" cx={preview.tapStart.x} cy={preview.tapStart.y} r="8" fill="#1AA7E6" />}
+    <g data-part="piece-marks" pointerEvents="none">
+      {board.team.map(piece => { const selected = isSelected(selection, 'team', piece.id);
+        return ringGroup(piece.id, selected, <>{ring(selected, piece.facing)}{focusRing}</>, `translate(${piece.x} ${piece.y})`); })}
+      {board.opposition.map(piece => { const selected = isSelected(selection, 'opponent', piece.id);
+        return ringGroup(piece.id, selected, <>{ring(selected, piece.facing)}{focusRing}</>, `translate(${piece.x} ${piece.y})`); })}
+      {ringGroup('puck', isSelected(selection, 'puck'), <>
+        {isSelected(selection, 'puck') && <circle className="wb-ui wb-selected" r="18" fill={SELECT} fillOpacity="0.18" stroke={SELECT} strokeWidth="3" />}
+        <circle className="wb-focus" r={hitRadius * 0.7} fill="none" stroke="#C59617" strokeWidth="4" />
+      </>, `translate(${board.puck.x} ${board.puck.y})`)}
+      {benchSlots(board).map(({ member, x, y, width, height }) => { const selected = isSelected(selection, 'bench', member.id);
+        return ringGroup(member.id, selected, <>
+          {selected && <rect className="wb-ui wb-selected" x={-width / 2 + 4} y={-24} width={width - 8} height={height - 8} rx="10" fill={SELECT} fillOpacity="0.18" stroke={SELECT} strokeWidth="3" />}
+          <rect className="wb-focus" x={-width / 2 + 2} y={-26} width={width - 4} height={height - 4} fill="none" stroke="#C59617" strokeWidth="4" />
+        </>, `translate(${x} ${y})`); })}
+      {board.arrows.filter(arrow => !hidden?.has(arrow.id)).map(arrow => { const selected = isSelected(selection, 'arrow', arrow.id);
+        return ringGroup(arrow.id, selected, <>
+          {selected && <line className="wb-ui" data-part="arrow-selection" x1={arrow.from.x} y1={arrow.from.y} x2={arrow.to.x} y2={arrow.to.y} stroke="#1AA7E6" strokeOpacity=".35" strokeWidth="18" strokeLinecap="round" />}
+          <line className="wb-focus" x1={arrow.from.x} y1={arrow.from.y} x2={arrow.to.x} y2={arrow.to.y} stroke="#C59617" strokeOpacity=".55" strokeWidth="22" strokeLinecap="round" />
+        </>); })}
+    </g>
     <g data-part="legend" fontFamily={FONT} display={props.legend ? undefined : 'none'}>
       <g data-part="legend-symbols" transform={`translate(${legend.symbols.x} ${legend.symbols.y})`}>
         {([
@@ -297,8 +359,8 @@ export function Court(props: CourtProps) {
         </g>)}
       </g>
       <g data-part="legend-key" transform={`translate(${legend.key.x} ${legend.key.y})`}>
-        {(['F', 'MM', 'BR', 'BL', 'ML', 'MR'] as const).map((code, index) =>
-          <text key={code} data-key-line={code} x="0" y={30 + index * legend.keyRow} fontSize={legend.size} fill="#111719">{code} = {POSITION_NAMES[code]}</text>)}
+        {keyCodes.map((code, index) =>
+          <text key={code} data-key-line={code} x="0" y={30 + index * keyRow} fontSize={legend.size} fill="#111719">{code} = {POSITION_NAMES[code]}</text>)}
       </g>
     </g>
   </svg>;

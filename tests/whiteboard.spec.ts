@@ -1,4 +1,5 @@
-import { test, expect, type Page, type TestInfo } from '@playwright/test';
+import { test, expect, type Locator, type Page, type TestInfo } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -17,6 +18,37 @@ const ORACLE: Record<string, [number, number, string]> = {
 async function open(page: Page) {
   await page.goto(route);
   await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(6);
+}
+type Rgb = [number, number, number];
+/** Pixels of a viewport screenshot at the given client points (handles device pixel ratio). */
+async function pixelsAt(page: Page, points: { x: number; y: number }[]): Promise<Rgb[]> {
+  const shot = await page.screenshot();
+  return page.evaluate(async ([base64, pts]) => {
+    const image = new Image(); image.src = 'data:image/png;base64,' + base64; await image.decode();
+    const canvas = document.createElement('canvas'); canvas.width = image.width; canvas.height = image.height;
+    const context = canvas.getContext('2d')!; context.drawImage(image, 0, 0);
+    const ratio = image.width / innerWidth;
+    return (pts as { x: number; y: number }[]).map(p => { const d = context.getImageData(Math.round(p.x * ratio), Math.round(p.y * ratio), 1, 1).data; return [d[0], d[1], d[2]] as [number, number, number]; });
+  }, [shot.toString('base64'), points] as const);
+}
+/** All pixels of a clip of the viewport. */
+async function clipPixels(page: Page, clip: { x: number; y: number; width: number; height: number }) {
+  const shot = await page.screenshot({ clip });
+  return page.evaluate(async base64 => {
+    const image = new Image(); image.src = 'data:image/png;base64,' + base64; await image.decode();
+    const canvas = document.createElement('canvas'); canvas.width = image.width; canvas.height = image.height;
+    const context = canvas.getContext('2d')!; context.drawImage(image, 0, 0);
+    const data = context.getImageData(0, 0, image.width, image.height).data;
+    const out: { x: number; y: number; c: [number, number, number] }[] = [];
+    for (let i = 0; i < data.length; i += 4) out.push({ x: (i / 4) % image.width, y: Math.floor(i / 4 / image.width), c: [data[i], data[i + 1], data[i + 2]] });
+    return { width: image.width, height: image.height, pixels: out };
+  }, shot.toString('base64'));
+}
+const near = (c: Rgb, hex: string, tolerance = 4) => [1, 3, 5].every((at, i) => Math.abs(c[i] - parseInt(hex.slice(at, at + 2), 16)) <= tolerance);
+/** D-12: a piece's or arrow's focus ring and selection mark live in the top layer, in the group tagged with its id. */
+async function ringOf(page: Page, item: Locator) {
+  const id = await item.evaluate(g => g.getAttribute('data-id') ?? g.getAttribute('data-member-id') ?? (g.getAttribute('data-kind') === 'puck' ? 'puck' : ''));
+  return page.locator(`.wb-court [data-ring-for="${id}"]`);
 }
 const team = (page: Page, position: string) => page.locator(`.wb-court [data-kind="team"][data-position="${position}"]`);
 async function numbers(page: Page, selector: string, attributes: string[]) {
@@ -394,8 +426,8 @@ test.describe('coach whiteboard: part 2, dragging and selection controls', () =>
       throw new Error('focus target not reached');
     }
     await tabTo(f => f.position === 'F');
-    expect(await team(page, 'F').locator('.wb-focus').evaluate(ring => getComputedStyle(ring).visibility)).toBe('visible');
-    expect(await team(page, 'F').locator('.wb-focus').getAttribute('stroke')).toBe('#C59617');
+    expect(await (await ringOf(page, team(page, 'F'))).locator('.wb-focus').evaluate(ring => getComputedStyle(ring).visibility)).toBe('visible');
+    expect(await (await ringOf(page, team(page, 'F'))).locator('.wb-focus').getAttribute('stroke')).toBe('#C59617');
     await page.keyboard.press('ArrowRight');
     await page.keyboard.press('Shift+ArrowDown');
     expect(await anchor(page, 'F')).toEqual({ x: 467, y: 345 });
@@ -411,7 +443,7 @@ test.describe('coach whiteboard: part 2, dragging and selection controls', () =>
     await expect(team(page, 'F')).toHaveAttribute('data-member', 'Player 4');
     await expect(team(page, 'MR')).toHaveAttribute('data-member', 'Player 1');
     await tabTo(f => f.kind === 'puck');
-    expect(await page.locator('[data-kind="puck"] .wb-focus').evaluate(ring => getComputedStyle(ring).visibility)).toBe('visible');
+    expect(await page.locator('.wb-court [data-ring-for="puck"] .wb-focus').evaluate(ring => getComputedStyle(ring).visibility)).toBe('visible');
     await page.keyboard.press('ArrowLeft');
     expect(await numbers(page, '[data-kind="puck"]', ['data-x', 'data-y'])).toEqual([490, 300]);
     await page.getByRole('button', { name: /^Add opposition/ }).focus();
@@ -421,7 +453,7 @@ test.describe('coach whiteboard: part 2, dragging and selection controls', () =>
     await page.keyboard.press('Shift+ArrowLeft');
     expect((await numbers(page, '[data-kind="opponent"]', ['data-x']))[0]).toBe(ox - 50);
     await tabTo(f => f.kind === 'bench' && f.member === 'Player 7');
-    expect(await page.locator('[data-kind="bench"][data-member="Player 7"] .wb-focus').evaluate(ring => getComputedStyle(ring).visibility)).toBe('visible');
+    expect(await (await ringOf(page, page.locator('[data-kind="bench"][data-member="Player 7"]'))).locator('.wb-focus').evaluate(ring => getComputedStyle(ring).visibility)).toBe('visible');
     await page.keyboard.press('Enter');
     await tabTo(f => f.name?.trim() === 'Put in pool', 'Shift+Tab');
     await page.keyboard.press('Enter');
@@ -429,7 +461,7 @@ test.describe('coach whiteboard: part 2, dragging and selection controls', () =>
     expect((await focused()).member).toBe('Player 7');
     await expect(page.locator('[data-kind="bench"][data-member="Player 7"]')).toHaveCount(0);
     await tabTo(f => f.kind === 'arrow', 'Shift+Tab');
-    expect(await page.evaluate(() => getComputedStyle(document.activeElement!.querySelector('.wb-focus')!).visibility)).toBe('visible');
+    expect(await page.evaluate(() => getComputedStyle(document.querySelector(`.wb-court [data-ring-for="${document.activeElement!.getAttribute('data-id')}"] .wb-focus`)!).visibility)).toBe('visible');
     await page.keyboard.press('Delete');
     await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(2);
   });
@@ -976,12 +1008,14 @@ test.describe('coach whiteboard: part 5, saving, reload and export', () => {
     expect(probe.labels).toEqual(Array(7).fill(true));
     expect(probe.key).toEqual(Array(6).fill(true));
     // The exported markup has the page's captions, with no backing boxes and no selection marks (D-8).
-    const captions = (root: Document | Element) => [...root.querySelectorAll('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')].map(text => text.textContent).join('|');
+    const captions = (root: Document | Element) => [...root.querySelectorAll('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')].map(text => text.textContent).join('|')
+      + '#' + [...root.querySelectorAll('[data-part="caption-mask"]')].map(rect => ['x', 'y', 'width', 'height', 'fill'].map(name => rect.getAttribute(name)).join(',')).join('|');
     const exported = await page.evaluate(() => {
       const svg = decodeURIComponent((window as unknown as { exportSvg: string }).exportSvg.split(',')[1]);
       const doc = new DOMParser().parseFromString(svg, 'image/svg+xml');
       return { backings: doc.querySelectorAll('[data-part="caption-backing"]').length, selected: doc.querySelectorAll('.wb-selected').length,
-        captions: [...doc.querySelectorAll('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')].map(text => text.textContent).join('|') };
+        captions: [...doc.querySelectorAll('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')].map(text => text.textContent).join('|')
+          + '#' + [...doc.querySelectorAll('[data-part="caption-mask"]')].map(rect => ['x', 'y', 'width', 'height', 'fill'].map(name => rect.getAttribute(name)).join(',')).join('|') };
     });
     const onScreen = await page.locator('.wb-court').evaluate((svg, fn) => new Function('root', `return (${fn})(root)`)(svg), captions.toString());
     expect(exported.captions.length).toBeGreaterThan(0);
@@ -993,18 +1027,48 @@ test.describe('coach whiteboard: owner feedback 2026-11-30, selection and captio
   test('a selected piece shows one solid highlight around its swimmer, and caption text has nothing behind it', async ({ page }, info) => {
     await open(page);
     const court = page.locator('.wb-court');
-    // No backing boxes, strokes or filters behind any caption or bench name.
+    // No visible box, stroke, filter or shadow (D-8); each line has one pool-coloured mask right before its text (D-10).
     expect(await court.locator('[data-part="caption-backing"]').count()).toBe(0);
-    const decorated = await court.evaluate(svg => [...svg.querySelectorAll('[data-part="caption"] text, [data-part="caption"] rect, [data-kind="bench"] [data-part="name"]')]
-      .filter(node => node.tagName !== 'text' || getComputedStyle(node).stroke !== 'none' || getComputedStyle(node).filter !== 'none' || getComputedStyle(node).textShadow !== 'none').length);
-    expect(decorated).toBe(0);
+    const decorated = await court.evaluate(svg => {
+      const problems: string[] = [];
+      const texts = [...svg.querySelectorAll<SVGTextElement>('[data-part="caption"] text, [data-kind="bench"] [data-part="name"]')];
+      const plain = (m: Element, fill: string) => m.tagName === 'rect' && m.getAttribute('fill') === fill && !m.hasAttribute('stroke') && !m.hasAttribute('rx') && (m.getAttribute('fill-opacity') ?? '1') === '1';
+      for (const text of texts) {
+        const style = getComputedStyle(text);
+        if (style.stroke !== 'none' || style.filter !== 'none' || style.textShadow !== 'none') problems.push(`${text.textContent} is decorated`);
+        const bench = !!text.closest('[data-kind="bench"]');
+        if (bench) {
+          // A bench name has exactly one white mask, painted immediately before it.
+          const mask = text.previousElementSibling;
+          if (!mask || mask.getAttribute('data-part') !== 'caption-mask' || !plain(mask, '#FFFFFF') || text.parentElement!.querySelectorAll('[data-part^="caption-mask"]').length !== 1) problems.push(`${text.textContent} bench mask`);
+          else { const t = text.getBBox(), m = (mask as SVGGraphicsElement).getBBox();
+            if (!(m.x <= t.x - 1 && m.y <= t.y - 1 && m.x + m.width >= t.x + t.width + 1 && m.y + m.height >= t.y + t.height + 1)) problems.push(`${text.textContent} mask does not contain its text with 1 unit to spare`); }
+          continue;
+        }
+        // The text is the last child of its line group; before it come exactly the masks the plan describes, and nothing else.
+        const line = text.parentElement!;
+        if (line.lastElementChild !== text) problems.push(`${text.textContent} is not last in its line`);
+        const before = [...line.children].filter(child => child !== text);
+        const outer = before.filter(m => m.getAttribute('data-part') === 'caption-mask-outer'), inner = before.filter(m => m.getAttribute('data-part') === 'caption-mask');
+        if (before.length !== outer.length + inner.length || outer.length > 1 || inner.length > 1 || (bench && outer.length)) { problems.push(`${text.textContent} line holds other elements`); continue; }
+        if (bench ? !inner.length || !plain(inner[0], '#FFFFFF') : (inner.length && !plain(inner[0], '#F4FAFD')) || (outer.length && !plain(outer[0], '#FFFFFF')) || (!outer.length && !inner.length)) problems.push(`${text.textContent} mask style`);
+        if (outer.length && inner.length && before.indexOf(outer[0]) > before.indexOf(inner[0])) problems.push(`${text.textContent} outer mask after inner`);
+        const box = (outer[0] ?? inner[0]) as SVGGraphicsElement, t = text.getBBox(), m = box.getBBox();
+        if (!(m.x <= t.x - 1 && m.y <= t.y - 1 && m.x + m.width >= t.x + t.width + 1 && m.y + m.height >= t.y + t.height + 1)) problems.push(`${text.textContent} mask does not contain its text with 1 unit to spare`);
+        const size = Number(text.getAttribute('font-size'));
+        if (m.width > text.getComputedTextLength() + 4 + 0.6 || m.height > size * 1.2 + 3 + 0.2) problems.push(`${text.textContent} mask larger than allowed`);
+      }
+      return problems;
+    });
+    expect(decorated).toEqual([]);
     // Select ML by touch or mouse: one solid, filled highlight that turns with the swimmer and does not reach the caption.
     const ml = team(page, 'ML');
     await tap(page, info, await anchor(page, 'ML'));
     await expect(ml).toHaveAttribute('data-selected', 'true');
     const marks = await ml.evaluate(group => {
-      const selected = [...group.querySelectorAll<SVGGraphicsElement>('.wb-selected')];
-      const visibleFocus = [...group.querySelectorAll('.wb-focus')].filter(ring => getComputedStyle(ring).visibility === 'visible').length;
+      const rings = ((g: Element) => g.ownerSVGElement!.querySelector(`[data-ring-for="${g.getAttribute('data-id') ?? g.getAttribute('data-member-id') ?? 'puck'}"]`)!)(group);
+      const selected = [...rings.querySelectorAll<SVGGraphicsElement>('.wb-selected')];
+      const visibleFocus = [...rings.querySelectorAll('.wb-focus')].filter(ring => getComputedStyle(ring).visibility === 'visible').length;
       const box = (element: Element) => element.getBoundingClientRect();
       const halo = box(selected[0]), caption = box(group.querySelector('[data-part="caption"]')!);
       const overlap = !(halo.right <= caption.left || caption.right <= halo.left || halo.bottom <= caption.top || caption.bottom <= halo.top);
@@ -1015,8 +1079,600 @@ test.describe('coach whiteboard: owner feedback 2026-11-30, selection and captio
     });
     expect(marks).toMatchObject({ count: 1, dash: null, fill: '0.18', transform: 'rotate(0)', visibleFocus: 0, hugs: true });
     expect(marks.overlap, 'the highlight overlaps ML\'s caption box').toBe(false);
-    // Turning the piece turns the highlight with it.
+    // Turning the piece turns the highlight with it, still around the glyph and clear of the caption.
     await bar(page).getByRole('button', { name: 'Rotate right' }).click();
-    await expect(ml.locator('.wb-selected')).toHaveAttribute('transform', 'rotate(45)');
+    await expect((await ringOf(page, ml)).locator('.wb-selected')).toHaveAttribute('transform', 'rotate(45)');
+    const turned = await ml.evaluate(group => {
+      const box = (element: Element) => element.getBoundingClientRect();
+      const halo = ((g: Element) => g.ownerSVGElement!.querySelector(`[data-ring-for="${g.getAttribute('data-id') ?? g.getAttribute('data-member-id') ?? 'puck'}"]`)!)(group).querySelector('.wb-selected')!;
+      // The rotated capsule's own outline (not its bounding box) must contain the glyph: check the glyph's corners in the capsule's frame.
+      const svg = group.ownerSVGElement!;
+      const toLocal = (x: number, y: number) => { const p = svg.createSVGPoint(); p.x = x; p.y = y; return p.matrixTransform((halo as SVGGraphicsElement).getScreenCTM()!.inverse()); };
+      // Glyph and badge boxes in their own frames, mapped into the capsule's frame.
+      const inCapsule = (element: SVGGraphicsElement) => { const b = element.getBBox(), m = (halo as SVGGraphicsElement).getScreenCTM()!.inverse().multiply(element.getScreenCTM()!);
+        return [[b.x, b.y], [b.x + b.width, b.y], [b.x, b.y + b.height], [b.x + b.width, b.y + b.height]].every(([x, y]) => { const p = svg.createSVGPoint(); p.x = x; p.y = y; const q = p.matrixTransform(m); return q.x >= -66.01 && q.x <= 42.01 && q.y >= -16.01 && q.y <= 16.01; }); };
+      const caption = [...group.querySelectorAll('[data-part="caption"] text')].map(box);
+      const overlap = caption.some(c => [[c.left, c.top], [c.right, c.top], [c.left, c.bottom], [c.right, c.bottom], [(c.left + c.right) / 2, (c.top + c.bottom) / 2]]
+        .some(([x, y]) => { const p = toLocal(x, y); return p.x > -66 && p.x < 42 && p.y > -16 && p.y < 16; }));
+      // The badge is a circle (radius 10, stroke 2.5): its centre in the capsule frame plus 11.25 must stay inside.
+      const badge = group.querySelector<SVGGraphicsElement>('[data-part="badge"] circle')!;
+      const centre = svg.createSVGPoint(); centre.x = 0; centre.y = 0;
+      const c = centre.matrixTransform((halo as SVGGraphicsElement).getScreenCTM()!.inverse().multiply(badge.getScreenCTM()!));
+      const badgeIn = c.x - 11.25 >= -66.01 && c.x + 11.25 <= 42.01 && Math.abs(c.y) + 11.25 <= 16.01;
+      return { glyph: inCapsule(group.querySelector<SVGGraphicsElement>('[data-part="glyph"]')!) && badgeIn, overlap };
+    });
+    expect(turned).toEqual({ glyph: true, overlap: false });
+  });
+
+  test('the selection mark: 3:1 stroke contrast, and the same single solid style for opposition, puck and bench', async ({ page }, info) => {
+    const lum = (hex: string) => { const c = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).map(v => v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+    await open(page);
+    await select(page, info, 'F');
+    const color = (await (await ringOf(page, team(page, 'F'))).locator('.wb-selected').getAttribute('stroke'))!;
+    expect((lum('#F4FAFD') + 0.05) / (lum(color) + 0.05)).toBeGreaterThanOrEqual(3);
+    const single = async (selector: string) => (await ringOf(page, page.locator(selector))).evaluate(group => [...group.querySelectorAll('.wb-selected')].map(mark =>
+      ({ tag: mark.tagName, dash: mark.getAttribute('stroke-dasharray'), fill: mark.getAttribute('fill-opacity'), stroke: mark.getAttribute('stroke'), r: mark.getAttribute('r'), rx: mark.getAttribute('rx') })));
+    await (await action(page, 'Add opposition 0/6')).click();
+    const o1 = page.locator('.wb-court [data-kind="opponent"]').first();
+    const o1At = await numbers(page, '.wb-court [data-kind="opponent"]', ['data-x', 'data-y']);
+    await tap(page, info, { x: o1At[0], y: o1At[1] });
+    await expect(o1).toHaveAttribute('data-selected', 'true');
+    expect(await single('.wb-court [data-kind="opponent"]')).toEqual([{ tag: 'rect', dash: null, fill: '0.18', stroke: color, r: null, rx: '16' }]);
+    const puckAt = await numbers(page, '.wb-court [data-kind="puck"]', ['data-x', 'data-y']);
+    await tap(page, info, { x: puckAt[0], y: puckAt[1] });
+    await expect(page.locator('.wb-court [data-kind="puck"]')).toHaveAttribute('data-selected', 'true');
+    expect(await single('.wb-court [data-kind="puck"]')).toEqual([{ tag: 'circle', dash: null, fill: '0.18', stroke: color, r: '18', rx: null }]);
+    const bench = page.locator('.wb-court [data-kind="bench"]').first();
+    const benchAt = await bench.evaluate(group => { const m = /translate\(([-\d.]+) ([-\d.]+)\)/.exec(group.getAttribute('transform')!)!; return { x: Number(m[1]), y: Number(m[2]) }; });
+    await tap(page, info, benchAt);
+    await expect(bench).toHaveAttribute('data-selected', 'true');
+    expect(await (await ringOf(page, bench)).evaluate(group => [...group.querySelectorAll('.wb-selected')].map(mark =>
+      ({ tag: mark.tagName, dash: mark.getAttribute('stroke-dasharray'), fill: mark.getAttribute('fill-opacity'), rx: mark.getAttribute('rx') })))).toEqual([{ tag: 'rect', dash: null, fill: '0.18', rx: '10' }]);
+  });
+
+  test('rings are drawn above every label background', async ({ page }, info) => {
+    await page.setViewportSize({ width: 1180, height: 820 });
+    await open(page);
+    const structure = () => page.locator('.wb-court').evaluate(svg => {
+      const problems: string[] = [];
+      const layer = svg.querySelector('[data-part="piece-marks"]');
+      if (!layer) return ['no piece-marks layer'];
+      for (const element of svg.querySelectorAll('.wb-piece, [data-part^="caption"]'))
+        if (!(element.compareDocumentPosition(layer) & Node.DOCUMENT_POSITION_FOLLOWING)) problems.push('a piece, caption or mask comes after the ring layer');
+      const ids = [...svg.querySelectorAll('[data-kind="team"], [data-kind="opponent"], [data-kind="arrow"]')].map(g => g.getAttribute('data-id'))
+        .concat([...svg.querySelectorAll('[data-kind="bench"]')].map(g => g.getAttribute('data-member-id')), ['puck']);
+      const groups = [...layer.querySelectorAll(':scope > g[data-ring-for]')].map(g => g.getAttribute('data-ring-for'));
+      if (JSON.stringify([...ids].sort()) !== JSON.stringify([...groups].sort())) problems.push(`ring groups ${groups.length} for ${ids.length} items`);
+      for (const g of layer.querySelectorAll(':scope > g[data-ring-for]')) {
+        if (g.querySelectorAll('.wb-focus').length !== 1) problems.push(`${g.getAttribute('data-ring-for')} has ${g.querySelectorAll('.wb-focus').length} focus rings`);
+        for (const e of g.querySelectorAll('*')) if (getComputedStyle(e).pointerEvents !== 'none') problems.push(`${g.getAttribute('data-ring-for')} takes pointer events`);
+      }
+      for (const e of svg.querySelectorAll('.wb-focus, .wb-selected, [data-part="arrow-selection"]')) if (!layer.contains(e)) problems.push('an overlay outside the ring layer');
+      return problems;
+    });
+    const selectedState = (id: string) => page.locator('.wb-court').evaluate((svg, key) => {
+      const layer = svg.querySelector('[data-part="piece-marks"]')!;
+      const problems: string[] = [];
+      for (const e of svg.querySelectorAll('.wb-ui')) if (!layer.contains(e)) problems.push('a wb-ui element outside the ring layer');
+      const marks = [...svg.querySelectorAll('.wb-selected, [data-part="arrow-selection"]')];
+      if (marks.length !== 1 || !marks[0].closest(`[data-ring-for="${key}"]`)) problems.push(`${marks.length} selection overlays, not one in ${key}'s group`);
+      return problems;
+    }, id);
+    // Structure on the default board and each library formation; player selection capsules never reach another label background.
+    for (const name of ['default', '3-3', '2-3-1', '2-2-2', '2-1-2-1: Box']) {
+      if (name !== 'default') { await (await action(page, 'Formations')).click(); await page.getByRole('dialog', { name: 'Formations' }).getByRole('button', { name: `Use ${name}`, exact: true }).click(); }
+      expect(await structure(), name).toEqual([]);
+      const reach = await page.locator('.wb-court').evaluate(svg => {
+        const ctm = (svg as SVGSVGElement).getScreenCTM()!; const out: string[] = [];
+        const masks = [...svg.querySelectorAll('[data-part="caption-mask"], [data-part="caption-mask-outer"]')].map(m => ({ owner: m.closest('[data-kind]')!.getAttribute('data-id'), r: m.getBoundingClientRect() }));
+        for (const g of svg.querySelectorAll('[data-kind="team"]')) {
+          const x = Number(g.getAttribute('data-x')), y = Number(g.getAttribute('data-y')), a = Number(g.getAttribute('data-facing')) * Math.PI / 180;
+          for (let i = 0; i < 48; i++) {
+            const t = i / 48, u = t < 0.5 ? -66 + t * 2 * 108 : 42 - (t - 0.5) * 2 * 108, v = t < 0.5 ? -16 : 16;
+            const p = (svg as SVGSVGElement).createSVGPoint(); p.x = x + u * Math.cos(a) - v * Math.sin(a); p.y = y + u * Math.sin(a) + v * Math.cos(a);
+            const q = p.matrixTransform(ctm);
+            for (const m of masks) if (m.owner !== g.getAttribute('data-id') && q.x > m.r.left && q.x < m.r.right && q.y > m.r.top && q.y < m.r.bottom) out.push(`${g.getAttribute('data-position')} reaches ${m.owner}`);
+          }
+        }
+        return out;
+      });
+      expect(reach, name).toEqual([]);
+    }
+    await (await action(page, 'Formations')).click();
+    await page.getByRole('dialog', { name: 'Formations' }).getByRole('button', { name: 'Use 1-3-2: Strike', exact: true }).click();
+    // Differential pixel check: at every kept point (on the overlay, inside a label background) hiding the overlay changes the pixel.
+    async function differential(overlay: Locator, points: { x: number; y: number }[]) {
+      const kept = await page.locator('.wb-court').evaluate((svg, pts) => {
+        const masks = [...svg.querySelectorAll('[data-part="caption-mask"], [data-part="caption-mask-outer"]')].map(m => m.getBoundingClientRect());
+        const ctm = (svg as SVGSVGElement).getScreenCTM()!;
+        return (pts as { x: number; y: number }[]).map(p => { const q = (svg as SVGSVGElement).createSVGPoint(); q.x = p.x; q.y = p.y; const c = q.matrixTransform(ctm); return { x: c.x, y: c.y }; })
+          .filter(c => masks.some(r => c.x > r.left + 1 && c.x < r.right - 1 && c.y > r.top + 1 && c.y < r.bottom - 1));
+      }, points);
+      expect(kept.length, 'kept points inside label backgrounds').toBeGreaterThanOrEqual(3);
+      const shown = await pixelsAt(page, kept);
+      await overlay.evaluate(e => { (e as SVGElement).style.visibility = 'hidden'; });
+      const hidden = await pixelsAt(page, kept);
+      await overlay.evaluate(e => { (e as SVGElement).style.visibility = ''; });
+      shown.forEach((c, i) => expect(Math.max(...c.map((v, k) => Math.abs(v - hidden[i][k]))), `point ${i}`).toBeGreaterThan(10));
+    }
+    // (a) MR keyboard-focused and not selected: its focus ring.
+    await page.getByRole('button', { name: 'Formations', exact: true }).focus();
+    for (let i = 0; i < 60; i++) { await page.keyboard.press('Tab'); if (await page.evaluate(() => document.activeElement?.getAttribute('data-position')) === 'MR') break; }
+    const mr = team(page, 'MR');
+    await expect(mr).toHaveAttribute('data-selected', 'false');
+    const mrRing = (await ringOf(page, mr)).locator('.wb-focus');
+    expect(await mrRing.evaluate(r => getComputedStyle(r).visibility)).toBe('visible');
+    const [mx, my] = await numbers(page, '.wb-court [data-kind="team"][data-position="MR"]', ['data-x', 'data-y']);
+    const radius = Number(await mrRing.getAttribute('r'));
+    await differential(mrRing, Array.from({ length: 24 }, (_, i) => ({ x: mx + radius * Math.cos(i / 24 * 2 * Math.PI), y: my + radius * Math.sin(i / 24 * 2 * Math.PI) })));
+    // (b) the test-(3) Flick arrow selected: its selection line.
+    await page.getByRole('button', { name: 'Arrow', exact: true }).click();
+    await bar(page).getByRole('button', { name: 'Flick', exact: true }).click();
+    await drag(page, info, { x: 300, y: 214 }, { x: 560, y: 214 });
+    await page.getByRole('button', { name: 'Move', exact: true }).click();
+    const arrow = page.locator('.wb-court [data-kind="arrow"][data-style="flick"]').last();
+    const [x1, y1, x2, y2] = (await Promise.all(['data-x1', 'data-y1', 'data-x2', 'data-y2'].map(a => arrow.getAttribute(a)))).map(Number);
+    const along = Array.from({ length: 24 }, (_, i) => ({ x: x1 + (x2 - x1) * (i + 0.5) / 24, y: y1 + (y2 - y1) * (i + 0.5) / 24 }));
+    await tap(page, info, { x: x1 + (x2 - x1) * 0.12, y: y1 + (y2 - y1) * 0.12 });
+    await expect(arrow).toHaveAttribute('data-selected', 'true');
+    const arrowId = (await arrow.getAttribute('data-id'))!;
+    expect(await structure()).toEqual([]);
+    expect(await selectedState(arrowId)).toEqual([]);
+    await differential((await ringOf(page, arrow)).locator('[data-part="arrow-selection"]'), along);
+    // (c) the same arrow keyboard-focused and not selected: its focus line.
+    await page.keyboard.press('Escape');
+    await tap(page, info, { x: 700, y: 520 });
+    await expect(arrow).toHaveAttribute('data-selected', 'false');
+    await page.getByRole('button', { name: 'Formations', exact: true }).focus();
+    for (let i = 0; i < 80; i++) { await page.keyboard.press('Tab'); if (await page.evaluate(() => document.activeElement?.getAttribute('data-id')) === arrowId) break; }
+    expect(await page.evaluate(() => document.activeElement?.getAttribute('data-id'))).toBe(arrowId);
+    await differential((await ringOf(page, arrow)).locator('.wb-focus'), along);
+    // Selected states of AC-W-27: ML, O1, the puck and a bench member each leave exactly one selection overlay, in their own group.
+    await select(page, info, 'ML');
+    expect(await selectedState((await team(page, 'ML').getAttribute('data-id'))!)).toEqual([]);
+    expect(await structure()).toEqual([]);
+    await (await action(page, 'Add opposition 0/6')).click();
+    const o1 = page.locator('.wb-court [data-kind="opponent"]').first();
+    const o1At = await numbers(page, '.wb-court [data-kind="opponent"]', ['data-x', 'data-y']);
+    await tap(page, info, { x: o1At[0], y: o1At[1] });
+    await expect(o1).toHaveAttribute('data-selected', 'true');
+    expect(await selectedState((await o1.getAttribute('data-id'))!)).toEqual([]);
+    const puckAt = await numbers(page, '.wb-court [data-kind="puck"]', ['data-x', 'data-y']);
+    await tap(page, info, { x: puckAt[0], y: puckAt[1] });
+    await expect(page.locator('.wb-court [data-kind="puck"]')).toHaveAttribute('data-selected', 'true');
+    expect(await selectedState('puck')).toEqual([]);
+    const bench = page.locator('.wb-court [data-kind="bench"]').first();
+    const benchAt = await bench.evaluate(group => { const m = /translate\(([-\d.]+) ([-\d.]+)\)/.exec(group.getAttribute('transform')!)!; return { x: Number(m[1]), y: Number(m[2]) }; });
+    await tap(page, info, benchAt);
+    await expect(bench).toHaveAttribute('data-selected', 'true');
+    expect(await selectedState((await bench.getAttribute('data-member-id'))!)).toEqual([]);
+    expect(await structure()).toEqual([]);
+  });
+
+  test('only the item with keyboard focus shows a ring, and a tap on empty water drops it', async ({ page }, info) => {
+    await page.setViewportSize({ width: 1180, height: 820 });
+    await open(page);
+    const visible = () => page.locator('.wb-court').evaluate(svg => [...svg.querySelectorAll('.wb-focus')]
+      .filter(r => getComputedStyle(r).visibility === 'visible').map(r => r.closest('[data-ring-for]')!.getAttribute('data-ring-for')));
+    await page.getByRole('button', { name: 'Formations', exact: true }).focus();
+    for (let i = 0; i < 60; i++) { await page.keyboard.press('Tab'); if (await page.evaluate(() => document.activeElement?.getAttribute('data-position')) === 'F') break; }
+    const fId = (await team(page, 'F').getAttribute('data-id'))!;
+    expect(await visible()).toEqual([fId]);
+    await page.keyboard.press('Tab');
+    const next = await page.evaluate(() => document.activeElement?.getAttribute('data-id') ?? document.activeElement?.getAttribute('data-member-id') ?? (document.activeElement?.getAttribute('data-kind') === 'puck' ? 'puck' : null));
+    expect(next).not.toBe(fId);
+    expect(await visible()).toEqual([next]);
+    const before = await page.locator('.wb-court [data-kind="team"], .wb-court [data-kind="puck"]').evaluateAll(gs => gs.map(g => [g.getAttribute('data-x'), g.getAttribute('data-y')]));
+    await tap(page, info, { x: 700, y: 520 });
+    expect(await visible()).toEqual([]);
+    expect(await page.evaluate(() => document.activeElement?.closest('.wb-court [data-ring-for], .wb-court .wb-piece') ?? null)).toBeNull();
+    await page.keyboard.press('ArrowRight');
+    expect(await page.locator('.wb-court [data-kind="team"], .wb-court [data-kind="puck"]').evaluateAll(gs => gs.map(g => [g.getAttribute('data-x'), g.getAttribute('data-y')]))).toEqual(before);
+  });
+
+  test("Player 5 clear of BL's glyph and the court lines at 1180×820", async ({ page }) => {
+    await page.setViewportSize({ width: 1180, height: 820 });
+    await open(page);
+    const bl = team(page, 'BL');
+    const name = bl.locator('[data-part="caption"] [data-part="name"]');
+    await expect(name).toHaveText('Player 5');
+    const gap = await bl.evaluate(group => {
+      const scale = group.ownerSVGElement!.getScreenCTM()!.a;
+      const t = group.querySelector('[data-part="name"]')!.getBoundingClientRect();
+      const parts = [...group.querySelectorAll('[data-part="glyph"] > *, [data-part="badge"]')].map(e => e.getBoundingClientRect());
+      return Math.min(...parts.map(b => Math.max(b.left - t.right, t.left - b.right, b.top - t.bottom, t.top - b.bottom))) / scale;
+    });
+    expect(gap).toBeGreaterThan(2);
+    // With the text itself hidden, every pixel inside its box is the pool fill: no court line shows through.
+    const box = (await name.boundingBox())!;
+    await name.evaluate(text => { (text as SVGElement).style.visibility = 'hidden'; });
+    const shot = await page.screenshot({ clip: { x: box.x, y: box.y, width: box.width, height: box.height } });
+    await name.evaluate(text => { (text as SVGElement).style.visibility = ''; });
+    const off = await page.evaluate(async base64 => {
+      const image = new Image(); image.src = 'data:image/png;base64,' + base64; await image.decode();
+      const canvas = document.createElement('canvas'); canvas.width = image.width; canvas.height = image.height;
+      const context = canvas.getContext('2d')!; context.drawImage(image, 0, 0);
+      const data = context.getImageData(0, 0, image.width, image.height).data;
+      let count = 0;
+      for (let i = 0; i < data.length; i += 4) if (Math.abs(data[i] - 0xF4) > 4 || Math.abs(data[i + 1] - 0xFA) > 4 || Math.abs(data[i + 2] - 0xFD) > 4) count++;
+      return { count, pixels: data.length / 4 };
+    }, shot.toString('base64'));
+    expect(off.pixels).toBeGreaterThan(100);
+    expect(off.count, 'pixels inside Player 5 that are not the pool fill').toBe(0);
+    // The line is really there: with Player 5's masks removed (text still hidden) the arc shows inside the text box.
+    await name.evaluate(text => { (text as SVGElement).style.visibility = 'hidden'; text.parentElement!.querySelectorAll<SVGElement>('[data-part^="caption-mask"]').forEach(m => { m.style.visibility = 'hidden'; }); });
+    const bare = await clipPixels(page, { x: box.x, y: box.y, width: box.width, height: box.height });
+    expect(bare.pixels.filter(p => !near(p.c, '#F4FAFD')).length, 'arc pixels inside Player 5 with its masks removed').toBeGreaterThanOrEqual(20);
+  });
+
+  test('caption masks hide the pool outline', async ({ page }, info) => {
+    await page.setViewportSize({ width: 1180, height: 820 });
+    await open(page);
+    await drag(page, info, await anchor(page, 'F'), { x: 500, y: 8 });
+    expect(await anchor(page, 'F')).toEqual({ x: 500, y: 8 });
+    const f = team(page, 'F');
+    // The test needs a caption line of F whose mask box crosses the pool interior's edge: it then has an outer (white) mask.
+    const line = f.locator('[data-part="caption"] > g', { has: page.locator('[data-part="caption-mask-outer"]') }).first();
+    await expect(line).toHaveCount(1);
+    const text = line.locator('text');
+    const box = (await text.boundingBox())!;
+    const clip = { x: box.x, y: box.y, width: box.width, height: box.height };
+    await text.evaluate(t => { (t as SVGElement).style.visibility = 'hidden'; });
+    const masked = await clipPixels(page, clip);
+    // Between the white and blue masks there may be one seam column or row whose colour lies between the two.
+    const between = (c: Rgb) => [[0xF4, 0xFF], [0xFA, 0xFF], [0xFD, 0xFF]].every(([lo, hi], i) => c[i] >= lo - 4 && c[i] <= hi + 4);
+    const bad = masked.pixels.filter(p => !near(p.c, '#F4FAFD') && !near(p.c, '#FFFFFF') && !between(p.c));
+    expect(bad.length, 'outline pixels showing through the masks').toBe(0);
+    await line.evaluate(g => g.querySelectorAll<SVGElement>('[data-part^="caption-mask"]').forEach(m => { m.style.visibility = 'hidden'; }));
+    const bare = await clipPixels(page, clip);
+    expect(bare.pixels.filter(p => !near(p.c, '#F4FAFD', 12) && !near(p.c, '#FFFFFF', 12)).length, 'outline pixels with the masks removed').toBeGreaterThanOrEqual(5);
+  });
+
+  test('caption masks hide arrows and pen strokes', async ({ page }, info) => {
+    await page.setViewportSize({ width: 1180, height: 820 });
+    await open(page);
+    await page.getByRole('button', { name: 'Arrow', exact: true }).click();
+    await bar(page).getByRole('button', { name: 'Flick', exact: true }).click();
+    await drag(page, info, { x: 300, y: 214 }, { x: 560, y: 214 });
+    await page.getByRole('button', { name: 'Pen', exact: true }).click();
+    await drag(page, info, { x: 300, y: 222 }, { x: 560, y: 222 });
+    await page.getByRole('button', { name: 'Move', exact: true }).click();
+    // Which of Player 3's caption lines the arrow (y 214) or stroke (y 222) crosses, by geometry in court units.
+    const ml = team(page, 'ML');
+    const crossed = await ml.evaluate(group => {
+      const svg = group.ownerSVGElement!; const inverse = svg.getScreenCTM()!.inverse();
+      return [...group.querySelectorAll('[data-part="caption"] > g')].map((g, index) => {
+        const r = g.querySelector('text')!.getBoundingClientRect(); const p = svg.createSVGPoint();
+        p.x = r.left; p.y = r.top; const a = p.matrixTransform(inverse); p.x = r.right; p.y = r.bottom; const b = p.matrixTransform(inverse);
+        return { index, text: g.querySelector('text')!.textContent, crosses: [214, 222].some(y => y >= a.y && y <= b.y) && a.x < 560 && b.x > 300 };
+      }).filter(item => item.crosses);
+    });
+    expect(crossed.length, 'a caption line of Player 3 that the arrow or stroke crosses').toBeGreaterThan(0);
+    const line = ml.locator('[data-part="caption"] > g').nth(crossed[0].index);
+    const text = line.locator('text');
+    const box = (await text.boundingBox())!;
+    const clip = { x: box.x, y: box.y, width: box.width, height: box.height };
+    await text.evaluate(t => { (t as SVGElement).style.visibility = 'hidden'; });
+    const masked = await clipPixels(page, clip);
+    expect(masked.pixels.filter(p => !near(p.c, '#F4FAFD')).length, 'arrow or stroke pixels showing through the mask').toBe(0);
+    await line.evaluate(g => g.querySelectorAll<SVGElement>('[data-part^="caption-mask"]').forEach(m => { m.style.visibility = 'hidden'; }));
+    const bare = await clipPixels(page, clip);
+    expect(bare.pixels.filter(p => !near(p.c, '#F4FAFD', 12)).length, 'arrow or stroke pixels with the mask removed').toBeGreaterThanOrEqual(5);
+  });
+});
+
+test.describe('coach whiteboard: formation library (Milestone L)', () => {
+  // Literal oracle from docs/PLANS.md Milestone L (not imported). [code, x, y, depth] in spot order.
+  const LIB: Record<string, [string, number, number, string][]> = {
+    '1-3-2: Strike': [['F', 457, 295, 'bottom'], ['MM', 332, 305, 'bottom'], ['ML', 406, 250, 'bottom'], ['MR', 422, 363, 'bottom'], ['BL', 208, 294, 'midwater'], ['BR', 128, 326, 'midwater']],
+    '3-3': [['FL', 420, 190, 'bottom'], ['F', 455, 300, 'bottom'], ['FR', 420, 410, 'bottom'], ['BL', 250, 200, 'midwater'], ['BC', 225, 300, 'midwater'], ['BR', 250, 400, 'midwater']],
+    '2-3-1': [['FL', 455, 255, 'bottom'], ['FR', 455, 345, 'bottom'], ['ML', 355, 175, 'bottom'], ['MM', 335, 300, 'bottom'], ['MR', 315, 425, 'bottom'], ['SW', 170, 300, 'midwater']],
+    '2-2-2': [['FL', 445, 225, 'bottom'], ['FR', 445, 375, 'bottom'], ['ML', 330, 165, 'bottom'], ['MR', 330, 435, 'bottom'], ['BL', 215, 240, 'midwater'], ['BR', 215, 360, 'midwater']],
+    '2-1-2-1: Box': [['FL', 450, 235, 'bottom'], ['FR', 450, 365, 'bottom'], ['MM', 355, 300, 'bottom'], ['BL', 260, 195, 'midwater'], ['BR', 260, 405, 'midwater'], ['SW', 160, 300, 'midwater']],
+  };
+  const LIBRARY_NAMES = Object.keys(LIB);
+  const GUIDANCE = 'Start with an empty pool, drag players in from the bench, set each position in the selection controls, then come back here and save it as a formation.';
+  async function openFormations(page: Page) {
+    await (await action(page, 'Formations')).click();
+    const dialog = page.getByRole('dialog', { name: 'Formations' });
+    await expect(dialog).toBeVisible();
+    return dialog;
+  }
+  async function use(page: Page, name: string, info?: TestInfo) {
+    const button = (await openFormations(page)).getByRole('button', { name: `Use ${name}`, exact: true });
+    if (info && hasTouch(info)) await button.tap(); else await button.click();
+    await expect(page.getByRole('dialog', { name: 'Formations' })).toHaveCount(0);
+  }
+  const stored = (page: Page) => page.evaluate(() => localStorage.getItem('uwh-whiteboard:current'));
+  const roster = (page: Page) => page.locator('.wb-court [data-kind="team"]').evaluateAll(groups => groups.map(g => [g.getAttribute('data-position'), g.getAttribute('data-member')]));
+  const codes = (page: Page) => page.locator('.wb-court [data-kind="team"]').evaluateAll(groups => groups.map(g => g.getAttribute('data-position')));
+  const benchNames = (page: Page) => page.locator('.wb-court [data-kind="bench"]').evaluateAll(groups => groups.map(g => g.getAttribute('data-member')));
+  const layout = (page: Page) => page.locator('.wb-court [data-kind="team"]').evaluateAll(groups => groups.map(g =>
+    [g.getAttribute('data-position'), Number(g.getAttribute('data-x')), Number(g.getAttribute('data-y')), g.getAttribute('data-depth')]));
+  const benchPoint = (page: Page, name: string) => page.locator(`.wb-court [data-kind="bench"][data-member="${name}"]`).evaluate(group => {
+    const m = /translate\(([-\d.]+) ([-\d.]+)\)/.exec(group.getAttribute('transform')!)!; return { x: Number(m[1]), y: Number(m[2]) };
+  });
+
+  test('the Formations dialog lists the five researched formations, each diagram on its own anchors', async ({ page }) => {
+    await open(page);
+    const dialog = await openFormations(page);
+    const entries = dialog.locator('[data-formation]');
+    expect(await entries.evaluateAll(items => items.map(item => item.getAttribute('data-formation')))).toEqual(LIBRARY_NAMES);
+    await expect(dialog.locator('[data-formation="3-2-1"]')).toHaveCount(0);
+    for (const name of LIBRARY_NAMES) {
+      const entry = dialog.locator(`[data-formation="${name}"]`);
+      const dots = await entry.locator('[data-diagram-dot]').evaluateAll(groups => groups.map(g => {
+        const m = /translate\(([-\d.]+) ([-\d.]+)\)/.exec(g.getAttribute('transform')!)!; return [g.getAttribute('data-diagram-dot'), Number(m[1]), Number(m[2]), g.querySelector('text')?.textContent];
+      }));
+      expect(dots, name).toEqual(LIB[name].map(([code, x, y]) => [code, x, y, code]));
+      await expect(entry).toContainText('Read front to back');
+      await expect(entry.locator('[data-part="sources"]')).toContainText('Sources: ');
+      await expect(entry.getByRole('button', { name: `Use ${name}`, exact: true })).toBeVisible();
+    }
+    await expect(dialog.locator('[data-formation="3-3"]')).toContainText('SFUWH calls the 3-3 the standard beginner formation, and Wikipedia calls 3-3 the typical playing formation.');
+    await expect(dialog.locator('[data-formation="2-1-2-1: Box"] [data-part="sources"]')).toHaveText('Sources: Wikipedia, RumbleFish UWH Club');
+    await expect(dialog).toContainText(GUIDANCE);
+  });
+
+  test('Use keeps the people: spot i takes the i-th water player, the bench fills the rest, undo restores, reload keeps it', async ({ page }, info) => {
+    await open(page);
+    await use(page, '1-3-2: Strike', info);
+    expect(await roster(page)).toEqual([['F', 'Player 1'], ['MM', 'Player 2'], ['ML', 'Player 3'], ['MR', 'Player 4'], ['BL', 'Player 5'], ['BR', 'Player 6']]);
+    expect(await layout(page)).toEqual(LIB['1-3-2: Strike']);
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(3);
+    // Player 7 in for ML by the player list, which works the same at every size; then one opposition player.
+    await select(page, info, 'ML');
+    await bar(page).getByRole('combobox', { name: 'Player' }).selectOption({ label: 'Player 7 (bench)' });
+    await (await action(page, 'Add opposition 0/6')).click();
+    const before = await stored(page);
+    const puck = await numbers(page, '.wb-court [data-kind="puck"]', ['data-x', 'data-y']);
+    await use(page, '3-3', info);
+    expect(await roster(page)).toEqual([['FL', 'Player 1'], ['F', 'Player 2'], ['FR', 'Player 7'], ['BL', 'Player 4'], ['BC', 'Player 5'], ['BR', 'Player 6']]);
+    expect(await layout(page)).toEqual(LIB['3-3']);
+    // Choosing Player 7 from the player list sent Player 3 to the end of the bench (AC-W-8 behaviour).
+    expect(await benchNames(page)).toEqual(['Player 8', 'Player 9', 'Player 10', 'Player 3']);
+    await expect(page.locator('.wb-court [data-kind="arrow"]')).toHaveCount(0);
+    await expect(page.locator('.wb-court [data-kind="opponent"]')).toHaveCount(1);
+    expect(await numbers(page, '.wb-court [data-kind="puck"]', ['data-x', 'data-y'])).toEqual(puck);
+    expect(JSON.parse((await stored(page))!).title).toBe('3-3');
+    await (await action(page, 'Undo')).click();
+    expect(await stored(page)).toEqual(before);
+    await use(page, '2-3-1', info);
+    const applied = [await roster(page), await layout(page)];
+    expect(applied[1]).toEqual(LIB['2-3-1']);
+    await page.reload();
+    await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(6);
+    expect([await roster(page), await layout(page)]).toEqual(applied);
+  });
+
+  test('position codes: ten options, a new code on the court, and a key that lists the codes in use', async ({ page }, info) => {
+    await open(page);
+    await select(page, info, 'F');
+    const position = bar(page).getByRole('combobox', { name: 'Position' });
+    expect(await position.locator('option').evaluateAll(options => options.map(o => (o as HTMLOptionElement).value).filter(Boolean)))
+      .toEqual(['F', 'FL', 'FR', 'MM', 'ML', 'MR', 'BL', 'BC', 'BR', 'SW']);
+    await position.selectOption('FL');
+    await expect(team(page, 'FL').locator('[data-part="label"]')).toHaveText('FL');
+    await expect(page.locator('.wb-court [data-key-line]')).toHaveText(['MM = Mid Mid', 'BR = Right Back', 'BL = Left Back', 'ML = Left Mid', 'MR = Right Mid', 'FL = Left Forward']);
+    await use(page, '2-3-1', info);
+    await expect(page.locator('.wb-court [data-key-line]')).toHaveText(['MM = Mid Mid', 'ML = Left Mid', 'MR = Right Mid', 'FL = Left Forward', 'FR = Right Forward', 'SW = Sweeper']);
+    await (await openFormations(page)).getByRole('button', { name: 'Blank court' }).click();
+    await expect(page.locator('.wb-court [data-key-line]')).toHaveText(['F = Forward', 'MM = Mid Mid', 'BR = Right Back', 'BL = Left Back', 'ML = Left Mid', 'MR = Right Mid']);
+  });
+
+  test('own formations: save, reload, use with its title, refuse library names, delete; nothing is sent anywhere', async ({ page }, info) => {
+    await open(page);
+    await drag(page, info, await anchor(page, 'F'), { x: 600, y: 200 });
+    await page.evaluate(() => document.fonts.ready);
+    // Requests are recorded only while saving, applying and deleting: none may happen.
+    const requests: string[] = [];
+    page.on('request', request => requests.push(`${request.method()} ${request.url()}`));
+    let dialog = await openFormations(page);
+    await expect(dialog.getByText('No formations are saved on this device yet.')).toBeVisible();
+    await dialog.getByLabel('Formation name').fill('2-1-2-1: box');
+    await dialog.getByRole('button', { name: 'Save as formation' }).click();
+    await expect(dialog).toContainText('That name is used by a library formation.');
+    await expect(dialog.locator('[data-my-formation]')).toHaveCount(0);
+    await dialog.getByLabel('Formation name').fill('Our press');
+    await dialog.getByRole('button', { name: 'Save as formation' }).click();
+    await expect(dialog).toContainText('Saved formation “Our press” on this device.');
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    expect(requests).toEqual([]);
+    await page.reload();
+    await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(6);
+    await page.evaluate(() => document.fonts.ready);
+    requests.length = 0;
+    await use(page, '3-3', info);
+    expect(await anchor(page, 'F')).toEqual({ x: 455, y: 300 });
+    dialog = await openFormations(page);
+    await expect(dialog.locator('[data-my-formation="Our press"]')).toContainText('6 players');
+    await dialog.getByRole('button', { name: 'Use Our press', exact: true }).click();
+    expect(await anchor(page, 'F')).toEqual({ x: 600, y: 200 });
+    expect(await roster(page)).toEqual([['F', 'Player 1'], ['MM', 'Player 2'], ['ML', 'Player 3'], ['MR', 'Player 4'], ['BL', 'Player 5'], ['BR', 'Player 6']]);
+    expect(JSON.parse((await stored(page))!).title).toBe('Our press');
+    dialog = await openFormations(page);
+    await dialog.getByRole('button', { name: 'Delete Our press' }).click();
+    await expect(dialog).toContainText('Deleted formation “Our press”.');
+    expect(requests).toEqual([]);
+    await page.reload();
+    await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(6);
+    dialog = await openFormations(page);
+    await expect(dialog.locator('[data-my-formation]')).toHaveCount(0);
+    await dialog.getByRole('button', { name: 'Blank court' }).click();
+    dialog = await openFormations(page);
+    await expect(dialog.getByRole('button', { name: 'Save as formation' })).toBeDisabled();
+    await expect(dialog).toContainText('Put at least one player in the pool to save a formation.');
+  });
+
+  test('a damaged saved-formation list keeps the valid entries with a notice; a failing save says so', async ({ page }) => {
+    const good = { id: 'f1', name: 'Kept', savedAt: new Date(0).toISOString(), pieces: [{ x: 450, y: 300, depth: 'bottom', facing: 0, position: 'F' }] };
+    await seed(page, 'uwh-whiteboard:formations', JSON.stringify([good, { id: 'f2', name: 'Broken', pieces: 'x' }]));
+    await open(page);
+    await expect(page.locator('.wb-notice')).toContainText('1 saved formation could not be read and was skipped.');
+    let dialog = await openFormations(page);
+    await expect(dialog.locator('[data-my-formation]')).toHaveCount(1);
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    const errors: string[] = [];
+    page.on('pageerror', error => errors.push(String(error)));
+    await page.evaluate(() => { Storage.prototype.setItem = () => { throw new DOMException('full', 'QuotaExceededError'); }; });
+    dialog = await openFormations(page);
+    await dialog.getByLabel('Formation name').fill('Late');
+    await dialog.getByRole('button', { name: 'Save as formation' }).click();
+    await expect(dialog).toContainText('Could not save on this device.');
+    await dialog.getByRole('button', { name: 'Use Kept', exact: true }).click();
+    expect(await codes(page)).toEqual(['F']);
+    expect(errors).toEqual([]);
+  });
+
+  test('blocked storage on load: the library still works and My formations says it cannot read', async ({ page }) => {
+    const errors: string[] = [];
+    page.on('pageerror', error => errors.push(String(error)));
+    await page.addInitScript(() => { Storage.prototype.getItem = () => { throw new Error('blocked'); }; });
+    await open(page);
+    const dialog = await openFormations(page);
+    await expect(dialog).toContainText('Saved formations cannot be read on this device.');
+    await dialog.getByRole('button', { name: 'Use 3-3', exact: true }).click();
+    expect(await codes(page)).toEqual(['FL', 'F', 'FR', 'BL', 'BC', 'BR']);
+    expect(errors).toEqual([]);
+  });
+
+  test('make one from blank: bring players in, set positions, save, and use it again later', async ({ page }, info) => {
+    await open(page);
+    let dialog = await openFormations(page);
+    await expect(dialog).toContainText(GUIDANCE);
+    await dialog.getByRole('button', { name: 'Blank court' }).click();
+    await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(0);
+    const spots = [{ x: 450, y: 300 }, { x: 330, y: 200 }, { x: 220, y: 330 }];
+    for (const [index, spot] of spots.entries()) {
+      await drag(page, info, await benchPoint(page, `Player ${index + 1}`), spot);
+      await expect(page.locator('.wb-court [data-kind="team"]')).toHaveCount(index + 1);
+    }
+    for (const [index, code] of ['F', 'ML', 'BL'].entries()) {
+      const piece = page.locator(`.wb-court [data-kind="team"][data-member="Player ${index + 1}"]`);
+      const at = await numbers(page, `.wb-court [data-kind="team"][data-member="Player ${index + 1}"]`, ['data-x', 'data-y']);
+      await tap(page, info, { x: at[0], y: at[1] });
+      await expect(piece).toHaveAttribute('data-selected', 'true');
+      await bar(page).getByRole('combobox', { name: 'Position' }).selectOption(code);
+      await expect(piece).toHaveAttribute('data-position', code);
+    }
+    dialog = await openFormations(page);
+    await dialog.getByLabel('Formation name').fill('Three');
+    await dialog.getByRole('button', { name: 'Save as formation' }).click();
+    await dialog.getByRole('button', { name: 'Use 3-3', exact: true }).click();
+    expect(await codes(page)).toEqual(['FL', 'F', 'FR', 'BL', 'BC', 'BR']);
+    await use(page, 'Three');
+    expect(await roster(page)).toEqual([['F', 'Player 1'], ['ML', 'Player 2'], ['BL', 'Player 3']]);
+    for (const [index, code] of ['F', 'ML', 'BL'].entries()) expect(await anchor(page, code)).toEqual(spots[index]);
+    expect(await benchNames(page)).toEqual(['Player 4', 'Player 5', 'Player 6', 'Player 7', 'Player 8', 'Player 9', 'Player 10']);
+    expect(JSON.parse((await stored(page))!).title).toBe('Three');
+  });
+
+  test('touch or mouse: open Formations and Use 2-2-2', async ({ page }, info) => {
+    await open(page);
+    await use(page, '2-2-2', info);
+    expect(await layout(page)).toEqual(LIB['2-2-2']);
+  });
+
+  test('keyboard: reach Use 3-3 with Tab and apply it with Enter; Escape closes and returns focus', async ({ page }, info) => {
+    await open(page);
+    await (await action(page, 'Formations')).focus();
+    await page.keyboard.press('Enter');
+    const dialog = page.getByRole('dialog', { name: 'Formations' });
+    await expect(dialog).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(dialog).toHaveCount(0);
+    const expected = info.project.name === 'mobile' ? 'More' : 'Formations';
+    await expect.poll(() => page.evaluate(() => document.activeElement?.getAttribute('aria-label'))).toBe(expected);
+    await (await action(page, 'Formations')).focus();
+    await page.keyboard.press('Enter');
+    await expect(dialog).toBeVisible();
+    for (let i = 0; i < 30; i++) {
+      await page.keyboard.press('Tab');
+      if (await page.evaluate(() => document.activeElement?.getAttribute('aria-label')) === 'Use 3-3') break;
+    }
+    expect(await page.evaluate(() => document.activeElement?.getAttribute('aria-label'))).toBe('Use 3-3');
+    await page.keyboard.press('Enter');
+    expect(await codes(page)).toEqual(['FL', 'F', 'FR', 'BL', 'BC', 'BR']);
+  });
+
+  test('the Formations control is reachable, and the open dialog has no axe violations', async ({ page }, info) => {
+    await open(page);
+    const control = page.getByRole('button', { name: 'Formations', exact: true });
+    if (info.project.name === 'mobile') {
+      await expect(control).toBeHidden();
+      await page.getByRole('button', { name: 'More', exact: true }).click();
+    }
+    await expect(control).toBeVisible();
+    await control.click();
+    await expect(page.getByRole('dialog', { name: 'Formations' })).toBeVisible();
+    const results = await new AxeBuilder({ page }).include('.wb-dialog').analyze();
+    expect(results.violations.map(v => `${v.id}: ${v.nodes.map(n => n.target.join(' ')).join(', ')}`)).toEqual([]);
+  });
+
+  test('the Formations control is visible at 1024×768', async ({ page }) => {
+    await page.setViewportSize({ width: 1024, height: 768 });
+    await open(page);
+    await expect(page.getByRole('button', { name: 'Formations', exact: true })).toBeVisible();
+  });
+
+  test('the Formations control is visible at 768×1024, and inside More at 390×664 where Use 3-3 applies', async ({ page }) => {
+    await page.setViewportSize({ width: 768, height: 1024 });
+    await open(page);
+    await expect(page.getByRole('button', { name: 'Formations', exact: true })).toBeVisible();
+    await page.setViewportSize({ width: 390, height: 664 });
+    await expect(page.getByRole('button', { name: 'Formations', exact: true })).toBeHidden();
+    await page.getByRole('button', { name: 'More', exact: true }).click();
+    await page.getByRole('button', { name: 'Formations', exact: true }).click();
+    const button = page.getByRole('dialog', { name: 'Formations' }).getByRole('button', { name: 'Use 3-3', exact: true });
+    await button.scrollIntoViewIfNeeded();
+    await button.click();
+    expect(await codes(page)).toEqual(['FL', 'F', 'FR', 'BL', 'BC', 'BR']);
+  });
+
+  test('own formation names: Save needs a name, the field takes 60 characters, and the same name replaces the entry', async ({ page }, info) => {
+    await open(page);
+    let dialog = await openFormations(page);
+    const field = dialog.getByLabel('Formation name');
+    await expect(field).toHaveAttribute('maxlength', '60');
+    await field.fill('   ');
+    await expect(dialog.getByRole('button', { name: 'Save as formation' })).toBeDisabled();
+    await field.fill('Our press');
+    await dialog.getByRole('button', { name: 'Save as formation' }).click();
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    await drag(page, info, await anchor(page, 'F'), { x: 620, y: 220 });
+    dialog = await openFormations(page);
+    await dialog.getByLabel('Formation name').fill('Our press');
+    await dialog.getByRole('button', { name: 'Save as formation' }).click();
+    await expect(dialog.locator('[data-my-formation="Our press"]')).toHaveCount(1);
+    await dialog.getByRole('button', { name: 'Use 3-3', exact: true }).click();
+    await use(page, 'Our press');
+    expect(await anchor(page, 'F')).toEqual({ x: 620, y: 220 });
+  });
+
+  test('every library formation keeps captions clear of glyphs, badges, the puck and each other at 1180×820, and label backgrounds off them', async ({ page }) => {
+    await page.setViewportSize({ width: 1180, height: 820 });
+    await open(page);
+    for (const name of ['default', ...LIBRARY_NAMES]) {
+      if (name !== 'default') await use(page, name);
+      expect(await codes(page)).toEqual(name === 'default' ? ['F', 'MM', 'ML', 'MR', 'BL', 'BR'] : LIB[name].map(([code]) => code));
+      const problems = await page.locator('.wb-court').evaluate(svg => {
+        const scale = (svg as SVGSVGElement).getScreenCTM()!.a;
+        const rect = (e: Element) => e.getBoundingClientRect();
+        const gap = (a: DOMRect, b: DOMRect) => Math.max(b.left - a.right, a.left - b.right, b.top - a.bottom, a.top - b.bottom) / scale;
+        const texts = [...svg.querySelectorAll('[data-kind="team"] [data-part="caption"] text')].map(t => ({ t, r: rect(t), owner: t.closest('[data-kind]')!.getAttribute('data-position') }));
+        const solids = [...svg.querySelectorAll('[data-kind="team"] [data-part="glyph"] > *, [data-kind="team"] [data-part="badge"], [data-part="puck"]')]
+          .map(e => ({ r: rect(e), owner: e.closest('[data-kind]')!.getAttribute('data-position') ?? 'puck' }));
+        const out: string[] = [];
+        // Label backgrounds never overlap any glyph part, badge or the puck.
+        for (const m of svg.querySelectorAll('[data-part="caption-mask"], [data-part="caption-mask-outer"]'))
+          for (const s of solids) if (gap(rect(m), s.r) < 0) out.push(`a mask of ${m.closest('[data-kind]')!.getAttribute('data-position')} overlaps ${s.owner}`);
+        for (const a of texts) {
+          for (const s of solids) if (gap(a.r, s.r) <= 2) out.push(`${a.owner} "${a.t.textContent}" touches ${s.owner}`);
+          for (const b of texts) if (a !== b && a.owner !== b.owner && gap(a.r, b.r) < 0) out.push(`${a.owner} "${a.t.textContent}" overlaps ${b.owner} "${b.t.textContent}"`);
+        }
+        return out;
+      });
+      expect(problems, name).toEqual([]);
+    }
   });
 });

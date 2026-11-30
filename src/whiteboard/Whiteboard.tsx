@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type CSSProperties, type MouseEvent, type PointerEvent, type ReactNode } from 'react';
 import {
-  ArrowLeftRight, Armchair, Check, Ellipsis, List, Crosshair, Eraser, FolderOpen, ImageDown, LogOut, Maximize, Minimize, MousePointer2,
+  ArrowLeftRight, Armchair, Check, LayoutGrid, Ellipsis, List, Crosshair, Eraser, FolderOpen, ImageDown, LogOut, Maximize, Minimize, MousePointer2,
   MoveUpRight, Pencil, Plus, Redo2, RotateCcw, RotateCw, Save, Trash2, Undo2, UserMinus, UserPlus, Users, X,
 } from 'lucide-react';
 import {
@@ -11,7 +11,8 @@ import {
   setPosition, setTitle, startHistory, strikeBoard, swap, undo,
   type ArrowStyle, type Board, type History, type PieceRef, type Point, type PositionCode, type SavedBoard, type Slot,
 } from './state';
-import { readCurrent, readSaved, writeCurrent, writeSaved } from './storage';
+import { readCurrent, readFormations, readSaved, writeCurrent, writeFormations, writeSaved } from './storage';
+import { LIBRARY, SOURCE_NAMES, applyFormation, formationNameProblem, layoutOf, type Formation, type FormationPiece, type SavedFormation } from './formations';
 import { BADGE, COLORS, Court, DEPTH_LABEL, viewBoxFor, arrowName, benchPositions, facingName, type Layout, type Selection } from './Court';
 import { downloadPng } from './export';
 import './whiteboard.css';
@@ -33,11 +34,14 @@ const pieceSelector = (selection: Selection) => selection.kind === 'puck' ? '[da
 function initialState() {
   const current = readCurrent();
   const saved = readSaved();
+  const formations = readFormations();
   const notices: string[] = [];
   if (current.corrupt) notices.push('The board kept on this device could not be read, so the whiteboard started from 1-3-2 Strike.');
   if (saved.dropped) notices.push(`${saved.dropped} saved board${saved.dropped === 1 ? '' : 's'} could not be read and ${saved.dropped === 1 ? 'was' : 'were'} skipped.`);
-  // If the saved list could not be read, never write it: that would overwrite boards the page cannot see.
-  return { history: startHistory(current.board ?? strikeBoard()), saved: saved.boards, savedReadable: saved.available, notice: notices.join(' ') || null };
+  if (formations.dropped) notices.push(`${formations.dropped} saved formation${formations.dropped === 1 ? '' : 's'} could not be read and ${formations.dropped === 1 ? 'was' : 'were'} skipped.`);
+  // If a saved list could not be read, never write it: that would overwrite entries the page cannot see.
+  return { history: startHistory(current.board ?? strikeBoard()), saved: saved.boards, savedReadable: saved.available,
+    formations: formations.formations, formationsReadable: formations.available, notice: notices.join(' ') || null };
 }
 
 export default function Whiteboard() {
@@ -45,6 +49,7 @@ export default function Whiteboard() {
   const [history, setHistory] = useState<History>(initial.history);
   const board = history.present;
   const [saved, setSaved] = useState<SavedBoard[]>(initial.saved);
+  const [myFormations, setMyFormations] = useState<SavedFormation[]>(initial.formations);
   const [notice, setNotice] = useState<string | null>(initial.notice);
   const [kept, setKept] = useState(true);
   const [tool, setTool] = useState<Tool>('select');
@@ -52,14 +57,17 @@ export default function Whiteboard() {
   const [selection, setSelection] = useState<Selection | null>(null);
   const [pending, setPending] = useState<Pending>(null);
   const [tapStart, setTapStart] = useState<Point | null>(null);
-  const [dialog, setDialog] = useState<'squad' | 'boards' | null>(null);
+  const [dialog, setDialog] = useState<'squad' | 'boards' | 'formations' | null>(null);
   const [presenting, setPresenting] = useState(false);
   const [layout, setLayout] = useState<Layout>('landscape');
   const [arrange, setArrange] = useState<'side' | 'top'>('top');
   const [legend, setLegend] = useState(true);
   const [hintSeen, setHintSeen] = useState(false);
   const [more, setMore] = useState(false);
+  // The item with keyboard focus; only its focus ring shows (D-12).
+  const [focusKey, setFocusKey] = useState<string | null>(null);
   const moreButton = useRef<HTMLButtonElement>(null);
+  const formationsButton = useRef<HTMLButtonElement | null>(null);
   const morePanel = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!more) return;
@@ -292,7 +300,16 @@ export default function Whiteboard() {
       if (hit) completeSwap(pending.from, hit);
       return;
     }
-    if (!hit) { setSelection(null); return; }
+    if (!hit) {
+      setSelection(null);
+      // A tap on empty water with the Move tool drops keyboard focus, so no ring lingers (D-12).
+      if (inPool(point)) {
+        const active = document.activeElement;
+        if (active instanceof SVGElement && active.closest('.wb-court')) active.blur();
+        setFocusKey(null);
+      }
+      return;
+    }
     setSelection(hit);
     focusPiece(hit);
     if (hit.kind === 'arrow') return;
@@ -449,6 +466,7 @@ export default function Whiteboard() {
       <div ref={morePanel} id="wb-more-panel" className="wb-actions" role="toolbar" aria-label="Board actions">
         <ToolButton className="wb-phone-only" icon={<Trash2 />} label="Clear drawings" disabled={noDrawings} onClick={clearAll} />
         <ToolButton icon={<Users />} label="Squad" onClick={() => setDialog('squad')} />
+        <ToolButton icon={<LayoutGrid />} label="Formations" onClick={event => { formationsButton.current = event.currentTarget; setDialog('formations'); }} />
         <ToolButton icon={<FolderOpen />} label="Boards" onClick={() => setDialog('boards')} />
         <ToolButton icon={<List />} label="Legend" pressed={legend} onClick={() => setLegend(value => !value)} />
         <ToolButton icon={<ImageDown />} label="Export image" onClick={onExport} />
@@ -492,7 +510,8 @@ export default function Whiteboard() {
       {notice && <p className="wb-notice" role="status">{notice}<button className="wb-icon" aria-label="Dismiss message" onClick={() => setNotice(null)}><X /></button></p>}
       <Court board={displayBoard} layout={layout} legend={legend} text={text} hitRadius={hitRadius} selection={selection} markerId={markerId} svgRef={svg}
         preview={{ ...preview, tapStart: tapStart ?? undefined }} hidden={hidden} dragging={dragging}
-        onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={endGesture} onPieceKey={onPieceKey} />
+        onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={endGesture} onPieceKey={onPieceKey}
+        focusKey={focusKey} onPieceFocus={setFocusKey} />
     </div>
     {dialog === 'squad' && <SquadDialog board={board} apply={apply} onClose={() => setDialog(null)}
       onSelect={target => { setDialog(null); setTool('select'); setSelection(target); focusPiece(target); }} />}
@@ -516,6 +535,34 @@ export default function Whiteboard() {
         return `Deleted “${entry.name}”.`;
       }}
       onReset={() => { apply(reset); setSelection(null); setDialog(null); }}
+      onBlank={() => { apply(blank); setSelection(null); setDialog(null); }} />}
+    {dialog === 'formations' && <FormationsDialog board={board} mine={myFormations} readable={initial.formationsReadable}
+      onClose={() => {
+        setDialog(null);
+        // Focus goes back to the control that opened the dialog, or to More when that control is folded away.
+        requestAnimationFrame(() => {
+          const opener = formationsButton.current;
+          if (opener?.isConnected && opener.offsetParent !== null) opener.focus(); else moreButton.current?.focus();
+        });
+      }}
+      onUse={formation => { apply(current => applyFormation(current, formation)); setSelection(null); setDialog(null); }}
+      onSave={name => {
+        const problem = formationNameProblem(name);
+        if (problem) return problem;
+        if (!initial.formationsReadable) return SAVE_FAILED;
+        const entry: SavedFormation = { id: 'f' + Date.now().toString(36), name: name.trim(), savedAt: new Date().toISOString(), pieces: layoutOf(board) };
+        const next = [entry, ...myFormations.filter(item => item.name !== entry.name)];
+        if (!writeFormations(next)) return SAVE_FAILED;
+        setMyFormations(next);
+        return `Saved formation “${entry.name}” on this device.`;
+      }}
+      onDelete={entry => {
+        if (!initial.formationsReadable) return SAVE_FAILED;
+        const next = myFormations.filter(item => item.id !== entry.id);
+        if (!writeFormations(next)) return SAVE_FAILED;
+        setMyFormations(next);
+        return `Deleted formation “${entry.name}”.`;
+      }}
       onBlank={() => { apply(blank); setSelection(null); setDialog(null); }} />}
   </div>;
 }
@@ -717,3 +764,61 @@ function BoardsDialog({ board, saved, onClose, onSave, onLoad, onDelete, onReset
     </div>
   </Dialog>;
 }
+
+/** A small top-down diagram of a formation: dots with position codes, attacking right. */
+function FormationDiagram({ pieces }: { pieces: FormationPiece[] }) {
+  const xs = pieces.map(p => p.x), ys = pieces.map(p => p.y);
+  const pad = 48, x0 = Math.min(...xs) - pad, y0 = Math.min(...ys) - pad;
+  const width = Math.max(...xs) - x0 + pad + 40, height = Math.max(...ys) - y0 + pad;
+  return <svg className="wb-formation-diagram" viewBox={`${x0} ${y0} ${width} ${height}`} role="img"
+    aria-label={`${pieces.length} players: ${pieces.map(p => p.position ?? 'no position').join(', ')}`}>
+    <line x1={x0 + width - 36} y1={y0 + height / 2} x2={x0 + width - 10} y2={y0 + height / 2} stroke="#7A858C" strokeWidth="6" />
+    <path d={`M${x0 + width - 2} ${y0 + height / 2} l-14 -10 v20 z`} fill="#7A858C" />
+    {pieces.map((p, index) => <g key={index} data-diagram-dot={p.position ?? ''} transform={`translate(${p.x} ${p.y})`}>
+      <circle r="34" fill={p.depth === 'bottom' ? '#111719' : COLORS[p.depth]} />
+      {p.position && <text y="10" textAnchor="middle" fontSize={p.position.length > 1 ? 28 : 32} fontWeight="700" fill="#FFFFFF">{p.position}</text>}
+    </g>)}
+  </svg>;
+}
+
+function FormationsDialog({ board, mine, readable, onClose, onUse, onSave, onDelete, onBlank }: {
+  board: Board; mine: SavedFormation[]; readable: boolean; onClose: () => void; onUse: (formation: Formation) => void;
+  onSave: (name: string) => string; onDelete: (entry: SavedFormation) => string; onBlank: () => void;
+}) {
+  const [name, setName] = useState('');
+  const [message, setMessage] = useState('');
+  return <Dialog title="Formations" onClose={onClose}>
+    <p className="wb-dialog-note">Choosing a formation moves the pieces, not the people: players in the water stay in, empty spots are filled from the bench, and drawings are cleared. Undo brings back the previous board.</p>
+    <h3>Formation library</h3>
+    <p className="wb-dialog-note">Shapes teams play, read front to back (attackers first). The diagrams are teaching interpretations; teams adapt them.</p>
+    <ul className="wb-formations">
+      {LIBRARY.map(formation => <li key={formation.id} data-formation={formation.name}>
+        <FormationDiagram pieces={formation.pieces} />
+        <div>
+          <strong>{formation.name}</strong>
+          <small>Read front to back</small>
+          <p>{formation.use}</p>
+          <small data-part="sources">Sources: {formation.sources.map(id => SOURCE_NAMES[id]).join(', ')}</small>
+        </div>
+        <button type="button" className="wb-btn wb-primary" aria-label={`Use ${formation.name}`} onClick={() => onUse(formation)}><LayoutGrid /> Use</button>
+      </li>)}
+    </ul>
+    <h3>My formations</h3>
+    <form className="wb-save" onSubmit={event => { event.preventDefault(); if (name.trim() && board.team.length) setMessage(onSave(name)); }}>
+      <label className="wb-field">Formation name<input value={name} maxLength={60} onChange={event => setName(event.target.value)} /></label>
+      <button type="submit" className="wb-btn wb-primary" disabled={!name.trim() || !board.team.length}><Save /> Save as formation</button>
+    </form>
+    <p className="wb-dialog-note" role="status">{board.team.length ? message || `Saves where the ${board.team.length} player${board.team.length === 1 ? ' is' : 's are'} in the pool now, with positions, depths and facing.` : 'Put at least one player in the pool to save a formation.'}</p>
+    {mine.length ? <ul className="wb-saved">
+      {mine.map(entry => <li key={entry.id} data-my-formation={entry.name}>
+        <span><strong>{entry.name}</strong><small>{entry.pieces.length} player{entry.pieces.length === 1 ? '' : 's'} · {new Date(entry.savedAt).toLocaleString()}</small></span>
+        <button type="button" className="wb-btn" aria-label={`Use ${entry.name}`} onClick={() => onUse(entry)}><LayoutGrid /> Use</button>
+        <button type="button" className="wb-btn" aria-label={`Delete ${entry.name}`} onClick={() => setMessage(onDelete(entry))}><Trash2 /> Delete</button>
+      </li>)}
+    </ul> : <p className="wb-dialog-note">{readable ? 'No formations are saved on this device yet.' : 'Saved formations cannot be read on this device.'}</p>}
+    <h3>Make one from blank</h3>
+    <p className="wb-dialog-note">Start with an empty pool, drag players in from the bench, set each position in the selection controls, then come back here and save it as a formation.</p>
+    <div className="wb-row-actions"><button type="button" className="wb-btn" onClick={onBlank}><X /> Blank court</button></div>
+  </Dialog>;
+}
+

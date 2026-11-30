@@ -13,10 +13,14 @@ export const LIMITS = { squad: 40, team: 40, arrows: 200, strokes: 200, points: 
 
 export type Depth = 'bottom' | 'midwater' | 'surface';
 export const DEPTHS: Depth[] = ['bottom', 'midwater', 'surface'];
-export type PositionCode = 'F' | 'MM' | 'ML' | 'MR' | 'BL' | 'BR';
-export const POSITION_CODES: PositionCode[] = ['F', 'MM', 'ML', 'MR', 'BL', 'BR'];
+export type PositionCode = 'F' | 'FL' | 'FR' | 'MM' | 'ML' | 'MR' | 'BL' | 'BC' | 'BR' | 'SW';
+export const POSITION_CODES: PositionCode[] = ['F', 'FL', 'FR', 'MM', 'ML', 'MR', 'BL', 'BC', 'BR', 'SW'];
+/** Legend key order: the owner example's six first, then the codes added for the formation library. */
+export const KEY_ORDER: PositionCode[] = ['F', 'MM', 'BR', 'BL', 'ML', 'MR', 'FL', 'FR', 'BC', 'SW'];
+export const DEFAULT_KEY: PositionCode[] = ['F', 'MM', 'BR', 'BL', 'ML', 'MR'];
 export const POSITION_NAMES: Record<PositionCode, string> = {
   F: 'Forward', MM: 'Mid Mid', BR: 'Right Back', BL: 'Left Back', ML: 'Left Mid', MR: 'Right Mid',
+  FL: 'Left Forward', FR: 'Right Forward', BC: 'Centre Back', SW: 'Sweeper',
 };
 export type ArrowStyle = 'play' | 'swim-flick' | 'flick';
 export const ARROW_STYLES: ArrowStyle[] = ['play', 'swim-flick', 'flick'];
@@ -61,7 +65,7 @@ function allIds(board: Board) {
   ]);
 }
 /** Returns a fresh id and the board with its counter advanced. */
-function nextId(board: Board, prefix: string): [string, Board] {
+export function nextId(board: Board, prefix: string): [string, Board] {
   const taken = allIds(board);
   let seq = board.seq;
   while (taken.has(prefix + seq)) seq++;
@@ -73,7 +77,7 @@ export function defaultSquad(): Member[] {
 }
 
 /** The owner-supplied 1-3-2 Strike layout: anchors in court units, attacking right. */
-const STRIKE: [PositionCode, number, number, Depth][] = [
+export const STRIKE: [PositionCode, number, number, Depth][] = [
   ['F', 457, 295, 'bottom'],
   ['MM', 332, 305, 'bottom'],
   ['ML', 406, 250, 'bottom'],
@@ -81,7 +85,7 @@ const STRIKE: [PositionCode, number, number, Depth][] = [
   ['BL', 208, 294, 'midwater'],
   ['BR', 128, 326, 'midwater'],
 ];
-const STRIKE_ARROWS: [ArrowStyle, Point, Point][] = [
+export const STRIKE_ARROWS: [ArrowStyle, Point, Point][] = [
   ['play', { x: 518, y: 300 }, { x: 568, y: 300 }],
   ['swim-flick', { x: 514, y: 286 }, { x: 562, y: 254 }],
   ['flick', { x: 514, y: 314 }, { x: 552, y: 350 }],

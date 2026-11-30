@@ -147,8 +147,9 @@
 .wb-piece { cursor: grab; outline: none; }
 .wb-piece[data-dragging="true"] { cursor: grabbing; opacity: 0.85; }
 .wb-focus { visibility: hidden; pointer-events: none; }
-.wb-piece:focus-visible .wb-focus { visibility: visible; }
-.wb-piece[data-selected="true"] .wb-focus { visibility: hidden; }
+.wb-court [data-part="piece-marks"] * { pointer-events: none; }
+/* Only the item with keyboard focus shows its ring; a selected item shows its selection mark instead (D-12). */
+.wb-court [data-ring-for][data-focused="true"] .wb-focus { visibility: visible; }
 .wb-dialog {
   width: min(680px, calc(100vw - 24px));
   max-height: min(86dvh, 760px);
@@ -173,6 +174,18 @@
 .wb-saved li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid #e3edf3; }
 .wb-saved li > span { flex: 1; min-width: 160px; display: grid; }
 .wb-saved small { color: #43596c; }
+.wb-formations { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
+.wb-formations li { display: grid; grid-template-columns: 150px 1fr auto; align-items: center; gap: 12px; padding: 8px; border: 1px solid #d6e3ec; border-radius: 10px; background: #f7fbfd; }
+.wb-formations li > div { display: grid; gap: 2px; min-width: 0; }
+.wb-formations strong { font-size: 1.05rem; color: var(--tw-navy); }
+.wb-formations p { margin: 2px 0; font-size: 0.9rem; color: #33495c; }
+.wb-formations small { color: #43596c; }
+.wb-formation-diagram { width: 150px; height: 110px; background: #eaf4fa; border-radius: 6px; }
+@media (max-width: 560px) {
+  .wb-formations li { grid-template-columns: 112px 1fr; }
+  .wb-formations li > button { grid-column: 1 / -1; justify-self: start; }
+  .wb-formation-diagram { width: 112px; height: 84px; }
+}
 .wb-save { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; margin-top: 12px; }
 .wb-save .wb-field { flex: 1; min-width: 200px; flex-direction: column; align-items: stretch; }
 

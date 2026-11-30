@@ -108,7 +108,15 @@ From report 101 onward every plan_guardian audit runs as a separate, fresh Claud
 
 ## D-7 Unfinished whiteboard published, decided 2026-11-30 by the owner
 
-Owner instruction (verbatim, 2026-11-30): "put it on live sirte", given after being told that Milestone W is unfinished (part 6 not built, report 108 FAIL, review 20 produced no report).
+Owner instructions behind every publication (verbatim, 2026-11-30, implementation thread ed2aecb9):
+
+| Ref change | Fast-forward | Owner instruction |
+|---|---|---|
+| `main` eef825e → 2fba9f3 (Milestone E) and new `origin/feat/coach-whiteboard` at f84bd64 | yes | "push the changes live", then the answer "Both of the above" to the choice between deploying the embedded wiki and backing up the whiteboard branch |
+| `main` and `origin/feat/coach-whiteboard` → a667406 (part-5 whiteboard) | yes | "put it on live sirte", given after being told that Milestone W is unfinished (part 6 not built, report 108 FAIL, review 20 produced no report) |
+| `main` and `origin/feat/coach-whiteboard` → f3690d4 (D-8 selection and plain text) | yes | "push it live" |
+
+`feat/embedded-wiki` stays at 2fba9f3. Any later push of `main` or the branch needs a new recorded owner instruction.
 
 The owner authorized publishing the coach whiteboard at `#/atlas/whiteboard` in its part-5 state. This is a publication decision only. Milestone W stays incomplete: no AC-W criterion or R-BOARD row changes status, no milestone-completion commit is made, and the remaining work (plan revision 18 review, part 6, gates 3–8) continues on `feat/coach-whiteboard`. Merging the branch into `main` publishes the plan and evidence documents as they stand.
 
@@ -129,3 +137,10 @@ Builder decisions:
 2. **Applying keeps the people.** A formation moves pieces, not players: whoever is in the water stays in, empty spots come from the bench. Drawings belong to the old layout and are cleared; opposition and puck stay.
 3. **Own formations are separate from saved boards.** A saved formation stores only the pool layout (positions, depths, facings, codes), so it can be applied to any squad. Saved boards keep working as before.
 4. **New codes.** FL, FR, BC and SW cover the new shapes; S is already the surface badge, so the sweeper is SW.
+
+## D-10 Formation library scope and caption background, decided 2026-11-30 by the owner
+
+Asked after guardian report 109 (FAIL), with the owner's answers verbatim:
+
+1. "No outside source shows any team playing 3-2-1 … What should happen to 3-2-1?" Answer: "Remove it (Recommended)". The library has five formations: 1-3-2: Strike, 3-3, 2-3-1, 2-2-2 and 2-1-2-1: Box. Coaches can still build a 3-2-1 from blank and save it.
+2. "Court lines can run through a label … Should labels be kept clear of court lines?" Answer: "make the the background color pool blue color". Read as: the background behind label text is the pool's own blue (#F4FAFD inside the pool, the bench box white on the bench), opaque and unrounded, so a court line never shows through text while no box or shadow is visible against the pool. This keeps D-8 ("no shadow behind the text") and restores R-BOARD-20's "readable against court lines". If the owner meant a deeper blue for the whole pool, that is a separate change.

@@ -25,9 +25,11 @@ Contemporaneous record for AC-W-18 and AC-W-19. Each part entry is appended imme
 | 17 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 17 | 108-whiteboard-plan-revision-17.md (FAIL); isolation records in the section below; isolation broken (W108-5) |
 | 18 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 18 | no report: the review run failed with "Claude API unknown" before writing one; isolation records in the section below |
 | 19 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 18 (re-run of row 18) | no report: the review run failed ("Claude sent nothing for 10 minutes"); isolation records in the section below |
-| 20 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 18 (second re-run) | 109-whiteboard-plan-revision-18.md (pending); isolation records in the section below |
+| 20 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1 and 6, plan revision 18 (second re-run) | no report: the run produced no report and no result was ever returned; closed 2026-11-30 (W109-3). The before-record was taken; no after-record was taken before the owner-instructed ref changes of 2026-11-30 (D-7) |
+| 21 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1–2 plan revision 20 (Milestone L); gate 6 plan revisions 18 and 19 | 109-plan-revisions-18-20.md (FAIL). This row was added after the review (W109-3); isolation records in the section below |
+| 22 | delegate_task | claudeAgent / claude-opus-5-5 (D-6) | effort high, fastMode false | review / async | Gates 1–2 plan revision 21 (Milestone L); gate 6 plan revisions 18, 19 and 21 for Milestone W | 110-plan-revision-21.md (pending); row committed before the before-record |
 
-No other agent has been started.
+No other delegate_task has been started. One built-in web-fetch agent (Agent tool, subagent_type web-fetch, standing in for the absent WebFetch tool) read the formation sources for D-9 on 2026-11-30 in implementation thread ed2aecb9; it is listed here so the activity check matches.
 
 ## Parts
 
@@ -131,3 +133,15 @@ Implementation began after report 97 (PASS at 4ce1c7e).
 - Before (one command, full SHAs, after commit 22c908f): `HEAD 22c908f3928945f2c997a582fc12df667a372312 feat/coach-whiteboard 22c908f3928945f2c997a582fc12df667a372312 main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
 - After (one command, full SHAs, before any change): `HEAD 22c908f3928945f2c997a582fc12df667a372312 feat/coach-whiteboard 22c908f3928945f2c997a582fc12df667a372312 main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
 - `find . -path ./.git -prune -o -newer /Volumes/CoachRAM/iso-before-19.txt -print` listed nothing. The builder's processes ran only in /Volumes/CoachRAM/work.
+
+### Isolation records for review 20 (no report)
+
+- Before (taken 2026-11-28 22:22, /Volumes/CoachRAM/iso-before-20.txt): `HEAD f84bd640c83ada390f5e5f0138587c73715328ba feat/coach-whiteboard f84bd640c83ada390f5e5f0138587c73715328ba main a6fc7ab78338c1c5a3cadcd3a373cf5c54a372e8 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6; git status --porcelain: []`
+- After: none was taken. The review never returned; on 2026-11-30 the owner's publication instructions (D-7) moved `main` and pushed the branch before the review was closed.
+
+### Isolation records for review 21 (report 109)
+
+- Before (one command, before delegation, /Volumes/CoachRAM/iso-before-21.txt): `HEAD dff392c9f3c173748fec8c281757cd2716c4b408 feat/coach-whiteboard dff392c9f3c173748fec8c281757cd2716c4b408 main f3690d4411d33866f952e5fe0bfb7e81f04e23a0 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6 origin/main f3690d4411d33866f952e5fe0bfb7e81f04e23a0; git status --porcelain: []`
+- After (one command, before any change, /Volumes/CoachRAM/iso-after-21.txt): `HEAD dff392c9f3c173748fec8c281757cd2716c4b408 feat/coach-whiteboard dff392c9f3c173748fec8c281757cd2716c4b408 main f3690d4411d33866f952e5fe0bfb7e81f04e23a0 feat/embedded-wiki 2fba9f3616e70fae91047cee87631e6926f565c6 origin/main f3690d4411d33866f952e5fe0bfb7e81f04e23a0; git status --porcelain: [?? docs/evidence/guardian/109-plan-revisions-18-20.md ]`
+- `find . -path ./.git -prune -o -path ./node_modules -prune -o -newer /Volumes/CoachRAM/iso-before-21.txt -print` listed only docs/evidence/guardian and the new report. During the review the builder worked only in a scratch clone (first the scratchpad, then /Volumes/CoachRAM/work-l after the main disk filled), with its own node_modules.
+
